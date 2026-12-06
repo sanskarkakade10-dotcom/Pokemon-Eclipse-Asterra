@@ -13,13 +13,14 @@
 
 ## v0.2 — Starter System
 
-**Status: next**
+**Status: in progress**
 
-- Implement a real starter-generation selection menu.
-- Preserve Kanto starters.
-- Add Gen II and Gen III starter pools.
-- Add rival counter-selection logic.
-- Begin custom opening scripts.
+- Data-driven starter sets (Gen I–III) implemented.
+- Rival counter logic implemented.
+- Script templates and patch tools for lab integration written.
+- CI builds GBA image with overlay applied.
+- Unit tests covering starter resolution running in CI.
+- Remaining: full emulator playtest of selection → battle → continuation.
 
 ## v0.3 — Asterra Opening
 

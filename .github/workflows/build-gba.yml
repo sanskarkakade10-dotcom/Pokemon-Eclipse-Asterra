@@ -2,7 +2,7 @@ name: Build GBA
 
 on:
   push:
-    branches: [main, v0.2-starter-system]
+    branches: [main, v0.2-starter-system, v0.2-continue-starter]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -20,7 +20,13 @@ jobs:
       - name: Install GBA build dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y build-essential binutils-arm-none-eabi git libpng-dev
+          sudo apt-get install -y build-essential binutils-arm-none-eabi git libpng-dev gcc
+
+      - name: Run starter system unit tests
+        run: |
+          gcc -I src/starter_system -o /tmp/starter_test src/starter_system/starter_system_test.c
+          /tmp/starter_test
+          echo "Starter system unit tests passed."
 
       - name: Fetch pinned FireRed source
         run: |
@@ -38,6 +44,9 @@ jobs:
 
       - name: Apply Asterra overlay
         run: bash tools/apply_asterra_overlay.sh
+
+      - name: Validate Asterra overlay
+        run: bash tools/validate_asterra_overlay.sh
 
       - name: Build FireRed GBA
         working-directory: build/pokefirered
