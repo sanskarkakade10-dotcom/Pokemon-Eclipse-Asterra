@@ -19,6 +19,7 @@ fi
 mkdir -p "${BUILD_DIR}/include/asterra"
 cp "${ROOT}/src/starter_system/starter_sets.h" "${BUILD_DIR}/include/asterra/starter_sets.h"
 cp "${ROOT}/src/starter_system/rival_logic.h" "${BUILD_DIR}/include/asterra/rival_logic.h"
+cp "${ROOT}/src/starter_system/menu_text.h" "${BUILD_DIR}/include/asterra/menu_text.h"
 cp "${ROOT}/src/starter_system/starter_selection.c" "${BUILD_DIR}/src/asterra_starter_selection.c"
 
 python3 "${ROOT}/tools/patch_starter_scene.py"
@@ -33,4 +34,4 @@ python3 "${ROOT}/tools/patch_nova_trainers.py"
 sed -i 's/PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat/Text_RivalVictory/g' \
     "${BUILD_DIR}/data/maps/PalletTown_ProfessorOaksLab/scripts.inc"
 
-echo "Asterra v0.2 starter core, native starter selection, and Nova battle integration installed against ${UPSTREAM_COMMIT}."
+echo "Asterra v0.2 starter core, menu text, native starter selection, and Nova battle integration installed against ${UPSTREAM_COMMIT}."
