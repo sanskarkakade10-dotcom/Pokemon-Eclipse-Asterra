@@ -1,19 +1,17 @@
-# v0.2 Starter System Integration
+# Asterra Starter System (v0.2)
 
-This directory contains the data-driven core for the Asterra multi-generation starter system.
+Data-driven multi-generation starter selection for Pokémon Eclipse — Asterra.
 
-## Integration contract
+## Files
 
-The FireRed-derived game layer should call these operations from its opening field script:
+- `starter_sets.h` — Species tables for Gen I–III
+- `rival_logic.h` — Counter-selection helper
+- `starter_system.c` / `starter_selection.c` — Pure logic layer
+- `menu_text.h` — Display strings for generation and starter menus
+- `nova_trainers.h` / `nova_battle_contract.h` — Rival battle wiring contracts
 
-1. `AsterraGetStarter(generation, choice)` — resolve the selected species.
-2. `AsterraGetRivalStarter(generation, choice)` — resolve Nova's counter.
-3. Store the selected generation and choice in game variables/save data.
-4. Give the selected species to the player's party.
-5. Build Nova's opening party from the rival species.
+## Integration
 
-The first supported generation set is I–III. The API is intentionally generation-indexed so later generations can be added without changing the field-script flow.
+These headers and sources are copied into the pret/pokefirered tree by `tools/apply_asterra_overlay.sh` and then consumed by the script patches under `patches/v0.2/`.
 
-## GBA safety
-
-The integration must use FireRed's native party, variables, script, task and battle systems. Do not implement the feature through browser JavaScript or an external runtime.
+The goal is a fully native FireRed script + engine implementation that still produces a standard `.gba`.
