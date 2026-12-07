@@ -13,14 +13,15 @@
 
 ## v0.2 — Starter System
 
-**Status: in progress**
+**Status: in progress (advanced on v0.2-continue-starter / v0.2-progress-opening)**
 
-- Data-driven starter sets (Gen I–III) implemented.
-- Rival counter logic implemented.
-- Script templates and patch tools for lab integration written.
-- CI builds GBA image with overlay applied.
-- Unit tests covering starter resolution running in CI.
-- Remaining: full emulator playtest of selection → battle → continuation.
+- Implement a real starter-generation selection menu.
+- Preserve Kanto starters.
+- Add Gen II and Gen III starter pools.
+- Add rival counter-selection logic.
+- Begin custom opening scripts.
+- Overlay tools and script templates exist; CI builds baseline GBA.
+- Current focus: dialogue flavor, confirmation flow, and reliable rival-battle wiring.
 
 ## v0.3 — Asterra Opening
 
@@ -28,6 +29,7 @@
 - Introduce Lyra and Nova properly.
 - Create the first Eclipse incident.
 - Replace the remaining Kanto opening references.
+- Transition cleanly from lab to first route after Nova battle.
 
 ## v0.4 — First Adventure Area
 
