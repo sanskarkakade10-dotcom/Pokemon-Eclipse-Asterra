@@ -1,0 +1,6 @@
+{
+  "map": "AsterHaven",
+  "version": "v0.2-scaffold",
+  "notes": "Town has no wild grass. Placeholder for future outdoor edges or special events. Encounter data is for the connecting Route 1.",
+  "encounters": []
+}

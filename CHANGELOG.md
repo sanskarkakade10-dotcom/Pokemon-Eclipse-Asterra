@@ -23,3 +23,6 @@
 - Expanded post-lab dialogues and Route 1 encounter scaffolding.
 - Eclipse + Route 1 overlay injection tool (`tools/patch_eclipse_incident.py`) and JSON encounter data added.
 - Integration plan for lab-exit cutscene and Route 1 entry documented.
+- Wild encounter generator tool (`tools/generate_wild_encounters.py`) added for converting JSON tables to pret stubs.
+- Aster Haven town plan (`docs/V0.2_ASTER_HAVEN_PLAN.md`) and placeholder encounter data added.
+- Roadmap and changelog updated for continued opening + first-area progress.

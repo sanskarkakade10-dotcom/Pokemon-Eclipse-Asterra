@@ -13,7 +13,7 @@
 
 ## v0.2 — Starter System
 
-**Status: in progress (Eclipse incident + Route 1 integration scaffolding)**
+**Status: in progress (Eclipse + Route 1 + Aster Haven scaffolding + encounter tools)**
 
 - Implement a real starter-generation selection menu.
 - Preserve Kanto starters.
@@ -26,7 +26,9 @@
 - Route 1 entry flavor and map plan scaffolding added.
 - Overlay patcher for Eclipse cutscene and Route 1 entry added (`tools/patch_eclipse_incident.py`).
 - Machine-readable encounter table (`data/encounters/route1_asterra.json`) prepared.
-- Next: refine script injection against live pret source in CI and wire wild encounters.
+- Wild encounter generator tool (`tools/generate_wild_encounters.py`) added.
+- Aster Haven town plan documented.
+- Next: refine script injection against live pret source in CI, wire wild encounters, and begin town string/map renames.
 
 ## v0.3 — Asterra Opening
 
