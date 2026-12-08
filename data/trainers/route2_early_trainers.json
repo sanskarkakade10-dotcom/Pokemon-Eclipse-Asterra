@@ -1,0 +1,44 @@
+{
+  "map": "Route2",
+  "version": "v0.3-scaffold",
+  "notes": "Early Route 2 trainers for Asterra. Slightly higher levels (5–8). Mix of Gen I–III. To be converted into pret trainer data.",
+  "trainers": [
+    {
+      "id": "YOUNGSTER_BEN",
+      "class": "Youngster",
+      "name": "Ben",
+      "party": [
+        {"species": "Pidgey", "level": 6},
+        {"species": "Rattata", "level": 5}
+      ],
+      "reward": 96,
+      "dialogue_before": "I'm heading toward the next town! Wanna battle first?",
+      "dialogue_after": "You're tough! I bet the gym leader will be impressed."
+    },
+    {
+      "id": "BUG_CATCHER_TIM",
+      "class": "Bug Catcher",
+      "name": "Tim",
+      "party": [
+        {"species": "Metapod", "level": 6},
+        {"species": "Kakuna", "level": 6},
+        {"species": "Silcoon", "level": 7}
+      ],
+      "reward": 112,
+      "dialogue_before": "These bugs are evolving faster than usual. Must be the Eclipse!",
+      "dialogue_after": "Whoa... your Pokémon are strong."
+    },
+    {
+      "id": "LASS_ANNA",
+      "class": "Lass",
+      "name": "Anna",
+      "party": [
+        {"species": "Oddish", "level": 7},
+        {"species": "Bellsprout", "level": 6}
+      ],
+      "reward": 128,
+      "dialogue_before": "The plants around here glow at night now. Isn't it beautiful?",
+      "dialogue_after": "Be careful—some trainers said dark cloaks were near the grove."
+    }
+  ]
+}

@@ -29,3 +29,10 @@
 - v0.3 opening prep started: detailed Aster Haven expansion notes, early Route 2 scaffold, and next-milestone plan.
 - Early Route 1 trainer data (`data/trainers/route1_early_trainers.json`) and Umbra foreshadow NPC dialogues added.
 - Trainer stub generator tool (`tools/generate_trainers.py`) added.
+
+## Planned / In-progress v0.3
+
+- First gym (Aster Haven / Eclipse Grove) story beats, leader concept, and acceptance criteria documented.
+- Team Umbra early introduction: grunt sighting trainer data, dialogue stubs, and ideology foreshadow expanded.
+- Route 2 early trainer JSON added.
+- Next-steps and roadmap updated to track gym and Umbra progress.

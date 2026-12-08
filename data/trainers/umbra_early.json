@@ -1,0 +1,19 @@
+{
+  "map": "Route1_or_Route2_edge",
+  "version": "v0.3-scaffold",
+  "notes": "First Team Umbra Grunt sighting. Short battle then retreat. Levels 5–7.",
+  "trainers": [
+    {
+      "id": "UMBRA_GRUNT_1",
+      "class": "Team Umbra Grunt",
+      "name": "Grunt",
+      "party": [
+        {"species": "Zubat", "level": 6},
+        {"species": "Houndour", "level": 5}
+      ],
+      "reward": 120,
+      "dialogue_before": "This Eclipse shard belongs to Team Umbra! Step aside, kid.",
+      "dialogue_after": "Tch... the boss will hear about this. The ruins are next!"
+    }
+  ]
+}
