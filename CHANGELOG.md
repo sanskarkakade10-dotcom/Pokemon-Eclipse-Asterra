@@ -36,3 +36,6 @@
 - Team Umbra early introduction: grunt sighting trainer data, dialogue stubs, and ideology foreshadow expanded.
 - Route 2 early trainer JSON added.
 - Next-steps and roadmap updated to track gym and Umbra progress.
+- Aster Haven Gym leader data (`data/trainers/aster_haven_gym.json`) and script stub added.
+- Early Route 3 encounter scaffold (`data/encounters/route3_asterra.json`) prepared.
+- Second town concept (Lumina Rest) documented in `docs/V0.4_SECOND_TOWN_CONCEPT.md`.

@@ -35,7 +35,7 @@
 
 ## v0.3 — Asterra Opening
 
-**Status: planning / early scaffolding (first gym + Umbra intro documented)**
+**Status: planning / early scaffolding (first gym + Umbra intro + gym leader data + second town concept)**
 
 - Build the Aster Haven opening sequence.
 - Introduce Lyra and Nova properly.
@@ -47,6 +47,9 @@
 - Incorporate early trainer battles on Route 1 and Route 2.
 - First gym (Aster Haven / Eclipse Grove) story beats and leader concept defined.
 - Team Umbra first grunt sighting and ideology dialogue scaffolded.
+- Gym leader party data and post-battle dialogue stub added.
+- Route 3 early encounter table scaffolded.
+- Second town (Lumina Rest) concept documented.
 
 ## v0.4 — First Adventure Area
 
@@ -56,6 +59,7 @@
 - Add first optional event.
 - Connect to Route 2.
 - Implement first gym battle and badge.
+- Begin second town (Lumina Rest) map and Route 3.
 
 ## v0.5 — Team Umbra
 
