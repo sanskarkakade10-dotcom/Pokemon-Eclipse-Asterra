@@ -13,7 +13,7 @@
 
 ## v0.2 — Starter System
 
-**Status: in progress (advanced tooling + dialogue templates)**
+**Status: in progress (Eclipse incident + Route 1 scaffolding)**
 
 - Implement a real starter-generation selection menu.
 - Preserve Kanto starters.
@@ -22,20 +22,22 @@
 - Begin custom opening scripts.
 - Overlay tools, unit tests, and CI GBA builds exist.
 - Dialogue flavor and confirmation texts drafted.
-- Next: wire post-battle first Eclipse observation and ensure clean Route 1 transition.
+- First Eclipse incident script template expanded with full map script outline and movement stubs.
+- Route 1 entry flavor and map plan scaffolding added.
+- Next: integrate incident cutscene into lab-exit transition and wire Route 1 encounters into overlay tools.
 
 ## v0.3 — Asterra Opening
 
 - Build the Aster Haven opening sequence.
 - Introduce Lyra and Nova properly.
-- Create the first Eclipse incident (cutscene plan started).
+- Create the first Eclipse incident (cutscene plan started; script template ready).
 - Replace the remaining Kanto opening references.
 - Transition cleanly from lab to first route after Nova battle.
 
 ## v0.4 — First Adventure Area
 
 - Build Aster Haven map.
-- Build Route 1 map.
+- Build Route 1 map (plan documented).
 - Implement wild encounters and early trainers.
 - Add first optional event.
 
