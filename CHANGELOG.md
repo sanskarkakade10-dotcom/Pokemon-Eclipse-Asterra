@@ -26,3 +26,4 @@
 - Wild encounter generator tool (`tools/generate_wild_encounters.py`) added for converting JSON tables to pret stubs.
 - Aster Haven town plan (`docs/V0.2_ASTER_HAVEN_PLAN.md`) and placeholder encounter data added.
 - Roadmap and changelog updated for continued opening + first-area progress.
+- v0.3 opening prep started: detailed Aster Haven expansion notes, early Route 2 scaffold, and next-milestone plan.

@@ -1,0 +1,17 @@
+{
+  "map": "Route2",
+  "version": "v0.2-scaffold",
+  "notes": "Early Route 2 multi-gen encounters for Asterra. Levels 3-6. Scaffold for post-Route 1 progression.",
+  "encounters": [
+    {"slot": 0, "species": "Pidgey", "min_level": 3, "max_level": 5, "rate": 15},
+    {"slot": 1, "species": "Rattata", "min_level": 3, "max_level": 5, "rate": 15},
+    {"slot": 2, "species": "Sentret", "min_level": 4, "max_level": 6, "rate": 10},
+    {"slot": 3, "species": "Zigzagoon", "min_level": 4, "max_level": 6, "rate": 10},
+    {"slot": 4, "species": "Caterpie", "min_level": 3, "max_level": 4, "rate": 10},
+    {"slot": 5, "species": "Weedle", "min_level": 3, "max_level": 4, "rate": 10},
+    {"slot": 6, "species": "Hoothoot", "min_level": 4, "max_level": 6, "rate": 8},
+    {"slot": 7, "species": "Taillow", "min_level": 4, "max_level": 6, "rate": 8},
+    {"slot": 8, "species": "Poochyena", "min_level": 4, "max_level": 6, "rate": 7},
+    {"slot": 9, "species": "Shroomish", "min_level": 3, "max_level": 5, "rate": 7}
+  ]
+}
