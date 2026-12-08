@@ -23,6 +23,7 @@ cp "${ROOT}/src/starter_system/starter_selection.c" "${BUILD_DIR}/src/asterra_st
 
 python3 "${ROOT}/tools/patch_starter_scene.py"
 python3 "${ROOT}/tools/patch_nova_trainers.py"
+python3 "${ROOT}/tools/patch_eclipse_incident.py"
 
 # FireRed's trainerbattle command stores its defeat-text reference as a
 # 16-bit script relocation. The newly generated Asterra defeat label can sit
@@ -33,4 +34,4 @@ python3 "${ROOT}/tools/patch_nova_trainers.py"
 sed -i 's/PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat/Text_RivalVictory/g' \
     "${BUILD_DIR}/data/maps/PalletTown_ProfessorOaksLab/scripts.inc"
 
-echo "Asterra v0.2 starter core, native starter selection, and Nova battle integration installed against ${UPSTREAM_COMMIT}."
+echo "Asterra v0.2 starter core, native starter selection, Nova battle, and Eclipse/Route 1 scaffolding installed against ${UPSTREAM_COMMIT}."

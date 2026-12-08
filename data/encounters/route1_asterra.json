@@ -1,0 +1,17 @@
+{
+  "map": "Route1",
+  "version": "v0.2-scaffold",
+  "notes": "Multi-gen early encounters for Asterra Route 1. Levels 2-5. To be converted into pret wild_encounters format by overlay.",
+  "encounters": [
+    {"slot": 0, "species": "Pidgey", "min_level": 2, "max_level": 4, "rate": 20},
+    {"slot": 1, "species": "Rattata", "min_level": 2, "max_level": 4, "rate": 20},
+    {"slot": 2, "species": "Sentret", "min_level": 3, "max_level": 5, "rate": 10},
+    {"slot": 3, "species": "Zigzagoon", "min_level": 3, "max_level": 5, "rate": 10},
+    {"slot": 4, "species": "Caterpie", "min_level": 2, "max_level": 3, "rate": 10},
+    {"slot": 5, "species": "Weedle", "min_level": 2, "max_level": 3, "rate": 10},
+    {"slot": 6, "species": "Poochyena", "min_level": 3, "max_level": 5, "rate": 5},
+    {"slot": 7, "species": "Hoothoot", "min_level": 3, "max_level": 5, "rate": 5},
+    {"slot": 8, "species": "Wurmple", "min_level": 2, "max_level": 4, "rate": 5},
+    {"slot": 9, "species": "Taillow", "min_level": 3, "max_level": 5, "rate": 5}
+  ]
+}

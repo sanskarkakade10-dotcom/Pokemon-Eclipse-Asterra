@@ -13,7 +13,7 @@
 
 ## v0.2 — Starter System
 
-**Status: in progress (Eclipse incident + Route 1 scaffolding)**
+**Status: in progress (Eclipse incident + Route 1 integration scaffolding)**
 
 - Implement a real starter-generation selection menu.
 - Preserve Kanto starters.
@@ -24,7 +24,9 @@
 - Dialogue flavor and confirmation texts drafted.
 - First Eclipse incident script template expanded with full map script outline and movement stubs.
 - Route 1 entry flavor and map plan scaffolding added.
-- Next: integrate incident cutscene into lab-exit transition and wire Route 1 encounters into overlay tools.
+- Overlay patcher for Eclipse cutscene and Route 1 entry added (`tools/patch_eclipse_incident.py`).
+- Machine-readable encounter table (`data/encounters/route1_asterra.json`) prepared.
+- Next: refine script injection against live pret source in CI and wire wild encounters.
 
 ## v0.3 — Asterra Opening
 

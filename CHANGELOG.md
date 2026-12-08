@@ -21,3 +21,5 @@
 - Roadmap updated to reflect current progress on opening flow.
 - First Eclipse incident plan and script templates (patches/v0.2/first_eclipse_incident_script.inc).
 - Expanded post-lab dialogues and Route 1 encounter scaffolding.
+- Eclipse + Route 1 overlay injection tool (`tools/patch_eclipse_incident.py`) and JSON encounter data added.
+- Integration plan for lab-exit cutscene and Route 1 entry documented.
