@@ -1,0 +1,44 @@
+{
+  "map": "Route1",
+  "version": "v0.2-scaffold",
+  "notes": "Early Route 1 trainers for Asterra. Mix of Gen I–III mon. Levels appropriate for post-starter (3–6). To be converted into pret trainer data.",
+  "trainers": [
+    {
+      "id": "YOUNGSTER_JOEY",
+      "class": "Youngster",
+      "name": "Joey",
+      "party": [
+        {"species": "Rattata", "level": 4},
+        {"species": "Sentret", "level": 3}
+      ],
+      "reward": 80,
+      "dialogue_before": "I'm training my new Rattata for the Asterra League!",
+      "dialogue_after": "Aw man, you and your starter are strong!"
+    },
+    {
+      "id": "BUG_CATCHER_SAM",
+      "class": "Bug Catcher",
+      "name": "Sam",
+      "party": [
+        {"species": "Caterpie", "level": 3},
+        {"species": "Weedle", "level": 3},
+        {"species": "Wurmple", "level": 4}
+      ],
+      "reward": 64,
+      "dialogue_before": "Bugs are the best! They evolve so fast.",
+      "dialogue_after": "My bugs need more training..."
+    },
+    {
+      "id": "LASS_LISA",
+      "class": "Lass",
+      "name": "Lisa",
+      "party": [
+        {"species": "Pidgey", "level": 5},
+        {"species": "Zigzagoon", "level": 4}
+      ],
+      "reward": 96,
+      "dialogue_before": "Have you seen the weird lights in the sky lately?",
+      "dialogue_after": "Wow, you're good! Watch out for those Eclipse things."
+    }
+  ]
+}

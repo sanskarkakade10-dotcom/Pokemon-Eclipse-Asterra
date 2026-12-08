@@ -13,7 +13,7 @@
 
 ## v0.2 — Starter System
 
-**Status: in progress (Eclipse + Route 1 + Aster Haven scaffolding + encounter tools + v0.3 prep)**
+**Status: in progress (Eclipse + Route 1 + Aster Haven scaffolding + encounter tools + early trainers + Umbra foreshadow + v0.3 prep)**
 
 - Implement a real starter-generation selection menu.
 - Preserve Kanto starters.
@@ -28,7 +28,9 @@
 - Machine-readable encounter table (`data/encounters/route1_asterra.json`) prepared.
 - Wild encounter generator tool (`tools/generate_wild_encounters.py`) added.
 - Aster Haven town plan documented.
-- Next: refine script injection against live pret source in CI, wire wild encounters, and begin town string/map renames.
+- Early Route 1 trainer JSON and Umbra foreshadow dialogues added.
+- Trainer stub generator added.
+- Next: refine script injection against live pret source in CI, wire wild encounters and trainers, and begin town string/map renames.
 - v0.3 preparation docs and early next-route scaffolds added.
 
 ## v0.3 — Asterra Opening
@@ -42,6 +44,7 @@
 - Transition cleanly from lab to first route after Nova battle.
 - Expand Aster Haven with interior maps, NPCs, and early shops (plan in docs/V0.3_ASTER_HAVEN_EXPANSION.md).
 - Add Route 2 early encounter table and map notes.
+- Incorporate early trainer battles on Route 1.
 
 ## v0.4 — First Adventure Area
 
