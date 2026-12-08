@@ -1,0 +1,57 @@
+{
+  "map": "Route3",
+  "version": "v0.4-scaffold",
+  "notes": "Early Route 3 trainers for Asterra. Levels 8–11. Stronger mix of Gen I–III. Leads toward Lumina Rest and early Umbra ruins hint.",
+  "trainers": [
+    {
+      "id": "YOUNGSTER_CARL",
+      "class": "Youngster",
+      "name": "Carl",
+      "party": [
+        {"species": "Pidgeotto", "level": 9},
+        {"species": "Raticate", "level": 8}
+      ],
+      "reward": 144,
+      "dialogue_before": "I'm training for the next gym! These routes are getting tougher.",
+      "dialogue_after": "You beat me already? The Leaf Badge must really power you up!"
+    },
+    {
+      "id": "BUG_CATCHER_SAM",
+      "class": "Bug Catcher",
+      "name": "Sam",
+      "party": [
+        {"species": "Butterfree", "level": 10},
+        {"species": "Beedrill", "level": 9},
+        {"species": "Beautifly", "level": 11}
+      ],
+      "reward": 176,
+      "dialogue_before": "The bugs near the ruins are acting weird—swarming around glowing stones!",
+      "dialogue_after": "That was intense. Stay away from those cloaked people if you see them."
+    },
+    {
+      "id": "LASS_LISA",
+      "class": "Lass",
+      "name": "Lisa",
+      "party": [
+        {"species": "Gloom", "level": 10},
+        {"species": "Weepinbell", "level": 9},
+        {"species": "Skiploom", "level": 11}
+      ],
+      "reward": 192,
+      "dialogue_before": "The flowers here bloom even at night under the Eclipse glow.",
+      "dialogue_after": "Your team is strong. The research outpost in Lumina Rest might want to see you."
+    },
+    {
+      "id": "HIKER_GREG",
+      "class": "Hiker",
+      "name": "Greg",
+      "party": [
+        {"species": "Geodude", "level": 10},
+        {"species": "Onix", "level": 11}
+      ],
+      "reward": 220,
+      "dialogue_before": "These hills lead to old ruins. Something's stirring under the ground.",
+      "dialogue_after": "You fight like a true trainer. Watch the path to the ruins—strange lights at night."
+    }
+  ]
+}

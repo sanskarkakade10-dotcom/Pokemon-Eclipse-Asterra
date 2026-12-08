@@ -53,6 +53,8 @@
 
 ## v0.4 — First Adventure Area
 
+**Status: early scaffolding (Route 3 trainers + Lumina Rest NPCs + badge stub)**
+
 - Build Aster Haven map.
 - Build Route 1 map (plan documented).
 - Implement wild encounters and early trainers.
@@ -60,6 +62,9 @@
 - Connect to Route 2.
 - Implement first gym battle and badge.
 - Begin second town (Lumina Rest) map and Route 3.
+- Route 3 trainer JSON and Lumina Rest NPC scaffolds added.
+- Gym badge logic stub prepared for overlay.
+- Next: map headers, full event injection, and pret CI verification of the gym-to-Lumina path.
 
 ## v0.5 — Team Umbra
 

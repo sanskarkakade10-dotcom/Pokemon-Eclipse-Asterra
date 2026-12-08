@@ -39,3 +39,11 @@
 - Aster Haven Gym leader data (`data/trainers/aster_haven_gym.json`) and script stub added.
 - Early Route 3 encounter scaffold (`data/encounters/route3_asterra.json`) prepared.
 - Second town concept (Lumina Rest) documented in `docs/V0.4_SECOND_TOWN_CONCEPT.md`.
+
+## Planned / In-progress v0.4
+
+- Route 3 early trainer JSON (`data/trainers/route3_early_trainers.json`) added with levels 8–11 and Umbra/ruins foreshadow.
+- Lumina Rest NPC dialogue scaffolds (`data/trainers/lumina_rest_npcs.json`).
+- Gym badge award logic stub (`patches/v0.4/gym_badge_logic.inc`).
+- Map event generator tool (`tools/generate_map_events.py`).
+- Expansion docs for Lumina Rest + Route 3 integration.

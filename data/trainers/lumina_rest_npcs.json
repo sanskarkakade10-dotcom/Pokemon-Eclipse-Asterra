@@ -1,0 +1,37 @@
+{
+  "map": "LuminaRest",
+  "version": "v0.4-scaffold",
+  "notes": "NPC dialogue scaffolds for Lumina Rest. Not full trainers; used for overlay string injection. Discuss Eclipse, ruins, and Team Umbra hints.",
+  "npcs": [
+    {
+      "id": "NPC_RESEARCHER_ARIA",
+      "name": "Researcher Aria",
+      "location": "Research Outpost",
+      "dialogue": "Professor Lyra asked me to monitor the Eclipse readings here. The ruins to the south show energy spikes every night."
+    },
+    {
+      "id": "NPC_OLD_MAN_HAROLD",
+      "name": "Old Man Harold",
+      "location": "Town square",
+      "dialogue": "In my day the ruins were quiet. Now strange cloaked folk walk the path at dusk. Best not to follow them."
+    },
+    {
+      "id": "NPC_KID_TOMMY",
+      "name": "Tommy",
+      "location": "Near Mart",
+      "dialogue": "Did you see the glowing plants on Route 2? My mom says it's the Black Eclipse making everything weird!"
+    },
+    {
+      "id": "NPC_MART_CLERK",
+      "name": "Mart Clerk",
+      "location": "Poké Mart",
+      "dialogue": "Welcome to Lumina Rest Mart! We have extra Potions—trainers say the next route is rough."
+    },
+    {
+      "id": "NPC_CENTER_NURSE",
+      "name": "Nurse Joy",
+      "location": "Poké Center",
+      "dialogue": "Your Pokémon look ready. The path east to Route 3 is open, but be careful near the southern ruins."
+    }
+  ]
+}
