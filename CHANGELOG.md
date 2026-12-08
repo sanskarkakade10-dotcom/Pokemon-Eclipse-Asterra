@@ -19,3 +19,5 @@
 - Script templates for generation/starter choice, confirmation, and multi-gen rival parties.
 - Dialogue flavor for Professor Lyra and Nova (see patches/v0.2/asterra_opening_dialogues.inc).
 - Roadmap updated to reflect current progress on opening flow.
+- First Eclipse incident plan and script templates (patches/v0.2/first_eclipse_incident_script.inc).
+- Expanded post-lab dialogues and Route 1 encounter scaffolding.

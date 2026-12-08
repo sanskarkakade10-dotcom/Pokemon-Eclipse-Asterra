@@ -36,10 +36,10 @@ PalletTown_ProfessorOaksLab_Text_AsterraConfirmStarter::
 Asterra_Text_NovaAfterBattle::
 	.string "Impressive! Your partner and mine will\n"
 	.string "grow stronger as we uncover the truth\n"
-	.string "behind the Eclipse. Let's head to the\n"
-	.string "first route!$"
+	.string "behind the Eclipse. Let's head outside\n"
+	.string "and see the first route!$"
 
-@ First Eclipse observation (post-lab)
+@ First Eclipse observation (post-lab, outside Aster Haven)
 Asterra_Text_FirstEclipseObservation::
 	.string "Did you see that? The sky just darkened\n"
 	.string "for a moment... and that Pokémon reacted\n"
@@ -49,4 +49,17 @@ Asterra_Text_FirstEclipseObservation::
 Asterra_Text_LyraEclipseNote::
 	.string "This is only the beginning. Keep an eye\n"
 	.string "on any unusual behavior as you travel.\n"
-	.string "I'll continue my research here.$"
+	.string "I'll continue my research here. Be careful\n"
+	.string "on Route 1!$"
+
+@ Additional post-incident lines
+Asterra_Text_NovaEclipseReaction::
+	.string "That was weird... Our starters didn't\n"
+	.string "seem affected, but wild Pokémon might be.\n"
+	.string "We should report this to Professor Lyra\n"
+	.string "later. For now, let's keep going!$"
+
+Asterra_Text_Route1Entry::
+	.string "Route 1 lies ahead. Wild Pokémon from\n"
+	.string "several generations roam here. Stay\n"
+	.string "alert for any signs of the Eclipse!$"
