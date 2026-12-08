@@ -23,13 +23,30 @@ PalletTown_ProfessorOaksLab_Text_AsterraGenIIQuestion::
 	.string "Chikorita, Cyndaquil and Totodile.\n"
 	.string "Would you like to choose from these?$"
 
+PalletTown_ProfessorOaksLab_Text_AsterraGenIIIQuestion::
+	.string "Generation III — Hoenn starters:\n"
+	.string "Treecko, Torchic and Mudkip.\n"
+	.string "Would you like to choose from these?$"
+
 PalletTown_ProfessorOaksLab_Text_AsterraConfirmStarter::
 	.string "This {STR_VAR_1} will be your partner.\n"
 	.string "Are you ready to begin your adventure?$"
 
-@ Nova reaction after battle (placeholder for post-battle script)
+@ Nova reaction after battle
 Asterra_Text_NovaAfterBattle::
 	.string "Impressive! Your partner and mine will\n"
 	.string "grow stronger as we uncover the truth\n"
 	.string "behind the Eclipse. Let's head to the\n"
 	.string "first route!$"
+
+@ First Eclipse observation (post-lab)
+Asterra_Text_FirstEclipseObservation::
+	.string "Did you see that? The sky just darkened\n"
+	.string "for a moment... and that Pokémon reacted\n"
+	.string "strangely. The Eclipse Cycle is already\n"
+	.string "reaching Aster Haven.$"
+
+Asterra_Text_LyraEclipseNote::
+	.string "This is only the beginning. Keep an eye\n"
+	.string "on any unusual behavior as you travel.\n"
+	.string "I'll continue my research here.$"

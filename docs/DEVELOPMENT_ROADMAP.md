@@ -13,21 +13,22 @@
 
 ## v0.2 — Starter System
 
-**Status: in progress (advanced on v0.2-continue-starter / v0.2-progress-opening)**
+**Status: in progress (advanced tooling + dialogue templates)**
 
 - Implement a real starter-generation selection menu.
 - Preserve Kanto starters.
 - Add Gen II and Gen III starter pools.
 - Add rival counter-selection logic.
 - Begin custom opening scripts.
-- Overlay tools and script templates exist; CI builds baseline GBA.
-- Current focus: dialogue flavor, confirmation flow, and reliable rival-battle wiring.
+- Overlay tools, unit tests, and CI GBA builds exist.
+- Dialogue flavor and confirmation texts drafted.
+- Next: wire post-battle first Eclipse observation and ensure clean Route 1 transition.
 
 ## v0.3 — Asterra Opening
 
 - Build the Aster Haven opening sequence.
 - Introduce Lyra and Nova properly.
-- Create the first Eclipse incident.
+- Create the first Eclipse incident (cutscene plan started).
 - Replace the remaining Kanto opening references.
 - Transition cleanly from lab to first route after Nova battle.
 
