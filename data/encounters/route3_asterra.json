@@ -1,0 +1,16 @@
+{
+  "map": "Route3_Asterra",
+  "version": "v0.4-scaffold",
+  "notes": "Early Route 3 connecting to second town. Mixed Gen I-III, slightly higher levels.",
+  "land_encounters": [
+    {"species": "Pidgey", "min_level": 6, "max_level": 8, "rate": 20},
+    {"species": "Rattata", "min_level": 6, "max_level": 8, "rate": 15},
+    {"species": "Oddish", "min_level": 7, "max_level": 9, "rate": 15},
+    {"species": "Bellsprout", "min_level": 7, "max_level": 9, "rate": 10},
+    {"species": "Sentret", "min_level": 6, "max_level": 8, "rate": 10},
+    {"species": "Zigzagoon", "min_level": 6, "max_level": 8, "rate": 10},
+    {"species": "Taillow", "min_level": 7, "max_level": 9, "rate": 10},
+    {"species": "NidoranF", "min_level": 6, "max_level": 8, "rate": 5},
+    {"species": "NidoranM", "min_level": 6, "max_level": 8, "rate": 5}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "map": "AsterHaven_Gym",
+  "version": "v0.3-scaffold",
+  "leader": "Captain Mira",
+  "badge": "Leaf Badge",
+  "notes": "Grass specialist. Party levels 10-13. Post-battle seeds Team Umbra.",
+  "trainers": [
+    {
+      "id": "GYM_LEADER_MIRA",
+      "class": "Gym Leader",
+      "name": "Mira",
+      "party": [
+        {"species": "Bulbasaur", "level": 11, "moves": ["Tackle", "Growl", "Leech Seed"]},
+        {"species": "Chikorita", "level": 12, "moves": ["Tackle", "Growl", "Razor Leaf"]},
+        {"species": "Treecko", "level": 13, "moves": ["Pound", "Leer", "Absorb"]}
+      ],
+      "reward": 1500,
+      "dialogue_before": "Welcome, challenger. The Eclipse has made the plants around Aster Haven glow with strange energy. Show me you can stand against it!",
+      "dialogue_after": "Impressive. The Leaf Badge is yours. ...Those dark-cloaked figures I saw studying the glowing trees... be careful on the road ahead."
+    }
+  ]
+}
