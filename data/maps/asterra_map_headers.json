@@ -1,0 +1,75 @@
+{
+  "region": "Asterra",
+  "maps": [
+    {
+      "id": "ASTER_HAVEN",
+      "name": "Aster Haven",
+      "type": "town",
+      "connections": ["ROUTE_1", "LAB", "GYM_1", "POKECENTER", "MART"],
+      "encounters": "aster_haven.json",
+      "notes": "Starting town. First gym (Eclipse Grove)."
+    },
+    {
+      "id": "ROUTE_1",
+      "name": "Aster Path",
+      "type": "route",
+      "connections": ["ASTER_HAVEN", "ROUTE_2"],
+      "encounters": "route1_asterra.json",
+      "notes": "First route. Early trainers + Eclipse foreshadow."
+    },
+    {
+      "id": "LUMINA_REST",
+      "name": "Lumina Rest",
+      "type": "town",
+      "connections": ["ROUTE_3", "ROUTE_5", "GYM_2"],
+      "encounters": null,
+      "notes": "Second gym (Electric)."
+    },
+    {
+      "id": "AETHER_VALE",
+      "name": "Aether Vale",
+      "type": "town",
+      "connections": ["ROUTE_5", "ROUTE_6", "GYM_3"],
+      "notes": "Third gym (Psychic)."
+    },
+    {
+      "id": "NOCTURNE_HOLLOW",
+      "name": "Nocturne Hollow",
+      "type": "town",
+      "connections": ["ROUTE_7", "GYM_4"],
+      "notes": "Fourth gym (Dark)."
+    },
+    {
+      "id": "ECLIPSE_DEPTHS",
+      "name": "Eclipse Depths",
+      "type": "town",
+      "connections": ["ROUTE_8", "GYM_5"],
+      "notes": "Fifth gym (Ghost)."
+    },
+    {
+      "id": "ECLIPSE_SUMMIT",
+      "name": "Eclipse Summit / League",
+      "type": "league",
+      "connections": ["VICTORY_ROAD", "ELITE_FOUR", "CHAMPION"],
+      "encounters": "victory_road_asterra.json",
+      "notes": "Elite Four and Champion. Black Eclipse endgame."
+    },
+    {
+      "id": "ECLIPSE_ARENA",
+      "name": "Eclipse Arena",
+      "type": "postgame",
+      "connections": [],
+      "unlock": "FLAG_IS_CHAMPION",
+      "notes": "Battle Frontier equivalent."
+    },
+    {
+      "id": "POSTGAME_SITES",
+      "name": "Residual Eclipse Sites",
+      "type": "postgame",
+      "encounters": "postgame_legendaries.json",
+      "unlock": "FLAG_POSTGAME_UNLOCKED",
+      "notes": "Celebi, Rayquaza, Darkrai, Giratina."
+    }
+  ],
+  "notes": "Full map header stubs for pret integration. Expand with warp coordinates, object events, and bg events in full implementation."
+}

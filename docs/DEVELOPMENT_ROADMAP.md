@@ -142,3 +142,14 @@
 - Post-game unlock, legendary trigger, and Eclipse Arena entry script stubs.
 - Side quest concepts for Umbra remnants and Lyra research expanded.
 - Next: overlay injection for post-game flags and sites; map expansions; balancing; pret CI verification; complete game design readiness.
+
+## v1.2 — Complete Game Design
+
+**Status: design complete (full region plan + progression flags + consolidated scaffolding)**
+
+- Full Asterra region map plan with all towns, routes, gyms, League, and post-game sites.
+- Machine-readable map headers (`data/maps/asterra_map_headers.json`).
+- Complete progression flag set and gate stubs (`patches/v1.2/complete_progression_flags.inc`).
+- Consolidated design document covering entire game flow from starters to post-game.
+- All prior encounter, trainer, and event scaffolds remain; ready for full pret overlay injection.
+- Next: full map/script integration into pret/pokefirered, graphics assets, balancing, and release candidate ROM.
