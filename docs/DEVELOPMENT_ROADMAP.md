@@ -121,10 +121,14 @@
 - Late-game Team Umbra confrontation (fourth Artifact fragment) script stub prepared.
 - Next: overlay injection for gym, Route 8, and confrontation event; map headers for Eclipse Depths; Elite Four / Champion / Black Eclipse endgame planning.
 
-## v1.0 — Asterra Release
+## v1.0 — Asterra Release (Elite Four, Champion, Endgame)
 
-- Complete regional storyline.
-- Elite Four and Champion.
-- Eclipse endgame.
-- Post-game content.
-- Full testing and balancing.
+**Status: early scaffolding (Elite Four + Champion + Victory Road + Black Eclipse endgame)**
+
+- Complete regional storyline scaffolding.
+- Elite Four (Aether Weaver, Shadow Stalker, Veil Walker, Core Guardian) parties, dialogues, and script stubs added.
+- Champion Solara Veil data and transition to endgame.
+- Victory Road / Eclipse Summit encounter table scaffolded.
+- Final Umbra leader (Eclipse Sovereign) and Black Eclipse ritual interruption event stub.
+- Post-game concepts outlined (rematches, residual Cycle legendaries, Eclipse Arena).
+- Next: overlay injection for League Hall, Victory Road, and endgame event; map headers and warps; full balancing and pret CI verification; release candidate preparation.

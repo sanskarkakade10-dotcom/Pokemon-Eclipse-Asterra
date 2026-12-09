@@ -91,3 +91,12 @@
 - Late-game Umbra confrontation script stub (`patches/v0.9/umbra_late_confrontation.inc`) for fourth Artifact fragment.
 - Expansion documented (`docs/V0.9_ECLIPSE_DEPTHS_AND_FIFTH_GYM.md`).
 - Roadmap and changelog updated for continued regional progression toward Black Eclipse endgame.
+
+## Planned / In-progress v1.0
+
+- Elite Four scaffolding: parties, dialogues, and script stubs for Aether Weaver (Psychic), Shadow Stalker (Dark), Veil Walker (Ghost), and Core Guardian (Steel).
+- Champion Solara Veil data and post-battle transition to endgame.
+- Victory Road / Eclipse Summit high-level encounter table (`data/encounters/victory_road_asterra.json`).
+- Final Umbra leader (Eclipse Sovereign) and Black Eclipse endgame event stub (`patches/v1.0/black_eclipse_endgame.inc`).
+- Expansion documented (`docs/V1.0_ELITE_FOUR_AND_ENDGAME.md`) including post-game concepts.
+- Roadmap and changelog updated for complete regional storyline scaffolding.
