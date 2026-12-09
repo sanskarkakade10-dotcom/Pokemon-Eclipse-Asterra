@@ -1,0 +1,65 @@
+{
+  "elite_four_rematches": [
+    {
+      "name": "Aether Weaver",
+      "type": "Psychic",
+      "levels": {"min": 62, "max": 68},
+      "party": [
+        {"species": "Alakazam", "level": 64, "moves": ["Psychic", "Recover", "Reflect", "Shadow Ball"], "item": "Twisted Spoon"},
+        {"species": "Espeon", "level": 63, "moves": ["Psychic", "Shadow Ball", "Morning Sun", "Calm Mind"], "item": "Leftovers"},
+        {"species": "Gardevoir", "level": 65, "moves": ["Psychic", "Thunderbolt", "Calm Mind", "Hypnosis"], "item": "Wise Glasses"},
+        {"species": "Slowking", "level": 62, "moves": ["Psychic", "Surf", "Ice Beam", "Calm Mind"], "item": "Leftovers"},
+        {"species": "Metagross", "level": 66, "moves": ["Meteor Mash", "Psychic", "Earthquake", "Agility"], "item": "Metagrossite"},
+        {"species": "Celebi", "level": 67, "moves": ["Psychic", "Shadow Ball", "Recover", "Leech Seed"], "item": "Leftovers"}
+      ],
+      "pre_battle": "The Cycle still whispers. Show me how far your foresight has grown.",
+      "post_battle": "Even stronger. The residual energy suits you."
+    },
+    {
+      "name": "Shadow Stalker",
+      "type": "Dark",
+      "levels": {"min": 63, "max": 69},
+      "party": [
+        {"species": "Umbreon", "level": 64, "moves": ["Faint Attack", "Mean Look", "Confuse Ray", "Moonlight"], "item": "Leftovers"},
+        {"species": "Houndoom", "level": 65, "moves": ["Flamethrower", "Crunch", "Shadow Ball", "Nasty Plot"], "item": "Charcoal"},
+        {"species": "Absol", "level": 66, "moves": ["Swords Dance", "Shadow Ball", "Psycho Cut", "Night Slash"], "item": "Absolite"},
+        {"species": "Tyranitar", "level": 63, "moves": ["Crunch", "Earthquake", "Rock Slide", "Dragon Dance"], "item": "Tyranitarite"},
+        {"species": "Darkrai", "level": 68, "moves": ["Dark Void", "Dream Eater", "Shadow Ball", "Nasty Plot"], "item": "Life Orb"},
+        {"species": "Weavile", "level": 67, "moves": ["Night Slash", "Ice Punch", "Swords Dance", "Fake Out"], "item": "Focus Sash"}
+      ],
+      "pre_battle": "The shadows have deepened since the Eclipse. Can you still walk them?",
+      "post_battle": "You remain unconsumed. Impressive."
+    },
+    {
+      "name": "Veil Walker",
+      "type": "Ghost",
+      "levels": {"min": 64, "max": 70},
+      "party": [
+        {"species": "Gengar", "level": 66, "moves": ["Shadow Ball", "Thunderbolt", "Hypnosis", "Dream Eater"], "item": "Gengarite"},
+        {"species": "Misdreavus", "level": 65, "moves": ["Shadow Ball", "Psychic", "Perish Song", "Mean Look"], "item": "Leftovers"},
+        {"species": "Banette", "level": 64, "moves": ["Shadow Ball", "Will-O-Wisp", "Destiny Bond", "Thunder Wave"], "item": "Banettite"},
+        {"species": "Dusknoir", "level": 67, "moves": ["Shadow Ball", "Will-O-Wisp", "Confuse Ray", "Pain Split"], "item": "Leftovers"},
+        {"species": "Giratina", "level": 69, "moves": ["Shadow Force", "Dragon Pulse", "Will-O-Wisp", "Earth Power"], "item": "Griseous Orb"},
+        {"species": "Spiritomb", "level": 68, "moves": ["Shadow Ball", "Dark Pulse", "Calm Mind", "Pain Split"], "item": "Leftovers"}
+      ],
+      "pre_battle": "Past Cycles still echo. Face them again.",
+      "post_battle": "The veil recognizes your strength."
+    },
+    {
+      "name": "Core Guardian",
+      "type": "Steel",
+      "levels": {"min": 65, "max": 71},
+      "party": [
+        {"species": "Metagross", "level": 67, "moves": ["Meteor Mash", "Psychic", "Earthquake", "Agility"], "item": "Metagrossite"},
+        {"species": "Skarmory", "level": 65, "moves": ["Drill Peck", "Steel Wing", "Spikes", "Roost"], "item": "Leftovers"},
+        {"species": "Forretress", "level": 64, "moves": ["Explosion", "Toxic Spikes", "Gyro Ball", "Rapid Spin"], "item": "Leftovers"},
+        {"species": "Aggron", "level": 68, "moves": ["Iron Head", "Earthquake", "Rock Slide", "Metal Burst"], "item": "Aggronite"},
+        {"species": "Dialga", "level": 70, "moves": ["Roar of Time", "Dragon Pulse", "Flash Cannon", "Earth Power"], "item": "Adamant Orb"},
+        {"species": "Scizor", "level": 69, "moves": ["Bullet Punch", "Swords Dance", "Superpower", "Roost"], "item": "Scizorite"}
+      ],
+      "pre_battle": "The Artifacts still pulse. Protect the Core once more.",
+      "post_battle": "Worthy guardian. The Cycle is safer for it."
+    }
+  ],
+  "notes": "Available after FLAG_IS_CHAMPION. Stronger teams with items. Scripts reuse Elite Four map with rematch flags."
+}
