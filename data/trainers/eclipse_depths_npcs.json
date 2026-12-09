@@ -1,0 +1,26 @@
+{
+  "town": "eclipse_depths",
+  "npcs": [
+    {
+      "id": "depths_researcher",
+      "name": "Archivist Lyra's Aide",
+      "dialogue": "Professor Lyra sent word. The fragments must not fall into Umbra hands. The archive is our last sanctuary."
+    },
+    {
+      "id": "spectral_guardian",
+      "name": "Echo of the Cycle",
+      "dialogue": "Past Cycles whisper here. Only a trainer who has walked the light and shadow can silence them."
+    },
+    {
+      "id": "umbra_defector",
+      "name": "Former Umbra",
+      "dialogue": "I saw what they plan for the stronghold. The Black Eclipse isn't a prophecy—it's a weapon. Help Nyx seal the rift."
+    },
+    {
+      "id": "nyx_apprentice",
+      "name": "Depths Apprentice",
+      "dialogue": "Leader Nyx has studied the Cycle longer than anyone. Defeat her and you may earn the right to face what comes next."
+    }
+  ],
+  "notes": "NPC scaffolds for Eclipse Depths. Integrate into map events."
+}

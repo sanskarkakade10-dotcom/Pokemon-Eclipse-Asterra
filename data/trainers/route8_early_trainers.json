@@ -1,0 +1,27 @@
+{
+  "route": "route8_asterra",
+  "trainers": [
+    {
+      "id": "route8_trainer_1",
+      "class": "Channeler",
+      "name": "Spectra",
+      "pokemon": [{"species": "Haunter", "level": 31}, {"species": "Misdreavus", "level": 32}],
+      "dialogue": "The rifts are opening wider. The Cycle calls."
+    },
+    {
+      "id": "route8_trainer_2",
+      "class": "Ruin Maniac",
+      "name": "Quarry",
+      "pokemon": [{"species": "Onix", "level": 32}, {"species": "Graveler", "level": 33}],
+      "dialogue": "These crystals pulse with Eclipse energy. Dig carefully."
+    },
+    {
+      "id": "route8_umbra_elite",
+      "class": "Team Umbra Elite",
+      "name": "Shadow Sentinel",
+      "pokemon": [{"species": "Houndoom", "level": 34}, {"species": "Umbreon", "level": 35}],
+      "dialogue": "The Depths belong to the Cycle. Turn back, or be claimed."
+    }
+  ],
+  "notes": "Early Route 8 trainers and Umbra elite patrol. Levels post-fourth gym."
+}

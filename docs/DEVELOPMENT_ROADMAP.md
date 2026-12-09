@@ -110,16 +110,16 @@
 - Mid-game Team Umbra confrontation (third Artifact fragment) script stub prepared.
 - Next: overlay injection for gym, Route 7, and confrontation event; map headers for Nocturne Hollow; fifth gym / deeper forest planning.
 
-## v0.9 — Regional Expansion
+## v0.9 — Eclipse Depths and Fifth Gym
 
-- New towns.
-- New routes.
-- Caves/forests/ruins.
-- Gyms.
-- Regional trainer progression.
-- Story events.
-- Major Team Umbra confrontations.
-- Black Eclipse approach.
+**Status: early scaffolding (Eclipse Depths gym + Route 8 + late Umbra approach)**
+
+- Fifth gym (Eclipse Depths / Ghost theme) leader data, party, and script stub added.
+- Route 8 / Eclipse Descent encounter table scaffolded.
+- Early Route 8 trainers and Umbra elite patrol JSON prepared.
+- Eclipse Depths NPC scaffolds and town expansion notes added.
+- Late-game Team Umbra confrontation (fourth Artifact fragment) script stub prepared.
+- Next: overlay injection for gym, Route 8, and confrontation event; map headers for Eclipse Depths; Elite Four / Champion / Black Eclipse endgame planning.
 
 ## v1.0 — Asterra Release
 

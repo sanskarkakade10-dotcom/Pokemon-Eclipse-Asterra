@@ -1,0 +1,16 @@
+{
+  "gym": "eclipse_depths_gym",
+  "leader": "Nyx Veil",
+  "type": "Ghost",
+  "badge": "Depths Badge",
+  "levels": {"min": 32, "max": 38},
+  "party": [
+    {"species": "Haunter", "level": 33, "moves": ["Shadow Ball", "Hypnosis", "Dream Eater"]},
+    {"species": "Misdreavus", "level": 34, "moves": ["Shadow Ball", "Confuse Ray", "Psybeam"]},
+    {"species": "Gengar", "level": 37, "moves": ["Shadow Ball", "Hypnosis", "Dream Eater", "Thunderbolt"]},
+    {"species": "Banette", "level": 35, "moves": ["Shadow Ball", "Will-O-Wisp", "Feint Attack"]}
+  ],
+  "pre_battle": "The Eclipse Cycle has claimed countless trainers who refused to face their own shadows. Show me you can stand in the Depths without being lost.",
+  "post_battle": "Remarkable. The Depths Badge is yours. The fourth Artifact fragment is here in the archive… but Umbra elites are already moving to claim it. Unite the fragments or the Black Eclipse will consume Asterra.",
+  "notes": "Fifth gym. Script stub in patches/v0.9/eclipse_depths_gym_script.inc. Sets FLAG_BADGE_DEPTHS. Advances Artifact flag."
+}

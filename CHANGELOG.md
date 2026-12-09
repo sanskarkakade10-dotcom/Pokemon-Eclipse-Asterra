@@ -81,3 +81,13 @@
 - Mid-game Umbra confrontation script stub (`patches/v0.8/umbra_midgame_confrontation.inc`) for third Artifact fragment.
 - Expansion documented (`docs/V0.8_NOCTURNE_HOLLOW_AND_FOURTH_GYM.md`).
 - Roadmap and changelog updated for continued regional progression toward Black Eclipse.
+
+## Planned / In-progress v0.9
+
+- Fifth gym (Eclipse Depths / Ghost) plan, leader data (`data/trainers/eclipse_depths_gym.json`), and script stub (`patches/v0.9/eclipse_depths_gym_script.inc`).
+- Route 8 / Eclipse Descent encounter table (`data/encounters/route8_asterra.json`).
+- Early Route 8 trainers and Umbra elite patrol JSON (`data/trainers/route8_early_trainers.json`).
+- Eclipse Depths NPC scaffolds (`data/trainers/eclipse_depths_npcs.json`).
+- Late-game Umbra confrontation script stub (`patches/v0.9/umbra_late_confrontation.inc`) for fourth Artifact fragment.
+- Expansion documented (`docs/V0.9_ECLIPSE_DEPTHS_AND_FIFTH_GYM.md`).
+- Roadmap and changelog updated for continued regional progression toward Black Eclipse endgame.

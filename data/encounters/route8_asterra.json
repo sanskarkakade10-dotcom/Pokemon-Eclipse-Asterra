@@ -1,0 +1,20 @@
+{
+  "map": "route8_asterra",
+  "name": "Route 8 — Eclipse Descent",
+  "levels": {"min": 30, "max": 36},
+  "slots": [
+    {"species": "Haunter", "level": 31, "rate": 15, "notes": "Ghost"},
+    {"species": "Misdreavus", "level": 32, "rate": 12, "notes": "Ghost"},
+    {"species": "Houndoom", "level": 33, "rate": 10, "notes": "Dark/Fire"},
+    {"species": "Sneasel", "level": 32, "rate": 10, "notes": "Dark/Ice"},
+    {"species": "Onix", "level": 30, "rate": 10, "notes": "Rock/Ground"},
+    {"species": "Graveler", "level": 33, "rate": 8, "notes": "Rock/Ground"},
+    {"species": "Kadabra", "level": 31, "rate": 8, "notes": "Psychic"},
+    {"species": "Gengar", "level": 35, "rate": 7, "notes": "Ghost/Poison, rare"},
+    {"species": "Umbreon", "level": 34, "rate": 5, "notes": "Dark, Eclipse-touched"},
+    {"species": "Espeon", "level": 34, "rate": 5, "notes": "Psychic, light contrast"},
+    {"species": "Tyranitar", "level": 36, "rate": 5, "notes": "rare Rock/Dark foreshadow"},
+    {"species": "Misdreavus", "level": 36, "rate": 5, "notes": "stronger Ghost"}
+  ],
+  "notes": "Post-Nocturne Hollow descent into Eclipse Depths. Stronger shadow auras, crystal distortions, and occasional rift energy. Levels tuned for after fourth gym."
+}
