@@ -1,0 +1,17 @@
+{
+  "map": "route5_asterra",
+  "name": "Route 5 — Aether Path",
+  "levels": {"min": 12, "max": 16},
+  "slots": [
+    {"species": "Pikachu", "level": 13, "rate": 20, "notes": "common Electric"},
+    {"species": "Magnemite", "level": 14, "rate": 15, "notes": "early Steel/Electric"},
+    {"species": "Abra", "level": 12, "rate": 10, "notes": "Psychic foreshadow"},
+    {"species": "Spearow", "level": 13, "rate": 15, "notes": "Flying"},
+    {"species": "Voltorb", "level": 15, "rate": 10, "notes": "Electric"},
+    {"species": "Drowzee", "level": 14, "rate": 10, "notes": "Psychic"},
+    {"species": "Pidgey", "level": 12, "rate": 10, "notes": "common"},
+    {"species": "Electrike", "level": 16, "rate": 5, "notes": "rare, Eclipse-touched flavor"},
+    {"species": "Mareep", "level": 13, "rate": 5, "notes": "Electric"}
+  ],
+  "notes": "Post-ruins path. Some encounters show faint light distortion. Levels tuned for after first gym and ruins."
+}

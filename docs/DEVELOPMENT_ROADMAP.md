@@ -77,7 +77,18 @@
 - Umbra grunt trainer JSON and first event .inc prepared.
 - Next: overlay injection for the ruins event, map headers for Eclipse Ruins, and expand to second gym or next town.
 
-## v0.6–0.9 — Regional Expansion
+## v0.6 — Second Gym and Regional Expansion
+
+**Status: early scaffolding (Lumina Rest gym + Route 5 + Aether Vale concept)**
+
+- Second gym (Lumina Rest / Electric theme) leader data, party, and script stub added.
+- Route 5 / Aether Path encounter table scaffolded.
+- Early Route 5 trainers and Umbra scout JSON prepared.
+- Next town concept (Aether Vale) documented.
+- Artifact progression and badge logic continued.
+- Next: overlay injection for gym and Route 5, map headers for Aether Vale, and third gym / mid-game story planning.
+
+## v0.7–0.9 — Regional Expansion
 
 - New towns.
 - New routes.

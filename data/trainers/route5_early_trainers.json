@@ -1,0 +1,27 @@
+{
+  "map": "route5_asterra",
+  "trainers": [
+    {
+      "id": "route5_youngster_1",
+      "class": "Youngster",
+      "name": "Kai",
+      "party": [{"species": "Pikachu", "level": 13}],
+      "dialogue": "The lights on this path are weird lately. My Pikachu keeps sparking more than usual!"
+    },
+    {
+      "id": "route5_lass_1",
+      "class": "Lass",
+      "name": "Mira",
+      "party": [{"species": "Abra", "level": 14}, {"species": "Spearow", "level": 13}],
+      "dialogue": "I saw strange people in black near the ruins. Be careful heading to Aether Vale."
+    },
+    {
+      "id": "route5_umbra_scout",
+      "class": "Umbra Scout",
+      "name": "Grunt",
+      "party": [{"species": "Magnemite", "level": 15}],
+      "dialogue": "The Eclipse Cycle belongs to those who can control it. Step aside.",
+      "notes": "Optional early Umbra battle; sets foreshadow flag."
+    }
+  ]
+}

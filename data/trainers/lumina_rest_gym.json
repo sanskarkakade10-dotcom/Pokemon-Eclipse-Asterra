@@ -1,0 +1,15 @@
+{
+  "gym": "lumina_rest_gym",
+  "leader": "Aria Lumen",
+  "type": "Electric",
+  "badge": "Lumina Badge",
+  "levels": {"min": 15, "max": 18},
+  "party": [
+    {"species": "Magnemite", "level": 16, "moves": ["Thunder Shock", "Sonic Boom", "Thunder Wave"]},
+    {"species": "Pikachu", "level": 17, "moves": ["Thunder Shock", "Quick Attack", "Thunder Wave"]},
+    {"species": "Voltorb", "level": 18, "moves": ["Spark", "Rollout", "Self-Destruct"]}
+  ],
+  "pre_battle": "The Eclipse energy is stronger after the ruins. Let me see how your team handles pure Electric force.",
+  "post_battle": "Impressive. The Lumina Badge is yours. Take this too — residual readings from the Artifact fragment. Team Umbra won't stop at one piece.",
+  "notes": "Second gym. Script stub in patches/v0.6/lumina_gym_script.inc. Sets FLAG_BADGE_LUMINA."
+}

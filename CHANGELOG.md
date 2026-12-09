@@ -54,3 +54,11 @@
 - Route 4 / Ruins Path encounter table (`data/encounters/route4_asterra.json`).
 - Umbra grunt trainer JSON for the first major confrontation (`data/trainers/umbra_grunts_ruins.json`).
 - Roadmap and changelog updated to track Eclipse Artifact thread and next regional expansion.
+
+## Planned / In-progress v0.6
+
+- Second gym (Lumina Rest) plan, leader data (`data/trainers/lumina_rest_gym.json`), and script stub (`patches/v0.6/lumina_gym_script.inc`).
+- Route 5 / Aether Path encounter table (`data/encounters/route5_asterra.json`).
+- Early Route 5 trainers and Umbra scout JSON (`data/trainers/route5_early_trainers.json`).
+- Next town concept (Aether Vale) and regional expansion documented (`docs/V0.6_SECOND_GYM_AND_REGION.md`).
+- Roadmap and changelog updated for continued mid-game scaffolding.
