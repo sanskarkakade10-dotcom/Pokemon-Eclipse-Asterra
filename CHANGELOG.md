@@ -100,3 +100,11 @@
 - Final Umbra leader (Eclipse Sovereign) and Black Eclipse endgame event stub (`patches/v1.0/black_eclipse_endgame.inc`).
 - Expansion documented (`docs/V1.0_ELITE_FOUR_AND_ENDGAME.md`) including post-game concepts.
 - Roadmap and changelog updated for complete regional storyline scaffolding.
+
+## Planned / In-progress v1.1
+
+- Post-game scaffolding: residual Eclipse sites, legendary encounters (Celebi, Rayquaza, Darkrai, Giratina), and Eclipse Arena concept.
+- Elite Four and gym leader rematch teams with higher levels and items (`data/trainers/elite_four_rematches.json`, `data/trainers/gym_rematches.json`).
+- Post-game event script stubs (`patches/v1.1/postgame_events.inc`) for unlocks, legendary triggers, and Arena entry.
+- Expansion documented (`docs/V1.1_POSTGAME.md`).
+- Roadmap and changelog updated for full post-game progression toward complete game design.
