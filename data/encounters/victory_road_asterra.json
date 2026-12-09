@@ -1,0 +1,18 @@
+{
+  "route": "victory_road_asterra",
+  "name": "Eclipse Summit / Victory Road",
+  "levels": {"min": 42, "max": 52},
+  "encounters": [
+    {"species": "Gengar", "rate": 15, "level": 46},
+    {"species": "Umbreon", "rate": 12, "level": 45},
+    {"species": "Alakazam", "rate": 10, "level": 47},
+    {"species": "Metagross", "rate": 8, "level": 48},
+    {"species": "Dragonite", "rate": 8, "level": 50},
+    {"species": "Absol", "rate": 12, "level": 44},
+    {"species": "Banette", "rate": 10, "level": 43},
+    {"species": "Houndoom", "rate": 10, "level": 46},
+    {"species": "Gardevoir", "rate": 8, "level": 47},
+    {"species": "Salamence", "rate": 7, "level": 51}
+  ],
+  "notes": "High-level endgame route. Eclipse-touched auras on many species. Generated via tools/generate_wild_encounters.py."
+}

@@ -1,0 +1,17 @@
+{
+  "champion": "Solara Veil",
+  "type": "Mixed (Ghost/Psychic/Dragon)",
+  "badge": "Champion",
+  "levels": {"min": 54, "max": 60},
+  "party": [
+    {"species": "Dragonite", "level": 57, "moves": ["Outrage", "Thunder Wave", "Dragon Dance", "Earthquake"]},
+    {"species": "Gengar", "level": 56, "moves": ["Shadow Ball", "Thunderbolt", "Hypnosis", "Focus Blast"]},
+    {"species": "Alakazam", "level": 55, "moves": ["Psychic", "Shadow Ball", "Recover", "Calm Mind"]},
+    {"species": "Salamence", "level": 58, "moves": ["Dragon Claw", "Fire Blast", "Earthquake", "Dragon Dance"]},
+    {"species": "Celebi", "level": 54, "moves": ["Psychic", "Shadow Ball", "Recover", "Leech Seed"]},
+    {"species": "Rayquaza", "level": 60, "moves": ["Dragon Ascent", "Outrage", "Extreme Speed", "Earthquake"]}
+  ],
+  "pre_battle": "I am Solara Veil, Keeper of the Eclipse. The Cycle demands a worthy Champion. Defeat me, then stop Umbra before the Black Eclipse consumes all.",
+  "post_battle": "You are ready. The Summit ritual has already begun. Take the Artifacts and end this. Asterra's future is yours to protect.",
+  "notes": "Final League battle. Immediately transitions to Black Eclipse endgame event. Script in patches/v1.0/."
+}

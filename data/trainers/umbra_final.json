@@ -1,0 +1,17 @@
+{
+  "event": "black_eclipse_endgame",
+  "leader": "Eclipse Sovereign",
+  "type": "Dark/Ghost",
+  "levels": {"min": 58, "max": 65},
+  "party": [
+    {"species": "Darkrai", "level": 62, "moves": ["Dark Void", "Dream Eater", "Shadow Ball", "Nasty Plot"]},
+    {"species": "Giratina", "level": 64, "moves": ["Shadow Force", "Dragon Pulse", "Will-O-Wisp", "Earth Power"]},
+    {"species": "Tyranitar", "level": 60, "moves": ["Crunch", "Earthquake", "Rock Slide", "Dragon Dance"]},
+    {"species": "Houndoom", "level": 59, "moves": ["Flamethrower", "Dark Pulse", "Solar Beam", "Nasty Plot"]},
+    {"species": "Gengar", "level": 61, "moves": ["Shadow Ball", "Thunderbolt", "Hypnosis", "Focus Blast"]},
+    {"species": "Mewtwo", "level": 65, "moves": ["Psychic", "Shadow Ball", "Recover", "Aura Sphere"]}
+  ],
+  "pre_battle": "The Black Eclipse is inevitable. The Cycle must be reset through absolute consumption. Your Artifacts will not save this world!",
+  "post_battle": "Impossible… the fragments stabilize… the Cycle endures… you have denied the Sovereign. Asterra is free—for now.",
+  "notes": "Final villain battle after Champion. Multi-phase possible. Uses Artifact flags to weaken or interrupt. Script in patches/v1.0/black_eclipse_endgame.inc."
+}

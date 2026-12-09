@@ -1,0 +1,57 @@
+{
+  "elite_four": [
+    {
+      "name": "Aether Weaver",
+      "type": "Psychic",
+      "levels": {"min": 48, "max": 52},
+      "party": [
+        {"species": "Alakazam", "level": 50, "moves": ["Psychic", "Recover", "Reflect", "Shadow Ball"]},
+        {"species": "Espeon", "level": 49, "moves": ["Psychic", "Shadow Ball", "Morning Sun", "Calm Mind"]},
+        {"species": "Gardevoir", "level": 51, "moves": ["Psychic", "Thunderbolt", "Calm Mind", "Hypnosis"]},
+        {"species": "Slowking", "level": 48, "moves": ["Psychic", "Surf", "Ice Beam", "Calm Mind"]}
+      ],
+      "pre_battle": "The Eclipse Cycle whispers of futures both bright and broken. Show me your foresight.",
+      "post_battle": "Impressive. The Cycle has chosen well. Proceed."
+    },
+    {
+      "name": "Shadow Stalker",
+      "type": "Dark",
+      "levels": {"min": 49, "max": 53},
+      "party": [
+        {"species": "Umbreon", "level": 50, "moves": ["Faint Attack", "Mean Look", "Confuse Ray", "Moonlight"]},
+        {"species": "Houndoom", "level": 51, "moves": ["Flamethrower", "Crunch", "Shadow Ball", "Nasty Plot"]},
+        {"species": "Absol", "level": 52, "moves": ["Swords Dance", "Shadow Ball", "Psycho Cut", "Night Slash"]},
+        {"species": "Tyranitar", "level": 49, "moves": ["Crunch", "Earthquake", "Rock Slide", "Dragon Dance"]}
+      ],
+      "pre_battle": "Shadows consume the unprepared. Can you walk in darkness without losing yourself?",
+      "post_battle": "You stand firm. The next veil awaits."
+    },
+    {
+      "name": "Veil Walker",
+      "type": "Ghost",
+      "levels": {"min": 50, "max": 54},
+      "party": [
+        {"species": "Gengar", "level": 52, "moves": ["Shadow Ball", "Thunderbolt", "Hypnosis", "Dream Eater"]},
+        {"species": "Misdreavus", "level": 51, "moves": ["Shadow Ball", "Psychic", "Perish Song", "Mean Look"]},
+        {"species": "Banette", "level": 50, "moves": ["Shadow Ball", "Will-O-Wisp", "Destiny Bond", "Thunder Wave"]},
+        {"species": "Dusknoir", "level": 53, "moves": ["Shadow Ball", "Will-O-Wisp", "Confuse Ray", "Pain Split"]}
+      ],
+      "pre_battle": "Past Cycles linger here. Face the echoes or be claimed by them.",
+      "post_battle": "The veil parts for you. The Core Guardian is next."
+    },
+    {
+      "name": "Core Guardian",
+      "type": "Steel",
+      "levels": {"min": 51, "max": 55},
+      "party": [
+        {"species": "Metagross", "level": 53, "moves": ["Meteor Mash", "Psychic", "Earthquake", "Agility"]},
+        {"species": "Skarmory", "level": 51, "moves": ["Drill Peck", "Steel Wing", "Spikes", "Roost"]},
+        {"species": "Forretress", "level": 50, "moves": ["Explosion", "Toxic Spikes", "Gyro Ball", "Rapid Spin"]},
+        {"species": "Aggron", "level": 54, "moves": ["Iron Head", "Earthquake", "Rock Slide", "Metal Burst"]}
+      ],
+      "pre_battle": "The Artifacts are the Cycle's heart. Prove you can protect them.",
+      "post_battle": "Worthy. The Champion awaits at the Summit. The Black Eclipse draws near."
+    }
+  ],
+  "notes": "Sequential challenges. Scripts in patches/v1.0/elite_four_scripts.inc. Sets progression flags."
+}
