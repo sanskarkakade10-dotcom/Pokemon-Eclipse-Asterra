@@ -123,3 +123,11 @@
 - Expanded map header data with connection details and event stubs (`data/maps/asterra_map_headers_expanded.json`).
 - Integration checklist and overlay notes (`patches/v1.3/integration_checklist.inc`, `docs/V1.3_IMPLEMENTATION_PREP.md`).
 - Roadmap and changelog updated; scaffolding ready for full pret/pokefirered source injection and graphics pipeline.
+
+## Planned / In-progress v1.4
+
+- Full implementation scaffolding: detailed key event script stubs covering opening sequence, gym battles, Umbra confrontations, and Black Eclipse endgame (`patches/v1.4/key_event_scripts.inc`).
+- Level curve and balancing guidelines (`data/balancing/level_curve.json`) for wild encounters, trainers, and gym leaders.
+- Graphics assets checklist with placeholder notes for sprites, tilesets, and UI (`docs/GRAPHICS_ASSETS.md`).
+- Advanced full script generator (`tools/generate_full_scripts.py`) building on prior stub tools.
+- Roadmap and changelog updated; project ready for pret source integration and first playable release candidate.

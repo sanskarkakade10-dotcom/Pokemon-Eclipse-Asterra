@@ -163,3 +163,13 @@
 - Integration checklist and overlay notes for pret source injection.
 - Documentation for the transition from design scaffolding to live ROM build.
 - Next: inject generated stubs into pret/pokefirered, add graphics assets, balance levels, and produce first playable RC.
+
+## v1.4 — Full Implementation and Playable RC
+
+**Status: in progress (detailed event scripts + balancing data + graphics checklist + advanced generator)**
+
+- Detailed key event script stubs for opening, gyms, Umbra confrontations, and endgame (`patches/v1.4/key_event_scripts.inc`).
+- Level curve and balancing data (`data/balancing/level_curve.json`).
+- Graphics assets checklist and placeholder notes (`docs/GRAPHICS_ASSETS.md`).
+- Advanced full script generator tool (`tools/generate_full_scripts.py`).
+- Next: integrate all into pret source, produce first full playable ROM, test progression, and finalize for release.

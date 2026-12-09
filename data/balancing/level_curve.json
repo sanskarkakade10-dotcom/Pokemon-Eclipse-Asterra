@@ -1,0 +1,25 @@
+{
+  "description": "Suggested level curve for Asterra progression",
+  "wild_encounters": {
+    "route1": {"min": 2, "max": 4},
+    "route2": {"min": 4, "max": 7},
+    "route3": {"min": 8, "max": 11},
+    "route4": {"min": 12, "max": 15},
+    "route5": {"min": 16, "max": 19},
+    "route6": {"min": 20, "max": 24},
+    "route7": {"min": 25, "max": 29},
+    "route8": {"min": 30, "max": 34},
+    "victory_road": {"min": 38, "max": 45},
+    "postgame": {"min": 50, "max": 60}
+  },
+  "gym_leaders": {
+    "aster_haven": 12,
+    "lumina_rest": 20,
+    "aether_vale": 28,
+    "nocturne_hollow": 36,
+    "eclipse_depths": 42,
+    "elite_four": [48, 50, 52, 54],
+    "champion": 58
+  },
+  "notes": "Adjust based on multi-gen starter balance and Eclipse artifact power boosts. Rematches +10-15 levels."
+}
