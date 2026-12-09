@@ -1,0 +1,36 @@
+{
+  "area": "postgame_legendaries",
+  "name": "Residual Eclipse Sites",
+  "unlock_flag": "FLAG_IS_CHAMPION",
+  "encounters": [
+    {
+      "species": "Celebi",
+      "location": "Deep Eclipse Forest (post-game)",
+      "level": 50,
+      "rate": 1,
+      "notes": "Time-echo from previous Cycle. Requires Artifact research flag."
+    },
+    {
+      "species": "Rayquaza",
+      "location": "Eclipse Summit Sky Pillar",
+      "level": 70,
+      "rate": 1,
+      "notes": "Cycle stabilizer. Appears after Black Eclipse averted."
+    },
+    {
+      "species": "Darkrai",
+      "location": "Nocturne Hollow Nightmare Grove",
+      "level": 55,
+      "rate": 1,
+      "notes": "Residual shadow from Sovereign. Post-game only."
+    },
+    {
+      "species": "Giratina",
+      "location": "Distortion Veil (post-Summit)",
+      "level": 60,
+      "rate": 1,
+      "notes": "Alternate Cycle remnant. Weakened form after ritual interruption."
+    }
+  ],
+  "notes": "Static or rare roaming encounters. Generated via wild encounter tools with special flags. Full movesets and held items in trainer-style data if battled as bosses."
+}
