@@ -108,3 +108,11 @@
 - Post-game event script stubs (`patches/v1.1/postgame_events.inc`) for unlocks, legendary triggers, and Arena entry.
 - Expansion documented (`docs/V1.1_POSTGAME.md`).
 - Roadmap and changelog updated for full post-game progression toward complete game design.
+
+## Planned / In-progress v1.2
+
+- Complete game design consolidation: full Asterra region map plan covering all towns, routes, gyms, League, and post-game sites.
+- Machine-readable map headers added (`data/maps/asterra_map_headers.json`).
+- Complete progression flag set and gate stubs (`patches/v1.2/complete_progression_flags.inc`).
+- Comprehensive design document (`docs/V1.2_COMPLETE_GAME_DESIGN.md`) outlining entire flow from multi-gen starters to residual legendaries and Eclipse Arena.
+- Roadmap and changelog updated; project design-complete and ready for pret integration and ROM release candidate.
