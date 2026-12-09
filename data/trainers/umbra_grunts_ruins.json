@@ -1,0 +1,45 @@
+{
+  "map": "EclipseRuins",
+  "version": "v0.5-scaffold",
+  "notes": "Team Umbra grunts for the first major ruins event and optional path battles. Levels 12–15. Ideology-focused dialogue introducing the Eclipse Artifact.",
+  "trainers": [
+    {
+      "id": "UMBRA_GRUNT_1",
+      "class": "Team Umbra",
+      "name": "Grunt",
+      "party": [
+        {"species": "Zubat", "level": 13},
+        {"species": "Koffing", "level": 14},
+        {"species": "Rattata", "level": 12}
+      ],
+      "reward": 336,
+      "dialogue_before": "This place is ours now. The Eclipse energy here will let us create something greater than ordinary Pokémon.",
+      "dialogue_after": "You won't stop the Umbra. The Artifact is already awakening."
+    },
+    {
+      "id": "UMBRA_GRUNT_2",
+      "class": "Team Umbra",
+      "name": "Grunt",
+      "party": [
+        {"species": "Ekans", "level": 14},
+        {"species": "Grimer", "level": 13},
+        {"species": "Drowzee", "level": 15}
+      ],
+      "reward": 360,
+      "dialogue_before": "Professor Lyra doesn't understand. Nature is weak. The Black Eclipse shows us the true path.",
+      "dialogue_after": "Report this to your professor if you want. We'll be long gone with the fragment."
+    },
+    {
+      "id": "UMBRA_ADMIN_SCOUT",
+      "class": "Team Umbra",
+      "name": "Scout",
+      "party": [
+        {"species": "Golbat", "level": 15},
+        {"species": "Weezing", "level": 14},
+        {"species": "Hypno", "level": 15}
+      ],
+      "reward": 480,
+      "dialogue_before": "A child already? The Eclipse Core is not for outsiders. Leave the ruins."
+    }
+  ]
+}

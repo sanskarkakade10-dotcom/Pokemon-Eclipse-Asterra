@@ -1,0 +1,19 @@
+{
+  "map": "Route4",
+  "version": "v0.5-scaffold",
+  "notes": "Early Route 4 / Ruins Path encounters for Asterra. Levels 10–14. Mix of Gen I–III with slight emphasis on rock/ghost/dark-adjacent for ruins atmosphere. Distorted by Eclipse energy.",
+  "encounters": {
+    "land": [
+      {"species": "Geodude", "level_min": 10, "level_max": 12, "rate": 20},
+      {"species": "Sandshrew", "level_min": 10, "level_max": 13, "rate": 15},
+      {"species": "Pidgeotto", "level_min": 11, "level_max": 13, "rate": 15},
+      {"species": "Growlithe", "level_min": 11, "level_max": 14, "rate": 10},
+      {"species": "Machop", "level_min": 10, "level_max": 12, "rate": 10},
+      {"species": "Gastly", "level_min": 12, "level_max": 14, "rate": 10},
+      {"species": "Ekans", "level_min": 11, "level_max": 13, "rate": 10},
+      {"species": "Onix", "level_min": 12, "level_max": 14, "rate": 5},
+      {"species": "Abra", "level_min": 12, "level_max": 14, "rate": 5}
+    ],
+    "notes": "No water/fishing on this path. Higher Gastly rate near ruins entrance."
+  }
+}

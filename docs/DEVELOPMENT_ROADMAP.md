@@ -68,9 +68,14 @@
 
 ## v0.5 — Team Umbra
 
+**Status: early scaffolding (ruins event + Route 4 + artifact thread)**
+
 - Add Team Umbra introduction (early sighting scaffolded).
-- Add first villain event.
-- Introduce the Eclipse artifact/lore thread.
+- Add first villain event (ruins confrontation script stub + grunt data).
+- Introduce the Eclipse artifact/lore thread (Eclipse Core / Artifact fragment).
+- Route 4 / Ruins Path encounter table scaffolded.
+- Umbra grunt trainer JSON and first event .inc prepared.
+- Next: overlay injection for the ruins event, map headers for Eclipse Ruins, and expand to second gym or next town.
 
 ## v0.6–0.9 — Regional Expansion
 

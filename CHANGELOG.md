@@ -47,3 +47,10 @@
 - Gym badge award logic stub (`patches/v0.4/gym_badge_logic.inc`).
 - Map event generator tool (`tools/generate_map_events.py`).
 - Expansion docs for Lumina Rest + Route 3 integration.
+
+## Planned / In-progress v0.5
+
+- Umbra ruins event plan and script stub (`docs/V0.5_UMBRA_RUINS_AND_EVENT.md`, `patches/v0.5/first_umbra_event.inc`).
+- Route 4 / Ruins Path encounter table (`data/encounters/route4_asterra.json`).
+- Umbra grunt trainer JSON for the first major confrontation (`data/trainers/umbra_grunts_ruins.json`).
+- Roadmap and changelog updated to track Eclipse Artifact thread and next regional expansion.
