@@ -71,3 +71,13 @@
 - Aether Vale NPC scaffolds (`data/trainers/aether_vale_npcs.json`).
 - Mid-game expansion documented (`docs/V0.7_AETHER_VALE_AND_THIRD_GYM.md`) with Black Eclipse foreshadow and second Artifact fragment.
 - Roadmap and changelog updated for continued regional progression.
+
+## Planned / In-progress v0.8
+
+- Fourth gym (Nocturne Hollow / Dark) plan, leader data (`data/trainers/nocturne_hollow_gym.json`), and script stub (`patches/v0.8/nocturne_gym_script.inc`).
+- Route 7 / Shadow Forest Path encounter table (`data/encounters/route7_asterra.json`).
+- Early Route 7 trainers and Umbra patrol JSON (`data/trainers/route7_early_trainers.json`).
+- Nocturne Hollow NPC scaffolds (`data/trainers/nocturne_hollow_npcs.json`).
+- Mid-game Umbra confrontation script stub (`patches/v0.8/umbra_midgame_confrontation.inc`) for third Artifact fragment.
+- Expansion documented (`docs/V0.8_NOCTURNE_HOLLOW_AND_FOURTH_GYM.md`).
+- Roadmap and changelog updated for continued regional progression toward Black Eclipse.

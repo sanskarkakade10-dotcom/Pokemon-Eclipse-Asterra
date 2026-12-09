@@ -1,0 +1,39 @@
+{
+  "route": "route7_asterra",
+  "trainers": [
+    {
+      "id": "route7_trainer_1",
+      "class": "Youngster",
+      "name": "Shadow Scout",
+      "levels": [24, 25],
+      "party": [
+        {"species": "Houndour", "level": 24},
+        {"species": "Murkrow", "level": 25}
+      ],
+      "dialogue": "The forest feels alive with Eclipse energy. Have you seen the Umbra patrols?"
+    },
+    {
+      "id": "route7_trainer_2",
+      "class": "Lass",
+      "name": "Mist Walker",
+      "levels": [25, 26],
+      "party": [
+        {"species": "Gastly", "level": 25},
+        {"species": "Haunter", "level": 26}
+      ],
+      "dialogue": "These shadows aren't natural. Something is stirring deeper in."
+    },
+    {
+      "id": "route7_umbra_patrol",
+      "class": "Team Umbra Grunt",
+      "name": "Umbra Patrol",
+      "levels": [27, 28],
+      "party": [
+        {"species": "Zubat", "level": 27},
+        {"species": "Golbat", "level": 28}
+      ],
+      "dialogue": "This path is under Umbra watch. The Artifact belongs to the Cycle."
+    }
+  ],
+  "notes": "Early Route 7 trainers with Umbra presence foreshadowing the mid-game confrontation."
+}

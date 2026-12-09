@@ -1,0 +1,19 @@
+{
+  "map": "route7_asterra",
+  "name": "Route 7 — Shadow Forest Path",
+  "levels": {"min": 23, "max": 28},
+  "slots": [
+    {"species": "Houndour", "level": 24, "rate": 15, "notes": "Dark"},
+    {"species": "Murkrow", "level": 25, "rate": 12, "notes": "Dark/Flying"},
+    {"species": "Gastly", "level": 23, "rate": 12, "notes": "Ghost"},
+    {"species": "Haunter", "level": 26, "rate": 8, "notes": "Ghost"},
+    {"species": "Paras", "level": 24, "rate": 10, "notes": "Bug/Grass"},
+    {"species": "Venonat", "level": 25, "rate": 10, "notes": "Bug/Poison"},
+    {"species": "Zubat", "level": 23, "rate": 10, "notes": "Poison/Flying"},
+    {"species": "Golbat", "level": 27, "rate": 8, "notes": "Poison/Flying"},
+    {"species": "Umbreon", "level": 28, "rate": 5, "notes": "rare Dark, Eclipse-touched"},
+    {"species": "Misdreavus", "level": 27, "rate": 5, "notes": "Ghost"},
+    {"species": "Sneasel", "level": 26, "rate": 5, "notes": "Dark/Ice foreshadow"}
+  ],
+  "notes": "Post-Nocturne Hollow path into Shadow Forest. Encounters show stronger shadow auras and occasional psychic distortion. Levels tuned for after third/fourth gym."
+}

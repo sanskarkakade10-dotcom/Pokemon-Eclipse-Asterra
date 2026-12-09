@@ -1,0 +1,26 @@
+{
+  "town": "nocturne_hollow",
+  "npcs": [
+    {
+      "id": "nocturne_researcher",
+      "name": "Researcher Lumen",
+      "dialogue": "We've detected a strong Artifact signature deeper in Shadow Forest. Team Umbra is mobilizing."
+    },
+    {
+      "id": "nocturne_guardian",
+      "name": "Forest Guardian",
+      "dialogue": "Vesper has held the boundary for years. The Black Eclipse threatens everything."
+    },
+    {
+      "id": "nocturne_defector",
+      "name": "Former Umbra",
+      "dialogue": "I left when I saw they wanted to force the Cycle, not understand it. Be careful out there."
+    },
+    {
+      "id": "nocturne_apprentice",
+      "name": "Vesper's Apprentice",
+      "dialogue": "The Nocturne Badge tests whether you can stand in the dark without losing yourself."
+    }
+  ],
+  "notes": "NPC scaffolds for Nocturne Hollow. Supports Artifact and Umbra story threads."
+}

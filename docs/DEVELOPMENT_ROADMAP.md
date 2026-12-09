@@ -99,7 +99,18 @@
 - Second Artifact fragment and Black Eclipse mid-game foreshadow documented.
 - Next: overlay injection for gym and Route 6, map headers for Aether Vale, and fourth gym / mid-game confrontation planning.
 
-## v0.8–0.9 — Regional Expansion
+## v0.8 — Nocturne Hollow and Fourth Gym
+
+**Status: early scaffolding (Nocturne Hollow gym + Route 7 + mid-game Umbra confrontation)**
+
+- Fourth gym (Nocturne Hollow / Dark theme) leader data, party, and script stub added.
+- Route 7 / Shadow Forest Path encounter table scaffolded.
+- Early Route 7 trainers and Umbra patrol JSON prepared.
+- Nocturne Hollow NPC scaffolds and town expansion notes added.
+- Mid-game Team Umbra confrontation (third Artifact fragment) script stub prepared.
+- Next: overlay injection for gym, Route 7, and confrontation event; map headers for Nocturne Hollow; fifth gym / deeper forest planning.
+
+## v0.9 — Regional Expansion
 
 - New towns.
 - New routes.

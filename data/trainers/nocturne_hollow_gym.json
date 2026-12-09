@@ -1,0 +1,15 @@
+{
+  "gym": "nocturne_hollow_gym",
+  "leader": "Vesper Night",
+  "type": "Dark",
+  "badge": "Nocturne Badge",
+  "levels": {"min": 25, "max": 30},
+  "party": [
+    {"species": "Houndour", "level": 26, "moves": ["Bite", "Ember", "Roar"]},
+    {"species": "Murkrow", "level": 27, "moves": ["Pursuit", "Night Shade", "Peck"]},
+    {"species": "Umbreon", "level": 30, "moves": ["Bite", "Confuse Ray", "Quick Attack"]}
+  ],
+  "pre_battle": "The shadows of the Eclipse are not your enemy. Let me see if you can face them without flinching.",
+  "post_battle": "Impressive. The Nocturne Badge is yours. The third Artifact fragment lies deeper in the forest… Team Umbra will stop at nothing to claim it and force the Black Eclipse.",
+  "notes": "Fourth gym. Script stub in patches/v0.8/nocturne_gym_script.inc. Sets FLAG_BADGE_NOCTURNE. Advances Artifact flag."
+}
