@@ -1,0 +1,71 @@
+{
+  "gym_rematches": [
+    {
+      "leader": "Aster Haven Gym (Eclipse Grove)",
+      "type": "Grass/Psychic",
+      "levels": {"min": 58, "max": 64},
+      "party": [
+        {"species": "Venusaur", "level": 60, "moves": ["Solar Beam", "Sludge Bomb", "Leech Seed", "Synthesis"], "item": "Leftovers"},
+        {"species": "Espeon", "level": 59, "moves": ["Psychic", "Shadow Ball", "Morning Sun", "Calm Mind"], "item": "Twisted Spoon"},
+        {"species": "Celebi", "level": 62, "moves": ["Psychic", "Giga Drain", "Recover", "Leech Seed"], "item": "Leftovers"},
+        {"species": "Gardevoir", "level": 61, "moves": ["Psychic", "Thunderbolt", "Calm Mind", "Hypnosis"], "item": "Wise Glasses"},
+        {"species": "Sceptile", "level": 63, "moves": ["Leaf Blade", "Dragon Claw", "Swords Dance", "Earthquake"], "item": "Sceptilite"},
+        {"species": "Alakazam", "level": 64, "moves": ["Psychic", "Shadow Ball", "Recover", "Calm Mind"], "item": "Alakazite"}
+      ],
+      "notes": "Rematch after Champion. References first Artifact fragment."
+    },
+    {
+      "leader": "Lumina Rest Gym",
+      "type": "Electric",
+      "levels": {"min": 59, "max": 65},
+      "party": [
+        {"species": "Ampharos", "level": 61, "moves": ["Thunderbolt", "Dragon Pulse", "Cotton Guard", "Thunder Wave"], "item": "Ampharosite"},
+        {"species": "Jolteon", "level": 60, "moves": ["Thunderbolt", "Shadow Ball", "Volt Switch", "Thunder Wave"], "item": "Leftovers"},
+        {"species": "Manectric", "level": 62, "moves": ["Thunderbolt", "Flamethrower", "Volt Switch", "Overheat"], "item": "Manectite"},
+        {"species": "Raikou", "level": 64, "moves": ["Thunderbolt", "Shadow Ball", "Calm Mind", "Thunder Wave"], "item": "Leftovers"},
+        {"species": "Electivire", "level": 63, "moves": ["Thunder Punch", "Ice Punch", "Cross Chop", "Earthquake"], "item": "Expert Belt"},
+        {"species": "Zapdos", "level": 65, "moves": ["Thunderbolt", "Heat Wave", "Roost", "Thunder Wave"], "item": "Leftovers"}
+      ]
+    },
+    {
+      "leader": "Aether Vale Gym",
+      "type": "Psychic",
+      "levels": {"min": 60, "max": 66},
+      "party": [
+        {"species": "Alakazam", "level": 62, "moves": ["Psychic", "Shadow Ball", "Recover", "Calm Mind"], "item": "Alakazite"},
+        {"species": "Gardevoir", "level": 61, "moves": ["Psychic", "Thunderbolt", "Calm Mind", "Hypnosis"], "item": "Gardevoirite"},
+        {"species": "Slowking", "level": 60, "moves": ["Psychic", "Surf", "Ice Beam", "Calm Mind"], "item": "Leftovers"},
+        {"species": "Espeon", "level": 63, "moves": ["Psychic", "Shadow Ball", "Morning Sun", "Calm Mind"], "item": "Leftovers"},
+        {"species": "Mewtwo", "level": 66, "moves": ["Psychic", "Shadow Ball", "Recover", "Aura Sphere"], "item": "Mewtwonite X"},
+        {"species": "Metagross", "level": 64, "moves": ["Meteor Mash", "Psychic", "Earthquake", "Agility"], "item": "Metagrossite"}
+      ]
+    },
+    {
+      "leader": "Nocturne Hollow Gym",
+      "type": "Dark",
+      "levels": {"min": 61, "max": 67},
+      "party": [
+        {"species": "Umbreon", "level": 63, "moves": ["Faint Attack", "Mean Look", "Confuse Ray", "Moonlight"], "item": "Leftovers"},
+        {"species": "Houndoom", "level": 62, "moves": ["Flamethrower", "Crunch", "Shadow Ball", "Nasty Plot"], "item": "Houndoominite"},
+        {"species": "Absol", "level": 64, "moves": ["Swords Dance", "Shadow Ball", "Psycho Cut", "Night Slash"], "item": "Absolite"},
+        {"species": "Tyranitar", "level": 61, "moves": ["Crunch", "Earthquake", "Rock Slide", "Dragon Dance"], "item": "Tyranitarite"},
+        {"species": "Darkrai", "level": 67, "moves": ["Dark Void", "Dream Eater", "Shadow Ball", "Nasty Plot"], "item": "Life Orb"},
+        {"species": "Weavile", "level": 65, "moves": ["Night Slash", "Ice Punch", "Swords Dance", "Fake Out"], "item": "Focus Sash"}
+      ]
+    },
+    {
+      "leader": "Eclipse Depths Gym (Nyx Veil)",
+      "type": "Ghost",
+      "levels": {"min": 62, "max": 68},
+      "party": [
+        {"species": "Gengar", "level": 64, "moves": ["Shadow Ball", "Thunderbolt", "Hypnosis", "Dream Eater"], "item": "Gengarite"},
+        {"species": "Dusknoir", "level": 63, "moves": ["Shadow Ball", "Will-O-Wisp", "Confuse Ray", "Pain Split"], "item": "Leftovers"},
+        {"species": "Banette", "level": 62, "moves": ["Shadow Ball", "Will-O-Wisp", "Destiny Bond", "Thunder Wave"], "item": "Banettite"},
+        {"species": "Misdreavus", "level": 65, "moves": ["Shadow Ball", "Psychic", "Perish Song", "Mean Look"], "item": "Leftovers"},
+        {"species": "Giratina", "level": 68, "moves": ["Shadow Force", "Dragon Pulse", "Will-O-Wisp", "Earth Power"], "item": "Griseous Orb"},
+        {"species": "Spiritomb", "level": 66, "moves": ["Shadow Ball", "Dark Pulse", "Calm Mind", "Pain Split"], "item": "Leftovers"}
+      ]
+    }
+  ],
+  "notes": "All gym leaders available for rematch post-Champion. Themes preserved with higher levels and stronger items/moves."
+}
