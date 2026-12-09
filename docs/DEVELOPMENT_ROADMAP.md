@@ -132,3 +132,13 @@
 - Final Umbra leader (Eclipse Sovereign) and Black Eclipse ritual interruption event stub.
 - Post-game concepts outlined (rematches, residual Cycle legendaries, Eclipse Arena).
 - Next: overlay injection for League Hall, Victory Road, and endgame event; map headers and warps; full balancing and pret CI verification; release candidate preparation.
+
+## v1.1 — Post-Game Content and Residual Eclipse
+
+**Status: early scaffolding (legendaries + rematches + Eclipse Arena + event stubs)**
+
+- Residual Eclipse sites and legendary encounter tables (Celebi, Rayquaza, Darkrai, Giratina).
+- Elite Four and all gym leader rematch teams with elevated levels and held items.
+- Post-game unlock, legendary trigger, and Eclipse Arena entry script stubs.
+- Side quest concepts for Umbra remnants and Lyra research expanded.
+- Next: overlay injection for post-game flags and sites; map expansions; balancing; pret CI verification; complete game design readiness.
