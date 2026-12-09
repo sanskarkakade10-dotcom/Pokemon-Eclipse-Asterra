@@ -153,3 +153,13 @@
 - Consolidated design document covering entire game flow from starters to post-game.
 - All prior encounter, trainer, and event scaffolds remain; ready for full pret overlay injection.
 - Next: full map/script integration into pret/pokefirered, graphics assets, balancing, and release candidate ROM.
+
+## v1.3 — Implementation Preparation
+
+**Status: early scaffolding (pret stub tools + expanded map data + integration checklist)**
+
+- Pret-compatible stub generator for encounters, trainers, and map events (`tools/generate_pret_stubs.py`).
+- Expanded machine-readable map headers with connection and event stubs (`data/maps/asterra_map_headers_expanded.json`).
+- Integration checklist and overlay notes for pret source injection.
+- Documentation for the transition from design scaffolding to live ROM build.
+- Next: inject generated stubs into pret/pokefirered, add graphics assets, balance levels, and produce first playable RC.

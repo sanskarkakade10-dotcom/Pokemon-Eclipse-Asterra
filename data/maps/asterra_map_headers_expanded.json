@@ -1,0 +1,110 @@
+{
+  "region": "Asterra",
+  "version": "v1.3-expanded",
+  "notes": "Expanded map headers with connection types and primary event flags for pret injection.",
+  "maps": [
+    {
+      "id": "ASTER_HAVEN",
+      "name": "Aster Haven",
+      "type": "town",
+      "connections": [
+        {"to": "ROUTE_1", "type": "north", "notes": "Exit to Aster Path"},
+        {"to": "LAB", "type": "interior"},
+        {"to": "GYM_1", "type": "interior"},
+        {"to": "POKECENTER", "type": "interior"},
+        {"to": "MART", "type": "interior"}
+      ],
+      "encounters": "aster_haven.json",
+      "primary_flags": ["FLAG_STARTER_CHOSEN", "FLAG_FIRST_ECLIPSE_INCIDENT", "FLAG_BADGE_1"],
+      "notes": "Starting town. First gym (Eclipse Grove)."
+    },
+    {
+      "id": "ROUTE_1",
+      "name": "Aster Path",
+      "type": "route",
+      "connections": [
+        {"to": "ASTER_HAVEN", "type": "south"},
+        {"to": "ROUTE_2", "type": "north"}
+      ],
+      "encounters": "route1_asterra.json",
+      "primary_flags": ["FLAG_FIRST_ECLIPSE_INCIDENT"],
+      "notes": "First route. Early trainers + Eclipse foreshadow."
+    },
+    {
+      "id": "LUMINA_REST",
+      "name": "Lumina Rest",
+      "type": "town",
+      "connections": [
+        {"to": "ROUTE_3", "type": "south"},
+        {"to": "ROUTE_5", "type": "east"},
+        {"to": "GYM_2", "type": "interior"}
+      ],
+      "primary_flags": ["FLAG_BADGE_2", "FLAG_ARTIFACT_1"],
+      "notes": "Second gym (Electric)."
+    },
+    {
+      "id": "AETHER_VALE",
+      "name": "Aether Vale",
+      "type": "town",
+      "connections": [
+        {"to": "ROUTE_5", "type": "west"},
+        {"to": "ROUTE_6", "type": "east"},
+        {"to": "GYM_3", "type": "interior"}
+      ],
+      "primary_flags": ["FLAG_BADGE_3", "FLAG_ARTIFACT_2"],
+      "notes": "Third gym (Psychic)."
+    },
+    {
+      "id": "NOCTURNE_HOLLOW",
+      "name": "Nocturne Hollow",
+      "type": "town",
+      "connections": [
+        {"to": "ROUTE_7", "type": "south"},
+        {"to": "GYM_4", "type": "interior"}
+      ],
+      "primary_flags": ["FLAG_BADGE_4", "FLAG_ARTIFACT_3"],
+      "notes": "Fourth gym (Dark)."
+    },
+    {
+      "id": "ECLIPSE_DEPTHS",
+      "name": "Eclipse Depths",
+      "type": "town",
+      "connections": [
+        {"to": "ROUTE_8", "type": "west"},
+        {"to": "GYM_5", "type": "interior"}
+      ],
+      "primary_flags": ["FLAG_BADGE_5", "FLAG_ARTIFACT_4"],
+      "notes": "Fifth gym (Ghost)."
+    },
+    {
+      "id": "ECLIPSE_SUMMIT",
+      "name": "Eclipse Summit / League",
+      "type": "league",
+      "connections": [
+        {"to": "VICTORY_ROAD", "type": "south"},
+        {"to": "ELITE_FOUR", "type": "interior"},
+        {"to": "CHAMPION", "type": "interior"}
+      ],
+      "encounters": "victory_road_asterra.json",
+      "primary_flags": ["FLAG_ELITE_FOUR_DEFEATED", "FLAG_IS_CHAMPION", "FLAG_BLACK_ECLIPSE_AVERTED"],
+      "notes": "Elite Four and Champion. Black Eclipse endgame."
+    },
+    {
+      "id": "ECLIPSE_ARENA",
+      "name": "Eclipse Arena",
+      "type": "postgame",
+      "unlock": "FLAG_IS_CHAMPION",
+      "primary_flags": ["FLAG_POSTGAME_UNLOCKED"],
+      "notes": "Battle Frontier equivalent."
+    },
+    {
+      "id": "POSTGAME_SITES",
+      "name": "Residual Eclipse Sites",
+      "type": "postgame",
+      "encounters": "postgame_legendaries.json",
+      "unlock": "FLAG_POSTGAME_UNLOCKED",
+      "primary_flags": ["FLAG_CAUGHT_CELEBI_POSTGAME", "FLAG_CAUGHT_RAYQUAZA", "FLAG_CAUGHT_DARKRAI", "FLAG_CAUGHT_GIRATINA"],
+      "notes": "Celebi, Rayquaza, Darkrai, Giratina."
+    }
+  ]
+}

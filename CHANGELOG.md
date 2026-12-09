@@ -116,3 +116,10 @@
 - Complete progression flag set and gate stubs (`patches/v1.2/complete_progression_flags.inc`).
 - Comprehensive design document (`docs/V1.2_COMPLETE_GAME_DESIGN.md`) outlining entire flow from multi-gen starters to residual legendaries and Eclipse Arena.
 - Roadmap and changelog updated; project design-complete and ready for pret integration and ROM release candidate.
+
+## Planned / In-progress v1.3
+
+- Implementation preparation phase: pret-compatible stub generator tool (`tools/generate_pret_stubs.py`) for encounters, trainers, and map events.
+- Expanded map header data with connection details and event stubs (`data/maps/asterra_map_headers_expanded.json`).
+- Integration checklist and overlay notes (`patches/v1.3/integration_checklist.inc`, `docs/V1.3_IMPLEMENTATION_PREP.md`).
+- Roadmap and changelog updated; scaffolding ready for full pret/pokefirered source injection and graphics pipeline.
