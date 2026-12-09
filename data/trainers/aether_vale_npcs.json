@@ -1,0 +1,26 @@
+{
+  "town": "aether_vale",
+  "npcs": [
+    {
+      "id": "aether_researcher_1",
+      "name": "Researcher Mira",
+      "dialogue": "We've detected a second Artifact fragment nearby. The residual Eclipse energy is growing. Selene thinks it's linked to the Black Eclipse."
+    },
+    {
+      "id": "aether_guide",
+      "name": "Guide Orion",
+      "dialogue": "Route 6 gets darker the further you go. Stick to the path — Umbra scouts have been spotted."
+    },
+    {
+      "id": "aether_informant",
+      "name": "?? ?",
+      "dialogue": "They call themselves Team Umbra. They're not just collecting fragments… they want to trigger the full Eclipse. Be careful who you trust."
+    },
+    {
+      "id": "aether_assistant",
+      "name": "Assistant",
+      "dialogue": "Selene is in the gym. She's been studying the visions from the first fragment."
+    }
+  ],
+  "notes": "NPC scaffolds for Aether Vale. Supports Artifact quest and Black Eclipse foreshadow."
+}

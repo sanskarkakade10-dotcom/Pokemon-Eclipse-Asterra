@@ -62,3 +62,12 @@
 - Early Route 5 trainers and Umbra scout JSON (`data/trainers/route5_early_trainers.json`).
 - Next town concept (Aether Vale) and regional expansion documented (`docs/V0.6_SECOND_GYM_AND_REGION.md`).
 - Roadmap and changelog updated for continued mid-game scaffolding.
+
+## Planned / In-progress v0.7
+
+- Third gym (Aether Vale / Psychic) plan, leader data (`data/trainers/aether_vale_gym.json`), and script stub (`patches/v0.7/aether_gym_script.inc`).
+- Route 6 / Shadow Path encounter table (`data/encounters/route6_asterra.json`).
+- Early Route 6 trainers and Umbra patrol JSON (`data/trainers/route6_early_trainers.json`).
+- Aether Vale NPC scaffolds (`data/trainers/aether_vale_npcs.json`).
+- Mid-game expansion documented (`docs/V0.7_AETHER_VALE_AND_THIRD_GYM.md`) with Black Eclipse foreshadow and second Artifact fragment.
+- Roadmap and changelog updated for continued regional progression.

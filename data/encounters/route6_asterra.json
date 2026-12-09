@@ -1,0 +1,18 @@
+{
+  "map": "route6_asterra",
+  "name": "Route 6 — Shadow Path",
+  "levels": {"min": 18, "max": 23},
+  "slots": [
+    {"species": "Abra", "level": 19, "rate": 15, "notes": "Psychic"},
+    {"species": "Drowzee", "level": 20, "rate": 15, "notes": "Psychic"},
+    {"species": "Gastly", "level": 18, "rate": 10, "notes": "Ghost foreshadow"},
+    {"species": "Spearow", "level": 19, "rate": 10, "notes": "Flying"},
+    {"species": "Pidgeotto", "level": 21, "rate": 10, "notes": "Flying"},
+    {"species": "Ralts", "level": 20, "rate": 10, "notes": "rare Psychic"},
+    {"species": "Houndour", "level": 22, "rate": 10, "notes": "Dark"},
+    {"species": "Murkrow", "level": 21, "rate": 10, "notes": "Dark/Flying"},
+    {"species": "Kadabra", "level": 23, "rate": 5, "notes": "stronger Psychic, Eclipse-touched"},
+    {"species": "Misdreavus", "level": 22, "rate": 5, "notes": "Ghost"}
+  ],
+  "notes": "Post-Aether Vale path. Some encounters show psychic distortion or faint shadow auras. Levels tuned for after second/third gym."
+}

@@ -88,7 +88,18 @@
 - Artifact progression and badge logic continued.
 - Next: overlay injection for gym and Route 5, map headers for Aether Vale, and third gym / mid-game story planning.
 
-## v0.7–0.9 — Regional Expansion
+## v0.7 — Aether Vale and Third Gym
+
+**Status: early scaffolding (Aether Vale gym + Route 6 + Black Eclipse foreshadow)**
+
+- Third gym (Aether Vale / Psychic theme) leader data, party, and script stub added.
+- Route 6 / Shadow Path encounter table scaffolded.
+- Early Route 6 trainers and Umbra patrol JSON prepared.
+- Aether Vale NPC scaffolds and town expansion notes added.
+- Second Artifact fragment and Black Eclipse mid-game foreshadow documented.
+- Next: overlay injection for gym and Route 6, map headers for Aether Vale, and fourth gym / mid-game confrontation planning.
+
+## v0.8–0.9 — Regional Expansion
 
 - New towns.
 - New routes.
@@ -96,6 +107,8 @@
 - Gyms.
 - Regional trainer progression.
 - Story events.
+- Major Team Umbra confrontations.
+- Black Eclipse approach.
 
 ## v1.0 — Asterra Release
 

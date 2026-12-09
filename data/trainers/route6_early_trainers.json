@@ -1,0 +1,36 @@
+{
+  "route": "route6_asterra",
+  "trainers": [
+    {
+      "id": "route6_psychic_1",
+      "class": "Psychic",
+      "name": "Luna",
+      "party": [
+        {"species": "Abra", "level": 19},
+        {"species": "Drowzee", "level": 20}
+      ],
+      "dialogue": "The shadows feel alive out here. Can you focus through the distortion?"
+    },
+    {
+      "id": "route6_trainer_2",
+      "class": "Bird Keeper",
+      "name": "Gale",
+      "party": [
+        {"species": "Spearow", "level": 19},
+        {"species": "Pidgeotto", "level": 21}
+      ],
+      "dialogue": "Watch the sky — something's shifting the air."
+    },
+    {
+      "id": "route6_umbra_patrol",
+      "class": "Team Umbra",
+      "name": "Scout",
+      "party": [
+        {"species": "Houndour", "level": 22},
+        {"species": "Murkrow", "level": 21}
+      ],
+      "dialogue": "The Cycle must be completed. Step aside, or join the shadows."
+    }
+  ],
+  "notes": "Early Route 6 trainers. Umbra presence increases. Levels ~19-22."
+}

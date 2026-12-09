@@ -1,0 +1,15 @@
+{
+  "gym": "aether_vale_gym",
+  "leader": "Selene Vale",
+  "type": "Psychic",
+  "badge": "Aether Badge",
+  "levels": {"min": 20, "max": 24},
+  "party": [
+    {"species": "Abra", "level": 21, "moves": ["Confusion", "Teleport", "Flash"]},
+    {"species": "Drowzee", "level": 22, "moves": ["Confusion", "Hypnosis", "Disable"]},
+    {"species": "Kadabra", "level": 24, "moves": ["Psybeam", "Reflect", "Recover"]}
+  ],
+  "pre_battle": "The Eclipse distorts more than the sky. Let me see if your mind can withstand the visions.",
+  "post_battle": "Well done. The Aether Badge is yours. This second Artifact fragment… the Black Eclipse is closer than we thought. Team Umbra is forcing the Cycle.",
+  "notes": "Third gym. Script stub in patches/v0.7/aether_gym_script.inc. Sets FLAG_BADGE_AETHER. Advances Artifact flag."
+}
