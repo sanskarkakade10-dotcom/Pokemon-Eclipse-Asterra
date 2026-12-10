@@ -2,23 +2,45 @@
   "aster_haven": {
     "npcs": [
       {"id": "professor_lyra", "x": 10, "y": 8, "script": "lyra_opening"},
-      {"id": "rival_nova", "x": 12, "y": 8, "script": "nova_rival"}
+      {"id": "rival_nova", "x": 12, "y": 8, "script": "nova_rival"},
+      {"id": "haven_npc_1", "x": 5, "y": 12, "script": "town_greet"}
     ],
     "warps": [
-      {"to": "route_1", "x": 19, "y": 10}
+      {"to": "route_1", "x": 19, "y": 10},
+      {"to": "pokecenter", "x": 3, "y": 3},
+      {"to": "mart", "x": 16, "y": 3},
+      {"to": "lab", "x": 10, "y": 2},
+      {"to": "gym_1", "x": 8, "y": 15}
     ]
   },
   "route_1": {
     "trainers": [
-      {"id": "early_trainer_1", "x": 15, "y": 5, "json": "route1_early_trainers"}
+      {"id": "early_trainer_1", "x": 15, "y": 5, "json": "route1_early_trainers"},
+      {"id": "early_trainer_2", "x": 25, "y": 10, "json": "route1_early_trainers"}
     ],
-    "encounters": "route1_asterra.json"
+    "encounters": "route1_asterra.json",
+    "warps": [{"to": "aster_haven", "x": 1, "y": 7}, {"to": "eclipse_haven", "x": 39, "y": 7}]
+  },
+  "eclipse_haven": {
+    "npcs": [{"id": "eclipse_npc", "x": 12, "y": 10, "script": "town_greet"}],
+    "warps": [{"to": "route_1", "x": 1, "y": 10}, {"to": "gym_2", "x": 18, "y": 5}]
+  },
+  "ancient_eclipse_ruins": {
+    "npcs": [{"id": "umbra_grunt", "x": 15, "y": 15, "script": "umbra_ruins_event"}],
+    "notes": "Artifact chamber and first major Umbra confrontation."
   },
   "pokemon_league": {
     "elite_four": [
       {"id": "aether_weaver", "x": 5, "y": 5},
-      {"id": "shadow_stalker", "x": 10, "y": 5}
-    ]
+      {"id": "shadow_stalker", "x": 10, "y": 5},
+      {"id": "veil_walker", "x": 15, "y": 5},
+      {"id": "core_guardian", "x": 20, "y": 5}
+    ],
+    "champion": {"id": "solara_veil", "x": 12, "y": 10}
   },
-  "notes": "Use these coordinates when building full maps in pret or applying overlay events. Expand for all maps from asterra_map_headers.json."
+  "black_eclipse_zone": {
+    "npcs": [{"id": "eclipse_sovereign", "x": 20, "y": 15, "script": "black_eclipse_endgame"}],
+    "notes": "Final story beat and ritual interruption."
+  },
+  "notes": "Coordinates for map building and overlay. Expand further with expand_event_placements.py and full pret map editor work. Aligned to asterra_map_headers.json."
 }
