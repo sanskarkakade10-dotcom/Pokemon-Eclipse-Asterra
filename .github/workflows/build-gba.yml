@@ -2,7 +2,7 @@ name: Build GBA
 
 on:
   push:
-    branches: [main, v0.2-starter-system, v0.2-continue-starter, v1.5-rom-integration-and-rc-prep, v1.6-playable-rom-integration, v1.7-rc-polish-and-assets]
+    branches: [main, v0.2-starter-system, v0.2-continue-starter, v1.5-rom-integration-and-rc-prep, v1.6-playable-rom-integration, v1.7-rc-polish-and-assets, v1.8-playable-core]
   pull_request:
     branches: [main]
   workflow_dispatch:
