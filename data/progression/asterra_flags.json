@@ -1,0 +1,19 @@
+{
+  "description": "Complete progression flags for Asterra ROM integration",
+  "flags": {
+    "FLAG_STARTER_CHOSEN": "Set after multi-gen starter selection",
+    "FLAG_BADGE01_GET": "Aster Haven Gym badge",
+    "FLAG_BADGE02_GET": "Lumina Rest Gym badge",
+    "FLAG_BADGE03_GET": "Aether Vale Gym badge",
+    "FLAG_BADGE04_GET": "Nocturne Hollow Gym badge",
+    "FLAG_BADGE05_GET": "Eclipse Depths Gym badge",
+    "FLAG_ARTIFACT_FRAGMENT_1": "First Eclipse Artifact piece",
+    "FLAG_ARTIFACT_FRAGMENT_2": "Second fragment (mid-game)",
+    "FLAG_ARTIFACT_FRAGMENT_3": "Third fragment",
+    "FLAG_ARTIFACT_FRAGMENT_4": "Fourth fragment",
+    "FLAG_CHAMPION_DEFEATED": "Elite Four / Champion cleared",
+    "FLAG_POSTGAME_UNLOCKED": "Residual Eclipse and legendaries available",
+    "FLAG_ECLIPSE_ARENA_ACCESS": "Post-game Arena unlocked"
+  },
+  "notes": "Map these to pret flag constants in constants/flags.h during overlay injection. Use setflag/clearflag in scripts."
+}

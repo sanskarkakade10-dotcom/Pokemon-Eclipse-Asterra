@@ -173,3 +173,13 @@
 - Graphics assets checklist and placeholder notes (`docs/GRAPHICS_ASSETS.md`).
 - Advanced full script generator tool (`tools/generate_full_scripts.py`).
 - Next: integrate all into pret source, produce first full playable ROM, test progression, and finalize for release.
+
+## v1.5 — ROM Integration and Release Candidate Prep
+
+**Status: in progress (expanded scripts + progression flags + enhanced generators + build notes)**
+
+- Expanded key event script stubs with flags, warps, and multi-event flow (`patches/v1.5/key_event_scripts_expanded.inc`).
+- Machine-readable progression flag data (`data/progression/asterra_flags.json`).
+- Enhanced full script generator producing fuller pret-compatible output.
+- ROM integration documentation (`docs/V1.5_ROM_INTEGRATION.md`) outlining pret overlay steps and RC preparation.
+- Next: apply overlays to pret/pokefirered, inject data, produce first playable GBA ROM via CI, and begin playtesting toward complete game.
