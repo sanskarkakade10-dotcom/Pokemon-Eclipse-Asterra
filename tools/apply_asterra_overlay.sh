@@ -25,13 +25,9 @@ python3 "${ROOT}/tools/patch_starter_scene.py"
 python3 "${ROOT}/tools/patch_nova_trainers.py"
 python3 "${ROOT}/tools/patch_eclipse_incident.py"
 
-# FireRed's trainerbattle command stores its defeat-text reference as a
-# 16-bit script relocation. The newly generated Asterra defeat label can sit
-# beyond that range in script_data, so use the existing in-range rival victory
-# text for the trainerbattle defeat slot. The custom Asterra post-battle text
-# remains available through the normal msgbox command, which uses a full
-# script pointer.
-sed -i 's/PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat/Text_RivalVictory/g' \
-    "${BUILD_DIR}/data/maps/PalletTown_ProfessorOaksLab/scripts.inc"
+# Do NOT rename Asterra defeat labels to Text_RivalVictory — that symbol
+# already exists in upstream text.inc and causes a duplicate definition.
+# patch_nova_trainers.py already uses Text_RivalVictory only as the
+# in-range trainerbattle victory-text pointer.
 
 echo "Asterra v0.2 starter core, native starter selection, Nova battle, and Eclipse/Route 1 scaffolding installed against ${UPSTREAM_COMMIT}."

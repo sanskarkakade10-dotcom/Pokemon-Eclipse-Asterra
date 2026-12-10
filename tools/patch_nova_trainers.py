@@ -44,8 +44,6 @@ TRAINER_NAMES = {
     "TORCHIC": "TRAINER_ASTERRA_NOVA_TORCHIC",
 }
 
-# Keep every filesystem path as a Path object. Do not reuse these names for
-# dictionaries or generated text; this makes the overlay safe to re-run.
 for required_file in (OPPONENTS_FILE, PARTY_FILE, TRAINERS_FILE, SCRIPTS_FILE):
     if not required_file.is_file():
         raise SystemExit(f"Missing expected FireRed file: {required_file}")
@@ -136,6 +134,8 @@ if "AsterraNovaBattle" not in scripts_text:
         )
     scripts_text = scripts_text[:start] + current_event + scripts_text[end:]
 
+    # Use existing in-range FireRed text labels for trainerbattle 16-bit
+    # defeat/victory slots. Custom Nova lines are shown via msgbox after.
     battle_block = r'''
 
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaBattle::
@@ -165,35 +165,32 @@ PalletTown_ProfessorOaksLab_EventScript_AsterraNovaGenIII::
 	return
 
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaSquirtle::
-	trainerbattle TRAINER_ASTERRA_NOVA_SQUIRTLE, 0, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_SQUIRTLE, 0, Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaBulbasaur::
-	trainerbattle TRAINER_ASTERRA_NOVA_BULBASAUR, 0, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_BULBASAUR, 0, Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaCharmander::
-	trainerbattle TRAINER_ASTERRA_NOVA_CHARMANDER, 0, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_CHARMANDER, 0, Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaTotodile::
-	trainerbattle TRAINER_ASTERRA_NOVA_TOTODILE, 0, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_TOTODILE, 0, Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaChikorita::
-	trainerbattle TRAINER_ASTERRA_NOVA_CHIKORITA, 0, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_CHIKORITA, 0, Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaCyndaquil::
-	trainerbattle TRAINER_ASTERRA_NOVA_CYNDAQUIL, 0, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_CYNDAQUIL, 0, Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaMudkip::
-	trainerbattle TRAINER_ASTERRA_NOVA_MUDKIP, 0, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_MUDKIP, 0, Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaTreecko::
-	trainerbattle TRAINER_ASTERRA_NOVA_TREECKO, 0, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_TREECKO, 0, Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaTorchic::
-	trainerbattle TRAINER_ASTERRA_NOVA_TORCHIC, 0, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_TORCHIC, 0, Text_RivalDefeat, Text_RivalVictory
 	return
-
-PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat::
-	.string "NOVA: Not bad, {PLAYER}!$"
 
 PalletTown_ProfessorOaksLab_Text_AsterraNovaAfterBattle::
 	.string "NOVA: This is only the beginning.\nLet's see what Asterra has in store!$"
