@@ -252,3 +252,14 @@
 - Documentation for map construction and full QA path (`docs/V2.2_MAP_LAYOUTS_AND_QA.md`).
 - CI updated for continuous builds on the v2.2 branch.
 - Next: full pixel art assets, complete blockmaps for all maps, event injection, playtesting, and final release packaging of the complete game.
+
+## v2.3 — Full Map Construction and Event Expansion
+
+**Status: in progress (full-region blockmap generator + expanded event placements + integration docs)**
+
+- Enhanced blockmap generator that produces sample tile grids for every map in `asterra_map_headers.json` (`tools/generate_map_blockmaps.py`).
+- New event expansion tool generating NPC/trainer/warp coordinates for all maps (`tools/expand_event_placements.py`).
+- Updated event placements with fuller coordinates for key story locations.
+- Documentation for full map construction path (`docs/V2.3_FULL_MAP_CONSTRUCTION.md`).
+- CI updated for continuous builds on the v2.3 branch.
+- Next: actual tileset/sprite asset creation and gbagfx conversion, hand-tuned complete blockmaps with connections, full event injection, playtesting, and final complete game ROM packaging.

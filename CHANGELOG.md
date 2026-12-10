@@ -190,3 +190,11 @@
 - Machine-readable event placements (`data/maps/event_placements.json`) for NPCs, trainers, and warps.
 - Documentation (`docs/V2.2_MAP_LAYOUTS_AND_QA.md`) and CI updated for v2.2 branch.
 - Roadmap and changelog updated; project enters concrete map construction and full QA phase toward complete playable game.
+
+## Planned / In-progress v2.3
+
+- Full map construction: enhanced blockmap generator producing sample tile grids for every map from asterra_map_headers.json (`tools/generate_map_blockmaps.py`).
+- Event expansion tool generating NPC/trainer/warp coordinates for all maps (`tools/expand_event_placements.py`).
+- Updated event placements with fuller story-critical coordinates.
+- Documentation (`docs/V2.3_FULL_MAP_CONSTRUCTION.md`) and CI updated for v2.3 branch.
+- Roadmap and changelog updated; project advances into full-region map construction and event expansion toward complete playable game.
