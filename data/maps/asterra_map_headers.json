@@ -1,58 +1,96 @@
 {
   "region": "Asterra",
+  "source_map": "Asterra Region Pixel Map.png",
   "maps": [
     {
       "id": "ASTER_HAVEN",
       "name": "Aster Haven",
       "type": "town",
-      "connections": ["ROUTE_1", "LAB", "GYM_1", "POKECENTER", "MART"],
+      "map_position": "southwest_coast",
+      "connections": ["ROUTE_1", "VERDANT_FOREST_SOUTH", "LAB", "GYM_1", "POKECENTER", "MART"],
       "encounters": "aster_haven.json",
-      "notes": "Starting town. First gym (Eclipse Grove)."
+      "notes": "Starting town (bottom-left). Lab, first gym, docks."
     },
     {
       "id": "ROUTE_1",
-      "name": "Aster Path",
+      "name": "Route 1",
       "type": "route",
-      "connections": ["ASTER_HAVEN", "ROUTE_2"],
+      "map_position": "south_central",
+      "connections": ["ASTER_HAVEN", "ECLIPSE_HAVEN"],
       "encounters": "route1_asterra.json",
-      "notes": "First route. Early trainers + Eclipse foreshadow."
+      "notes": "Bridge path from Aster Haven east to Eclipse Haven."
     },
     {
-      "id": "LUMINA_REST",
-      "name": "Lumina Rest",
+      "id": "VERDANT_FOREST",
+      "name": "Verdant Forest",
+      "type": "forest",
+      "map_position": "west",
+      "connections": ["ASTER_HAVEN", "ROUTE_1", "CENTRAL_HIGHLANDS", "NORTHERN_MOUNTAINS_WEST"],
+      "encounters": "verdant_forest.json",
+      "notes": "Large western forest; caves and waterfall in the north of the woods."
+    },
+    {
+      "id": "ECLIPSE_HAVEN",
+      "name": "Eclipse Haven",
       "type": "town",
-      "connections": ["ROUTE_3", "ROUTE_5", "GYM_2"],
+      "map_position": "south_central",
+      "connections": ["ROUTE_1", "CENTRAL_HIGHLANDS", "EASTERN_COAST_WEST", "GYM_2", "POKECENTER", "MART"],
       "encounters": null,
-      "notes": "Second gym (Electric)."
+      "notes": "Second major hub (south-center). Large eclipse-marked building. Gym 2."
     },
     {
-      "id": "AETHER_VALE",
-      "name": "Aether Vale",
+      "id": "CENTRAL_HIGHLANDS",
+      "name": "Central Highlands",
+      "type": "route",
+      "map_position": "center",
+      "connections": ["ECLIPSE_HAVEN", "VERDANT_FOREST", "ANCIENT_ECLIPSE_RUINS", "EASTERN_COAST", "POKEMON_LEAGUE_APPROACH"],
+      "encounters": "central_highlands.json",
+      "notes": "Cliffs, stairs, and paths linking mid-region locations."
+    },
+    {
+      "id": "ANCIENT_ECLIPSE_RUINS",
+      "name": "Ancient Eclipse Ruins",
+      "type": "dungeon",
+      "map_position": "center",
+      "connections": ["CENTRAL_HIGHLANDS"],
+      "encounters": "ancient_eclipse_ruins.json",
+      "notes": "Central ruins with a black eclipse portal. Story / Umbra key site."
+    },
+    {
+      "id": "EASTERN_COAST",
+      "name": "Eastern Coast",
       "type": "town",
-      "connections": ["ROUTE_5", "ROUTE_6", "GYM_3"],
-      "notes": "Third gym (Psychic)."
+      "map_position": "east",
+      "connections": ["CENTRAL_HIGHLANDS", "ECLIPSE_HAVEN", "GYM_3", "LIGHTHOUSE", "POKECENTER", "MART"],
+      "encounters": "eastern_coast.json",
+      "notes": "Coastal settlement + lighthouse. Gym 3."
     },
     {
-      "id": "NOCTURNE_HOLLOW",
-      "name": "Nocturne Hollow",
-      "type": "town",
-      "connections": ["ROUTE_7", "GYM_4"],
-      "notes": "Fourth gym (Dark)."
+      "id": "NORTHERN_MOUNTAINS",
+      "name": "Northern Mountains",
+      "type": "mountain",
+      "map_position": "north",
+      "connections": ["VERDANT_FOREST", "CENTRAL_HIGHLANDS", "POKEMON_LEAGUE", "CAVE_SYSTEM"],
+      "encounters": "northern_mountains.json",
+      "notes": "Snow peaks, cave mouth, cold routes toward the League."
     },
     {
-      "id": "ECLIPSE_DEPTHS",
-      "name": "Eclipse Depths",
-      "type": "town",
-      "connections": ["ROUTE_8", "GYM_5"],
-      "notes": "Fifth gym (Ghost)."
-    },
-    {
-      "id": "ECLIPSE_SUMMIT",
-      "name": "Eclipse Summit / League",
+      "id": "POKEMON_LEAGUE",
+      "name": "Pokémon League",
       "type": "league",
-      "connections": ["VICTORY_ROAD", "ELITE_FOUR", "CHAMPION"],
+      "map_position": "northeast_highlands",
+      "connections": ["NORTHERN_MOUNTAINS", "CENTRAL_HIGHLANDS", "BLACK_ECLIPSE_ZONE_BRIDGE", "ELITE_FOUR", "CHAMPION"],
       "encounters": "victory_road_asterra.json",
-      "notes": "Elite Four and Champion. Black Eclipse endgame."
+      "notes": "League complex on elevated plateau. Bridge east toward Black Eclipse Zone."
+    },
+    {
+      "id": "BLACK_ECLIPSE_ZONE",
+      "name": "Black Eclipse Zone",
+      "type": "endgame",
+      "map_position": "northeast_island",
+      "connections": ["POKEMON_LEAGUE"],
+      "encounters": "black_eclipse_zone.json",
+      "notes": "Dark island with eclipse core and fortress. Final story beat / Umbra climax."
     },
     {
       "id": "ECLIPSE_ARENA",
@@ -60,7 +98,7 @@
       "type": "postgame",
       "connections": [],
       "unlock": "FLAG_IS_CHAMPION",
-      "notes": "Battle Frontier equivalent."
+      "notes": "Postgame battle facility (not shown as a separate overworld label on the pixel map)."
     },
     {
       "id": "POSTGAME_SITES",
@@ -68,8 +106,20 @@
       "type": "postgame",
       "encounters": "postgame_legendaries.json",
       "unlock": "FLAG_POSTGAME_UNLOCKED",
-      "notes": "Celebi, Rayquaza, Darkrai, Giratina."
+      "notes": "Celebi, Rayquaza, Darkrai, Giratina residual encounters."
     }
   ],
-  "notes": "Full map header stubs for pret integration. Expand with warp coordinates, object events, and bg events in full implementation."
+  "progression_spine": [
+    "ASTER_HAVEN",
+    "ROUTE_1",
+    "ECLIPSE_HAVEN",
+    "VERDANT_FOREST",
+    "CENTRAL_HIGHLANDS",
+    "EASTERN_COAST",
+    "ANCIENT_ECLIPSE_RUINS",
+    "NORTHERN_MOUNTAINS",
+    "POKEMON_LEAGUE",
+    "BLACK_ECLIPSE_ZONE"
+  ],
+  "notes": "Aligned to official Asterra Region pixel map. Gym types/town names from earlier drafts that conflicted with this art were renamed to map labels."
 }
