@@ -173,10 +173,19 @@ replacements = [
 
 for old, new in replacements:
     if old not in scripts:
-        raise SystemExit("Could not find an original RivalBattle* script to retarget")
-    scripts = scripts.replace(old, new, 1)
+        # Already patched in a previous partial run — still ensure helpers exist below
+        if "EventScript_AsterraNovaFightCharmander::" not in scripts and "RivalBattleCharmander" in old:
+            pass
+        elif old not in scripts and "TRAINER_RIVAL_OAKS_LAB" in old:
+            # Scripts may already be retargeted; do not fail hard
+            continue
+        else:
+            raise SystemExit("Could not find an original RivalBattle* script to retarget")
+    else:
+        scripts = scripts.replace(old, new, 1)
 
-if "AsterraNovaFightCharmander" not in scripts:
+# IMPORTANT: check for the *definition* label (with ::), not a call site mention.
+if "EventScript_AsterraNovaFightCharmander::" not in scripts:
     battle_helpers = """
 
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightCharmander::
@@ -209,31 +218,16 @@ PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightMudkip::
 """
     scripts += battle_helpers
 
-# Pre-battle dialogue: swap the original "Let's check out our Pokemon" line reference
-# by rewriting the text labels below; keep the script call structure intact.
 SCRIPTS_FILE.write_text(scripts, encoding="utf-8")
 
 # Nova dialogue on existing text labels used by walk-trigger flow
 text = TEXT_FILE.read_text(encoding="utf-8")
 
-narrative_swaps = [
-    (
-        "PalletTown_ProfessorOaksLab_Text_RivalLetsCheckOutMons::",
-        "PalletTown_ProfessorOaksLab_Text_RivalLetsCheckOutMons::\n"
-        "    .string \"NOVA: Hold it, {PLAYER}.\\n\"\n"
-        "    .string \"You felt it too, right? That pull from the Eclipse.\\p\"\n"
-        "    .string \"Before we walk into it blind,\\n\"\n"
-        "    .string \"let's see whose partner is ready.\"\n",
-    ),
-]
-
-# Safer: replace full string bodies by locating label and next label
-def replace_string_block(src: str, label: str, new_body_lines: list[str]) -> str:
+def replace_string_block(src: str, label: str, new_body_lines: list) -> str:
     marker = label + "\n"
     if marker not in src:
         return src
     start = src.index(marker)
-    # find next label-ish line starting with PalletTown_ or Text_
     rest = src[start + len(marker) :]
     end_rel = 0
     for i, line in enumerate(rest.splitlines(keepends=True)):
@@ -262,7 +256,7 @@ text = replace_string_block(
     text,
     "PalletTown_ProfessorOaksLab_Text_RivalDefeat",
     [
-        "    .string \"NOVA: …Tch.\\n\"\n",
+        "    .string \"NOVA: ...Tch.\\n\"\n",
         "    .string \"Fine. You earned that one.\\p\"\n",
         "    .string \"Don't get comfortable under the Eclipse.\"\n",
     ],
@@ -280,7 +274,7 @@ text = replace_string_block(
 if "PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat::" not in text:
     text += (
         "\nPalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat::\n"
-        "    .string \"NOVA: …Tch.\\n\"\n"
+        "    .string \"NOVA: ...Tch.\\n\"\n"
         "    .string \"Fine. You earned that one.\\p\"\n"
         "    .string \"Don't get comfortable under the Eclipse.\"\n"
     )
