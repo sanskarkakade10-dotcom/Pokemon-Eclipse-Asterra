@@ -153,3 +153,11 @@
 - Expanded story flow scripts and improved overlay tool.
 - Final integration and polish documentation added.
 - Roadmap and changelog updated for the last phase toward complete game.
+
+## Planned / In-progress v1.8
+
+- Playable core: complete story flow scripts for all major events (`patches/v1.8/full_story_flow_complete.inc`).
+- Functional overlay applicator for starters, encounters, and scripts (`tools/apply_asterra_playable_overlay.py`).
+- CI updated to build on v1.8 branch.
+- Playable core documentation (`docs/V1.8_PLAYABLE_CORE.md`) and roadmap/changelog updated.
+- Next: full data automation, graphics, map integration, and final release candidate.

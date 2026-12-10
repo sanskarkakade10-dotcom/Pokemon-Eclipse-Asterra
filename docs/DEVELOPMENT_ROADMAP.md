@@ -203,3 +203,13 @@
 - Improved overlay application tool with more concrete injection steps.
 - Final polish documentation for graphics placeholders, balancing, and playtesting toward complete game.
 - Next: full pret source injection, graphics asset integration, RC playtesting, and release.
+
+## v1.8 — Playable Core
+
+**Status: in progress (complete story scripts + functional overlay applicator + continuous CI)**
+
+- Complete story flow script stubs for opening through Black Eclipse and post-game legendaries (`patches/v1.8/full_story_flow_complete.inc`).
+- Playable overlay applicator that copies starters, generates encounter stubs, and injects scripts (`tools/apply_asterra_playable_overlay.py`).
+- CI workflow expanded to include v1.8 branch for ongoing GBA builds.
+- Documentation for playable core integration (`docs/V1.8_PLAYABLE_CORE.md`).
+- Next: automated full data converters, map layout integration, graphics pipeline, balancing pass, and final playtesting toward complete game release.
