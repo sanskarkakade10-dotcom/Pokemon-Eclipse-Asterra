@@ -24,10 +24,6 @@ cp "${ROOT}/src/starter_system/starter_selection.c" "${BUILD_DIR}/src/asterra_st
 python3 "${ROOT}/tools/patch_starter_scene.py"
 python3 "${ROOT}/tools/patch_nova_trainers.py"
 python3 "${ROOT}/tools/patch_eclipse_incident.py"
+python3 "${ROOT}/tools/patch_asterra_identity.py"
 
-# Do NOT rename Asterra defeat labels to Text_RivalVictory — that symbol
-# already exists in upstream text.inc and causes a duplicate definition.
-# patch_nova_trainers.py already uses Text_RivalVictory only as the
-# in-range trainerbattle victory-text pointer.
-
-echo "Asterra v0.2 starter core, native starter selection, Nova battle, and Eclipse/Route 1 scaffolding installed against ${UPSTREAM_COMMIT}."
+echo "Asterra overlay installed: starters, Nova battle, Eclipse stubs, and early identity renames against ${UPSTREAM_COMMIT}."
