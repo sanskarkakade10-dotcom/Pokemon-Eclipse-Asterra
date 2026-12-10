@@ -222,3 +222,13 @@
 - Enhanced playable overlay that generates complete stubs for all routes and injects map/story data (`tools/apply_asterra_playable_overlay.py`).
 - Documentation for converter integration (`docs/V1.9_AUTOMATED_CONVERTERS.md`).
 - Next: graphics pipeline, map blockmap generation, balancing applicator, and final playtesting toward complete game release.
+
+## v2.0 — Graphics, Map Layouts, and Balancing
+
+**Status: in progress (layout generator + balancing tool + graphics pipeline docs)**
+
+- Map layout stub generator from headers (`tools/generate_map_layouts.py`).
+- Balancing applicator using level curve (`tools/apply_balancing.py`).
+- Graphics and map integration documentation (`docs/V2.0_GRAPHICS_MAPS.md`).
+- CI updated for continuous builds on the v2.0 branch.
+- Next: actual asset creation/conversion, full blockmap construction, event placement, final QA, and complete game ROM packaging.
