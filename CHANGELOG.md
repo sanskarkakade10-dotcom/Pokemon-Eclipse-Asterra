@@ -131,3 +131,10 @@
 - Graphics assets checklist with placeholder notes for sprites, tilesets, and UI (`docs/GRAPHICS_ASSETS.md`).
 - Advanced full script generator (`tools/generate_full_scripts.py`) building on prior stub tools.
 - Roadmap and changelog updated; project ready for pret source integration and first playable release candidate.
+
+## Planned / In-progress v1.5
+
+- ROM integration and RC prep: expanded key event scripts with flags/warps (`patches/v1.5/key_event_scripts_expanded.inc`).
+- Machine-readable progression flags (`data/progression/asterra_flags.json`).
+- Enhanced script generator and ROM build documentation (`docs/V1.5_ROM_INTEGRATION.md`).
+- Roadmap updated; next steps focus on pret overlay application and first playable GBA ROM.
