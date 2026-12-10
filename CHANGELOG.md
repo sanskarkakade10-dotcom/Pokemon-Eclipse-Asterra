@@ -146,3 +146,10 @@
 - Overlay application stub (`tools/apply_asterra_full_overlay.py`).
 - Documentation (`docs/V1.6_PLAYABLE_ROM.md`) and roadmap/changelog updated.
 - Next: pret overlay execution and RC playtesting toward complete game.
+
+## Planned / In-progress v1.7
+
+- RC polish and assets: CI workflow expanded for v1.6/v1.7 continuous builds.
+- Expanded story flow scripts and improved overlay tool.
+- Final integration and polish documentation added.
+- Roadmap and changelog updated for the last phase toward complete game.

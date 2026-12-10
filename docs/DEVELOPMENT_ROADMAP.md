@@ -193,3 +193,13 @@
 - Overlay application tool stub (`tools/apply_asterra_full_overlay.py`).
 - Documentation for playable ROM path (`docs/V1.6_PLAYABLE_ROM.md`).
 - Next: execute overlay on pret clone, produce RC .gba via CI, run full playtesting, and iterate to complete game.
+
+## v1.7 — RC Polish and Assets
+
+**Status: in progress (CI updates + expanded scripts + overlay polish + final integration docs)**
+
+- CI workflow updated to trigger builds on v1.6 and v1.7 branches for continuous RC testing.
+- Expanded full story flow scripts with additional gym, Umbra, and endgame event stubs.
+- Improved overlay application tool with more concrete injection steps.
+- Final polish documentation for graphics placeholders, balancing, and playtesting toward complete game.
+- Next: full pret source injection, graphics asset integration, RC playtesting, and release.

@@ -1,4 +1,4 @@
-@ // Asterra Full Story Flow Script Stubs (v1.6)
+@ // Asterra Full Story Flow Script Stubs (v1.6 / expanded in v1.7)
 @ // Chained events for pret map script injection
 
 Asterra_Opening_Lab::
@@ -27,11 +27,32 @@ Asterra_Gym1_AsterHaven::
 	release
 	end
 
-@ // Continue pattern for Gyms 2-5, Umbra events, Elite Four, Champion, Black Eclipse, and post-game unlock
+Asterra_Gym2_Lumina::
+	trainerbattle_single TRAINER_GYM_LEADER_LUMINA, Asterra_Gym2_Pre, Asterra_Gym2_Post
+	setflag FLAG_BADGE02_GET
+	msgbox Asterra_Badge2_Award, MSGBOX_DEFAULT
+	release
+	end
+
+Asterra_Umbra_Midgame::
+	msgbox Asterra_Umbra_Mid_Dialogue, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_UMBRA_MID, Asterra_Umbra_Mid_Pre, Asterra_Umbra_Mid_Post
+	setflag FLAG_UMBRA_MID_DONE
+	release
+	end
+
+@ // Continue pattern for Gyms 3-5, late Umbra, Elite Four, Champion, Black Eclipse, and post-game unlock
 @ // Full implementation will reference generated trainer IDs and flag set from asterra_flags.json
 
 Asterra_PostGame_Unlock::
 	checkflag FLAG_BEAT_CHAMPION
 	goto_if_eq Asterra_PostGame_Active
+	release
+	end
+
+Asterra_Legendary_Celebi::
+	msgbox Asterra_Celebi_Encounter, MSGBOX_DEFAULT
+	wildbattle SPECIES_CELEBI, 30, ITEM_NONE
+	setflag FLAG_CAUGHT_CELEBI
 	release
 	end
