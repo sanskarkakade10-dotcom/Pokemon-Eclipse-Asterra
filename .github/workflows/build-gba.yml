@@ -2,7 +2,7 @@ name: Build GBA
 
 on:
   push:
-    branches: [main, v0.2-starter-system]
+    branches: [main, v0.2-starter-system, 'test/**']
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -29,6 +29,22 @@ jobs:
         run: |
           ./build.sh
           ./install.sh ../pokefirered
+
+      - name: Apply Asterra source overlay
+        run: |
+          chmod +x tools/apply_asterra_overlay.sh
+          ./tools/apply_asterra_overlay.sh
+
+      - name: Validate map headers (data-driven)
+        run: |
+          python3 -c "
+          import json, sys
+          with open('data/maps/asterra_map_headers.json') as f:
+              d = json.load(f)
+          assert d.get('starting_map') == 'MAP_ASTER_HAVEN'
+          assert len(d.get('maps', {})) == 39
+          print('Map headers OK: 39 maps, starting MAP_ASTER_HAVEN')
+          "
 
       - name: Build baseline GBA image
         working-directory: build/pokefirered

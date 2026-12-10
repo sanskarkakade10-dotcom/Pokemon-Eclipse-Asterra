@@ -15,3 +15,11 @@
 - Implement the actual generation-based starter selection menu.
 - Add starter-pool logic and rival counter-selection.
 - Begin replacing the FireRed opening flow with Asterra-specific scripts.
+
+## Map design (official pixel map integration)
+
+- Adopted the official Asterra Region pixel map as the geography source of truth.
+- Fully documented towns, routes, landmarks, forests, desert, marshes, mountains and the Black Eclipse Zone.
+- Added `data/maps/asterra_map_headers.json` with structured map headers, connections, zones and progression order.
+- Updated `docs/ASTERRA_REGION.md` to match the visual reference exactly (Aster Haven → Route 1 → Eclipse Haven → … → Black Eclipse Zone).
+- Established lean data-driven map scaffolding for pret stub generation and future ROM integration.
