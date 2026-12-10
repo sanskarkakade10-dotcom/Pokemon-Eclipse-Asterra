@@ -263,3 +263,13 @@
 - Documentation for full map construction path (`docs/V2.3_FULL_MAP_CONSTRUCTION.md`).
 - CI updated for continuous builds on the v2.3 branch.
 - Next: actual tileset/sprite asset creation and gbagfx conversion, hand-tuned complete blockmaps with connections, full event injection, playtesting, and final complete game ROM packaging.
+
+## v2.4 — Tileset Pipeline and Map Connections
+
+**Status: in progress (tileset conversion notes + connection validator + pipeline docs)**
+
+- Map connection validator checking bidirectional consistency across the full region graph (`tools/validate_map_connections.py`).
+- Tileset pipeline generator producing gbagfx conversion notes and asset checklists for all map types (`tools/generate_tileset_pipeline.py`).
+- Documentation for tileset pipeline and connection validation (`docs/V2.4_TILESET_PIPELINE_AND_CONNECTIONS.md`).
+- CI updated for continuous builds on the v2.4 branch.
+- Next: create and convert real pixel tilesets/sprites, hand-tune complete blockmaps with verified connections, full event/script injection, playtesting, and final complete game ROM packaging.

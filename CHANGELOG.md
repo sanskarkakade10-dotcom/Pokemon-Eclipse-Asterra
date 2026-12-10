@@ -198,3 +198,10 @@
 - Updated event placements with fuller story-critical coordinates.
 - Documentation (`docs/V2.3_FULL_MAP_CONSTRUCTION.md`) and CI updated for v2.3 branch.
 - Roadmap and changelog updated; project advances into full-region map construction and event expansion toward complete playable game.
+
+## Planned / In-progress v2.4
+
+- Tileset pipeline and map connections: connection validator for bidirectional region graph consistency (`tools/validate_map_connections.py`).
+- Tileset/gbagfx conversion pipeline generator and notes (`tools/generate_tileset_pipeline.py`).
+- Documentation (`docs/V2.4_TILESET_PIPELINE_AND_CONNECTIONS.md`) and CI updated for v2.4 branch.
+- Roadmap and changelog updated; project advances into asset conversion and connection-validation phase toward complete playable game.
