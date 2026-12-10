@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+"""
+Add Nova trainer parties and retarget the *walk-triggered* lab rival battle
+(original RivalBattle* scripts) to use those parties + Nova dialogue.
+Does NOT start a battle immediately after receiving a starter.
+"""
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -7,6 +12,7 @@ OPPONENTS_FILE = BUILD / "include/constants/opponents.h"
 PARTY_FILE = BUILD / "src/data/trainer_parties.h"
 TRAINERS_FILE = BUILD / "src/data/trainers.h"
 SCRIPTS_FILE = BUILD / "data/maps/PalletTown_ProfessorOaksLab/scripts.inc"
+TEXT_FILE = BUILD / "data/maps/PalletTown_ProfessorOaksLab/text.inc"
 
 PARTY_NAMES = {
     "SQUIRTLE": "sParty_AsterraNovaSquirtle",
@@ -44,7 +50,9 @@ TRAINER_NAMES = {
     "TORCHIC": "TRAINER_ASTERRA_NOVA_TORCHIC",
 }
 
-for required_file in (OPPONENTS_FILE, PARTY_FILE, TRAINERS_FILE, SCRIPTS_FILE):
+GEN_VAR = "VAR_TEMP_5"
+
+for required_file in (OPPONENTS_FILE, PARTY_FILE, TRAINERS_FILE, SCRIPTS_FILE, TEXT_FILE):
     if not required_file.is_file():
         raise SystemExit(f"Missing expected FireRed file: {required_file}")
 
@@ -85,7 +93,7 @@ if "sParty_AsterraNovaSquirtle" not in party_text:
     PARTY_FILE.write_text(
         party_text.replace(
             marker,
-            "// Asterra v0.2: Nova's generation-aware level-5 counter parties.\n"
+            "// Asterra: Nova's generation-aware level-5 counter parties.\n"
             + "".join(party_blocks)
             + marker,
         )
@@ -117,84 +125,166 @@ if "TRAINER_ASTERRA_NOVA_SQUIRTLE" not in trainer_text:
         + trainer_text[trainer_array_end:]
     )
 
-scripts_text = SCRIPTS_FILE.read_text()
-if "AsterraNovaBattle" not in scripts_text:
-    marker = "PalletTown_ProfessorOaksLab_EventScript_AsterraStarterReceived::\n"
-    if marker not in scripts_text:
-        raise SystemExit("Starter received event was not found in Pallet Town lab scripts")
-    start = scripts_text.index(marker)
-    end = scripts_text.find("\n\n", start)
-    if end < 0:
-        raise SystemExit("Could not find end of starter received event")
-    current_event = scripts_text[start:end]
-    if "AsterraNovaBattle" not in current_event:
-        current_event = current_event.replace(
-            "\tmsgbox PalletTown_ProfessorOaksLab_Text_AsterraStarterReceived\n",
-            "\tmsgbox PalletTown_ProfessorOaksLab_Text_AsterraStarterReceived\n\tcall PalletTown_ProfessorOaksLab_EventScript_AsterraNovaBattle\n",
-        )
-    scripts_text = scripts_text[:start] + current_event + scripts_text[end:]
+scripts = SCRIPTS_FILE.read_text(encoding="utf-8")
 
-    # Match upstream Oak lab rival pattern: trainerbattle_earlyrival +
-    # PalletTown_ProfessorOaksLab_Text_RivalDefeat + Text_RivalVictory
-    battle_block = r'''
+# Retarget the three original walk-triggered battle scripts to Nova trainers by gen.
+# VAR_STARTER_MON: 0 grass -> rival fire; 1 water -> rival grass; 2 fire -> rival water
+replacements = [
+    (
+        "PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander::\n"
+        "\ttrainerbattle_earlyrival TRAINER_RIVAL_OAKS_LAB_CHARMANDER, RIVAL_BATTLE_TUTORIAL, "
+        "PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory\n"
+        "\tgoto PalletTown_ProfessorOaksLab_EventScript_EndRivalBattle\n"
+        "\tend\n",
+        f"PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander::\n"
+        f"\tcall_if_eq {GEN_VAR}, 0, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightCharmander\n"
+        f"\tcall_if_eq {GEN_VAR}, 1, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightCyndaquil\n"
+        f"\tcall_if_eq {GEN_VAR}, 2, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightTorchic\n"
+        "\tgoto PalletTown_ProfessorOaksLab_EventScript_EndRivalBattle\n"
+        "\tend\n",
+    ),
+    (
+        "PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur::\n"
+        "\ttrainerbattle_earlyrival TRAINER_RIVAL_OAKS_LAB_BULBASAUR, RIVAL_BATTLE_TUTORIAL, "
+        "PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory\n"
+        "\tgoto PalletTown_ProfessorOaksLab_EventScript_EndRivalBattle\n"
+        "\tend\n",
+        f"PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur::\n"
+        f"\tcall_if_eq {GEN_VAR}, 0, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightBulbasaur\n"
+        f"\tcall_if_eq {GEN_VAR}, 1, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightChikorita\n"
+        f"\tcall_if_eq {GEN_VAR}, 2, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightTreecko\n"
+        "\tgoto PalletTown_ProfessorOaksLab_EventScript_EndRivalBattle\n"
+        "\tend\n",
+    ),
+    (
+        "PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle::\n"
+        "\ttrainerbattle_earlyrival TRAINER_RIVAL_OAKS_LAB_SQUIRTLE, RIVAL_BATTLE_TUTORIAL, "
+        "PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory\n"
+        "\tgoto PalletTown_ProfessorOaksLab_EventScript_EndRivalBattle\n"
+        "\tend\n",
+        f"PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle::\n"
+        f"\tcall_if_eq {GEN_VAR}, 0, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightSquirtle\n"
+        f"\tcall_if_eq {GEN_VAR}, 1, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightTotodile\n"
+        f"\tcall_if_eq {GEN_VAR}, 2, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightMudkip\n"
+        "\tgoto PalletTown_ProfessorOaksLab_EventScript_EndRivalBattle\n"
+        "\tend\n",
+    ),
+]
 
-PalletTown_ProfessorOaksLab_EventScript_AsterraNovaBattle::
-	playbgm MUS_ENCOUNTER_RIVAL, 0
-	call_if_eq VAR_TEMP_1, 0, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaGenI
-	call_if_eq VAR_TEMP_1, 1, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaGenII
-	call_if_eq VAR_TEMP_1, 2, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaGenIII
-	msgbox PalletTown_ProfessorOaksLab_Text_AsterraNovaAfterBattle
-	return
+for old, new in replacements:
+    if old not in scripts:
+        raise SystemExit("Could not find an original RivalBattle* script to retarget")
+    scripts = scripts.replace(old, new, 1)
 
-PalletTown_ProfessorOaksLab_EventScript_AsterraNovaGenI::
-	call_if_eq VAR_TEMP_2, 0, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaSquirtle
-	call_if_eq VAR_TEMP_2, 1, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaBulbasaur
-	call_if_eq VAR_TEMP_2, 2, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaCharmander
-	return
+if "AsterraNovaFightCharmander" not in scripts:
+    battle_helpers = """
 
-PalletTown_ProfessorOaksLab_EventScript_AsterraNovaGenII::
-	call_if_eq VAR_TEMP_2, 0, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaTotodile
-	call_if_eq VAR_TEMP_2, 1, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaChikorita
-	call_if_eq VAR_TEMP_2, 2, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaCyndaquil
+PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightCharmander::
+	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_CHARMANDER, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
 	return
+PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightCyndaquil::
+	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_CYNDAQUIL, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	return
+PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightTorchic::
+	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_TORCHIC, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	return
+PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightBulbasaur::
+	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_BULBASAUR, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	return
+PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightChikorita::
+	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_CHIKORITA, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	return
+PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightTreecko::
+	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_TREECKO, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	return
+PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightSquirtle::
+	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_SQUIRTLE, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	return
+PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightTotodile::
+	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_TOTODILE, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	return
+PalletTown_ProfessorOaksLab_EventScript_AsterraNovaFightMudkip::
+	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_MUDKIP, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat, Text_RivalVictory
+	return
+"""
+    scripts += battle_helpers
 
-PalletTown_ProfessorOaksLab_EventScript_AsterraNovaGenIII::
-	call_if_eq VAR_TEMP_2, 0, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaMudkip
-	call_if_eq VAR_TEMP_2, 1, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaTreecko
-	call_if_eq VAR_TEMP_2, 2, PalletTown_ProfessorOaksLab_EventScript_AsterraNovaTorchic
-	return
+# Pre-battle dialogue: swap the original "Let's check out our Pokemon" line reference
+# by rewriting the text labels below; keep the script call structure intact.
+SCRIPTS_FILE.write_text(scripts, encoding="utf-8")
 
-PalletTown_ProfessorOaksLab_EventScript_AsterraNovaSquirtle::
-	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_SQUIRTLE, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
-	return
-PalletTown_ProfessorOaksLab_EventScript_AsterraNovaBulbasaur::
-	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_BULBASAUR, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
-	return
-PalletTown_ProfessorOaksLab_EventScript_AsterraNovaCharmander::
-	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_CHARMANDER, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
-	return
-PalletTown_ProfessorOaksLab_EventScript_AsterraNovaTotodile::
-	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_TOTODILE, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
-	return
-PalletTown_ProfessorOaksLab_EventScript_AsterraNovaChikorita::
-	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_CHIKORITA, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
-	return
-PalletTown_ProfessorOaksLab_EventScript_AsterraNovaCyndaquil::
-	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_CYNDAQUIL, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
-	return
-PalletTown_ProfessorOaksLab_EventScript_AsterraNovaMudkip::
-	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_MUDKIP, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
-	return
-PalletTown_ProfessorOaksLab_EventScript_AsterraNovaTreecko::
-	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_TREECKO, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
-	return
-PalletTown_ProfessorOaksLab_EventScript_AsterraNovaTorchic::
-	trainerbattle_earlyrival TRAINER_ASTERRA_NOVA_TORCHIC, RIVAL_BATTLE_TUTORIAL, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
-	return
+# Nova dialogue on existing text labels used by walk-trigger flow
+text = TEXT_FILE.read_text(encoding="utf-8")
 
-PalletTown_ProfessorOaksLab_Text_AsterraNovaAfterBattle::
-	.string "NOVA: This is only the beginning.\nLet's see what Asterra has in store!$"
-'''
-    SCRIPTS_FILE.write_text(scripts_text + battle_block)
+narrative_swaps = [
+    (
+        "PalletTown_ProfessorOaksLab_Text_RivalLetsCheckOutMons::",
+        "PalletTown_ProfessorOaksLab_Text_RivalLetsCheckOutMons::\n"
+        "    .string \"NOVA: Hold it, {PLAYER}.\\n\"\n"
+        "    .string \"You felt it too, right? That pull from the Eclipse.\\p\"\n"
+        "    .string \"Before we walk into it blind,\\n\"\n"
+        "    .string \"let's see whose partner is ready.\"\n",
+    ),
+]
 
-print("Asterra v0.2 Nova trainer parties and native opening battle integration applied.")
+# Safer: replace full string bodies by locating label and next label
+def replace_string_block(src: str, label: str, new_body_lines: list[str]) -> str:
+    marker = label + "\n"
+    if marker not in src:
+        return src
+    start = src.index(marker)
+    # find next label-ish line starting with PalletTown_ or Text_
+    rest = src[start + len(marker) :]
+    end_rel = 0
+    for i, line in enumerate(rest.splitlines(keepends=True)):
+        if i == 0:
+            end_rel += len(line)
+            continue
+        stripped = line.strip()
+        if stripped.endswith("::") and not stripped.startswith("."):
+            break
+        end_rel += len(line)
+    new_block = marker + "".join(new_body_lines)
+    return src[:start] + new_block + src[start + len(marker) + end_rel :]
+
+text = replace_string_block(
+    text,
+    "PalletTown_ProfessorOaksLab_Text_RivalLetsCheckOutMons",
+    [
+        "    .string \"NOVA: Hold it, {PLAYER}.\\n\"\n",
+        "    .string \"You felt it too, right? That pull from the Eclipse.\\p\"\n",
+        "    .string \"Before we walk into it blind,\\n\"\n",
+        "    .string \"let's see whose partner is ready.\"\n",
+    ],
+)
+
+text = replace_string_block(
+    text,
+    "PalletTown_ProfessorOaksLab_Text_RivalDefeat",
+    [
+        "    .string \"NOVA: …Tch.\\n\"\n",
+        "    .string \"Fine. You earned that one.\\p\"\n",
+        "    .string \"Don't get comfortable under the Eclipse.\"\n",
+    ],
+)
+
+text = replace_string_block(
+    text,
+    "PalletTown_ProfessorOaksLab_Text_RivalIllTakeThisOneThen",
+    [
+        "    .string \"NOVA: Then I'll take this one.\\n\"\n",
+        "    .string \"Type advantage is still advantage.\"\n",
+    ],
+)
+
+if "PalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat::" not in text:
+    text += (
+        "\nPalletTown_ProfessorOaksLab_Text_AsterraNovaDefeat::\n"
+        "    .string \"NOVA: …Tch.\\n\"\n"
+        "    .string \"Fine. You earned that one.\\p\"\n"
+        "    .string \"Don't get comfortable under the Eclipse.\"\n"
+    )
+
+TEXT_FILE.write_text(text, encoding="utf-8")
+
+print("Nova trainers wired to walk-triggered lab battle; immediate post-starter battle removed.")
