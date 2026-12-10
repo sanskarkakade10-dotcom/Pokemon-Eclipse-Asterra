@@ -138,3 +138,11 @@
 - Machine-readable progression flags (`data/progression/asterra_flags.json`).
 - Enhanced script generator and ROM build documentation (`docs/V1.5_ROM_INTEGRATION.md`).
 - Roadmap updated; next steps focus on pret overlay application and first playable GBA ROM.
+
+## Planned / In-progress v1.6
+
+- Playable ROM integration: full story flow script stubs (`patches/v1.6/full_story_flow.inc`).
+- Playtesting checklist (`data/playtesting/progression_checklist.json`).
+- Overlay application stub (`tools/apply_asterra_full_overlay.py`).
+- Documentation (`docs/V1.6_PLAYABLE_ROM.md`) and roadmap/changelog updated.
+- Next: pret overlay execution and RC playtesting toward complete game.

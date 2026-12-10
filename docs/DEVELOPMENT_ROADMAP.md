@@ -183,3 +183,13 @@
 - Enhanced full script generator producing fuller pret-compatible output.
 - ROM integration documentation (`docs/V1.5_ROM_INTEGRATION.md`) outlining pret overlay steps and RC preparation.
 - Next: apply overlays to pret/pokefirered, inject data, produce first playable GBA ROM via CI, and begin playtesting toward complete game.
+
+## v1.6 — Playable ROM Integration
+
+**Status: in progress (full story flow scripts + playtesting checklist + overlay stub)**
+
+- Chained full story flow script stubs covering opening through post-game (`patches/v1.6/full_story_flow.inc`).
+- Machine-readable playtesting checklist (`data/playtesting/progression_checklist.json`).
+- Overlay application tool stub (`tools/apply_asterra_full_overlay.py`).
+- Documentation for playable ROM path (`docs/V1.6_PLAYABLE_ROM.md`).
+- Next: execute overlay on pret clone, produce RC .gba via CI, run full playtesting, and iterate to complete game.

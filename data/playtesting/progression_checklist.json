@@ -1,0 +1,59 @@
+{
+  "title": "Asterra Playtesting Checklist",
+  "version": "1.6",
+  "phases": [
+    {
+      "name": "Starter Selection",
+      "checks": [
+        "Select Gen I starter",
+        "Select Gen II starter",
+        "Select Gen III starter",
+        "Rival receives counter-starter",
+        "Save/load preserves choice"
+      ]
+    },
+    {
+      "name": "Opening and Route 1",
+      "checks": [
+        "Lab exit triggers Eclipse incident",
+        "Route 1 wild encounters load",
+        "Early trainers battle correctly",
+        "Transition to Aster Haven"
+      ]
+    },
+    {
+      "name": "Gym Progression",
+      "checks": [
+        "Gym 1 badge obtained",
+        "Gym 2-5 badges obtained in order",
+        "Badge flags gate subsequent areas"
+      ]
+    },
+    {
+      "name": "Team Umbra and Artifacts",
+      "checks": [
+        "First Umbra sighting on early route",
+        "Ruins confrontation completes",
+        "Four Artifact fragments collected",
+        "Final Sovereign battle interrupts Black Eclipse"
+      ]
+    },
+    {
+      "name": "Elite Four and Champion",
+      "checks": [
+        "Victory Road encounters",
+        "All four Elite Four defeated",
+        "Champion Solara Veil defeated",
+        "Hall of Fame entry"
+      ]
+    },
+    {
+      "name": "Post-Game",
+      "checks": [
+        "Rematch teams available",
+        "Residual legendaries (Celebi, Rayquaza, Darkrai, Giratina) encounterable",
+        "Eclipse Arena accessible"
+      ]
+    }
+  ]
+}
