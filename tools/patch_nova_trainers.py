@@ -134,8 +134,7 @@ if "AsterraNovaBattle" not in scripts_text:
         )
     scripts_text = scripts_text[:start] + current_event + scripts_text[end:]
 
-    # Use existing in-range FireRed text labels for trainerbattle 16-bit
-    # defeat/victory slots. Custom Nova lines are shown via msgbox after.
+    # Use existing in-range FireRed lab text labels for trainerbattle slots.
     battle_block = r'''
 
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaBattle::
@@ -165,31 +164,31 @@ PalletTown_ProfessorOaksLab_EventScript_AsterraNovaGenIII::
 	return
 
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaSquirtle::
-	trainerbattle TRAINER_ASTERRA_NOVA_SQUIRTLE, 0, Text_RivalDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_SQUIRTLE, 0, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaBulbasaur::
-	trainerbattle TRAINER_ASTERRA_NOVA_BULBASAUR, 0, Text_RivalDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_BULBASAUR, 0, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaCharmander::
-	trainerbattle TRAINER_ASTERRA_NOVA_CHARMANDER, 0, Text_RivalDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_CHARMANDER, 0, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaTotodile::
-	trainerbattle TRAINER_ASTERRA_NOVA_TOTODILE, 0, Text_RivalDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_TOTODILE, 0, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaChikorita::
-	trainerbattle TRAINER_ASTERRA_NOVA_CHIKORITA, 0, Text_RivalDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_CHIKORITA, 0, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaCyndaquil::
-	trainerbattle TRAINER_ASTERRA_NOVA_CYNDAQUIL, 0, Text_RivalDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_CYNDAQUIL, 0, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaMudkip::
-	trainerbattle TRAINER_ASTERRA_NOVA_MUDKIP, 0, Text_RivalDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_MUDKIP, 0, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaTreecko::
-	trainerbattle TRAINER_ASTERRA_NOVA_TREECKO, 0, Text_RivalDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_TREECKO, 0, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
 	return
 PalletTown_ProfessorOaksLab_EventScript_AsterraNovaTorchic::
-	trainerbattle TRAINER_ASTERRA_NOVA_TORCHIC, 0, Text_RivalDefeat, Text_RivalVictory
+	trainerbattle TRAINER_ASTERRA_NOVA_TORCHIC, 0, PalletTown_ProfessorOaksLab_Text_RivalDefeat, Text_RivalVictory
 	return
 
 PalletTown_ProfessorOaksLab_Text_AsterraNovaAfterBattle::
