@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 0.1 — Foundation Build**
+**Version 0.1 + Map Design — Foundation Build**
 
 Pokémon Eclipse is an original FireRed-based ROM-hack project set in the new **Asterra** region.
 
@@ -17,6 +17,13 @@ Pokémon Eclipse is an original FireRed-based ROM-hack project set in the new **
 - **Bulbasaur, Charmander, and Squirtle remain the classic starter trio.**
 - Route 1 is being used as the first bridge into a multi-generation Pokémon ecosystem.
 - Route 1 encounter design currently showcases Pokémon from Generations I–III.
+
+### Map design (official pixel map)
+
+- Official Asterra Region pixel map adopted as geography source of truth.
+- Full region documented (towns, routes, forests, desert, marshes, mountains, Black Eclipse Zone, islands).
+- Structured map headers, connections, zones and progression order in `data/maps/asterra_map_headers.json` (39 maps).
+- Ready for pret stub generation and progressive layout work. Data-driven and lean.
 
 ### Core story
 
@@ -72,13 +79,18 @@ Pokémon Eclipse may use Pokémon-related references/assets during development w
 
 ## Development roadmap
 
-1. **v0.1** — Foundation and first-route prototype
-2. **v0.2** — Real multi-generation starter-selection system
-3. **v0.3** — Asterra opening and first original town
-4. **v0.4** — Route 1 and first major exploration area
-5. **v0.5** — Team Umbra introduction and first major story event
-6. **v0.6+** — Gyms, expanded region, Eclipse storyline, Elite Four, Champion and post-game
+1. **v0.1** — Foundation and first-route prototype *(complete)*
+2. **Map design** — Official pixel map as source of truth + structured headers *(complete)*
+3. **v0.2** — Real multi-generation starter-selection system *(next)*
+4. **v0.3** — Asterra opening and first original town
+5. **v0.4** — Route 1 / Aster Haven maps and first major exploration area
+6. **v0.5** — Team Umbra introduction and first major story event
+7. **v0.6+** — Gyms, expanded region, Eclipse storyline, Elite Four, Champion and post-game
+
+See `docs/DEVELOPMENT_ROADMAP.md` for the authoritative version.
 
 ## Development principle
 
 Every major feature should be implemented as an actual game-system change where possible—not merely a text or cosmetic replacement.
+
+Codebase goals: **Reliable** (clear errors, validated data), **Scalable** (data-driven maps & starter sets), **Maintainable** (lean overlays, documented structure).
