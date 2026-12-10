@@ -2,7 +2,7 @@ name: Build GBA
 
 on:
   push:
-    branches: [main, v0.2-starter-system, v0.2-continue-starter]
+    branches: [main, v0.2-starter-system, v0.2-continue-starter, v1.5-rom-integration-and-rc-prep]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -24,7 +24,10 @@ jobs:
 
       - name: Run starter system unit tests
         run: |
-          gcc -I src/starter_system -o /tmp/starter_test src/starter_system/starter_system_test.c
+          mkdir -p /tmp/asterra_include/asterra
+          cp src/starter_system/starter_sets.h /tmp/asterra_include/asterra/
+          cp src/starter_system/rival_logic.h /tmp/asterra_include/asterra/
+          gcc -I /tmp/asterra_include -I src/starter_system -o /tmp/starter_test src/starter_system/starter_system_test.c
           /tmp/starter_test
           echo "Starter system unit tests passed."
 
@@ -61,6 +64,7 @@ jobs:
       - name: Publish GBA build artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Pokemon-Eclipse-Asterra-v0.2-gba
+          name: Pokemon-Eclipse-Asterra-current-gba
           path: build/pokefirered/pokefirered.gba
           if-no-files-found: error
+          retention-days: 14
