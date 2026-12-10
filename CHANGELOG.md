@@ -176,3 +176,10 @@
 - Documentation for graphics pipeline and map integration (`docs/V2.0_GRAPHICS_MAPS.md`).
 - CI workflow expanded to include v2.0 branch.
 - Roadmap and changelog updated; next phase focuses on actual asset creation, full blockmaps, and final complete game packaging.
+
+## Planned / In-progress v2.1
+
+- Asset pipeline and packaging: placeholder asset generator (`tools/generate_placeholder_assets.py`) listing required sprites, tilesets, and UI.
+- ROM packaging stub (`tools/package_asterra_rom.py`) for producing release candidate .gba with metadata after pret build.
+- Documentation (`docs/V2.1_ASSET_PIPELINE.md`) and CI updated for v2.1 branch.
+- Roadmap and changelog updated; project advances into final asset creation, blockmap construction, and complete game packaging phase.
