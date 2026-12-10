@@ -28,6 +28,13 @@
 - Create the first Eclipse incident.
 - Replace the remaining Kanto opening references.
 
+## Map design (official pixel map)
+
+- Official Asterra Region pixel map adopted as source of truth.
+- Full region geography documented in `docs/ASTERRA_REGION.md`.
+- Structured headers and connections in `data/maps/asterra_map_headers.json`.
+- Ready for progressive pret stub generation and layout work.
+
 ## v0.4 — First Adventure Area
 
 - Build Aster Haven map.
