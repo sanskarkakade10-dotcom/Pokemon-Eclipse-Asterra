@@ -1,0 +1,24 @@
+{
+  "aster_haven": {
+    "npcs": [
+      {"id": "professor_lyra", "x": 10, "y": 8, "script": "lyra_opening"},
+      {"id": "rival_nova", "x": 12, "y": 8, "script": "nova_rival"}
+    ],
+    "warps": [
+      {"to": "route_1", "x": 19, "y": 10}
+    ]
+  },
+  "route_1": {
+    "trainers": [
+      {"id": "early_trainer_1", "x": 15, "y": 5, "json": "route1_early_trainers"}
+    ],
+    "encounters": "route1_asterra.json"
+  },
+  "pokemon_league": {
+    "elite_four": [
+      {"id": "aether_weaver", "x": 5, "y": 5},
+      {"id": "shadow_stalker", "x": 10, "y": 5}
+    ]
+  },
+  "notes": "Use these coordinates when building full maps in pret or applying overlay events. Expand for all maps from asterra_map_headers.json."
+}

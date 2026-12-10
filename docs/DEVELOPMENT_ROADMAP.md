@@ -242,3 +242,13 @@
 - Asset pipeline documentation (`docs/V2.1_ASSET_PIPELINE.md`).
 - CI updated for continuous builds on the v2.1 branch.
 - Next: create and convert actual pixel assets, construct full blockmaps, place events, package and QA the complete game ROM.
+
+## v2.2 — Map Layouts, Event Placement, and QA
+
+**Status: in progress (blockmap samples + event coordinates + QA checklist)**
+
+- Sample blockmap generator with tile grids for key maps (`tools/generate_map_blockmaps.py`).
+- Machine-readable event placements for NPCs, trainers, and warps (`data/maps/event_placements.json`).
+- Documentation for map construction and full QA path (`docs/V2.2_MAP_LAYOUTS_AND_QA.md`).
+- CI updated for continuous builds on the v2.2 branch.
+- Next: full pixel art assets, complete blockmaps for all maps, event injection, playtesting, and final release packaging of the complete game.

@@ -183,3 +183,10 @@
 - ROM packaging stub (`tools/package_asterra_rom.py`) for producing release candidate .gba with metadata after pret build.
 - Documentation (`docs/V2.1_ASSET_PIPELINE.md`) and CI updated for v2.1 branch.
 - Roadmap and changelog updated; project advances into final asset creation, blockmap construction, and complete game packaging phase.
+
+## Planned / In-progress v2.2
+
+- Map layouts, event placement, and QA: sample blockmap generator (`tools/generate_map_blockmaps.py`) with tile grids for key maps.
+- Machine-readable event placements (`data/maps/event_placements.json`) for NPCs, trainers, and warps.
+- Documentation (`docs/V2.2_MAP_LAYOUTS_AND_QA.md`) and CI updated for v2.2 branch.
+- Roadmap and changelog updated; project enters concrete map construction and full QA phase toward complete playable game.
