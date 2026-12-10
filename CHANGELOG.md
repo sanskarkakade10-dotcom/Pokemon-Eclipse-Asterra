@@ -161,3 +161,10 @@
 - CI updated to build on v1.8 branch.
 - Playable core documentation (`docs/V1.8_PLAYABLE_CORE.md`) and roadmap/changelog updated.
 - Next: full data automation, graphics, map integration, and final release candidate.
+
+## Planned / In-progress v1.9
+
+- Automated converters: full JSON-to-pret data generator for all encounters and trainers (`tools/generate_pret_data.py`).
+- Enhanced overlay applicator that runs the generator and injects complete data/scripts (`tools/apply_asterra_playable_overlay.py`).
+- Documentation (`docs/V1.9_AUTOMATED_CONVERTERS.md`) and roadmap/changelog updated.
+- Next: graphics pipeline, map layouts, balancing, and complete game release.

@@ -213,3 +213,12 @@
 - CI workflow expanded to include v1.8 branch for ongoing GBA builds.
 - Documentation for playable core integration (`docs/V1.8_PLAYABLE_CORE.md`).
 - Next: automated full data converters, map layout integration, graphics pipeline, balancing pass, and final playtesting toward complete game release.
+
+## v1.9 — Automated Converters
+
+**Status: in progress (full JSON-to-pret generators + enhanced overlay)**
+
+- Automated data converter scanning all encounter and trainer JSON (`tools/generate_pret_data.py`).
+- Enhanced playable overlay that generates complete stubs for all routes and injects map/story data (`tools/apply_asterra_playable_overlay.py`).
+- Documentation for converter integration (`docs/V1.9_AUTOMATED_CONVERTERS.md`).
+- Next: graphics pipeline, map blockmap generation, balancing applicator, and final playtesting toward complete game release.
