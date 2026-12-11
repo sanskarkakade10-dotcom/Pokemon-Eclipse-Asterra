@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Asterra real pret overlay — applies visible game changes into a pret/pokefirered checkout.
 #
-# v2.9: Zone encounters for Route 1, Route 2, and Verdant Forest (Gen 1-3 compatible).
+# v2.9.1: Zone encounters + correct region_map.c symbol sync after mapsec renames.
 #
 # Exit codes:
 #   0  success
@@ -96,12 +96,24 @@ PY
 
 # --------------------------------------------------------------------------
 # 1b. Sync region_map.c symbols
+# pret generates sMapsecName_* from the display name string in region_map_sections.json.
+# region_map.c hardcodes some of those for sDungeonInfo[]. Keep them in sync.
+# Exact symbols observed in pret (note MT__MOON double underscore, DIGLETT_S_CAVE).
 # --------------------------------------------------------------------------
 if [[ -f "${REGION_MAP_C}" ]]; then
+    # Forest / pass
     sed -i 's/sMapsecName_VIRIDIAN_FOREST/sMapsecName_VERDANT_FOREST/g' "${REGION_MAP_C}" || true
-    sed -i 's/sMapsecName_MT_MOON/sMapsecName_SNOWCREST_CAVE/g' "${REGION_MAP_C}" || true
     sed -i 's/sMapsecName_ROCK_TUNNEL/sMapsecName_GLACIER_PASS/g' "${REGION_MAP_C}" || true
-    echo "region_map.c: key symbols synced for Asterra renames"
+    # Dungeons — match exact pret symbols (from CI failure)
+    sed -i 's/sMapsecName_MT__MOON/sMapsecName_SNOWCREST_CAVE/g' "${REGION_MAP_C}" || true
+    sed -i 's/sMapsecName_MT_MOON/sMapsecName_SNOWCREST_CAVE/g' "${REGION_MAP_C}" || true
+    sed -i 's/sMapsecName_DIGLETT_S_CAVE/sMapsecName_DESERT_RUINS/g' "${REGION_MAP_C}" || true
+    sed -i 's/sMapsecName_DIGLETTS_CAVE/sMapsecName_DESERT_RUINS/g' "${REGION_MAP_C}" || true
+    sed -i 's/sMapsecName_SEAFOAM_ISLANDS/sMapsecName_MISTRAL_ISLE/g' "${REGION_MAP_C}" || true
+    sed -i 's/sMapsecName_POWER_PLANT/sMapsecName_ICEVEIL_TOWN/g' "${REGION_MAP_C}" || true
+    sed -i 's/sMapsecName_VICTORY_ROAD/sMapsecName_FROSTPEAK_MOUNTAINS/g' "${REGION_MAP_C}" || true
+    sed -i 's/sMapsecName_SAFARI_ZONE/sMapsecName_CRYSTALWOOD_FOREST/g' "${REGION_MAP_C}" || true
+    echo "region_map.c: dungeon/mapsec symbols synced for Asterra renames"
 else
     echo "note: region_map.c not found; skipping symbol sync"
 fi
@@ -115,7 +127,6 @@ path = sys.argv[1]
 with open(path, encoding="utf-8") as f:
     data = json.load(f)
 
-# From central_spine / western_forests zone design (FireRed-native species)
 TABLES = {
     "MAP_ROUTE1": {
         "encounter_rate": 21,
@@ -231,7 +242,8 @@ if [[ -f "${LAB_TEXT}" ]]; then
 fi
 
 echo ""
-echo "Asterra v2.9 zone-encounter overlay applied successfully."
+echo "Asterra v2.9.1 overlay applied successfully."
 echo "  - Map names from official pixel map"
-echo "  - Route 1 / Route 2 / Verdant Forest (Viridian Forest) zone encounters"
+echo "  - region_map.c dungeon symbols synced (MT__MOON, DIGLETT_S_CAVE, SEAFOAM, POWER_PLANT, ...)"
+echo "  - Route 1 / Route 2 / Verdant Forest zone encounters"
 echo "  - Text patches for Aster Haven / Professor Lyra"
