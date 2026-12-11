@@ -90,14 +90,22 @@ First branch that changes the **built GBA ROM**:
 
 ## v3.5 — Sprite pipeline enhancement & story expansion
 
-**Status: current**
+**Status: complete**
 
 - Added `--starters` flag to sprite pipeline covering all Gen 1–9 starter species.
 - Expanded original story details in Act I–III (Eclipse history, Nova's non-supportive competition, Team Umbra ideology, Black Eclipse Zone ties).
 - Reinforced that all map work derives solely from the official Asterra pixel map.
 - Character sprites remain fully original; Pokémon sprites continue to target the two specified sources.
 
-## Next (v3.6+)
+## v3.6 — Map image confirmation & early story event scripts
+
+**Status: current**
+
+- Explicit confirmation that the provided Asterra Region pixel map image is the definitive source of truth for all geography, headers, and connections.
+- Added early story event script stubs covering Aster Haven opening, Gen 1-9 starter selection flow, and competitive Nova dialogue (strictly non-supportive).
+- Continued reinforcement of original character sprites, specified Pokémon sprite sources, Gen 1-9 ecosystem, and Eclipse-based Mega/Dynamax/Z-Moves.
+
+## Next (v3.7+)
 
 - Concrete pret overlay expansions for more encounter tables and story flags.
 - Species expansion path for Gen 2–9 (long-term).
