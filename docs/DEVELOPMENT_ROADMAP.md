@@ -4,56 +4,53 @@
 
 **Status: complete**
 
-- Repository created.
-- Asterra identity documented.
-- Story foundation documented.
-- Character concepts documented.
-- Starter philosophy documented.
-- First-route prototype concept documented.
+- Repository created, story/characters/design documented.
 
-## v0.2 — Starter System
+## Map design (official pixel map)
 
-**Status: next**
+**Status: complete (source of truth)**
 
-- Implement a real starter-generation selection menu.
-- Preserve Kanto starters.
-- Add Gen II and Gen III starter pools.
-- Add rival counter-selection logic.
-- Begin custom opening scripts.
+- Full Asterra geography in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`.
 
-## v0.3 — Asterra Opening
+## v2.5 — Story / sprite pipeline polish
 
-- Build the Aster Haven opening sequence.
-- Introduce Lyra and Nova properly.
-- Create the first Eclipse incident.
-- Replace the remaining Kanto opening references.
+**Status: complete (docs)**
 
-## v0.4 — First Adventure Area
+- Competitive rival, Gen 1–9 design notes, sprite sources documented.
 
-- Build Aster Haven map.
-- Build Route 1 map.
-- Implement wild encounters and early trainers.
-- Add first optional event.
+## v2.6 — Real pret integration (PLAYABLE DIFFERENCE)
 
-## v0.5 — Team Umbra
+**Status: complete**
 
-- Add Team Umbra introduction.
-- Add first villain event.
-- Introduce the Eclipse artifact/lore thread.
+First branch that changes the **built GBA ROM**:
 
-## v0.6–0.9 — Regional Expansion
+- Map names: Aster Haven, Eclipse Haven, Verdant Forest, Black Eclipse Zone, etc.
+- Route 1 wild encounters: Oddish, Bellsprout, Nidoran, Spearow mixed with Pidgey/Rattata.
+- Opening text: Aster Haven / Professor Lyra where text.inc is patched.
+- CI verifies overlay before build and uploads a non-vanilla ROM.
 
-- New towns.
-- New routes.
-- Caves/forests/ruins.
-- Gyms.
-- Regional trainer progression.
-- Story events.
+## v2.7 — Full map name adaptation
 
-## v1.0 — Asterra Release
+**Status: complete**
 
-- Complete regional storyline.
-- Elite Four and Champion.
-- Eclipse endgame.
-- Post-game content.
-- Full testing and balancing.
+- Expanded overlay renames for Snowcrest Cave, Glacier Pass, Iceveil, Frostpeak, Routes 2–19, islands, etc.
+
+## v2.8 — Connections, events, blockmap stubs
+
+**Status: current**
+
+- Connection validator
+- Event placements for all maps (story hooks on Aster Haven, Route 1, Eclipse Haven, Celestia, Black Eclipse Zone, etc.)
+- Sample blockmap generator aligned to official map headers
+
+## Next (v2.9+)
+
+- Rival string renames to Nova (competitive dialogue).
+- More route encounter tables across early game.
+- Starter gift / lab script wiring using asterra headers.
+- Begin unique map layouts (not only name overlays on Kanto geometry).
+- Species expansion path for Gen 2–9 (long-term).
+
+## Long-term goal
+
+Original Asterra story and region, multi-gen ecosystem, advanced battle systems, polished playable ROM distinct from FireRed.
