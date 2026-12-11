@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Asterra real pret overlay — applies visible game changes into a pret/pokefirered checkout.
 #
-# v2.7: Expanded map section renames to cover the full official Asterra Region pixel map.
+# v2.9: Zone encounters for Route 1, Route 2, and Verdant Forest (Gen 1-3 compatible).
 #
 # Exit codes:
 #   0  success
@@ -41,8 +41,6 @@ path = sys.argv[1]
 with open(path, encoding="utf-8") as f:
     data = json.load(f)
 
-# Expanded renames covering major locations from the official Asterra Region pixel map.
-# Maps Asterra names onto existing FireRed mapsecs where geometry is reused for now.
 renames = {
     "MAPSEC_PALLET_TOWN": "ASTER HAVEN",
     "MAPSEC_VIRIDIAN_CITY": "ECLIPSE HAVEN",
@@ -58,7 +56,6 @@ renames = {
     "MAPSEC_CINNABAR_ISLAND": "TIDEFALL ISLAND",
     "MAPSEC_INDIGO_PLATEAU": "BLACK ECLIPSE ZONE",
     "MAPSEC_POKEMON_LEAGUE": "POKEMON LEAGUE",
-    # Additional adaptations for full map
     "MAPSEC_MT_MOON": "SNOWCREST CAVE",
     "MAPSEC_ROCK_TUNNEL": "GLACIER PASS",
     "MAPSEC_POWER_PLANT": "ICEVEIL TOWN",
@@ -81,8 +78,6 @@ renames = {
     "MAPSEC_ROUTE_17": "ROUTE 17",
     "MAPSEC_ROUTE_18": "ROUTE 18",
     "MAPSEC_ROUTE_19": "ROUTE 19",
-    # Placeholders for remaining zones (Azure Marshes, Duskwood, Emerald Grove, Sunspire Desert, etc.)
-    # These will be fully custom later; for now overlay nearby or note in docs.
 }
 
 changed = 0
@@ -100,10 +95,9 @@ print(f"Map section names updated: {changed} sections (full Asterra adaptation)"
 PY
 
 # --------------------------------------------------------------------------
-# 1b. Sync region_map.c symbols for renamed dungeon/mapsec names
+# 1b. Sync region_map.c symbols
 # --------------------------------------------------------------------------
 if [[ -f "${REGION_MAP_C}" ]]; then
-    # Update key symbol renames
     sed -i 's/sMapsecName_VIRIDIAN_FOREST/sMapsecName_VERDANT_FOREST/g' "${REGION_MAP_C}" || true
     sed -i 's/sMapsecName_MT_MOON/sMapsecName_SNOWCREST_CAVE/g' "${REGION_MAP_C}" || true
     sed -i 's/sMapsecName_ROCK_TUNNEL/sMapsecName_GLACIER_PASS/g' "${REGION_MAP_C}" || true
@@ -113,7 +107,7 @@ else
 fi
 
 # --------------------------------------------------------------------------
-# 2. Route 1 wild encounters (multi-gen showcase)
+# 2. Zone wild encounters (Route 1, Route 2, Verdant Forest) — Gen 1-3 only
 # --------------------------------------------------------------------------
 python3 - "${WILD}" <<'PY'
 import json, sys
@@ -121,36 +115,76 @@ path = sys.argv[1]
 with open(path, encoding="utf-8") as f:
     data = json.load(f)
 
-new_route1_land = {
-    "encounter_rate": 21,
-    "mons": [
-        {"min_level": 3, "max_level": 3, "species": "SPECIES_PIDGEY"},
-        {"min_level": 3, "max_level": 3, "species": "SPECIES_RATTATA"},
-        {"min_level": 3, "max_level": 3, "species": "SPECIES_ODDISH"},
-        {"min_level": 3, "max_level": 3, "species": "SPECIES_BELLSPROUT"},
-        {"min_level": 2, "max_level": 2, "species": "SPECIES_PIDGEY"},
-        {"min_level": 2, "max_level": 2, "species": "SPECIES_RATTATA"},
-        {"min_level": 3, "max_level": 3, "species": "SPECIES_NIDORAN_F"},
-        {"min_level": 3, "max_level": 3, "species": "SPECIES_NIDORAN_M"},
-        {"min_level": 4, "max_level": 4, "species": "SPECIES_PIDGEY"},
-        {"min_level": 4, "max_level": 4, "species": "SPECIES_SPEAROW"},
-        {"min_level": 5, "max_level": 5, "species": "SPECIES_ODDISH"},
-        {"min_level": 4, "max_level": 4, "species": "SPECIES_BELLSPROUT"},
-    ],
+# From central_spine / western_forests zone design (FireRed-native species)
+TABLES = {
+    "MAP_ROUTE1": {
+        "encounter_rate": 21,
+        "mons": [
+            {"min_level": 3, "max_level": 5, "species": "SPECIES_PIDGEY"},
+            {"min_level": 2, "max_level": 4, "species": "SPECIES_RATTATA"},
+            {"min_level": 3, "max_level": 5, "species": "SPECIES_ODDISH"},
+            {"min_level": 3, "max_level": 5, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 3, "max_level": 4, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 3, "max_level": 4, "species": "SPECIES_NIDORAN_M"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_SPEAROW"},
+            {"min_level": 3, "max_level": 5, "species": "SPECIES_PIDGEY"},
+            {"min_level": 2, "max_level": 4, "species": "SPECIES_RATTATA"},
+            {"min_level": 4, "max_level": 5, "species": "SPECIES_ODDISH"},
+            {"min_level": 4, "max_level": 5, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 5, "max_level": 6, "species": "SPECIES_SPEAROW"},
+        ],
+    },
+    "MAP_ROUTE2": {
+        "encounter_rate": 21,
+        "mons": [
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_PIDGEY"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_RATTATA"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_ODDISH"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_NIDORAN_M"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_SPEAROW"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_CATERPIE"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_WEEDLE"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_PIDGEY"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_ODDISH"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_BELLSPROUT"},
+        ],
+    },
+    "MAP_VIRIDIAN_FOREST": {
+        "encounter_rate": 21,
+        "mons": [
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_CATERPIE"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_WEEDLE"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_PIDGEY"},
+            {"min_level": 6, "max_level": 9, "species": "SPECIES_PARAS"},
+            {"min_level": 5, "max_level": 8, "species": "SPECIES_ODDISH"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_CATERPIE"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_WEEDLE"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_METAPOD"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_KAKUNA"},
+            {"min_level": 7, "max_level": 10, "species": "SPECIES_PARAS"},
+            {"min_level": 5, "max_level": 8, "species": "SPECIES_PIDGEY"},
+            {"min_level": 7, "max_level": 10, "species": "SPECIES_ODDISH"},
+        ],
+    },
 }
 
-updated = 0
+updated = {k: 0 for k in TABLES}
 for group in data.get("wild_encounter_groups", []):
     for enc in group.get("encounters", []):
-        if enc.get("map") == "MAP_ROUTE1" and "land_mons" in enc:
-            enc["land_mons"] = new_route1_land
-            updated += 1
+        mid = enc.get("map")
+        if mid in TABLES and "land_mons" in enc:
+            enc["land_mons"] = TABLES[mid]
+            updated[mid] += 1
 
 with open(path, "w", encoding="utf-8") as f:
     json.dump(data, f, indent=2)
     f.write("\n")
-print(f"Route 1 wild encounters updated: {updated} entry(ies)")
-if updated == 0:
+
+for mid, count in updated.items():
+    print(f"{mid} wild encounters updated: {count} entry(ies)")
+if updated.get("MAP_ROUTE1", 0) == 0:
     sys.exit("Route 1 land_mons not found in wild_encounters.json")
 PY
 
@@ -197,7 +231,7 @@ if [[ -f "${LAB_TEXT}" ]]; then
 fi
 
 echo ""
-echo "Asterra v2.7 full map adaptation overlay applied successfully."
-echo "  - Expanded map names from official pixel map (Frostpeak, Iceveil, Snowcrest, Glacier Pass, etc.)"
-echo "  - Route 1 multi-gen encounters"
+echo "Asterra v2.9 zone-encounter overlay applied successfully."
+echo "  - Map names from official pixel map"
+echo "  - Route 1 / Route 2 / Verdant Forest (Viridian Forest) zone encounters"
 echo "  - Text patches for Aster Haven / Professor Lyra"
