@@ -1,53 +1,42 @@
-# Starter System — v0.2 Specification
+# Starter System — Gen I–IX
 
 ## Goal
 
-At the beginning of Pokémon Eclipse, the player should be able to keep the original Kanto starter trio while also choosing a starter from another generation.
+Before the Poké Balls appear, **Professor Lyra asks which generation of starters the player wants**. The player picks a generation (I–IX), then chooses Grass / Fire / Water from that set. Rival **Nova** is fixed by name and receives the type that beats the player.
 
-The system must be a real in-game selection flow, not a cosmetic rename.
+## Flow
 
-## Planned flow
+1. Player reaches Professor Lyra’s lab in Aster Haven.
+2. Lyra introduces the Eclipse research and the starter gift.
+3. **Generation menu** (list Gen I–IX).
+4. Player selects a generation.
+5. Three Poké Balls show the Grass / Fire / Water starters for that generation.
+6. Player chooses one.
+7. Nova receives the counter type from the same generation.
+8. Story continues to Route 1.
 
-1. Professor Lyra introduces the Eclipse phenomenon.
-2. The player reaches the starter laboratory.
-3. A generation-selection menu appears.
-4. The player chooses a generation.
-5. The three starters from that generation are shown.
-6. The player chooses one Pokémon.
-7. The chosen Pokémon is given to the player.
-8. Nova receives an appropriate rival choice based on the player's starter.
-9. The story continues into Aster Haven / the first Asterra route.
+## Generations
 
-## Initial supported generations
+| Gen | Grass | Fire | Water |
+|-----|-------|------|-------|
+| I | Bulbasaur | Charmander | Squirtle |
+| II | Chikorita | Cyndaquil | Totodile |
+| III | Treecko | Torchic | Mudkip |
+| IV | Turtwig | Chimchar | Piplup |
+| V | Snivy | Tepig | Oshawott |
+| VI | Chespin | Fennekin | Froakie |
+| VII | Rowlet | Litten | Popplio |
+| VIII | Grookey | Scorbunny | Sobble |
+| IX | Sprigatito | Fuecoco | Quaxly |
 
-The first implementation target is:
+## Data
 
-- Generation I — Bulbasaur / Charmander / Squirtle
-- Generation II — Chikorita / Cyndaquil / Totodile
-- Generation III — Treecko / Torchic / Mudkip
+- `src/starter_system/starter_sets.h` — all nine sets + labels
+- `src/starter_system/rival_logic.h` — Nova type-advantage counter
+- Script stubs / design: `data/scripts/starter_generation_menu.md`
 
-Later builds can extend the same data-driven system to Generations IV onward.
+## Engine notes
 
-## Technical constraints
-
-- Must remain a standard GBA `.gba` build.
-- Must not require an external program while playing.
-- Species, moves, starter data and rival selection should be data-driven where possible.
-- The feature must work in standard GBA emulators, including the project's browser-emulator target.
-- The original FireRed starter flow should be replaced cleanly rather than leaving unreachable or conflicting scripts.
-
-## Rival logic
-
-Nova should choose a Pokémon that creates a sensible matchup against the player's choice. The exact difficulty curve will be finalized during implementation and testing.
-
-## Acceptance criteria
-
-v0.2 is complete when a fresh save can:
-
-- enter the new starter scene;
-- select Generation I, II or III;
-- select one of the three starters in that generation;
-- receive the correct Pokémon;
-- trigger Nova's correct corresponding choice;
-- save and reload without corrupting the party;
-- continue into the opening route without a softlock.
+- Stock FireRed only fully supports **Gen I** species in the ROM.
+- Gen II–IX need species tables, sprites, and movesets expanded in pret before those options can be given in a playable build.
+- The menu and data are Gen I–IX complete so integration is ready as expansion lands; Gen I remains the always-playable path.
