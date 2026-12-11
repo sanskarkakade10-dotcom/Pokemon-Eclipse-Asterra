@@ -1,5 +1,17 @@
 # Changelog
 
+## v3.8 — Pret overlay expansions & first Gym stubs
+
+- Added `data/scripts/first_gym_eclipse_haven.md` with pret-style event script stubs for the Eclipse Haven Gym (Leader Aurelia, Water-type, Tide Badge). Includes original competitive dialogue and battle setup tied to Eclipse Cycle river phenomena.
+- Expanded Gym Leader data with sample team for the first Gym using Gen 1 Water species for immediate playability (Squirtle line + others).
+- Reinforced in docs that the provided Asterra Region pixel map image is the definitive, fully adapted geography source of truth (all labeled locations from Frostpeak Mountains to Black Eclipse Zone, Routes 1-19, islands, etc.).
+- Overlay notes expanded for future story flag and early script injection into pret maps (Aster Haven → Route 1 → Eclipse Haven path).
+- Pokémon sprites remain exclusively from https://msikma.github.io/pokesprite/overview/dex-gen7.html and https://pokeapi.github.io/sprites/bulk.html.
+- Character sprites continue as fully original designs (prompts via tools/generate_character_sprite_prompts.py); no FireRed reuse.
+- Rival Nova stays strictly competitive with zero supportive dialogue.
+- Eclipse Mechanics (Mega Evolution, Dynamax/Gigantamax, Z-Moves) remain unique Asterra expressions of the Eclipse Cycle.
+- Updated roadmap to mark v3.7 complete and set v3.8 as current.
+
 ## v3.7 — Early-game playable flow & map-aligned gym leaders
 
 - Expanded early story event scripts with more concrete pret-style stubs for Aster Haven opening, Gen 1–9 starter selection (generation menu then Poké Balls), and strictly competitive Nova dialogue/battle challenge.

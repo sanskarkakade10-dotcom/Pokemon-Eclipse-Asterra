@@ -10,7 +10,7 @@
 
 **Status: complete (source of truth)**
 
-- Full Asterra geography in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`. Derived directly from the official Asterra Region pixel map (Frostpeak Mountains through Black Eclipse Zone, all labeled towns, forests, deserts, marshes, islands, and Routes 1–19). Confirmed against provided map image. All subsequent map work uses this as the sole geography reference.
+- Full Asterra geography in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`. Derived directly from the official Asterra Region pixel map image (Frostpeak Mountains through Black Eclipse Zone, all labeled towns, forests, deserts, marshes, islands, and Routes 1–19). Confirmed against provided map image. All subsequent map work uses this as the sole geography reference.
 
 ## v2.5 — Story / sprite pipeline polish
 
@@ -107,21 +107,30 @@ First branch that changes the **built GBA ROM**:
 
 ## v3.7 — Early-game playable flow & map-aligned gym leaders
 
-**Status: current**
+**Status: complete**
 
 - Expanded early story scripts into more concrete, pret-ready stubs for the full opening sequence (home → lab → generation menu → Poké Balls → Nova challenge).
 - Added Gym Leader roster aligned exactly to the official pixel map cities and ecological zones.
 - Strengthened playable early-game path while keeping story fully original to the Eclipse Cycle.
 - Nova remains strictly competitive with no supportive dialogue.
 
-## Next (v3.8+)
+## v3.8 — Pret overlay expansions & first Gym
 
-- Concrete pret overlay expansions for more encounter tables, story flags, and early script injection.
-- Species expansion path for Gen 2–9 (long-term).
-- Begin unique map layouts (not only name overlays on Kanto geometry).
-- Original character sprite assets (from prompts).
-- Concrete implementation of Eclipse-powered Mega / Dynamax / Z systems in battle engine.
-- Playable RC with full early-game story flow and first Gym.
+**Status: current**
+
+- Concrete first Gym (Eclipse Haven / Aurelia) script stubs and team data.
+- Expanded overlay path for story flags and early script injection.
+- Continued map confirmation from provided pixel map image.
+- Progress toward playable early-game + first Gym RC.
+
+## Next (v3.9+)
+
+- Inject more concrete scripts into pret (story flags, Gym event).
+- Unique map layout generation beyond Kanto geometry overlays.
+- Original character sprite asset creation from prompts.
+- Species expansion scaffolding for Gen 2–9.
+- Concrete battle engine hooks for Eclipse Mega / Dynamax / Z-Moves.
+- Playable RC covering Aster Haven through first Gym.
 
 ## Long-term goal
 

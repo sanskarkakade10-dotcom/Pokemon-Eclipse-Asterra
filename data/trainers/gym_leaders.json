@@ -1,5 +1,5 @@
 {
-  "description": "Gym Leaders aligned to the official Asterra Region pixel map. Each major city/zone hosts one Gym. Story remains original to the Eclipse Cycle; leaders are not reskins of Kanto leaders.",
+  "description": "Gym Leaders aligned to the official Asterra Region pixel map. Each major city/zone hosts one Gym. Story remains original to the Eclipse Cycle; leaders are not reskins of Kanto leaders. First Gym team detailed for playability.",
   "gyms": [
     {
       "id": 1,
@@ -8,7 +8,12 @@
       "type": "Water",
       "badge": "Tide Badge",
       "theme": "River and Eclipse-influenced currents",
-      "notes": "First Gym. Location matches central river city on the pixel map."
+      "notes": "First Gym. Location matches central river city on the pixel map. Team uses Gen 1 species for current ROM playability.",
+      "team": [
+        {"species": "Squirtle", "level": 12, "moves": ["Tackle", "Water Gun", "Withdraw"]},
+        {"species": "Staryu", "level": 13, "moves": ["Tackle", "Water Gun", "Harden"]},
+        {"species": "Psyduck", "level": 14, "moves": ["Scratch", "Water Gun", "Confusion"]}
+      ]
     },
     {
       "id": 2,
