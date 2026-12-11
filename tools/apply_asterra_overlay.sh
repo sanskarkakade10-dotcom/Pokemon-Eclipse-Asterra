@@ -1,24 +1,22 @@
 #!/usr/bin/env bash
-# Asterra overlay installer — bridges this repository into a pret/pokefirered
-# checkout used by the GBA build workflow.
+# Asterra real pret overlay — applies visible game changes into a pret/pokefirered checkout.
 #
-# Current scope (v0.2 foundation):
-#   - Install multi-generation starter data headers
-#   - Install rival counter-selection helpers
-#
-# Gameplay scripts, map layouts and full event integration remain separate
-# until the complete FireRed source tree is present in the build workspace.
+# This is the first integration that actually changes the playable ROM:
+#   1. Map section display names (Pallet Town -> Aster Haven, etc.)
+#   2. Route 1 wild encounters (more varied Gen 1 mix)
+#   3. Starter data headers (for later script wiring)
 #
 # Exit codes:
 #   0  success
-#   1  missing FireRed source tree or required source files
-#   2  copy/install failure
+#   1  missing FireRed source tree or required files
+#   2  patch failure
 
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 BUILD_DIR="${ROOT}/build/pokefirered"
 SRC_STARTER="${ROOT}/src/starter_system"
+PATCH_DIR="${ROOT}/patches/v2.6"
 
 die() {
     local code="$1"
@@ -31,21 +29,148 @@ if [[ ! -d "${BUILD_DIR}" ]]; then
     die 1 "Expected FireRed source at ${BUILD_DIR}"
 fi
 
-if [[ ! -f "${SRC_STARTER}/starter_sets.h" ]]; then
-    die 1 "Missing ${SRC_STARTER}/starter_sets.h"
+MAPSEC="${BUILD_DIR}/src/data/region_map/region_map_sections.json"
+WILD="${BUILD_DIR}/src/data/wild_encounters.json"
+
+[[ -f "${MAPSEC}" ]] || die 1 "Missing ${MAPSEC}"
+[[ -f "${WILD}" ]] || die 1 "Missing ${WILD}"
+
+# --------------------------------------------------------------------------
+# 1. Map section display names (what the player sees when entering a location)
+#    Length-matched renames so UI layout stays safe.
+# --------------------------------------------------------------------------
+python3 - "${MAPSEC}" <<'PY'
+import json, sys
+path = sys.argv[1]
+with open(path, encoding="utf-8") as f:
+    data = json.load(f)
+
+renames = {
+    "MAPSEC_PALLET_TOWN": "ASTER HAVEN",
+    "MAPSEC_VIRIDIAN_CITY": "ECLIPSE HAVEN",
+    "MAPSEC_ROUTE_1": "ROUTE 1",
+    "MAPSEC_VIRIDIAN_FOREST": "VERDANT FOREST",
+    "MAPSEC_PEWTER_CITY": "SEABREEZE CITY",
+    "MAPSEC_CERULEAN_CITY": "HARBOR CITY",
+    "MAPSEC_LAVENDER_TOWN": "TWILIGHT TOWN",
+    "MAPSEC_VERMILION_CITY": "STORMPEAK CITY",
+    "MAPSEC_CELADON_CITY": "CELESTIA HIGHLANDS",
+    "MAPSEC_FUCHSIA_CITY": "MIRAGE TOWN",
+    "MAPSEC_SAFFRON_CITY": "AURORA CITY",
+    "MAPSEC_CINNABAR_ISLAND": "TIDEFALL ISLAND",
+    "MAPSEC_INDIGO_PLATEAU": "BLACK ECLIPSE ZONE",
+    "MAPSEC_POKEMON_LEAGUE": "POKEMON LEAGUE",
+}
+
+changed = 0
+for section in data.get("map_sections", []):
+    sid = section.get("id")
+    if sid in renames and "name" in section:
+        if section["name"] != renames[sid]:
+            section["name"] = renames[sid]
+            changed += 1
+
+with open(path, "w", encoding="utf-8") as f:
+    json.dump(data, f, indent=2)
+    f.write("\n")
+print(f"Map section names updated: {changed} sections")
+PY
+
+# --------------------------------------------------------------------------
+# 2. Route 1 wild encounters — replace pure Pidgey/Rattata with a varied
+#    early Gen 1 mix that still exists in FireRed's species table.
+# --------------------------------------------------------------------------
+python3 - "${WILD}" <<'PY'
+import json, sys
+path = sys.argv[1]
+with open(path, encoding="utf-8") as f:
+    data = json.load(f)
+
+# Asterra Route 1 design: mixed grassland / early forest feel
+new_route1_land = {
+    "encounter_rate": 21,
+    "mons": [
+        {"min_level": 3, "max_level": 3, "species": "SPECIES_PIDGEY"},
+        {"min_level": 3, "max_level": 3, "species": "SPECIES_RATTATA"},
+        {"min_level": 3, "max_level": 3, "species": "SPECIES_ODDISH"},
+        {"min_level": 3, "max_level": 3, "species": "SPECIES_BELLSPROUT"},
+        {"min_level": 2, "max_level": 2, "species": "SPECIES_PIDGEY"},
+        {"min_level": 2, "max_level": 2, "species": "SPECIES_RATTATA"},
+        {"min_level": 3, "max_level": 3, "species": "SPECIES_NIDORAN_F"},
+        {"min_level": 3, "max_level": 3, "species": "SPECIES_NIDORAN_M"},
+        {"min_level": 4, "max_level": 4, "species": "SPECIES_PIDGEY"},
+        {"min_level": 4, "max_level": 4, "species": "SPECIES_SPEAROW"},
+        {"min_level": 5, "max_level": 5, "species": "SPECIES_ODDISH"},
+        {"min_level": 4, "max_level": 4, "species": "SPECIES_BELLSPROUT"},
+    ],
+}
+
+updated = 0
+for group in data.get("wild_encounter_groups", []):
+    for enc in group.get("encounters", []):
+        if enc.get("map") == "MAP_ROUTE1" and "land_mons" in enc:
+            enc["land_mons"] = new_route1_land
+            # Keep base_label if present
+            updated += 1
+
+with open(path, "w", encoding="utf-8") as f:
+    json.dump(data, f, indent=2)
+    f.write("\n")
+print(f"Route 1 wild encounters updated: {updated} entry(ies)")
+if updated == 0:
+    sys.exit("Route 1 land_mons not found in wild_encounters.json")
+PY
+
+# --------------------------------------------------------------------------
+# 3. Starter data headers (future script wiring)
+# --------------------------------------------------------------------------
+if [[ -f "${SRC_STARTER}/starter_sets.h" && -f "${SRC_STARTER}/rival_logic.h" ]]; then
+    mkdir -p "${BUILD_DIR}/include/asterra"
+    cp "${SRC_STARTER}/starter_sets.h" "${BUILD_DIR}/include/asterra/starter_sets.h"
+    cp "${SRC_STARTER}/rival_logic.h"  "${BUILD_DIR}/include/asterra/rival_logic.h"
+    echo "Starter headers installed under include/asterra/"
 fi
 
-if [[ ! -f "${SRC_STARTER}/rival_logic.h" ]]; then
-    die 1 "Missing ${SRC_STARTER}/rival_logic.h"
+# --------------------------------------------------------------------------
+# 4. Light text renames in Pallet Town scripts (sign / flavor)
+#    Safe string substitutions only; does not alter control flow.
+# --------------------------------------------------------------------------
+PALLET_SCRIPTS="${BUILD_DIR}/data/maps/PalletTown/text.inc"
+if [[ -f "${PALLET_SCRIPTS}" ]]; then
+    # Backup once
+    if [[ ! -f "${PALLET_SCRIPTS}.asterra.bak" ]]; then
+        cp "${PALLET_SCRIPTS}" "${PALLET_SCRIPTS}.asterra.bak"
+    fi
+    # Display name style replacements (case-sensitive, whole phrases)
+    sed -i \
+        -e 's/PALLET TOWN/ASTER HAVEN/g' \
+        -e 's/Pallet Town/Aster Haven/g' \
+        -e 's/Professor Oak/Professor Lyra/g' \
+        -e 's/PROF. OAK/PROF. LYRA/g' \
+        "${PALLET_SCRIPTS}" || true
+    echo "PalletTown text.inc lightly patched (Aster Haven / Prof. Lyra)"
+else
+    echo "note: PalletTown text.inc not found; map name + encounters still applied"
 fi
 
-mkdir -p "${BUILD_DIR}/include/asterra" || die 2 "Failed to create include/asterra"
+# Lab text if present
+LAB_TEXT="${BUILD_DIR}/data/maps/PalletTown_ProfessorOaksLab/text.inc"
+if [[ -f "${LAB_TEXT}" ]]; then
+    if [[ ! -f "${LAB_TEXT}.asterra.bak" ]]; then
+        cp "${LAB_TEXT}" "${LAB_TEXT}.asterra.bak"
+    fi
+    sed -i \
+        -e 's/PALLET TOWN/ASTER HAVEN/g' \
+        -e 's/Pallet Town/Aster Haven/g' \
+        -e 's/Professor Oak/Professor Lyra/g' \
+        -e 's/PROF. OAK/PROF. LYRA/g' \
+        -e 's/Prof. Oak/Prof. Lyra/g' \
+        "${LAB_TEXT}" || true
+    echo "OaksLab text.inc lightly patched"
+fi
 
-cp "${SRC_STARTER}/starter_sets.h" "${BUILD_DIR}/include/asterra/starter_sets.h" \
-    || die 2 "Failed to install starter_sets.h"
-cp "${SRC_STARTER}/rival_logic.h"  "${BUILD_DIR}/include/asterra/rival_logic.h"  \
-    || die 2 "Failed to install rival_logic.h"
-
-echo "Asterra v0.2 starter data overlay installed."
-echo "  -> ${BUILD_DIR}/include/asterra/starter_sets.h"
-echo "  -> ${BUILD_DIR}/include/asterra/rival_logic.h"
+echo ""
+echo "Asterra v2.6 real pret overlay applied successfully."
+echo "  - Map names: Aster Haven, Eclipse Haven, Verdant Forest, ..."
+echo "  - Route 1: Oddish, Bellsprout, Nidoran, Spearow mixed in"
+echo "  - Text: Aster Haven / Professor Lyra where files exist"

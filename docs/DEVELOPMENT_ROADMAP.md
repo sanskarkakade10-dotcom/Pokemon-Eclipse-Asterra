@@ -4,50 +4,39 @@
 
 **Status: complete**
 
-- Repository created.
-- Asterra identity documented.
-- Story foundation documented.
-- Character concepts documented.
-- Starter philosophy documented.
-- First-route prototype concept documented.
-
-## v0.2 — Starter System
-
-**Status: in progress / scaffolding**
-
-- Implement a real starter-generation selection menu.
-- Preserve Kanto starters and expand pools.
-- Add rival counter-selection logic (competitive framing).
-- Begin custom opening scripts.
+- Repository created, story/characters/design documented.
 
 ## Map design (official pixel map)
 
 **Status: complete (source of truth)**
 
-- Official Asterra Region pixel map adopted as geography source of truth.
-- Full region geography documented in `docs/ASTERRA_REGION.md` (Aster Haven, Eclipse Haven, Frostpeak Mountains, Black Eclipse Zone, all labeled towns/routes/forests/islands).
-- Structured headers and connections in `data/maps/asterra_map_headers.json`.
-- Ready for progressive pret stub generation and layout work.
+- Full Asterra geography in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`.
 
-## v2.5 — Map confirmation, sprite pipeline, story/rival polish
+## v2.5 — Story / sprite pipeline polish
+
+**Status: complete (docs)**
+
+- Competitive rival, Gen 1–9 design notes, sprite sources documented.
+
+## v2.6 — Real pret integration (PLAYABLE DIFFERENCE)
 
 **Status: current**
 
-- Confirmed full adaptation of the official pixel map into data and docs.
-- Updated character and story docs: Nova is strictly competitive and does not support the protagonist.
-- Documented Gen 1–9 species support, Mega Evolution, Dynamax/Gigantamax, and Z-Moves as Eclipse-tied systems.
-- Added sprite sources (pokesprite + PokéAPI bulk) and original character sprite requirements.
-- Established asset pipeline guidance.
+First branch that changes the **built GBA ROM**:
 
-## Next phases
+- Map names: Aster Haven, Eclipse Haven, Verdant Forest, Black Eclipse Zone, etc.
+- Route 1 wild encounters: Oddish, Bellsprout, Nidoran, Spearow mixed with Pidgey/Rattata.
+- Opening text: Aster Haven / Professor Lyra where text.inc is patched.
+- CI verifies overlay before build and uploads a non-vanilla ROM.
 
-- Expand encounter and trainer data for multi-gen species across Asterra zones.
-- Generate pret stubs and map layouts from the headers JSON.
-- Create and integrate original character sprites.
-- Implement starter system and opening story events.
-- Progress Gym, Elite Four, and endgame content toward a playable ROM.
-- Engine extensions for advanced battle systems as design solidifies.
+## Next (v2.7+)
+
+- Rival string renames to Nova (competitive dialogue).
+- More route encounter tables across early game.
+- Starter gift / lab script wiring using asterra headers.
+- Begin unique map layouts (not only name overlays on Kanto geometry).
+- Species expansion path for Gen 2–9 (long-term).
 
 ## Long-term goal
 
-Complete original Asterra story and region, full Gen 1–9 ecosystem, advanced battle mechanics, and a polished playable ROM hack distinct from standard FireRed derivatives.
+Original Asterra story and region, multi-gen ecosystem, advanced battle systems, polished playable ROM distinct from FireRed.
