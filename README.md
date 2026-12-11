@@ -1,56 +1,45 @@
 # Pokémon Eclipse — Asterra
 
-**Version 2.6 — Real pret integration**
+**Version 2.7 — Full Asterra map adaptation**
 
 Original FireRed-based ROM-hack project set in the **Asterra** region.
 
 > This repository does **not** contain the original Pokémon FireRed ROM. CI builds against pret/pokefirered and applies Asterra overlays.
 
-## What is different in the v2.6 ROM
+## Official map
 
-If you download the CI artifact from the **v2.6-real-pret-integration** branch (or a merged main after this lands), you should notice:
+The official Asterra Region pixel map is the geography source of truth. All locations (Aster Haven, Eclipse Haven, Frostpeak Mountains, Iceveil Town, Snowcrest Cave, Black Eclipse Zone, Crystalwood Forest, Celestia Highlands, Sunspire Desert, Azure Marshes, Duskwood, Tidefall Island, Mistral Isle, and the full route network) are documented in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`.
 
-1. **Location names** — starting town is **ASTER HAVEN**, next city **ECLIPSE HAVEN**, forest **VERDANT FOREST**, league approach **BLACK ECLIPSE ZONE**, and other Asterra names on the region map sections.
-2. **Route 1** — wild Pokémon include Oddish, Bellsprout, Nidoran, Spearow (not only Pidgey/Rattata).
+## What is different in the current ROM build
+
+On the v2.7 branch (or after merge):
+
+1. **Location names** — expanded set matching the official map (including Snowcrest Cave, Glacier Pass, Iceveil Town, Frostpeak Mountains, Routes 2–19, etc.).
+2. **Route 1** — wild Pokémon include Oddish, Bellsprout, Nidoran, Spearow.
 3. **Flavor text** — Aster Haven / Professor Lyra in opening-area text where patched.
 
-Map **geometry** is still based on Kanto layouts; full custom maps come later.
+Map geometry remains based on Kanto layouts for now; full custom blockmaps are the next major phase.
 
-## How to get a different-feeling build
+## Sprites
 
-1. Open the Actions tab on GitHub for this repo.
-2. Run / wait for **Build GBA** on branch `v2.6-real-pret-integration` (or main once merged).
-3. Download artifact `Pokemon-Eclipse-Asterra-GBA-build`.
-4. Load the `.gba` in an emulator.
+- **Pokémon**: Use https://msikma.github.io/pokesprite/overview/dex-gen7.html and https://pokeapi.github.io/sprites/bulk.html
+- **Characters** (player, Nova, Lyra, Gym Leaders, Team Umbra, NPCs): original designs only. Do not reuse FireRed sprites.
 
-Locally (with pret tools):
-
-```bash
-git clone <this-repo>
-# CI-equivalent:
-git clone --depth 1 https://github.com/pret/pokefirered.git build/pokefirered
-# build agbcc, then:
-./tools/apply_asterra_overlay.sh
-(cd build/pokefirered && make -j$(nproc))
-```
+See `docs/SPRITES_AND_ASSETS.md` and `tools/download_pokemon_sprites.py`.
 
 ## Design pillars
 
-- Original Asterra region and Eclipse Cycle story.
-- Competitive rival **Nova** (does not support the player).
-- Multi-generation Pokémon direction (species expansion is a later milestone).
-- Mega Evolution, Dynamax/Gigantamax, Z-Moves planned as Eclipse systems.
+- Completely original Asterra region and Eclipse Cycle story (not a Kanto retelling).
+- Competitive rival **Nova** who does not support the player.
+- Pokémon from Generations 1–9.
+- Mega Evolution, Dynamax/Gigantamax, and Z-Moves as original Eclipse systems.
 
-## Repository layout
+## How to build
 
-```text
-docs/          design, story, roadmap
-data/maps/     Asterra map headers (design source of truth)
-patches/v2.6/  notes for the first real pret overlay
-src/           C headers for starter/rival logic
-tools/         apply_asterra_overlay.sh (the integration bridge)
-```
+1. Open the Actions tab and run Build GBA on this branch.
+2. Download the artifact.
+3. Or locally: clone pret/pokefirered into `build/pokefirered`, run `./tools/apply_asterra_overlay.sh`, then `make`.
 
 ## Honest status
 
-Earlier branches were design scaffolding. **v2.6 is the first step where the built ROM is not vanilla FireRed.** Further work: more routes, Nova dialogue, custom layouts, expanded species.
+v2.6 introduced the first visible ROM changes. v2.7 expands map name coverage to the full official pixel map. Next: custom map layouts, more encounter tables, original character sprites, full story scripts, and the advanced battle systems.
