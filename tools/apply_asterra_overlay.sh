@@ -4,7 +4,8 @@
 # This is the first integration that actually changes the playable ROM:
 #   1. Map section display names (Pallet Town -> Aster Haven, etc.)
 #   2. Route 1 wild encounters (more varied Gen 1 mix)
-#   3. Starter data headers (for later script wiring)
+#   3. region_map.c symbol fixes for renamed dungeon mapsecs
+#   4. Starter data headers (for later script wiring)
 #
 # Exit codes:
 #   0  success
@@ -16,7 +17,6 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 BUILD_DIR="${ROOT}/build/pokefirered"
 SRC_STARTER="${ROOT}/src/starter_system"
-PATCH_DIR="${ROOT}/patches/v2.6"
 
 die() {
     local code="$1"
@@ -31,13 +31,13 @@ fi
 
 MAPSEC="${BUILD_DIR}/src/data/region_map/region_map_sections.json"
 WILD="${BUILD_DIR}/src/data/wild_encounters.json"
+REGION_MAP_C="${BUILD_DIR}/src/region_map.c"
 
 [[ -f "${MAPSEC}" ]] || die 1 "Missing ${MAPSEC}"
 [[ -f "${WILD}" ]] || die 1 "Missing ${WILD}"
 
 # --------------------------------------------------------------------------
 # 1. Map section display names (what the player sees when entering a location)
-#    Length-matched renames so UI layout stays safe.
 # --------------------------------------------------------------------------
 python3 - "${MAPSEC}" <<'PY'
 import json, sys
@@ -77,8 +77,22 @@ print(f"Map section names updated: {changed} sections")
 PY
 
 # --------------------------------------------------------------------------
-# 2. Route 1 wild encounters — replace pure Pidgey/Rattata with a varied
-#    early Gen 1 mix that still exists in FireRed's species table.
+# 1b. pret generates sMapsecName_* symbols from the display name string.
+#     region_map.c hardcodes some of those symbols for dungeon entries.
+#     Keep C references in sync with renamed names.
+# --------------------------------------------------------------------------
+if [[ -f "${REGION_MAP_C}" ]]; then
+    # VIRIDIAN FOREST -> VERDANT FOREST  =>  sMapsecName_VIRIDIAN_FOREST -> sMapsecName_VERDANT_FOREST
+    if grep -q 'sMapsecName_VIRIDIAN_FOREST' "${REGION_MAP_C}"; then
+        sed -i 's/sMapsecName_VIRIDIAN_FOREST/sMapsecName_VERDANT_FOREST/g' "${REGION_MAP_C}"
+        echo "region_map.c: sMapsecName_VIRIDIAN_FOREST -> sMapsecName_VERDANT_FOREST"
+    fi
+else
+    echo "note: region_map.c not found; skipping symbol sync"
+fi
+
+# --------------------------------------------------------------------------
+# 2. Route 1 wild encounters
 # --------------------------------------------------------------------------
 python3 - "${WILD}" <<'PY'
 import json, sys
@@ -86,7 +100,6 @@ path = sys.argv[1]
 with open(path, encoding="utf-8") as f:
     data = json.load(f)
 
-# Asterra Route 1 design: mixed grassland / early forest feel
 new_route1_land = {
     "encounter_rate": 21,
     "mons": [
@@ -110,7 +123,6 @@ for group in data.get("wild_encounter_groups", []):
     for enc in group.get("encounters", []):
         if enc.get("map") == "MAP_ROUTE1" and "land_mons" in enc:
             enc["land_mons"] = new_route1_land
-            # Keep base_label if present
             updated += 1
 
 with open(path, "w", encoding="utf-8") as f:
@@ -132,16 +144,13 @@ if [[ -f "${SRC_STARTER}/starter_sets.h" && -f "${SRC_STARTER}/rival_logic.h" ]]
 fi
 
 # --------------------------------------------------------------------------
-# 4. Light text renames in Pallet Town scripts (sign / flavor)
-#    Safe string substitutions only; does not alter control flow.
+# 4. Light text renames in Pallet Town / lab scripts
 # --------------------------------------------------------------------------
 PALLET_SCRIPTS="${BUILD_DIR}/data/maps/PalletTown/text.inc"
 if [[ -f "${PALLET_SCRIPTS}" ]]; then
-    # Backup once
     if [[ ! -f "${PALLET_SCRIPTS}.asterra.bak" ]]; then
         cp "${PALLET_SCRIPTS}" "${PALLET_SCRIPTS}.asterra.bak"
     fi
-    # Display name style replacements (case-sensitive, whole phrases)
     sed -i \
         -e 's/PALLET TOWN/ASTER HAVEN/g' \
         -e 's/Pallet Town/Aster Haven/g' \
@@ -153,7 +162,6 @@ else
     echo "note: PalletTown text.inc not found; map name + encounters still applied"
 fi
 
-# Lab text if present
 LAB_TEXT="${BUILD_DIR}/data/maps/PalletTown_ProfessorOaksLab/text.inc"
 if [[ -f "${LAB_TEXT}" ]]; then
     if [[ ! -f "${LAB_TEXT}.asterra.bak" ]]; then
@@ -172,5 +180,6 @@ fi
 echo ""
 echo "Asterra v2.6 real pret overlay applied successfully."
 echo "  - Map names: Aster Haven, Eclipse Haven, Verdant Forest, ..."
+echo "  - region_map.c symbols synced for dungeon name renames"
 echo "  - Route 1: Oddish, Bellsprout, Nidoran, Spearow mixed in"
 echo "  - Text: Aster Haven / Professor Lyra where files exist"
