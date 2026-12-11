@@ -1,23 +1,239 @@
 #!/usr/bin/env bash
-set -euo pipefail
-
-# This script is the bridge between the Asterra repository and the upstream
-# FireRed decompilation checkout used by the GBA build workflow.
+# Asterra real pret overlay — applies visible game changes into a pret/pokefirered checkout.
 #
-# v0.2 currently validates the starter data layer. Gameplay-script integration
-# is intentionally kept separate until the complete FireRed source tree is
-# present in the project build workspace.
+# v2.9.2: Safe mapsec renames only (avoid region_map.c sDungeonInfo symbol breakage).
+# Dungeon interiors keep vanilla mapsec names until custom maps land.
+#
+# Exit codes:
+#   0  success
+#   1  missing FireRed source tree or required files
+#   2  patch failure
+
+set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 BUILD_DIR="${ROOT}/build/pokefirered"
+SRC_STARTER="${ROOT}/src/starter_system"
+
+die() {
+    local code="$1"
+    shift
+    echo "error: $*" >&2
+    exit "${code}"
+}
 
 if [[ ! -d "${BUILD_DIR}" ]]; then
-    echo "Expected FireRed source at ${BUILD_DIR}" >&2
-    exit 1
+    die 1 "Expected FireRed source at ${BUILD_DIR}"
 fi
 
-mkdir -p "${BUILD_DIR}/include/asterra"
-cp "${ROOT}/src/starter_system/starter_sets.h" "${BUILD_DIR}/include/asterra/starter_sets.h"
-cp "${ROOT}/src/starter_system/rival_logic.h" "${BUILD_DIR}/include/asterra/rival_logic.h"
+MAPSEC="${BUILD_DIR}/src/data/region_map/region_map_sections.json"
+WILD="${BUILD_DIR}/src/data/wild_encounters.json"
+REGION_MAP_C="${BUILD_DIR}/src/region_map.c"
 
-echo "Asterra v0.2 starter data overlay installed."
+[[ -f "${MAPSEC}" ]] || die 1 "Missing ${MAPSEC}"
+[[ -f "${WILD}" ]] || die 1 "Missing ${WILD}"
+
+# --------------------------------------------------------------------------
+# 1. Map section display names
+# Only rename mapsecs that are NOT hard-referenced as sMapsecName_* in
+# region_map.c sDungeonInfo[]. Renaming those changes generated symbols and
+# breaks the build unless every C reference is perfectly synced.
+# --------------------------------------------------------------------------
+python3 - "${MAPSEC}" <<'PY'
+import json, sys
+path = sys.argv[1]
+with open(path, encoding="utf-8") as f:
+    data = json.load(f)
+
+# Safe renames (towns, cities, routes, league). Avoid MT_MOON, DIGLETTS_CAVE,
+# SEAFOAM, POWER_PLANT, VICTORY_ROAD, SAFARI_ZONE, ROCK_TUNNEL until custom maps.
+renames = {
+    "MAPSEC_PALLET_TOWN": "ASTER HAVEN",
+    "MAPSEC_VIRIDIAN_CITY": "ECLIPSE HAVEN",
+    "MAPSEC_ROUTE_1": "ROUTE 1",
+    "MAPSEC_VIRIDIAN_FOREST": "VERDANT FOREST",  # needs region_map.c symbol sync below
+    "MAPSEC_PEWTER_CITY": "SEABREEZE CITY",
+    "MAPSEC_CERULEAN_CITY": "HARBOR CITY",
+    "MAPSEC_LAVENDER_TOWN": "TWILIGHT TOWN",
+    "MAPSEC_VERMILION_CITY": "STORMPEAK CITY",
+    "MAPSEC_CELADON_CITY": "CELESTIA HIGHLANDS",
+    "MAPSEC_FUCHSIA_CITY": "MIRAGE TOWN",
+    "MAPSEC_SAFFRON_CITY": "AURORA CITY",
+    "MAPSEC_CINNABAR_ISLAND": "TIDEFALL ISLAND",
+    "MAPSEC_INDIGO_PLATEAU": "BLACK ECLIPSE ZONE",
+    "MAPSEC_POKEMON_LEAGUE": "POKEMON LEAGUE",
+    "MAPSEC_ROUTE_2": "ROUTE 2",
+    "MAPSEC_ROUTE_3": "ROUTE 3",
+    "MAPSEC_ROUTE_4": "ROUTE 4",
+    "MAPSEC_ROUTE_5": "ROUTE 5",
+    "MAPSEC_ROUTE_6": "ROUTE 6",
+    "MAPSEC_ROUTE_7": "ROUTE 7",
+    "MAPSEC_ROUTE_11": "ROUTE 11",
+    "MAPSEC_ROUTE_12": "ROUTE 12",
+    "MAPSEC_ROUTE_13": "ROUTE 13",
+    "MAPSEC_ROUTE_14": "ROUTE 14",
+    "MAPSEC_ROUTE_15": "ROUTE 15",
+    "MAPSEC_ROUTE_16": "ROUTE 16",
+    "MAPSEC_ROUTE_17": "ROUTE 17",
+    "MAPSEC_ROUTE_18": "ROUTE 18",
+    "MAPSEC_ROUTE_19": "ROUTE 19",
+}
+
+changed = 0
+for section in data.get("map_sections", []):
+    sid = section.get("id")
+    if sid in renames and "name" in section:
+        if section["name"] != renames[sid]:
+            section["name"] = renames[sid]
+            changed += 1
+
+with open(path, "w", encoding="utf-8") as f:
+    json.dump(data, f, indent=2)
+    f.write("\n")
+print(f"Map section names updated: {changed} sections (safe set)")
+PY
+
+# --------------------------------------------------------------------------
+# 1b. Sync region_map.c for VIRIDIAN_FOREST -> VERDANT FOREST only
+# (known-good from successful CI run 71)
+# --------------------------------------------------------------------------
+if [[ -f "${REGION_MAP_C}" ]]; then
+    if grep -q 'sMapsecName_VIRIDIAN_FOREST' "${REGION_MAP_C}"; then
+        sed -i 's/sMapsecName_VIRIDIAN_FOREST/sMapsecName_VERDANT_FOREST/g' "${REGION_MAP_C}"
+        echo "region_map.c: sMapsecName_VIRIDIAN_FOREST -> sMapsecName_VERDANT_FOREST"
+    else
+        echo "region_map.c: VIRIDIAN_FOREST symbol already updated or absent"
+    fi
+else
+    echo "note: region_map.c not found; skipping symbol sync"
+fi
+
+# --------------------------------------------------------------------------
+# 2. Zone wild encounters (Route 1, Route 2, Verdant Forest) — Gen 1-3 only
+# --------------------------------------------------------------------------
+python3 - "${WILD}" <<'PY'
+import json, sys
+path = sys.argv[1]
+with open(path, encoding="utf-8") as f:
+    data = json.load(f)
+
+TABLES = {
+    "MAP_ROUTE1": {
+        "encounter_rate": 21,
+        "mons": [
+            {"min_level": 3, "max_level": 5, "species": "SPECIES_PIDGEY"},
+            {"min_level": 2, "max_level": 4, "species": "SPECIES_RATTATA"},
+            {"min_level": 3, "max_level": 5, "species": "SPECIES_ODDISH"},
+            {"min_level": 3, "max_level": 5, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 3, "max_level": 4, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 3, "max_level": 4, "species": "SPECIES_NIDORAN_M"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_SPEAROW"},
+            {"min_level": 3, "max_level": 5, "species": "SPECIES_PIDGEY"},
+            {"min_level": 2, "max_level": 4, "species": "SPECIES_RATTATA"},
+            {"min_level": 4, "max_level": 5, "species": "SPECIES_ODDISH"},
+            {"min_level": 4, "max_level": 5, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 5, "max_level": 6, "species": "SPECIES_SPEAROW"},
+        ],
+    },
+    "MAP_ROUTE2": {
+        "encounter_rate": 21,
+        "mons": [
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_PIDGEY"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_RATTATA"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_ODDISH"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_NIDORAN_M"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_SPEAROW"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_CATERPIE"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_WEEDLE"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_PIDGEY"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_ODDISH"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_BELLSPROUT"},
+        ],
+    },
+    "MAP_VIRIDIAN_FOREST": {
+        "encounter_rate": 21,
+        "mons": [
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_CATERPIE"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_WEEDLE"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_PIDGEY"},
+            {"min_level": 6, "max_level": 9, "species": "SPECIES_PARAS"},
+            {"min_level": 5, "max_level": 8, "species": "SPECIES_ODDISH"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_CATERPIE"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_WEEDLE"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_METAPOD"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_KAKUNA"},
+            {"min_level": 7, "max_level": 10, "species": "SPECIES_PARAS"},
+            {"min_level": 5, "max_level": 8, "species": "SPECIES_PIDGEY"},
+            {"min_level": 7, "max_level": 10, "species": "SPECIES_ODDISH"},
+        ],
+    },
+}
+
+updated = {k: 0 for k in TABLES}
+for group in data.get("wild_encounter_groups", []):
+    for enc in group.get("encounters", []):
+        mid = enc.get("map")
+        if mid in TABLES and "land_mons" in enc:
+            enc["land_mons"] = TABLES[mid]
+            updated[mid] += 1
+
+with open(path, "w", encoding="utf-8") as f:
+    json.dump(data, f, indent=2)
+    f.write("\n")
+
+for mid, count in updated.items():
+    print(f"{mid} wild encounters updated: {count} entry(ies)")
+if updated.get("MAP_ROUTE1", 0) == 0:
+    sys.exit("Route 1 land_mons not found in wild_encounters.json")
+PY
+
+# --------------------------------------------------------------------------
+# 3. Starter data headers
+# --------------------------------------------------------------------------
+if [[ -f "${SRC_STARTER}/starter_sets.h" && -f "${SRC_STARTER}/rival_logic.h" ]]; then
+    mkdir -p "${BUILD_DIR}/include/asterra"
+    cp "${SRC_STARTER}/starter_sets.h" "${BUILD_DIR}/include/asterra/starter_sets.h"
+    cp "${SRC_STARTER}/rival_logic.h"  "${BUILD_DIR}/include/asterra/rival_logic.h"
+    echo "Starter headers installed under include/asterra/"
+fi
+
+# --------------------------------------------------------------------------
+# 4. Light text renames
+# --------------------------------------------------------------------------
+PALLET_SCRIPTS="${BUILD_DIR}/data/maps/PalletTown/text.inc"
+if [[ -f "${PALLET_SCRIPTS}" ]]; then
+    if [[ ! -f "${PALLET_SCRIPTS}.asterra.bak" ]]; then
+        cp "${PALLET_SCRIPTS}" "${PALLET_SCRIPTS}.asterra.bak"
+    fi
+    sed -i \
+        -e 's/PALLET TOWN/ASTER HAVEN/g' \
+        -e 's/Pallet Town/Aster Haven/g' \
+        -e 's/Professor Oak/Professor Lyra/g' \
+        -e 's/PROF. OAK/PROF. LYRA/g' \
+        "${PALLET_SCRIPTS}" || true
+    echo "PalletTown text.inc lightly patched (Aster Haven / Prof. Lyra)"
+fi
+
+LAB_TEXT="${BUILD_DIR}/data/maps/PalletTown_ProfessorOaksLab/text.inc"
+if [[ -f "${LAB_TEXT}" ]]; then
+    if [[ ! -f "${LAB_TEXT}.asterra.bak" ]]; then
+        cp "${LAB_TEXT}" "${LAB_TEXT}.asterra.bak"
+    fi
+    sed -i \
+        -e 's/PALLET TOWN/ASTER HAVEN/g' \
+        -e 's/Pallet Town/Aster Haven/g' \
+        -e 's/Professor Oak/Professor Lyra/g' \
+        -e 's/PROF. OAK/PROF. LYRA/g' \
+        -e 's/Prof. Oak/Prof. Lyra/g' \
+        "${LAB_TEXT}" || true
+    echo "OaksLab text.inc lightly patched"
+fi
+
+echo ""
+echo "Asterra v2.9.2 overlay applied successfully."
+echo "  - Safe mapsec renames (towns/routes/league; dungeons unchanged to protect region_map.c)"
+echo "  - VIRIDIAN_FOREST -> VERDANT FOREST symbol sync"
+echo "  - Route 1 / Route 2 / Verdant Forest zone encounters"
+echo "  - Text patches for Aster Haven / Professor Lyra"

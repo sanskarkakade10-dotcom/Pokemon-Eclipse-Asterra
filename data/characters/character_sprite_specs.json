@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "style_notes": "Clean GBA-era pixel art matching the official Asterra Region pixel map aesthetic. Distinct silhouettes, region-appropriate clothing, no FireRed/LeafGreen character reuse or close imitation. Competitive / scientific / regional identity.",
+  "characters": {
+    "protagonist_male": {
+      "role": "player",
+      "description": "Young trainer from Aster Haven. Practical layered clothing in earth and blue tones, short hair, determined expression. Overworld, front, and back sprites required."
+    },
+    "protagonist_female": {
+      "role": "player",
+      "description": "Young trainer from Aster Haven. Practical layered clothing in earth and teal tones, ponytail, determined expression. Overworld, front, and back sprites required."
+    },
+    "nova": {
+      "role": "rival",
+      "description": "Competitive childhood acquaintance. Sharp features, darker color palette (black/deep purple accents), confident/smirking expression. Clothing suggests ambition rather than friendship. Never supportive pose."
+    },
+    "professor_lyra": {
+      "role": "professor",
+      "description": "Asterra researcher. Lab coat over regional attire, glasses, focused scientific appearance. Neutral professional expression."
+    },
+    "gym_leaders": {
+      "note": "One per major city / ecological zone. Designs should reflect local environment (forest, desert, mountain, marsh, coastal, highland, eclipse)."
+    },
+    "team_umbra": {
+      "grunt": "Dark cloaks with subtle eclipse motifs, practical rather than cartoonish.",
+      "admin": "More elaborate gear, visible Eclipse artifacts.",
+      "leader": "Distinct silhouette, controlled intensity."
+    }
+  }
+}
