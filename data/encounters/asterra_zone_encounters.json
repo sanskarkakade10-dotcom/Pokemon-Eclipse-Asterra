@@ -1,178 +1,219 @@
 {
-  "version": "2.9",
+  "version": "3.2",
   "source": "Official Asterra Region pixel map ecological zones",
-  "description": "Wild encounter tables by zone. Maps inherit from their zone; individual maps may override. Species from Gen 1-9; pret integration may require species expansion for Gen 4+.",
+  "description": "Wild encounter tables by zone. Gen 1-9 species designed in; pret injects Gen 1 (and any expanded species).",
   "notes": [
-    "Early game prioritizes Gen 1-3 for FireRed compatibility; higher gens appear mid/late and in post-game.",
-    "Rates are design weights (not forced to sum 100); generators normalize for pret slots.",
-    "Black Eclipse Zone encounters are high-level and story-gated."
+    "Every zone mixes multiple generations thematically.",
+    "Gen 4+ require species expansion in pret before they appear in a built ROM.",
+    "Black Eclipse Zone is high-level and story-gated."
   ],
   "zones": {
     "central_spine": {
-      "label": "Aster Haven countryside / Route 1 / Eclipse approaches",
-      "level_band": [2, 12],
+      "label": "Aster Haven / Route 1 / Eclipse approaches",
+      "level_band": [2, 14],
       "land": [
-        {"species": "PIDGEY", "min_level": 3, "max_level": 5, "rate": 20, "gen": 1},
-        {"species": "RATTATA", "min_level": 2, "max_level": 4, "rate": 20, "gen": 1},
-        {"species": "ODDISH", "min_level": 3, "max_level": 5, "rate": 15, "gen": 1},
-        {"species": "BELLSPROUT", "min_level": 3, "max_level": 5, "rate": 15, "gen": 1},
-        {"species": "NIDORAN_F", "min_level": 3, "max_level": 4, "rate": 8, "gen": 1},
-        {"species": "NIDORAN_M", "min_level": 3, "max_level": 4, "rate": 8, "gen": 1},
-        {"species": "SPEAROW", "min_level": 4, "max_level": 6, "rate": 10, "gen": 1},
-        {"species": "ZIGZAGOON", "min_level": 3, "max_level": 5, "rate": 4, "gen": 3}
+        {"species": "PIDGEY", "min_level": 3, "max_level": 5, "rate": 15, "gen": 1},
+        {"species": "RATTATA", "min_level": 2, "max_level": 4, "rate": 15, "gen": 1},
+        {"species": "ODDISH", "min_level": 3, "max_level": 5, "rate": 12, "gen": 1},
+        {"species": "BELLSPROUT", "min_level": 3, "max_level": 5, "rate": 12, "gen": 1},
+        {"species": "NIDORAN_F", "min_level": 3, "max_level": 4, "rate": 6, "gen": 1},
+        {"species": "NIDORAN_M", "min_level": 3, "max_level": 4, "rate": 6, "gen": 1},
+        {"species": "SPEAROW", "min_level": 4, "max_level": 6, "rate": 8, "gen": 1},
+        {"species": "SENTRET", "min_level": 3, "max_level": 5, "rate": 6, "gen": 2},
+        {"species": "ZIGZAGOON", "min_level": 3, "max_level": 5, "rate": 6, "gen": 3},
+        {"species": "STARLY", "min_level": 4, "max_level": 6, "rate": 5, "gen": 4},
+        {"species": "PATRAT", "min_level": 4, "max_level": 6, "rate": 4, "gen": 5},
+        {"species": "FLETCHLING", "min_level": 4, "max_level": 6, "rate": 3, "gen": 6},
+        {"species": "PIKIPEK", "min_level": 4, "max_level": 6, "rate": 2, "gen": 7}
       ],
       "water": [
-        {"species": "MAGIKARP", "min_level": 5, "max_level": 15, "rate": 70, "gen": 1},
-        {"species": "GOLDEEN", "min_level": 10, "max_level": 20, "rate": 30, "gen": 1}
+        {"species": "MAGIKARP", "min_level": 5, "max_level": 15, "rate": 60, "gen": 1},
+        {"species": "GOLDEEN", "min_level": 10, "max_level": 20, "rate": 25, "gen": 1},
+        {"species": "WINGULL", "min_level": 10, "max_level": 18, "rate": 15, "gen": 3}
       ]
     },
     "western_forests": {
-      "label": "Verdant Forest / Crystalwood Forest / Seabreeze approaches",
-      "level_band": [5, 18],
+      "label": "Verdant / Crystalwood / Seabreeze approaches",
+      "level_band": [5, 20],
       "land": [
-        {"species": "CATERPIE", "min_level": 4, "max_level": 6, "rate": 15, "gen": 1},
-        {"species": "WEEDLE", "min_level": 4, "max_level": 6, "rate": 15, "gen": 1},
-        {"species": "PARAS", "min_level": 6, "max_level": 9, "rate": 12, "gen": 1},
-        {"species": "ODDISH", "min_level": 6, "max_level": 10, "rate": 12, "gen": 1},
-        {"species": "SHROOMISH", "min_level": 7, "max_level": 11, "rate": 10, "gen": 3},
-        {"species": "SEEDOT", "min_level": 7, "max_level": 11, "rate": 10, "gen": 3},
-        {"species": "PIDGEY", "min_level": 5, "max_level": 9, "rate": 10, "gen": 1},
-        {"species": "WURMPLE", "min_level": 4, "max_level": 7, "rate": 8, "gen": 3},
-        {"species": "PHANTUMP", "min_level": 10, "max_level": 14, "rate": 5, "gen": 6, "note": "requires species expansion"},
-        {"species": "FOONGUS", "min_level": 10, "max_level": 14, "rate": 3, "gen": 5, "note": "requires species expansion"}
+        {"species": "CATERPIE", "min_level": 4, "max_level": 7, "rate": 12, "gen": 1},
+        {"species": "WEEDLE", "min_level": 4, "max_level": 7, "rate": 12, "gen": 1},
+        {"species": "PARAS", "min_level": 6, "max_level": 10, "rate": 10, "gen": 1},
+        {"species": "ODDISH", "min_level": 6, "max_level": 10, "rate": 10, "gen": 1},
+        {"species": "SPINARAK", "min_level": 7, "max_level": 11, "rate": 8, "gen": 2},
+        {"species": "SHROOMISH", "min_level": 7, "max_level": 11, "rate": 8, "gen": 3},
+        {"species": "SEEDOT", "min_level": 7, "max_level": 11, "rate": 8, "gen": 3},
+        {"species": "WURMPLE", "min_level": 4, "max_level": 8, "rate": 8, "gen": 3},
+        {"species": "BUDEW", "min_level": 8, "max_level": 12, "rate": 6, "gen": 4},
+        {"species": "SEWADDLE", "min_level": 8, "max_level": 12, "rate": 5, "gen": 5},
+        {"species": "SCATTERBUG", "min_level": 8, "max_level": 12, "rate": 4, "gen": 6},
+        {"species": "PHANTUMP", "min_level": 10, "max_level": 14, "rate": 4, "gen": 6},
+        {"species": "FOONGUS", "min_level": 10, "max_level": 14, "rate": 3, "gen": 5},
+        {"species": "APPLIN", "min_level": 12, "max_level": 16, "rate": 2, "gen": 8}
       ],
       "water": []
     },
     "northwest_coast": {
-      "label": "Aurora City / Route 14 coastal",
-      "level_band": [12, 25],
+      "label": "Aurora / Route 14 coastal",
+      "level_band": [12, 26],
       "land": [
-        {"species": "WINGULL", "min_level": 12, "max_level": 16, "rate": 25, "gen": 3},
-        {"species": "TAILLOW", "min_level": 12, "max_level": 16, "rate": 20, "gen": 3},
-        {"species": "MEOWTH", "min_level": 14, "max_level": 18, "rate": 15, "gen": 1},
-        {"species": "ABRA", "min_level": 15, "max_level": 18, "rate": 10, "gen": 1},
-        {"species": "SANDSHREW", "min_level": 14, "max_level": 17, "rate": 15, "gen": 1},
-        {"species": "SKITTY", "min_level": 13, "max_level": 16, "rate": 15, "gen": 3}
+        {"species": "WINGULL", "min_level": 12, "max_level": 16, "rate": 18, "gen": 3},
+        {"species": "TAILLOW", "min_level": 12, "max_level": 16, "rate": 15, "gen": 3},
+        {"species": "MEOWTH", "min_level": 14, "max_level": 18, "rate": 12, "gen": 1},
+        {"species": "ABRA", "min_level": 15, "max_level": 18, "rate": 8, "gen": 1},
+        {"species": "SANDSHREW", "min_level": 14, "max_level": 17, "rate": 10, "gen": 1},
+        {"species": "SKITTY", "min_level": 13, "max_level": 16, "rate": 10, "gen": 3},
+        {"species": "BUIZEL", "min_level": 14, "max_level": 18, "rate": 8, "gen": 4},
+        {"species": "PIDOVE", "min_level": 14, "max_level": 18, "rate": 7, "gen": 5},
+        {"species": "SKIDDO", "min_level": 15, "max_level": 19, "rate": 6, "gen": 6},
+        {"species": "YUNGOOS", "min_level": 14, "max_level": 18, "rate": 6, "gen": 7}
       ],
       "water": [
-        {"species": "TENTACOOL", "min_level": 15, "max_level": 25, "rate": 40, "gen": 1},
-        {"species": "WINGULL", "min_level": 15, "max_level": 22, "rate": 30, "gen": 3},
-        {"species": "MAGIKARP", "min_level": 10, "max_level": 20, "rate": 30, "gen": 1}
+        {"species": "TENTACOOL", "min_level": 15, "max_level": 25, "rate": 35, "gen": 1},
+        {"species": "WINGULL", "min_level": 15, "max_level": 22, "rate": 25, "gen": 3},
+        {"species": "MAGIKARP", "min_level": 10, "max_level": 20, "rate": 25, "gen": 1},
+        {"species": "FINNEON", "min_level": 16, "max_level": 22, "rate": 15, "gen": 4}
       ]
     },
     "southern_desert": {
-      "label": "Sunspire Desert / Desert Ruins / Mirage Town",
-      "level_band": [14, 28],
+      "label": "Sunspire Desert / Desert Ruins / Mirage",
+      "level_band": [14, 30],
       "land": [
-        {"species": "SANDSHREW", "min_level": 14, "max_level": 18, "rate": 20, "gen": 1},
-        {"species": "DIGLETT", "min_level": 14, "max_level": 18, "rate": 18, "gen": 1},
-        {"species": "GEODUDE", "min_level": 15, "max_level": 19, "rate": 15, "gen": 1},
-        {"species": "TRAPINCH", "min_level": 16, "max_level": 20, "rate": 12, "gen": 3},
-        {"species": "CACNEA", "min_level": 16, "max_level": 20, "rate": 12, "gen": 3},
-        {"species": "NUMEL", "min_level": 15, "max_level": 19, "rate": 10, "gen": 3},
+        {"species": "SANDSHREW", "min_level": 14, "max_level": 18, "rate": 15, "gen": 1},
+        {"species": "DIGLETT", "min_level": 14, "max_level": 18, "rate": 12, "gen": 1},
+        {"species": "GEODUDE", "min_level": 15, "max_level": 19, "rate": 12, "gen": 1},
+        {"species": "TRAPINCH", "min_level": 16, "max_level": 20, "rate": 10, "gen": 3},
+        {"species": "CACNEA", "min_level": 16, "max_level": 20, "rate": 10, "gen": 3},
+        {"species": "NUMEL", "min_level": 15, "max_level": 19, "rate": 8, "gen": 3},
         {"species": "BALTOY", "min_level": 17, "max_level": 21, "rate": 8, "gen": 3},
-        {"species": "HIPPOPOTAS", "min_level": 18, "max_level": 22, "rate": 5, "gen": 4, "note": "requires species expansion"}
+        {"species": "HIPPOPOTAS", "min_level": 18, "max_level": 22, "rate": 7, "gen": 4},
+        {"species": "SANDILE", "min_level": 18, "max_level": 22, "rate": 7, "gen": 5},
+        {"species": "HELIOPTILE", "min_level": 18, "max_level": 22, "rate": 6, "gen": 6},
+        {"species": "SILICOBRA", "min_level": 20, "max_level": 24, "rate": 5, "gen": 8}
       ],
       "water": []
     },
     "southern_lowlands": {
-      "label": "Emerald Grove / southern coastal routes",
-      "level_band": [12, 24],
+      "label": "Emerald Grove / southern routes",
+      "level_band": [12, 26],
       "land": [
-        {"species": "ODDISH", "min_level": 12, "max_level": 16, "rate": 18, "gen": 1},
-        {"species": "BELLSPROUT", "min_level": 12, "max_level": 16, "rate": 18, "gen": 1},
-        {"species": "HOPPIP", "min_level": 13, "max_level": 17, "rate": 15, "gen": 2},
-        {"species": "SUNKERN", "min_level": 12, "max_level": 15, "rate": 12, "gen": 2},
-        {"species": "LOTAD", "min_level": 13, "max_level": 17, "rate": 12, "gen": 3},
-        {"species": "SEEDOT", "min_level": 13, "max_level": 17, "rate": 12, "gen": 3},
-        {"species": "PIDGEY", "min_level": 12, "max_level": 16, "rate": 13, "gen": 1}
+        {"species": "ODDISH", "min_level": 12, "max_level": 16, "rate": 12, "gen": 1},
+        {"species": "BELLSPROUT", "min_level": 12, "max_level": 16, "rate": 12, "gen": 1},
+        {"species": "HOPPIP", "min_level": 13, "max_level": 17, "rate": 12, "gen": 2},
+        {"species": "SUNKERN", "min_level": 12, "max_level": 15, "rate": 10, "gen": 2},
+        {"species": "LOTAD", "min_level": 13, "max_level": 17, "rate": 10, "gen": 3},
+        {"species": "SEEDOT", "min_level": 13, "max_level": 17, "rate": 10, "gen": 3},
+        {"species": "BUDEW", "min_level": 14, "max_level": 18, "rate": 8, "gen": 4},
+        {"species": "PETILIL", "min_level": 14, "max_level": 18, "rate": 8, "gen": 5},
+        {"species": "FLABEBE", "min_level": 14, "max_level": 18, "rate": 6, "gen": 6},
+        {"species": "GOSSIFLEUR", "min_level": 15, "max_level": 19, "rate": 6, "gen": 8},
+        {"species": "SMOLIV", "min_level": 15, "max_level": 19, "rate": 6, "gen": 9}
       ],
       "water": [
-        {"species": "MAGIKARP", "min_level": 10, "max_level": 20, "rate": 50, "gen": 1},
-        {"species": "GOLDEEN", "min_level": 15, "max_level": 22, "rate": 30, "gen": 1},
-        {"species": "PSYDUCK", "min_level": 15, "max_level": 22, "rate": 20, "gen": 1}
+        {"species": "MAGIKARP", "min_level": 10, "max_level": 20, "rate": 40, "gen": 1},
+        {"species": "GOLDEEN", "min_level": 15, "max_level": 22, "rate": 25, "gen": 1},
+        {"species": "PSYDUCK", "min_level": 15, "max_level": 22, "rate": 20, "gen": 1},
+        {"species": "LOTAD", "min_level": 15, "max_level": 20, "rate": 15, "gen": 3}
       ]
     },
     "eastern_wetlands": {
       "label": "Azure Marshes / Duskwood / eastern coast",
-      "level_band": [16, 32],
+      "level_band": [16, 34],
       "land": [
-        {"species": "WOOPER", "min_level": 16, "max_level": 20, "rate": 15, "gen": 2},
-        {"species": "LOTAD", "min_level": 16, "max_level": 20, "rate": 12, "gen": 3},
-        {"species": "SURSKIT", "min_level": 16, "max_level": 20, "rate": 12, "gen": 3},
-        {"species": "ZUBAT", "min_level": 18, "max_level": 22, "rate": 12, "gen": 1},
-        {"species": "GASTLY", "min_level": 18, "max_level": 22, "rate": 10, "gen": 1},
-        {"species": "HOUNDOUR", "min_level": 20, "max_level": 24, "rate": 10, "gen": 2},
-        {"species": "MURKROW", "min_level": 20, "max_level": 24, "rate": 10, "gen": 2},
-        {"species": "DUSKULL", "min_level": 20, "max_level": 24, "rate": 8, "gen": 3},
+        {"species": "WOOPER", "min_level": 16, "max_level": 20, "rate": 12, "gen": 2},
+        {"species": "LOTAD", "min_level": 16, "max_level": 20, "rate": 10, "gen": 3},
+        {"species": "SURSKIT", "min_level": 16, "max_level": 20, "rate": 10, "gen": 3},
+        {"species": "ZUBAT", "min_level": 18, "max_level": 22, "rate": 10, "gen": 1},
+        {"species": "GASTLY", "min_level": 18, "max_level": 22, "rate": 8, "gen": 1},
+        {"species": "HOUNDOUR", "min_level": 20, "max_level": 24, "rate": 8, "gen": 2},
+        {"species": "MURKROW", "min_level": 20, "max_level": 24, "rate": 8, "gen": 2},
+        {"species": "DUSKULL", "min_level": 20, "max_level": 24, "rate": 7, "gen": 3},
         {"species": "SHUPPET", "min_level": 20, "max_level": 24, "rate": 6, "gen": 3},
-        {"species": "LITWICK", "min_level": 22, "max_level": 26, "rate": 5, "gen": 5, "note": "requires species expansion"}
+        {"species": "DRIFLOON", "min_level": 20, "max_level": 24, "rate": 6, "gen": 4},
+        {"species": "LITWICK", "min_level": 22, "max_level": 26, "rate": 5, "gen": 5},
+        {"species": "PHANTUMP", "min_level": 22, "max_level": 26, "rate": 5, "gen": 6},
+        {"species": "GREAVARD", "min_level": 24, "max_level": 28, "rate": 5, "gen": 9}
       ],
       "water": [
-        {"species": "TENTACOOL", "min_level": 18, "max_level": 28, "rate": 35, "gen": 1},
-        {"species": "WOOPER", "min_level": 18, "max_level": 24, "rate": 25, "gen": 2},
-        {"species": "MAGIKARP", "min_level": 15, "max_level": 25, "rate": 25, "gen": 1},
-        {"species": "CORPHISH", "min_level": 18, "max_level": 24, "rate": 15, "gen": 3}
+        {"species": "TENTACOOL", "min_level": 18, "max_level": 28, "rate": 30, "gen": 1},
+        {"species": "WOOPER", "min_level": 18, "max_level": 24, "rate": 20, "gen": 2},
+        {"species": "MAGIKARP", "min_level": 15, "max_level": 25, "rate": 20, "gen": 1},
+        {"species": "CORPHISH", "min_level": 18, "max_level": 24, "rate": 15, "gen": 3},
+        {"species": "TYMPOLE", "min_level": 18, "max_level": 24, "rate": 15, "gen": 5}
       ]
     },
     "northern_mountains": {
       "label": "Frostpeak / Glacier Pass / Iceveil / Stormpeak",
-      "level_band": [22, 40],
+      "level_band": [22, 42],
       "land": [
-        {"species": "SWINUB", "min_level": 22, "max_level": 28, "rate": 18, "gen": 2},
-        {"species": "SNORUNT", "min_level": 22, "max_level": 28, "rate": 15, "gen": 3},
-        {"species": "MEDITITE", "min_level": 24, "max_level": 30, "rate": 12, "gen": 3},
-        {"species": "GEODUDE", "min_level": 22, "max_level": 28, "rate": 12, "gen": 1},
-        {"species": "MACHOP", "min_level": 24, "max_level": 30, "rate": 10, "gen": 1},
-        {"species": "MAWILE", "min_level": 26, "max_level": 32, "rate": 8, "gen": 3},
-        {"species": "ARON", "min_level": 24, "max_level": 30, "rate": 10, "gen": 3},
+        {"species": "SWINUB", "min_level": 22, "max_level": 28, "rate": 14, "gen": 2},
+        {"species": "SNORUNT", "min_level": 22, "max_level": 28, "rate": 12, "gen": 3},
+        {"species": "MEDITITE", "min_level": 24, "max_level": 30, "rate": 10, "gen": 3},
+        {"species": "GEODUDE", "min_level": 22, "max_level": 28, "rate": 10, "gen": 1},
+        {"species": "MACHOP", "min_level": 24, "max_level": 30, "rate": 8, "gen": 1},
+        {"species": "ARON", "min_level": 24, "max_level": 30, "rate": 8, "gen": 3},
         {"species": "SNEASEL", "min_level": 28, "max_level": 34, "rate": 8, "gen": 2},
-        {"species": "CUBCHOO", "min_level": 26, "max_level": 32, "rate": 5, "gen": 5, "note": "requires species expansion"},
-        {"species": "BERGMITE", "min_level": 28, "max_level": 34, "rate": 2, "gen": 6, "note": "requires species expansion"}
+        {"species": "SNOVER", "min_level": 26, "max_level": 32, "rate": 8, "gen": 4},
+        {"species": "CUBCHOO", "min_level": 26, "max_level": 32, "rate": 7, "gen": 5},
+        {"species": "BERGMITE", "min_level": 28, "max_level": 34, "rate": 5, "gen": 6},
+        {"species": "SNOM", "min_level": 28, "max_level": 34, "rate": 5, "gen": 8},
+        {"species": "CETODDLE", "min_level": 30, "max_level": 36, "rate": 5, "gen": 9}
       ],
       "water": [],
       "cave": [
-        {"species": "ZUBAT", "min_level": 24, "max_level": 30, "rate": 30, "gen": 1},
-        {"species": "GEODUDE", "min_level": 24, "max_level": 30, "rate": 25, "gen": 1},
-        {"species": "SNORUNT", "min_level": 26, "max_level": 32, "rate": 20, "gen": 3},
+        {"species": "ZUBAT", "min_level": 24, "max_level": 30, "rate": 25, "gen": 1},
+        {"species": "GEODUDE", "min_level": 24, "max_level": 30, "rate": 20, "gen": 1},
+        {"species": "SNORUNT", "min_level": 26, "max_level": 32, "rate": 15, "gen": 3},
         {"species": "SWINUB", "min_level": 26, "max_level": 32, "rate": 15, "gen": 2},
-        {"species": "ONIX", "min_level": 28, "max_level": 34, "rate": 10, "gen": 1}
+        {"species": "ONIX", "min_level": 28, "max_level": 34, "rate": 10, "gen": 1},
+        {"species": "NOIBAT", "min_level": 28, "max_level": 34, "rate": 8, "gen": 6},
+        {"species": "GIBLE", "min_level": 20, "max_level": 28, "rate": 7, "gen": 4}
       ]
     },
     "black_eclipse": {
-      "label": "Black Eclipse Zone / Route 16 approach",
+      "label": "Black Eclipse Zone / Route 16",
       "level_band": [40, 55],
       "land": [
-        {"species": "HOUNDOOM", "min_level": 42, "max_level": 48, "rate": 15, "gen": 2},
-        {"species": "MURKROW", "min_level": 40, "max_level": 46, "rate": 12, "gen": 2},
-        {"species": "DUSCLOPS", "min_level": 42, "max_level": 48, "rate": 12, "gen": 3},
-        {"species": "BANETTE", "min_level": 42, "max_level": 48, "rate": 10, "gen": 3},
-        {"species": "ABSOL", "min_level": 44, "max_level": 50, "rate": 10, "gen": 3},
-        {"species": "SABLEYE", "min_level": 42, "max_level": 48, "rate": 10, "gen": 3},
-        {"species": "MISDREAVUS", "min_level": 40, "max_level": 46, "rate": 10, "gen": 2},
+        {"species": "HOUNDOOM", "min_level": 42, "max_level": 48, "rate": 12, "gen": 2},
+        {"species": "MURKROW", "min_level": 40, "max_level": 46, "rate": 10, "gen": 2},
+        {"species": "DUSCLOPS", "min_level": 42, "max_level": 48, "rate": 10, "gen": 3},
+        {"species": "BANETTE", "min_level": 42, "max_level": 48, "rate": 8, "gen": 3},
+        {"species": "ABSOL", "min_level": 44, "max_level": 50, "rate": 8, "gen": 3},
+        {"species": "SABLEYE", "min_level": 42, "max_level": 48, "rate": 8, "gen": 3},
+        {"species": "MISDREAVUS", "min_level": 40, "max_level": 46, "rate": 8, "gen": 2},
         {"species": "HAUNTER", "min_level": 40, "max_level": 46, "rate": 8, "gen": 1},
         {"species": "UMBREON", "min_level": 45, "max_level": 50, "rate": 5, "gen": 2},
-        {"species": "GIRATINA", "min_level": 50, "max_level": 50, "rate": 1, "gen": 4, "note": "story/legendary slot; not random walk"}
+        {"species": "SPIRITOMB", "min_level": 44, "max_level": 50, "rate": 6, "gen": 4},
+        {"species": "ZOROARK", "min_level": 45, "max_level": 50, "rate": 5, "gen": 5},
+        {"species": "TREVENANT", "min_level": 44, "max_level": 50, "rate": 5, "gen": 6},
+        {"species": "MIMIKYU", "min_level": 44, "max_level": 50, "rate": 4, "gen": 7},
+        {"species": "DRAGAPULT", "min_level": 48, "max_level": 52, "rate": 3, "gen": 8}
       ],
       "water": []
     },
     "islands": {
       "label": "Tidefall Island / Mistral Isle",
-      "level_band": [25, 40],
+      "level_band": [25, 42],
       "land": [
-        {"species": "MEOWTH", "min_level": 25, "max_level": 30, "rate": 20, "gen": 1},
-        {"species": "GROWLITHE", "min_level": 26, "max_level": 32, "rate": 15, "gen": 1},
-        {"species": "EXEGGCUTE", "min_level": 25, "max_level": 30, "rate": 15, "gen": 1},
-        {"species": "TANGELA", "min_level": 26, "max_level": 32, "rate": 15, "gen": 1},
-        {"species": "SLUGMA", "min_level": 28, "max_level": 34, "rate": 15, "gen": 2},
-        {"species": "TROPIUS", "min_level": 30, "max_level": 36, "rate": 10, "gen": 3},
-        {"species": "ABSOL", "min_level": 32, "max_level": 38, "rate": 10, "gen": 3}
+        {"species": "MEOWTH", "min_level": 25, "max_level": 30, "rate": 15, "gen": 1},
+        {"species": "GROWLITHE", "min_level": 26, "max_level": 32, "rate": 12, "gen": 1},
+        {"species": "EXEGGCUTE", "min_level": 25, "max_level": 30, "rate": 12, "gen": 1},
+        {"species": "TANGELA", "min_level": 26, "max_level": 32, "rate": 10, "gen": 1},
+        {"species": "SLUGMA", "min_level": 28, "max_level": 34, "rate": 10, "gen": 2},
+        {"species": "TROPIUS", "min_level": 30, "max_level": 36, "rate": 8, "gen": 3},
+        {"species": "ABSOL", "min_level": 32, "max_level": 38, "rate": 8, "gen": 3},
+        {"species": "CRANIDOS", "min_level": 28, "max_level": 34, "rate": 6, "gen": 4},
+        {"species": "FOMANTIS", "min_level": 28, "max_level": 34, "rate": 7, "gen": 7},
+        {"species": "CRAMORANT", "min_level": 30, "max_level": 36, "rate": 6, "gen": 8},
+        {"species": "SQUAWKABILLY", "min_level": 30, "max_level": 36, "rate": 6, "gen": 9}
       ],
       "water": [
-        {"species": "TENTACOOL", "min_level": 25, "max_level": 35, "rate": 40, "gen": 1},
-        {"species": "HORSEA", "min_level": 25, "max_level": 32, "rate": 25, "gen": 1},
-        {"species": "STARYU", "min_level": 28, "max_level": 35, "rate": 20, "gen": 1},
-        {"species": "WAILMER", "min_level": 28, "max_level": 35, "rate": 15, "gen": 3}
+        {"species": "TENTACOOL", "min_level": 25, "max_level": 35, "rate": 30, "gen": 1},
+        {"species": "HORSEA", "min_level": 25, "max_level": 32, "rate": 20, "gen": 1},
+        {"species": "STARYU", "min_level": 28, "max_level": 35, "rate": 15, "gen": 1},
+        {"species": "WAILMER", "min_level": 28, "max_level": 35, "rate": 15, "gen": 3},
+        {"species": "MANTYKE", "min_level": 25, "max_level": 32, "rate": 10, "gen": 4},
+        {"species": "WISHIWASHI", "min_level": 28, "max_level": 34, "rate": 10, "gen": 7}
       ]
     }
   },
@@ -182,6 +223,7 @@
     "MAP_ECLIPSE_HAVEN": "central_spine",
     "MAP_ROUTE2": "central_spine",
     "MAP_ROUTE12": "central_spine",
+    "MAP_CELESTIA_HIGHLANDS": "central_spine",
     "MAP_VERDANT_FOREST": "western_forests",
     "MAP_CRYSTALWOOD_FOREST": "western_forests",
     "MAP_ROUTE11": "western_forests",
@@ -214,7 +256,6 @@
     "MAP_BLACK_ECLIPSE_ZONE": "black_eclipse",
     "MAP_ROUTE16": "black_eclipse",
     "MAP_TIDEFALL_ISLAND": "islands",
-    "MAP_MISTRAL_ISLE": "islands",
-    "MAP_CELESTIA_HIGHLANDS": "central_spine"
+    "MAP_MISTRAL_ISLE": "islands"
   }
 }
