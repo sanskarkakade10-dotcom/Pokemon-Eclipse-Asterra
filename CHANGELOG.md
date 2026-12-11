@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.7 — Full Asterra map adaptation
+
+- Overlay expanded to rename many more map sections to match the official Asterra Region pixel map (Snowcrest Cave, Glacier Pass, Iceveil Town, Frostpeak Mountains, Desert Ruins, Crystalwood Forest, Routes 2–19, Mistral Isle, etc.).
+- Official pixel map remains the geography source of truth (see docs/ASTERRA_REGION.md and data/maps/asterra_map_headers.json).
+- Added sprite download pipeline stub (`tools/download_pokemon_sprites.py`) pointing to pokesprite and PokéAPI bulk sources.
+- Character sprites continue to require original designs.
+
 ## v2.6 — Real pret integration (visible ROM changes)
 
 - **Map names** now change in-game (Aster Haven, Eclipse Haven, Verdant Forest, Seabreeze City, Harbor City, Twilight Town, Stormpeak City, Celestia Highlands, Mirage Town, Aurora City, Tidefall Island, Black Eclipse Zone).
