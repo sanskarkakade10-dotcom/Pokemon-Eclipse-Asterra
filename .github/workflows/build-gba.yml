@@ -2,7 +2,7 @@ name: Build GBA
 
 on:
   push:
-    branches: [main, v0.2-starter-system]
+    branches: [main, 'v2.*', 'v0.2-starter-system', 'test/**']
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -17,7 +17,7 @@ jobs:
       - name: Install GBA build dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y build-essential binutils-arm-none-eabi git libpng-dev
+          sudo apt-get install -y build-essential binutils-arm-none-eabi git libpng-dev python3
 
       - name: Fetch FireRed decompilation build base
         run: |
@@ -30,7 +30,34 @@ jobs:
           ./build.sh
           ./install.sh ../pokefirered
 
-      - name: Build baseline GBA image
+      - name: Apply Asterra real pret overlay
+        run: |
+          chmod +x tools/apply_asterra_overlay.sh
+          ./tools/apply_asterra_overlay.sh
+
+      - name: Validate map headers (data-driven design)
+        run: |
+          if [ -f data/maps/asterra_map_headers.json ]; then
+            python3 -c "
+          import json
+          with open('data/maps/asterra_map_headers.json') as f:
+              d = json.load(f)
+          assert d.get('starting_map') == 'MAP_ASTER_HAVEN'
+          n = len(d.get('maps', {}))
+          assert n >= 30, n
+          print(f'Map headers OK: {n} maps, starting MAP_ASTER_HAVEN')
+          "
+          else
+            echo "No asterra_map_headers.json; skipping design validation"
+          fi
+
+      - name: Verify overlay changed pret data
+        run: |
+          grep -q "ASTER HAVEN" build/pokefirered/src/data/region_map/region_map_sections.json
+          grep -q "SPECIES_ODDISH" build/pokefirered/src/data/wild_encounters.json
+          echo "Overlay verification passed (ASTER HAVEN + Oddish on Route 1)"
+
+      - name: Build Asterra GBA image
         working-directory: build/pokefirered
         run: make -j2
 
