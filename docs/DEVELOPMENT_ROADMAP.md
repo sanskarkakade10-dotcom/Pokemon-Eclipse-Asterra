@@ -10,7 +10,7 @@
 
 **Status: complete (source of truth)**
 
-- Full Asterra geography in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`. Derived directly from the official Asterra Region pixel map (Frostpeak Mountains through Black Eclipse Zone, all labeled towns, forests, deserts, marshes, islands, and Routes 1–19). Confirmed against provided map image.
+- Full Asterra geography in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`. Derived directly from the official Asterra Region pixel map (Frostpeak Mountains through Black Eclipse Zone, all labeled towns, forests, deserts, marshes, islands, and Routes 1–19). Confirmed against provided map image. All subsequent map work uses this as the sole geography reference.
 
 ## v2.5 — Story / sprite pipeline polish
 
@@ -81,14 +81,23 @@ First branch that changes the **built GBA ROM**:
 
 ## v3.4 — Map confirmation + mechanics implementation stubs
 
-**Status: current**
+**Status: complete**
 
 - Official pixel map reconfirmed as geography source of truth (matches provided map image).
 - Mechanics implementation stubs added for Eclipse-powered Mega / Dynamax / Z-Moves.
 - Original story and competitive Nova further locked in.
 - Sprite pipeline notes tightened to exact source URLs.
 
-## Next (v3.5+)
+## v3.5 — Sprite pipeline enhancement & story expansion
+
+**Status: current**
+
+- Added `--starters` flag to sprite pipeline covering all Gen 1–9 starter species.
+- Expanded original story details in Act I–III (Eclipse history, Nova's non-supportive competition, Team Umbra ideology, Black Eclipse Zone ties).
+- Reinforced that all map work derives solely from the official Asterra pixel map.
+- Character sprites remain fully original; Pokémon sprites continue to target the two specified sources.
+
+## Next (v3.6+)
 
 - Concrete pret overlay expansions for more encounter tables and story flags.
 - Species expansion path for Gen 2–9 (long-term).

@@ -1,5 +1,14 @@
 # Changelog
 
+## v3.5 — Sprite pipeline enhancement & original story expansion
+
+- Enhanced `tools/download_pokemon_sprites.py` with `--starters` flag covering all Gen 1–9 starter species (Bulbasaur through Quaxly).
+- Expanded `docs/STORY.md` with additional original details: Eclipse Cycle historical documentation in ruins, Nova's immediate competitive challenges and refusal of joint efforts, Team Umbra's artifact collection across map zones, and Black Eclipse Zone as the phenomenon's focus.
+- Updated roadmap to mark v3.4 complete and set v3.5 as current.
+- Reinforced that the official Asterra Region pixel map remains the sole geography source of truth for all headers, connections, and future layouts.
+- Pokémon sprites continue to be sourced exclusively from https://msikma.github.io/pokesprite/overview/dex-gen7.html and https://pokeapi.github.io/sprites/bulk.html.
+- Character sprites remain fully original designs with no FireRed reuse.
+
 ## v3.4 — Map confirmation, mechanics stubs, continued original progression
 
 - Confirmed full adaptation of the official Asterra Region pixel map (Frostpeak Mountains, Iceveil Town, Snowcrest Cave, Glacier Pass, Stormpeak City, Black Eclipse Zone, Aurora City, Crystalwood Forest, Celestia Highlands, Seabreeze City, Verdant Forest, Aster Haven, Eclipse Haven, Sunspire Desert, Desert Ruins, Mirage Town, Emerald Grove, Harbor City, Azure Marshes, Duskwood, Twilight Town, Tidefall Island, Mistral Isle, Routes 1–19) as geography source of truth.
