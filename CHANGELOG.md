@@ -1,5 +1,14 @@
 # Changelog
 
+## v3.6 — Map image confirmation & early story event scripts
+
+- Explicitly confirmed the provided Asterra Region pixel map image as the definitive geography source of truth (matches all labeled locations: Frostpeak Mountains, Iceveil Town, Snowcrest Cave, Glacier Pass, Stormpeak City, Black Eclipse Zone, Aurora City, Crystalwood Forest, Celestia Highlands, Seabreeze City, Verdant Forest, Aster Haven, Eclipse Haven, Sunspire Desert, Desert Ruins, Mirage Town, Emerald Grove, Harbor City, Azure Marshes, Duskwood, Twilight Town, Tidefall Island, Mistral Isle, Routes 1–19).
+- Added `data/scripts/early_story_events.md` with original story event script stubs for Aster Haven opening, starter selection (Gen 1-9), and competitive Nova confrontation — no supportive dialogue.
+- Updated roadmap to mark v3.5 complete and set v3.6 as current.
+- Pokémon sprites remain sourced only from https://msikma.github.io/pokesprite/overview/dex-gen7.html and https://pokeapi.github.io/sprites/bulk.html.
+- Character sprites continue as fully original designs (use prompts in tools/generate_character_sprite_prompts.py).
+- Mechanics (Mega Evolution, Dynamax/Gigantamax, Z-Moves) remain as Eclipse Cycle expressions unique to Asterra.
+
 ## v3.5 — Sprite pipeline enhancement & original story expansion
 
 - Enhanced `tools/download_pokemon_sprites.py` with `--starters` flag covering all Gen 1–9 starter species (Bulbasaur through Quaxly).
