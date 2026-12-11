@@ -1,5 +1,15 @@
 # Changelog
 
+## v3.7 — Early-game playable flow & map-aligned gym leaders
+
+- Expanded early story event scripts with more concrete pret-style stubs for Aster Haven opening, Gen 1–9 starter selection (generation menu then Poké Balls), and strictly competitive Nova dialogue/battle challenge.
+- Added map-aligned Gym Leader data (`data/trainers/gym_leaders.json`) covering the major cities from the official Asterra Region pixel map (Eclipse Haven first gym through Stormpeak / Black Eclipse approaches).
+- Reinforced that all geography derives solely from the provided official pixel map image.
+- Pokémon sprites continue to target only https://msikma.github.io/pokesprite/overview/dex-gen7.html and https://pokeapi.github.io/sprites/bulk.html.
+- Character sprites remain fully original (no FireRed reuse); Nova silhouette is competitive, non-friendly.
+- Eclipse Mechanics (Mega / Dynamax / Gigantamax / Z-Moves) remain unique Asterra expressions of the Eclipse Cycle.
+- Updated roadmap to mark v3.6 complete and set v3.7 as current.
+
 ## v3.6 — Map image confirmation & early story event scripts
 
 - Explicitly confirmed the provided Asterra Region pixel map image as the definitive geography source of truth (matches all labeled locations: Frostpeak Mountains, Iceveil Town, Snowcrest Cave, Glacier Pass, Stormpeak City, Black Eclipse Zone, Aurora City, Crystalwood Forest, Celestia Highlands, Seabreeze City, Verdant Forest, Aster Haven, Eclipse Haven, Sunspire Desert, Desert Ruins, Mirage Town, Emerald Grove, Harbor City, Azure Marshes, Duskwood, Twilight Town, Tidefall Island, Mistral Isle, Routes 1–19).

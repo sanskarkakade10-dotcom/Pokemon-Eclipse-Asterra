@@ -99,20 +99,29 @@ First branch that changes the **built GBA ROM**:
 
 ## v3.6 — Map image confirmation & early story event scripts
 
-**Status: current**
+**Status: complete**
 
 - Explicit confirmation that the provided Asterra Region pixel map image is the definitive source of truth for all geography, headers, and connections.
 - Added early story event script stubs covering Aster Haven opening, Gen 1-9 starter selection flow, and competitive Nova dialogue (strictly non-supportive).
 - Continued reinforcement of original character sprites, specified Pokémon sprite sources, Gen 1-9 ecosystem, and Eclipse-based Mega/Dynamax/Z-Moves.
 
-## Next (v3.7+)
+## v3.7 — Early-game playable flow & map-aligned gym leaders
 
-- Concrete pret overlay expansions for more encounter tables and story flags.
+**Status: current**
+
+- Expanded early story scripts into more concrete, pret-ready stubs for the full opening sequence (home → lab → generation menu → Poké Balls → Nova challenge).
+- Added Gym Leader roster aligned exactly to the official pixel map cities and ecological zones.
+- Strengthened playable early-game path while keeping story fully original to the Eclipse Cycle.
+- Nova remains strictly competitive with no supportive dialogue.
+
+## Next (v3.8+)
+
+- Concrete pret overlay expansions for more encounter tables, story flags, and early script injection.
 - Species expansion path for Gen 2–9 (long-term).
 - Begin unique map layouts (not only name overlays on Kanto geometry).
 - Original character sprite assets (from prompts).
 - Concrete implementation of Eclipse-powered Mega / Dynamax / Z systems in battle engine.
-- Playable RC with full early-game story flow.
+- Playable RC with full early-game story flow and first Gym.
 
 ## Long-term goal
 

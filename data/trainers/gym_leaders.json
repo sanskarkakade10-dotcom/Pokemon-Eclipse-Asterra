@@ -1,0 +1,78 @@
+{
+  "description": "Gym Leaders aligned to the official Asterra Region pixel map. Each major city/zone hosts one Gym. Story remains original to the Eclipse Cycle; leaders are not reskins of Kanto leaders.",
+  "gyms": [
+    {
+      "id": 1,
+      "city": "Eclipse Haven",
+      "leader": "Aurelia",
+      "type": "Water",
+      "badge": "Tide Badge",
+      "theme": "River and Eclipse-influenced currents",
+      "notes": "First Gym. Location matches central river city on the pixel map."
+    },
+    {
+      "id": 2,
+      "city": "Seabreeze City",
+      "leader": "Maren",
+      "type": "Flying",
+      "badge": "Gale Badge",
+      "theme": "Coastal winds and lighthouse vantage",
+      "notes": "Western port city with lighthouse on the map."
+    },
+    {
+      "id": 3,
+      "city": "Celestia Highlands",
+      "leader": "Solene",
+      "type": "Psychic",
+      "badge": "Astral Badge",
+      "theme": "Temple complex and high-altitude Eclipse sightings",
+      "notes": "Elevated central plateau with temple/city complex."
+    },
+    {
+      "id": 4,
+      "city": "Harbor City",
+      "leader": "Kael",
+      "type": "Steel",
+      "badge": "Anchor Badge",
+      "theme": "Port industry and Eclipse-affected machinery",
+      "notes": "Major southeastern port with lighthouse."
+    },
+    {
+      "id": 5,
+      "city": "Iceveil Town",
+      "leader": "Frost",
+      "type": "Ice",
+      "badge": "Glacier Badge",
+      "theme": "Mountain isolation and permanent snow",
+      "notes": "Mountain town nestled against Frostpeak Mountains."
+    },
+    {
+      "id": 6,
+      "city": "Stormpeak City",
+      "leader": "Vesper",
+      "type": "Electric",
+      "badge": "Tempest Badge",
+      "theme": "Storm energy and approaching Black Eclipse influence",
+      "notes": "Northern city near mountain foothills."
+    },
+    {
+      "id": 7,
+      "city": "Twilight Town",
+      "leader": "Liora",
+      "type": "Dark",
+      "badge": "Dusk Badge",
+      "theme": "Eastern coastal shadows and Eclipse Cycle myths",
+      "notes": "Eastern coastal town."
+    },
+    {
+      "id": 8,
+      "city": "Aurora City",
+      "leader": "Helios",
+      "type": "Fire",
+      "badge": "Dawn Badge",
+      "theme": "Northern coastal light phenomena tied to Eclipse history",
+      "notes": "Coastal city in the northwest."
+    }
+  ],
+  "elite_four_notes": "Elite Four and Champion based in the Pokémon League approach near Black Eclipse Zone. Themes draw from the Eclipse Cycle rather than standard Kanto."
+}
