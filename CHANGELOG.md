@@ -1,5 +1,17 @@
 # Changelog
 
+## v3.9 — Second Gym stubs & post-gym story expansion
+
+- Added `data/scripts/second_gym_seabreeze.md` with pret-style event script stubs for the Seabreeze City Gym (Leader Maren, Flying-type, Gale Badge). Includes original competitive dialogue tied to coastal Eclipse Cycle wind phenomena.
+- Expanded Gym Leader data with sample Gen 1 Flying team for the second Gym.
+- Added `data/scripts/post_first_gym_events.md` with competitive Nova encounter stub on the route toward Seabreeze (strictly non-supportive).
+- Reinforced that the provided Asterra Region pixel map image remains the definitive geography source of truth (Seabreeze City western coast placement confirmed).
+- Pokémon sprites remain exclusively from https://msikma.github.io/pokesprite/overview/dex-gen7.html and https://pokeapi.github.io/sprites/bulk.html.
+- Character sprites continue as fully original designs (prompts via tools/generate_character_sprite_prompts.py); no FireRed reuse.
+- Rival Nova stays strictly competitive with zero supportive dialogue.
+- Eclipse Mechanics (Mega Evolution, Dynamax/Gigantamax, Z-Moves) remain unique Asterra expressions of the Eclipse Cycle.
+- Updated roadmap to mark v3.8 complete and set v3.9 as current.
+
 ## v3.8 — Pret overlay expansions & first Gym stubs
 
 - Added `data/scripts/first_gym_eclipse_haven.md` with pret-style event script stubs for the Eclipse Haven Gym (Leader Aurelia, Water-type, Tide Badge). Includes original competitive dialogue and battle setup tied to Eclipse Cycle river phenomena.

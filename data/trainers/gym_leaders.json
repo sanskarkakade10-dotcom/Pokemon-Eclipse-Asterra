@@ -1,5 +1,5 @@
 {
-  "description": "Gym Leaders aligned to the official Asterra Region pixel map. Each major city/zone hosts one Gym. Story remains original to the Eclipse Cycle; leaders are not reskins of Kanto leaders. First Gym team detailed for playability.",
+  "description": "Gym Leaders aligned to the official Asterra Region pixel map. Each major city/zone hosts one Gym. Story remains original to the Eclipse Cycle; leaders are not reskins of Kanto leaders. First and second Gym teams detailed for playability.",
   "gyms": [
     {
       "id": 1,
@@ -22,7 +22,12 @@
       "type": "Flying",
       "badge": "Gale Badge",
       "theme": "Coastal winds and lighthouse vantage",
-      "notes": "Western port city with lighthouse on the map."
+      "notes": "Western port city with lighthouse on the map. Sample Gen 1 Flying team for current playability.",
+      "team": [
+        {"species": "Pidgey", "level": 16, "moves": ["Tackle", "Gust", "Sand Attack"]},
+        {"species": "Spearow", "level": 17, "moves": ["Peck", "Leer", "Fury Attack"]},
+        {"species": "Pidgeotto", "level": 18, "moves": ["Gust", "Quick Attack", "Wing Attack"]}
+      ]
     },
     {
       "id": 3,
