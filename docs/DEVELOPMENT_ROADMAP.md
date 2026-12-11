@@ -13,47 +13,41 @@
 
 ## v0.2 — Starter System
 
-**Status: next**
+**Status: in progress / scaffolding**
 
 - Implement a real starter-generation selection menu.
-- Preserve Kanto starters.
-- Add Gen II and Gen III starter pools.
-- Add rival counter-selection logic.
+- Preserve Kanto starters and expand pools.
+- Add rival counter-selection logic (competitive framing).
 - Begin custom opening scripts.
 
-## v0.3 — Asterra Opening
+## Map design (official pixel map)
 
-- Build the Aster Haven opening sequence.
-- Introduce Lyra and Nova properly.
-- Create the first Eclipse incident.
-- Replace the remaining Kanto opening references.
+**Status: complete (source of truth)**
 
-## v0.4 — First Adventure Area
+- Official Asterra Region pixel map adopted as geography source of truth.
+- Full region geography documented in `docs/ASTERRA_REGION.md` (Aster Haven, Eclipse Haven, Frostpeak Mountains, Black Eclipse Zone, all labeled towns/routes/forests/islands).
+- Structured headers and connections in `data/maps/asterra_map_headers.json`.
+- Ready for progressive pret stub generation and layout work.
 
-- Build Aster Haven map.
-- Build Route 1 map.
-- Implement wild encounters and early trainers.
-- Add first optional event.
+## v2.5 — Map confirmation, sprite pipeline, story/rival polish
 
-## v0.5 — Team Umbra
+**Status: current**
 
-- Add Team Umbra introduction.
-- Add first villain event.
-- Introduce the Eclipse artifact/lore thread.
+- Confirmed full adaptation of the official pixel map into data and docs.
+- Updated character and story docs: Nova is strictly competitive and does not support the protagonist.
+- Documented Gen 1–9 species support, Mega Evolution, Dynamax/Gigantamax, and Z-Moves as Eclipse-tied systems.
+- Added sprite sources (pokesprite + PokéAPI bulk) and original character sprite requirements.
+- Established asset pipeline guidance.
 
-## v0.6–0.9 — Regional Expansion
+## Next phases
 
-- New towns.
-- New routes.
-- Caves/forests/ruins.
-- Gyms.
-- Regional trainer progression.
-- Story events.
+- Expand encounter and trainer data for multi-gen species across Asterra zones.
+- Generate pret stubs and map layouts from the headers JSON.
+- Create and integrate original character sprites.
+- Implement starter system and opening story events.
+- Progress Gym, Elite Four, and endgame content toward a playable ROM.
+- Engine extensions for advanced battle systems as design solidifies.
 
-## v1.0 — Asterra Release
+## Long-term goal
 
-- Complete regional storyline.
-- Elite Four and Champion.
-- Eclipse endgame.
-- Post-game content.
-- Full testing and balancing.
+Complete original Asterra story and region, full Gen 1–9 ecosystem, advanced battle mechanics, and a polished playable ROM hack distinct from standard FireRed derivatives.
