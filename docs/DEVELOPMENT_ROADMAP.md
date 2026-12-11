@@ -10,7 +10,7 @@
 
 **Status: complete (source of truth)**
 
-- Full Asterra geography in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`. Derived directly from the official Asterra Region pixel map (Frostpeak Mountains through Black Eclipse Zone, all labeled towns, forests, deserts, marshes, islands, and Routes 1–19).
+- Full Asterra geography in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`. Derived directly from the official Asterra Region pixel map (Frostpeak Mountains through Black Eclipse Zone, all labeled towns, forests, deserts, marshes, islands, and Routes 1–19). Confirmed against provided map image.
 
 ## v2.5 — Story / sprite pipeline polish
 
@@ -72,20 +72,29 @@ First branch that changes the **built GBA ROM**:
 
 ## v3.3 — Sprite pipeline, mechanics data, story expansion
 
-**Status: current**
+**Status: complete**
 
 - Enhanced Pokémon sprite pipeline with Asterra-core species list (Gen 1–9 mix).
 - Character sprite prompt generator for original designs.
 - Eclipse mechanics JSON data tables.
 - Continued emphasis on original story and competitive Nova.
 
-## Next (v3.4+)
+## v3.4 — Map confirmation + mechanics implementation stubs
+
+**Status: current**
+
+- Official pixel map reconfirmed as geography source of truth (matches provided map image).
+- Mechanics implementation stubs added for Eclipse-powered Mega / Dynamax / Z-Moves.
+- Original story and competitive Nova further locked in.
+- Sprite pipeline notes tightened to exact source URLs.
+
+## Next (v3.5+)
 
 - Concrete pret overlay expansions for more encounter tables and story flags.
 - Species expansion path for Gen 2–9 (long-term).
 - Begin unique map layouts (not only name overlays on Kanto geometry).
 - Original character sprite assets (from prompts).
-- Concrete implementation stubs for Eclipse-powered Mega / Dynamax / Z systems in battle engine.
+- Concrete implementation of Eclipse-powered Mega / Dynamax / Z systems in battle engine.
 - Playable RC with full early-game story flow.
 
 ## Long-term goal

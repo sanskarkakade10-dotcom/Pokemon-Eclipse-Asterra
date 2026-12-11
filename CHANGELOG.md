@@ -1,5 +1,14 @@
 # Changelog
 
+## v3.4 — Map confirmation, mechanics stubs, continued original progression
+
+- Confirmed full adaptation of the official Asterra Region pixel map (Frostpeak Mountains, Iceveil Town, Snowcrest Cave, Glacier Pass, Stormpeak City, Black Eclipse Zone, Aurora City, Crystalwood Forest, Celestia Highlands, Seabreeze City, Verdant Forest, Aster Haven, Eclipse Haven, Sunspire Desert, Desert Ruins, Mirage Town, Emerald Grove, Harbor City, Azure Marshes, Duskwood, Twilight Town, Tidefall Island, Mistral Isle, Routes 1–19) as geography source of truth.
+- Strengthened original story framing: Eclipse Cycle remains unique to Asterra; no standard team/legendary reskins.
+- Reinforced Nova as strictly competitive rival (no supportive dialogue or assistance).
+- Added concrete implementation stubs for Eclipse-powered Mega Evolution, Dynamax/Gigantamax, and Z-Moves in battle engine notes.
+- Expanded character sprite prompt guidance for fully original designs.
+- Sprite pipeline continues to target the specified sources (pokesprite + PokéAPI bulk) for Gen 1–9 Pokémon.
+
 ## v3.3 — Sprite pipeline, mechanics data, and story expansion
 
 - Enhanced `tools/download_pokemon_sprites.py` with `--asterra-core` regional Gen 1–9 species list and clearer source documentation.

@@ -7,6 +7,7 @@ The rival is always **Nova**. The player is not asked to name the rival during t
 - Nova is a competitive childhood acquaintance from Aster Haven.
 - Name is fixed for story consistency and dialogue.
 - Starter choice still counters the player's selection (see `src/starter_system/rival_logic.h`).
+- **Strictly competitive**: Nova never supports, helps, or befriends the player. All dialogue frames competition, rivalry, and personal ambition. Nova may obstruct or race the player but never assists.
 
 ## Implementation (overlay)
 
