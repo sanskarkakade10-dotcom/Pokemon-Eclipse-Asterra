@@ -10,7 +10,7 @@
 
 **Status: complete (source of truth)**
 
-- Full Asterra geography in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`.
+- Full Asterra geography in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`. Derived directly from the official Asterra Region pixel map.
 
 ## v2.5 — Story / sprite pipeline polish
 
@@ -37,19 +37,34 @@ First branch that changes the **built GBA ROM**:
 
 ## v2.8 — Connections, events, blockmap stubs
 
-**Status: current**
+**Status: complete**
 
 - Connection validator
 - Event placements for all maps (story hooks on Aster Haven, Route 1, Eclipse Haven, Celestia, Black Eclipse Zone, etc.)
 - Sample blockmap generator aligned to official map headers
 
-## Next (v2.9+)
+## v2.9 — Zone encounters
 
-- Rival string renames to Nova (competitive dialogue).
-- More route encounter tables across early game.
-- Starter gift / lab script wiring using asterra headers.
+**Status: complete**
+
+- Ecological zone encounter tables matching the official map.
+
+## v3.0 — Character sprites & Eclipse mechanics
+
+**Status: current**
+
+- Original character sprite specifications and stub generator.
+- Eclipse Mechanics design (Mega / Dynamax / Z-Moves as regional systems).
+- Sprite pipeline tightened to the two specified sources for Pokémon.
+
+## Next (v3.1+)
+
+- Rival string renames to Nova with competitive dialogue in overlay.
+- More route encounter tables injected into pret.
+- Starter gift / lab script wiring using Asterra headers.
 - Begin unique map layouts (not only name overlays on Kanto geometry).
 - Species expansion path for Gen 2–9 (long-term).
+- Concrete implementation stubs for Eclipse-powered Mega / Dynamax / Z systems.
 
 ## Long-term goal
 

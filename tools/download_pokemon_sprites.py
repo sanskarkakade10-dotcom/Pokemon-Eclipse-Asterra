@@ -12,7 +12,7 @@ It does not redistribute copyrighted assets; run locally against your own legal 
 Usage:
   python tools/download_pokemon_sprites.py --species oddish,pidgey --out graphics/pokemon/
 
-Character sprites must be original designs (see docs/SPRITES_AND_ASSETS.md).
+Character sprites must be original designs (see docs/SPRITES_AND_ASSETS.md and tools/generate_character_sprite_stubs.py).
 """
 
 import argparse

@@ -1,5 +1,14 @@
 # Changelog
 
+## v3.0 — Character sprites & Eclipse mechanics scaffolding
+
+- Added original character sprite specification JSON (`data/characters/character_sprite_specs.json`) covering protagonist options, Nova, Professor Lyra, Gym Leaders, Elite Four, and Team Umbra ranks. All designs are original and distinct from FireRed/LeafGreen.
+- Added `tools/generate_character_sprite_stubs.py` to emit placeholder directories and style notes for artists / generation tools.
+- Expanded `docs/SPRITES_AND_ASSETS.md` with concrete character checklist and pokesprite / PokéAPI bulk workflow.
+- New `docs/ECLIPSE_MECHANICS.md` describing how Mega Evolution, Dynamax/Gigantamax, and Z-Moves are expressed as Asterra Eclipse Cycle systems rather than direct ports.
+- Confirmed official Asterra Region pixel map remains the sole geography source of truth (see docs/ASTERRA_REGION.md and data/maps/asterra_map_headers.json).
+- Updated roadmap and sprite documentation.
+
 ## v2.9 — Zone wild encounters
 
 - Added `data/encounters/asterra_zone_encounters.json` with full ecological-zone tables tied to the official Asterra pixel map.
