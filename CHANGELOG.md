@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.9 — Zone wild encounters
+
+- Added `data/encounters/asterra_zone_encounters.json` with full ecological-zone tables tied to the official Asterra pixel map.
+- Zones: central spine, western forests, northwest coast, southern desert, southern lowlands, eastern wetlands, northern mountains, Black Eclipse, islands.
+- Species themed by zone; Gen 1–9 design coverage (Gen 4+ flagged for species expansion).
+- Added `tools/generate_zone_encounters.py` to expand zones into per-map JSON + pret stubs.
+- Updated encounters README.
+
 ## v2.8 — Map connections, events, blockmap stubs
 
 - Added `tools/validate_map_connections.py` (bidirectional connection checks).
