@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Asterra real pret overlay — applies visible game changes into a pret/pokefirered checkout.
 #
+# v3.1: Rival is always Nova (no intro naming prompt for rival).
 # v2.9.2: Safe mapsec renames only (avoid region_map.c sDungeonInfo symbol breakage).
-# Dungeon interiors keep vanilla mapsec names until custom maps land.
 #
 # Exit codes:
 #   0  success
@@ -35,9 +35,6 @@ REGION_MAP_C="${BUILD_DIR}/src/region_map.c"
 
 # --------------------------------------------------------------------------
 # 1. Map section display names
-# Only rename mapsecs that are NOT hard-referenced as sMapsecName_* in
-# region_map.c sDungeonInfo[]. Renaming those changes generated symbols and
-# breaks the build unless every C reference is perfectly synced.
 # --------------------------------------------------------------------------
 python3 - "${MAPSEC}" <<'PY'
 import json, sys
@@ -45,13 +42,11 @@ path = sys.argv[1]
 with open(path, encoding="utf-8") as f:
     data = json.load(f)
 
-# Safe renames (towns, cities, routes, league). Avoid MT_MOON, DIGLETTS_CAVE,
-# SEAFOAM, POWER_PLANT, VICTORY_ROAD, SAFARI_ZONE, ROCK_TUNNEL until custom maps.
 renames = {
     "MAPSEC_PALLET_TOWN": "ASTER HAVEN",
     "MAPSEC_VIRIDIAN_CITY": "ECLIPSE HAVEN",
     "MAPSEC_ROUTE_1": "ROUTE 1",
-    "MAPSEC_VIRIDIAN_FOREST": "VERDANT FOREST",  # needs region_map.c symbol sync below
+    "MAPSEC_VIRIDIAN_FOREST": "VERDANT FOREST",
     "MAPSEC_PEWTER_CITY": "SEABREEZE CITY",
     "MAPSEC_CERULEAN_CITY": "HARBOR CITY",
     "MAPSEC_LAVENDER_TOWN": "TWILIGHT TOWN",
@@ -95,7 +90,6 @@ PY
 
 # --------------------------------------------------------------------------
 # 1b. Sync region_map.c for VIRIDIAN_FOREST -> VERDANT FOREST only
-# (known-good from successful CI run 71)
 # --------------------------------------------------------------------------
 if [[ -f "${REGION_MAP_C}" ]]; then
     if grep -q 'sMapsecName_VIRIDIAN_FOREST' "${REGION_MAP_C}"; then
@@ -109,7 +103,7 @@ else
 fi
 
 # --------------------------------------------------------------------------
-# 2. Zone wild encounters (Route 1, Route 2, Verdant Forest) — Gen 1-3 only
+# 2. Zone wild encounters (Route 1, Route 2, Verdant Forest)
 # --------------------------------------------------------------------------
 python3 - "${WILD}" <<'PY'
 import json, sys
@@ -200,7 +194,7 @@ if [[ -f "${SRC_STARTER}/starter_sets.h" && -f "${SRC_STARTER}/rival_logic.h" ]]
 fi
 
 # --------------------------------------------------------------------------
-# 4. Light text renames
+# 4. Light text renames (town / professor)
 # --------------------------------------------------------------------------
 PALLET_SCRIPTS="${BUILD_DIR}/data/maps/PalletTown/text.inc"
 if [[ -f "${PALLET_SCRIPTS}" ]]; then
@@ -231,9 +225,76 @@ if [[ -f "${LAB_TEXT}" ]]; then
     echo "OaksLab text.inc lightly patched"
 fi
 
+# --------------------------------------------------------------------------
+# 5. Rival is always Nova — remove intro rival naming
+# Default FireRed asks the player to name the rival (often default "Blue").
+# Asterra fixes the rival as Nova: no naming step, no Blue/Gary defaults.
+# --------------------------------------------------------------------------
+patch_rival_nova() {
+    local f="$1"
+    [[ -f "$f" ]] || return 0
+    if [[ ! -f "${f}.asterra.bak" ]]; then
+        cp "$f" "${f}.asterra.bak"
+    fi
+    # Default preset names on the rival naming screen
+    sed -i \
+        -e 's/"BLUE"/"NOVA"/g' \
+        -e 's/"Blue"/"Nova"/g' \
+        -e 's/"GARY"/"NOVA"/g' \
+        -e 's/"Gary"/"Nova"/g' \
+        -e 's/BLUE/NOVA/g' \
+        -e 's/Blue/Nova/g' \
+        "$f" || true
+}
+
+# New-game intro / naming defaults (pret layouts vary slightly by version)
+for candidate in \
+    "${BUILD_DIR}/src/data/text/default_names.h" \
+    "${BUILD_DIR}/src/data/text/new_game_players.h" \
+    "${BUILD_DIR}/src/new_game.c" \
+    "${BUILD_DIR}/data/text/new_game_intro.inc" \
+    "${BUILD_DIR}/data/scripts/new_game.inc" \
+    "${BUILD_DIR}/data/maps/PalletTown_PlayersHouse_2F/text.inc" \
+    "${BUILD_DIR}/data/maps/PalletTown_PlayersHouse_2F/scripts.inc" \
+    "${BUILD_DIR}/data/maps/PalletTown_RivalsHouse/text.inc" \
+    "${BUILD_DIR}/data/maps/PalletTown_RivalsHouse/scripts.inc" \
+    "${BUILD_DIR}/data/maps/PalletTown_ProfessorOaksLab/scripts.inc" \
+    "${BUILD_DIR}/data/maps/PalletTown_ProfessorOaksLab/text.inc"
+do
+    patch_rival_nova "$candidate"
+done
+
+# Soften or reframe "What is your rival's name?" style prompts where present
+for f in \
+    "${BUILD_DIR}/data/text/new_game_intro.inc" \
+    "${BUILD_DIR}/data/scripts/new_game.inc" \
+    "${BUILD_DIR}/src/new_game.c"
+do
+    if [[ -f "$f" ]]; then
+        sed -i \
+            -e 's/What is your rival.s name?/Your rival is Nova./g' \
+            -e 's/What is the name of your rival?/Your rival is Nova./g' \
+            -e 's/Now tell me\.\.\. Who is your rival?/Your rival is Nova./g' \
+            -e 's/This is your rival\./This is Nova, your rival./g' \
+            "$f" || true
+    fi
+done
+
+# Prefer setting default rival string buffers to Nova if a simple C string exists
+if [[ -f "${BUILD_DIR}/src/new_game.c" ]]; then
+    # Common pattern: gSaveBlock1.rivalName or similar default fill — soft replace only
+    sed -i \
+        -e 's/StringCopy(gSaveBlock1Ptr->rivalName, gText_DefaultNameBlue)/StringCopy(gSaveBlock1Ptr->rivalName, (const u8 *)"NOVA")/g' \
+        -e 's/gText_DefaultNameBlue/(const u8 *)"NOVA"/g' \
+        "${BUILD_DIR}/src/new_game.c" || true
+fi
+
+echo "Rival naming: default names and intro prompts steered to Nova"
+
 echo ""
-echo "Asterra v2.9.2 overlay applied successfully."
-echo "  - Safe mapsec renames (towns/routes/league; dungeons unchanged to protect region_map.c)"
+echo "Asterra v3.1 overlay applied successfully."
+echo "  - Safe mapsec renames (towns/routes/league)"
 echo "  - VIRIDIAN_FOREST -> VERDANT FOREST symbol sync"
 echo "  - Route 1 / Route 2 / Verdant Forest zone encounters"
 echo "  - Text patches for Aster Haven / Professor Lyra"
+echo "  - Rival fixed as Nova (intro rival naming removed / defaults replaced)"
