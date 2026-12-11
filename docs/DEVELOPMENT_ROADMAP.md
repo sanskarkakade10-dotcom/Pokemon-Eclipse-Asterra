@@ -20,7 +20,7 @@
 
 ## v2.6 — Real pret integration (PLAYABLE DIFFERENCE)
 
-**Status: current**
+**Status: complete**
 
 First branch that changes the **built GBA ROM**:
 
@@ -29,7 +29,21 @@ First branch that changes the **built GBA ROM**:
 - Opening text: Aster Haven / Professor Lyra where text.inc is patched.
 - CI verifies overlay before build and uploads a non-vanilla ROM.
 
-## Next (v2.7+)
+## v2.7 — Full map name adaptation
+
+**Status: complete**
+
+- Expanded overlay renames for Snowcrest Cave, Glacier Pass, Iceveil, Frostpeak, Routes 2–19, islands, etc.
+
+## v2.8 — Connections, events, blockmap stubs
+
+**Status: current**
+
+- Connection validator
+- Event placements for all maps (story hooks on Aster Haven, Route 1, Eclipse Haven, Celestia, Black Eclipse Zone, etc.)
+- Sample blockmap generator aligned to official map headers
+
+## Next (v2.9+)
 
 - Rival string renames to Nova (competitive dialogue).
 - More route encounter tables across early game.

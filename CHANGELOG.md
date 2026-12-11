@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.8 — Map connections, events, blockmap stubs
+
+- Added `tools/validate_map_connections.py` (bidirectional connection checks).
+- Added `tools/generate_event_placements.py` (NPCs, trainers, warps, story hooks for all maps; key story locations fully specified).
+- Updated `tools/generate_map_blockmaps.py` for current dict-schema headers and richer type defaults.
+- Documented map data pipeline in `data/maps/README.md`.
+- Continues toward custom layouts while keeping the official pixel map as geography source of truth.
+
 ## v2.7 — Full Asterra map adaptation
 
 - Overlay expanded to rename many more map sections to match the official Asterra Region pixel map (Snowcrest Cave, Glacier Pass, Iceveil Town, Frostpeak Mountains, Desert Ruins, Crystalwood Forest, Routes 2–19, Mistral Isle, etc.).
