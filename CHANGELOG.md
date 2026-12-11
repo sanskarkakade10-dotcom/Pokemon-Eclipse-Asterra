@@ -23,3 +23,11 @@
 - Added `data/maps/asterra_map_headers.json` with structured map headers, connections, zones and progression order.
 - Updated `docs/ASTERRA_REGION.md` to match the visual reference exactly (Aster Haven → Route 1 → Eclipse Haven → … → Black Eclipse Zone).
 - Established lean data-driven map scaffolding for pret stub generation and future ROM integration.
+
+## v2.5 — Map confirmation, competitive rival, multi-gen mechanics, and sprite pipeline
+
+- Confirmed the official Asterra Region pixel map is fully adapted into map headers and region documentation.
+- Polished character and story docs so Nova has a strong competitive spirit and does not support or assist the protagonist.
+- Expanded game design for Gen 1–9 species availability, Mega Evolution, Dynamax/Gigantamax, and Z-Moves as original Eclipse Cycle systems.
+- Added sprite and asset documentation: Pokémon sprites from pokesprite (msikma) and PokéAPI bulk; all character sprites must be newly designed originals.
+- Updated roadmap to reflect current progress toward complete game.
