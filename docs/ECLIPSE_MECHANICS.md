@@ -25,8 +25,12 @@ Z-Crystals are replaced by Eclipse Catalysts — small fragments that store a si
 - Catalysts are found at ancient Eclipse sites.
 - Team Umbra seeks to mass-produce or control them.
 
+## Data tables
+
+Machine-readable stubs live in `data/mechanics/eclipse_mechanics.json`.
+
 ## Implementation status
 
-These systems are design-complete for the original story. Engine support requires pret expansions or custom ASM beyond the current FireRed base. Stubs and data tables will be added in subsequent branches as the playable ROM matures.
+These systems are design-complete for the original story. Engine support requires pret expansions or custom ASM beyond the current FireRed base. Stubs and data tables are present; concrete battle integration will follow as the playable ROM matures.
 
-All systems remain optional flavor until the core region, story, and Gen 1–3 playable loop are solid.
+All systems remain optional flavor until the core region, story, and Gen 1–3 playable loop are solid. They are original Asterra expressions of the Eclipse Cycle.

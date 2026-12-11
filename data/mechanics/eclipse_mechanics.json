@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "description": "Data tables for Eclipse-themed battle systems in Asterra. Design stubs for later pret/ASM implementation.",
+  "eclipse_resonance": {
+    "name": "Eclipse Resonance (Mega-style)",
+    "item": "Eclipse Stone",
+    "duration": "battle or Eclipse energy",
+    "visual": "localized corona / shadow flare",
+    "eligible_species_notes": "Thematic fit to Asterra zones; limited set",
+    "story_tie": "Team Umbra experiments"
+  },
+  "eclipse_amplification": {
+    "name": "Eclipse Amplification (Dynamax/Gigantamax-style)",
+    "zones": ["MAP_BLACK_ECLIPSE_ZONE", "MAP_DESERT_RUINS", "postgame_eclipse_sites"],
+    "turns": 3,
+    "visual": "purple-black energy field",
+    "signature_moves": "Eclipse Signature attacks",
+    "story_tie": "Nova and Team Umbra research; player opportunity and threat"
+  },
+  "eclipse_catalysts": {
+    "name": "Eclipse Catalysts (Z-Move-style)",
+    "item": "Eclipse Catalyst fragment",
+    "effect": "single powerful charged attack, consumed on use",
+    "sources": ["ancient Eclipse sites", "Black Eclipse Zone", "ruins"],
+    "visual": "eclipse-themed animation",
+    "story_tie": "Team Umbra seeks mass production / control"
+  },
+  "implementation_notes": "Requires pret expansions or custom ASM. Stubs only until core playable loop is solid. All systems are original Asterra expressions of the Eclipse Cycle."
+}

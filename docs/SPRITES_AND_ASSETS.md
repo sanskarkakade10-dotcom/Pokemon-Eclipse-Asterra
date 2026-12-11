@@ -9,11 +9,12 @@ Primary sources for Pokémon sprites (front, back, overworld where available):
 
 ### Pipeline notes
 
-- Download selected sprites per species used in Asterra encounters and trainer teams via `tools/download_pokemon_sprites.py`.
+- Download selected sprites per species used in Asterra encounters and trainer teams via `tools/download_pokemon_sprites.py` (supports `--asterra-core` for a regional Gen 1–9 themed list).
 - Convert to GBA-compatible formats (indexed PNG, appropriate palette limits) using tools such as gbagfx or custom scripts.
 - Organize under `graphics/pokemon/` by species ID or name.
 - Maintain a mapping file for pret integration (species → sprite path).
 - Support expanded dex for Gen 1–9 appearances in the region.
+- Do not commit redistributed sprite binaries; keep local or generate via licensed sources.
 
 ## Character Sprites
 
@@ -24,6 +25,7 @@ All human characters (protagonist options, Nova, Professor Lyra, Gym Leaders, El
 - Create front, back, and overworld variants as required.
 - Store under `graphics/characters/`.
 - Specifications and style notes live in `data/characters/character_sprite_specs.json`.
+- Use `tools/generate_character_sprite_prompts.py` to generate detailed original design prompts for artists or generation tools.
 - Use `tools/generate_character_sprite_stubs.py` to scaffold directories and README notes for each character.
 
 ### Character checklist
@@ -38,7 +40,7 @@ All human characters (protagonist options, Nova, Professor Lyra, Gym Leaders, El
 
 ## Region Map
 
-The official Asterra Region pixel map is the geography source of truth. All map headers, connections, and layout work in `data/maps/asterra_map_headers.json` and related tools are derived from it. No other map design is used.
+The official Asterra Region pixel map is the geography source of truth. All map headers, connections, and layout work in `data/maps/asterra_map_headers.json` and related tools are derived from it. No other map design is used. Confirmed locations include Frostpeak Mountains, Iceveil Town, Snowcrest Cave, Glacier Pass, Stormpeak City, Black Eclipse Zone, Aurora City, Crystalwood Forest, Celestia Highlands, Seabreeze City, Verdant Forest, Aster Haven, Eclipse Haven, Sunspire Desert, Desert Ruins, Mirage Town, Emerald Grove, Harbor City, Azure Marshes, Duskwood, Twilight Town, Tidefall Island, Mistral Isle, and Routes 1–19.
 
 ## Other assets
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## v3.3 — Sprite pipeline, mechanics data, and story expansion
+
+- Enhanced `tools/download_pokemon_sprites.py` with `--asterra-core` regional Gen 1–9 species list and clearer source documentation.
+- Added `tools/generate_character_sprite_prompts.py` for original character design prompts (no FireRed reuse).
+- Added `data/mechanics/eclipse_mechanics.json` with stubs for Eclipse Resonance, Amplification, and Catalysts.
+- Updated sprites, mechanics, and roadmap docs to confirm full official pixel map adaptation and original story priorities.
+- Rival Nova remains strictly competitive; story stays original to Asterra / Eclipse Cycle.
+
 ## v3.2 — Gen 1–9 starters & widened wild encounters
 
 - Starter data expanded to **all nine generations** (Grass/Fire/Water sets + labels).

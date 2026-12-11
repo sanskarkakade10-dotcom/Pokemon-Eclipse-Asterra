@@ -10,7 +10,7 @@
 
 **Status: complete (source of truth)**
 
-- Full Asterra geography in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`. Derived directly from the official Asterra Region pixel map.
+- Full Asterra geography in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`. Derived directly from the official Asterra Region pixel map (Frostpeak Mountains through Black Eclipse Zone, all labeled towns, forests, deserts, marshes, islands, and Routes 1–19).
 
 ## v2.5 — Story / sprite pipeline polish
 
@@ -51,20 +51,42 @@ First branch that changes the **built GBA ROM**:
 
 ## v3.0 — Character sprites & Eclipse mechanics
 
-**Status: current**
+**Status: complete**
 
 - Original character sprite specifications and stub generator.
 - Eclipse Mechanics design (Mega / Dynamax / Z-Moves as regional systems).
 - Sprite pipeline tightened to the two specified sources for Pokémon.
 
-## Next (v3.1+)
+## v3.1 — Fixed rival name: Nova
 
-- Rival string renames to Nova with competitive dialogue in overlay.
-- More route encounter tables injected into pret.
-- Starter gift / lab script wiring using Asterra headers.
-- Begin unique map layouts (not only name overlays on Kanto geometry).
+**Status: complete**
+
+- Rival always Nova; competitive framing; no supportive dialogue.
+
+## v3.2 — Gen 1–9 starters & widened wild encounters
+
+**Status: complete**
+
+- Starter sets for all nine generations.
+- Zone encounters themed across Gen 1–9.
+
+## v3.3 — Sprite pipeline, mechanics data, story expansion
+
+**Status: current**
+
+- Enhanced Pokémon sprite pipeline with Asterra-core species list (Gen 1–9 mix).
+- Character sprite prompt generator for original designs.
+- Eclipse mechanics JSON data tables.
+- Continued emphasis on original story and competitive Nova.
+
+## Next (v3.4+)
+
+- Concrete pret overlay expansions for more encounter tables and story flags.
 - Species expansion path for Gen 2–9 (long-term).
-- Concrete implementation stubs for Eclipse-powered Mega / Dynamax / Z systems.
+- Begin unique map layouts (not only name overlays on Kanto geometry).
+- Original character sprite assets (from prompts).
+- Concrete implementation stubs for Eclipse-powered Mega / Dynamax / Z systems in battle engine.
+- Playable RC with full early-game story flow.
 
 ## Long-term goal
 
