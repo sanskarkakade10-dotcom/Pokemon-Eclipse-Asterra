@@ -40,7 +40,7 @@ All human characters (protagonist options, Nova, Professor Lyra, Gym Leaders, El
 
 ## Region Map
 
-The official Asterra Region pixel map is the geography source of truth. All map headers, connections, and layout work in `data/maps/asterra_map_headers.json` and related tools are derived from it. No other map design is used. Confirmed locations include Frostpeak Mountains, Iceveil Town, Snowcrest Cave, Glacier Pass, Stormpeak City, Black Eclipse Zone, Aurora City, Crystalwood Forest, Celestia Highlands, Seabreeze City, Verdant Forest, Aster Haven, Eclipse Haven, Sunspire Desert, Desert Ruins, Mirage Town, Emerald Grove, Harbor City, Azure Marshes, Duskwood, Twilight Town, Tidefall Island, Mistral Isle, and Routes 1–19.
+The official Asterra Region pixel map is the geography source of truth. All map headers (v1.7), connections, and layout work in `data/maps/asterra_map_headers.json` and related tools are derived from it. No other map design is used. Confirmed locations include Frostpeak Mountains, Iceveil Town, Snowcrest Cave, Glacier Pass, Stormpeak City, Black Eclipse Zone, Aurora City, Crystalwood Forest, Celestia Highlands, Seabreeze City, Verdant Forest, Aster Haven, Eclipse Haven, Sunspire Desert, Desert Ruins, Mirage Town, Emerald Grove, Harbor City, Azure Marshes, Duskwood, Twilight Town, Tidefall Island, Mistral Isle, and Routes 1–19. Visual notes locked to the provided image (title banner, compass, purple vortex/castle, etc.).
 
 ## Other assets
 

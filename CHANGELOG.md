@@ -1,5 +1,12 @@
 # Changelog
 
+## v5.5 — Map header refinement v1.7 and late-story expansion
+
+- Refined `data/maps/asterra_map_headers.json` to v1.7 with additional visual precision from the official Asterra Region pixel map image (title banner with Poké Balls, compass rose, specific building styles and colors, purple energy vortex and multi-towered castle details in Black Eclipse Zone, forest lakes, desert ruins, coastal lighthouses, island docks).
+- Added `data/scripts/late_story_events.md` with original pret-style stubs for Black Eclipse Zone approach (Route 16 purple field, Nova competitive race to League), Umbra confrontation foreshadow; Nova remains strictly non-supportive.
+- Updated MAP_PIXEL_CONFIRMATION.md, SPRITES_AND_ASSETS.md, and status docs for continued fidelity.
+- Continues original Eclipse Cycle story, strictly competitive non-supportive Nova, Pokémon sprites from pokesprite + PokéAPI bulk only, fully original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, and Journey-inspired QoL (Intensity scaling, Companion following) adapted from the referenced journey-v1.0.3.gba.
+
 ## v5.4 — Map header refinement v1.6 and mid-story expansion
 
 - Refined `data/maps/asterra_map_headers.json` to v1.6 with tighter visual notes from the official Asterra Region pixel map image (central river with multiple bridges, Celestia temple stairs, purple mountains/castle in Black Eclipse, forest lakes/ponds, desert cacti/ruins, specific route landmarks).
@@ -14,22 +21,6 @@
 - Added `docs/MAP_PIXEL_CONFIRMATION.md` confirming 100% adaptation of the provided pixel map image as geography source of truth.
 - Updated roadmap, complete status, and README for continued production track.
 - Continues original Eclipse Cycle story, strictly competitive non-supportive Nova, Pokémon sprites from pokesprite + PokéAPI bulk only, fully original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, and Journey-inspired QoL.
-
-## v5.2 — Full map header restoration and landmark-locked story
-
-- Restored and expanded `data/maps/asterra_map_headers.json` to v1.4 with all major locations from the official Asterra Region pixel map image, including visual notes (central river, Celestia temple, lighthouses, Black Eclipse purple field/castle, forests, desert, islands, routes 1–19).
-- Updated `docs/ASTERRA_REGION.md` as the locked geography source of truth matching the provided pixel map.
-- Strengthened `docs/STORY.md` with specific landmark ties (river conduit, highland temple, coastal beacons, Desert Ruins, Black Eclipse structure) while preserving fully original Eclipse Cycle narrative and strictly competitive non-supportive Nova.
-- Restored functional `tools/apply_asterra_overlay.sh` for name/encounter/Nova/gym text injection into pret tree.
-- Updated roadmap and complete status for continued production track.
-
-## v5.1 — Map refinement and mechanics expansion
-
-Map headers refined to v1.3 with visual notes; story strengthened; overlay ready.
-
-## v5.0 — Completion pass
-
-Authoritative status matrix, layout bridge, dual-mode species docs.
 
 ## Earlier
 

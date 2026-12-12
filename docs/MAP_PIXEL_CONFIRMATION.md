@@ -1,30 +1,32 @@
 # Map Pixel Confirmation — Official Asterra Region
 
-**Source of truth**: The provided Asterra Region pixel map image (attached to the project; titled "POKÉMON ECLIPSE — ASTERRA REGION" with compass rose).
+**Source of truth**: The provided Asterra Region pixel map image (attached to the project; titled "POKÉMON ECLIPSE — ASTERRA REGION" with Poké Ball icons and compass rose).
 
-All map data, headers (now v1.6), blockmaps, pret stubs, region docs, and story landmark ties are locked to this image.
+All map data, headers (now v1.7), blockmaps, pret stubs, region docs, and story landmark ties are locked to this image.
 
-## Confirmed Landmarks Matching the Image (v1.6 refinement)
+## Confirmed Landmarks Matching the Image (v1.7 refinement)
 
+- **Title banner** (top-left) with Poké Ball icons and "POKÉMON ECLIPSE — ASTERRA REGION".
 - **Compass rose** (top-right) indicating N/S/E/W orientation.
 - **Central river** running through the middle of the region as a natural conduit, with multiple bridges.
 - **Aster Haven**: South-central starting town west of the river; red roofs, blue central building.
 - **Eclipse Haven**: Central city on the river with blue structures and bridges (Gym 1).
 - **Celestia Highlands**: Elevated central temple complex with prominent stairs and multi-building layout overlooking cliffs.
 - **Coastal lighthouses**: Seabreeze City (west), Harbor City (southeast), Twilight Town area, Mistral Isle.
-- **Black Eclipse Zone**: Northeast endgame area with swirling purple energy field and dark multi-towered castle on purple-tinged mountains.
+- **Black Eclipse Zone**: Northeast endgame area with swirling purple energy field/vortex and dark multi-towered castle on purple-tinged mountains.
 - **Frostpeak Mountains / Iceveil Town / Snowcrest Cave / Glacier Pass**: Northern snowy range with cave entrances.
 - **Sunspire Desert / Desert Ruins / Mirage Town**: Southern arid zone with cacti and stone ruins.
 - **Forests**: Verdant Forest (west green), Crystalwood Forest (northwest with central lake/pond), Duskwood (east purple-tinted with lake), Emerald Grove (southeast with lake).
 - **Marshes**: Azure Marshes with blue waters and scattered trees.
 - **Islands**: Tidefall Island (southwest with dock), Mistral Isle (southeast with lighthouse).
 - **Routes 1–19**: Connecting all major areas per the image topology (not a Kanto reskin). Specific notes on river crossings, desert paths, mountain approaches, and purple mountain routes.
+- **Aurora City**: Northwestern city with colorful/castle-like buildings near forests and mountains.
 
 ## Adaptation Status
 
-- Names, relative geography, and visual notes fully adapted into `data/maps/asterra_map_headers.json` (v1.6).
+- Names, relative geography, and visual notes fully adapted into `data/maps/asterra_map_headers.json` (v1.7).
 - Blockmaps, pret map stubs, and connection validation exist for the early path and are being extended.
-- Story and event scripts (early + mid) reference the specific landmarks visible on the image.
+- Story and event scripts (early + mid + late) reference the specific landmarks visible on the image.
 - Full unique walkable geometry still requires the production layout.bin + tileset pipeline (documented in COMPLETE_STATUS).
 
 This confirmation ensures the built ROM and design data stay faithful to the provided official pixel map.
