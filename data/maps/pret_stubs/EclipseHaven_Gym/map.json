@@ -1,0 +1,33 @@
+{
+  "id": "MAP_ECLIPSE_HAVEN_GYM",
+  "name": "EclipseHaven_Gym",
+  "layout": "LAYOUT_ECLIPSE_HAVEN_GYM",
+  "music": "MUS_GYM",
+  "region_map_section": "MAPSEC_VIRIDIAN_CITY",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [],
+  "object_events": [],
+  "warp_events": [
+    {"x": 12, "y": 16, "elevation": 0, "dest_map": "MAP_ECLIPSE_HAVEN", "dest_warp_id": "2"}
+  ],
+  "coord_events": [],
+  "bg_events": [],
+  "_asterra": {
+    "width": 24, "height": 18,
+    "spawn": {"x": 12, "y": 15},
+    "parent": "MAP_ECLIPSE_HAVEN",
+    "kind": "gym",
+    "leader": "Aurelia",
+    "badge": "Tide Badge",
+    "stub": true,
+    "geometry": "asterra_unique"
+  }
+}
