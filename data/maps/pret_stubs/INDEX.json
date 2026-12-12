@@ -1,6 +1,6 @@
 {
-  "version": "4.2-pret-stubs",
-  "description": "pret-compatible map.json stubs for early path (11 maps)",
+  "version": "4.4-pret-stubs",
+  "description": "pret-compatible map.json stubs — early path plus mid-game cities for immersion",
   "maps": [
     {"id": "MAP_ASTER_HAVEN", "folder": "AsterHaven", "path": "data/maps/pret_stubs/AsterHaven/map.json", "layout": "LAYOUT_ASTER_HAVEN", "width": 32, "height": 24},
     {"id": "MAP_ROUTE1", "folder": "Route1", "path": "data/maps/pret_stubs/Route1/map.json", "layout": "LAYOUT_ROUTE1", "width": 48, "height": 24},
@@ -12,6 +12,23 @@
     {"id": "MAP_ASTER_HAVEN_MART", "folder": "AsterHaven_Mart", "layout": "LAYOUT_ASTER_HAVEN_MART", "width": 20, "height": 14},
     {"id": "MAP_ECLIPSE_HAVEN_POKECENTER", "folder": "EclipseHaven_PokemonCenter", "layout": "LAYOUT_ECLIPSE_HAVEN_POKECENTER", "width": 20, "height": 14},
     {"id": "MAP_ECLIPSE_HAVEN_MART", "folder": "EclipseHaven_Mart", "layout": "LAYOUT_ECLIPSE_HAVEN_MART", "width": 20, "height": 14},
-    {"id": "MAP_ECLIPSE_HAVEN_GYM", "folder": "EclipseHaven_Gym", "layout": "LAYOUT_ECLIPSE_HAVEN_GYM", "width": 24, "height": 18}
-  ]
+    {"id": "MAP_ECLIPSE_HAVEN_GYM", "folder": "EclipseHaven_Gym", "layout": "LAYOUT_ECLIPSE_HAVEN_GYM", "width": 24, "height": 18},
+    {"id": "MAP_SEABREEZE_CITY", "folder": "SeabreezeCity", "layout": "LAYOUT_SEABREEZE_CITY", "width": 40, "height": 32, "status": "stub_meta"},
+    {"id": "MAP_SEABREEZE_GYM", "folder": "Seabreeze_Gym", "layout": "LAYOUT_SEABREEZE_GYM", "width": 24, "height": 18, "status": "stub_meta"},
+    {"id": "MAP_CELESTIA_HIGHLANDS", "folder": "CelestiaHighlands", "layout": "LAYOUT_CELESTIA_HIGHLANDS", "width": 40, "height": 32, "status": "stub_meta"},
+    {"id": "MAP_CELESTIA_GYM", "folder": "Celestia_Gym", "layout": "LAYOUT_CELESTIA_GYM", "width": 24, "height": 18, "status": "stub_meta"},
+    {"id": "MAP_HARBOR_CITY", "folder": "HarborCity", "layout": "LAYOUT_HARBOR_CITY", "width": 40, "height": 32, "status": "stub_meta"},
+    {"id": "MAP_HARBOR_GYM", "folder": "Harbor_Gym", "layout": "LAYOUT_HARBOR_GYM", "width": 24, "height": 18, "status": "stub_meta"},
+    {"id": "MAP_ICEVEIL_TOWN", "folder": "IceveilTown", "layout": "LAYOUT_ICEVEIL_TOWN", "width": 32, "height": 24, "status": "stub_meta"},
+    {"id": "MAP_ICEVEIL_GYM", "folder": "Iceveil_Gym", "layout": "LAYOUT_ICEVEIL_GYM", "width": 24, "height": 18, "status": "stub_meta"},
+    {"id": "MAP_STORMPEAK_CITY", "folder": "StormpeakCity", "layout": "LAYOUT_STORMPEAK_CITY", "width": 40, "height": 32, "status": "stub_meta"},
+    {"id": "MAP_STORMPEAK_GYM", "folder": "Stormpeak_Gym", "layout": "LAYOUT_STORMPEAK_GYM", "width": 24, "height": 18, "status": "stub_meta"},
+    {"id": "MAP_TWILIGHT_TOWN", "folder": "TwilightTown", "layout": "LAYOUT_TWILIGHT_TOWN", "width": 32, "height": 24, "status": "stub_meta"},
+    {"id": "MAP_TWILIGHT_GYM", "folder": "Twilight_Gym", "layout": "LAYOUT_TWILIGHT_GYM", "width": 24, "height": 18, "status": "stub_meta"},
+    {"id": "MAP_AURORA_CITY", "folder": "AuroraCity", "layout": "LAYOUT_AURORA_CITY", "width": 40, "height": 32, "status": "stub_meta"},
+    {"id": "MAP_AURORA_GYM", "folder": "Aurora_Gym", "layout": "LAYOUT_AURORA_GYM", "width": 24, "height": 18, "status": "stub_meta"},
+    {"id": "MAP_BLACK_ECLIPSE_ZONE", "folder": "BlackEclipseZone", "layout": "LAYOUT_BLACK_ECLIPSE_ZONE", "width": 48, "height": 40, "status": "stub_meta"},
+    {"id": "MAP_POKEMON_LEAGUE", "folder": "PokemonLeague", "layout": "LAYOUT_POKEMON_LEAGUE", "width": 32, "height": 32, "status": "stub_meta"}
+  ],
+  "notes": "Full map.json with warps/events exist for early path (Aster Haven cluster). Mid/late maps listed as stub_meta for registration; expand with generate_early_path_map_stubs pattern + blockmaps under data/maps/blockmaps/."
 }
