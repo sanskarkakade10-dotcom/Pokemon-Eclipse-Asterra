@@ -1,0 +1,83 @@
+{
+  "description": "Sample NPC trainers across Asterra routes and towns. Teams use Gen 1-9 mix for design completeness; current pret/FireRed builds limited to Gen 1 species until expansion. All original to Eclipse Cycle story. Competitive framing; no supportive NPCs.",
+  "trainers": [
+    {
+      "id": "ROUTE1_HIKER_1",
+      "location": "Route 1",
+      "class": "Hiker",
+      "name": "Rook",
+      "team": [
+        {"species": "Geodude", "level": 8, "moves": ["Tackle", "Defense Curl"]},
+        {"species": "Sandshrew", "level": 9, "moves": ["Scratch", "Sand Attack"]}
+      ],
+      "notes": "Early route; Gen 1 for playability."
+    },
+    {
+      "id": "ROUTE11_BIRDKEEPER_1",
+      "location": "Route 11",
+      "class": "Bird Keeper",
+      "name": "Gale",
+      "team": [
+        {"species": "Pidgey", "level": 15, "moves": ["Gust", "Quick Attack"]},
+        {"species": "Spearow", "level": 16, "moves": ["Peck", "Fury Attack"]}
+      ],
+      "notes": "Coastal path to Seabreeze."
+    },
+    {
+      "id": "CELESTIA_PSYCHIC_1",
+      "location": "Celestia Highlands",
+      "class": "Psychic",
+      "name": "Astra",
+      "team": [
+        {"species": "Abra", "level": 19, "moves": ["Confusion", "Teleport"]},
+        {"species": "Drowzee", "level": 20, "moves": ["Confusion", "Hypnosis"]}
+      ],
+      "notes": "Highland temple approaches."
+    },
+    {
+      "id": "HARBOR_SAILOR_1",
+      "location": "Harbor City",
+      "class": "Sailor",
+      "name": "Tide",
+      "team": [
+        {"species": "Krabby", "level": 23, "moves": ["Bubble", "Vice Grip"]},
+        {"species": "Tentacool", "level": 24, "moves": ["Poison Sting", "Water Gun"]}
+      ],
+      "notes": "Port docks."
+    },
+    {
+      "id": "GLACIER_PASS_SKIER_1",
+      "location": "Glacier Pass",
+      "class": "Skier",
+      "name": "Rime",
+      "team": [
+        {"species": "Seel", "level": 27, "moves": ["Water Gun", "Aurora Beam"]},
+        {"species": "Swinub", "level": 28, "moves": ["Tackle", "Powder Snow"]}
+      ],
+      "notes": "Northern mountain crossing; Swinub as Gen 2 example for expansion."
+    },
+    {
+      "id": "DUSKWOOD_TEAM_UMBRA_1",
+      "location": "Duskwood",
+      "class": "Team Umbra Grunt",
+      "name": "Shade",
+      "team": [
+        {"species": "Zubat", "level": 25, "moves": ["Leech Life", "Supersonic"]},
+        {"species": "Houndour", "level": 26, "moves": ["Ember", "Bite"]}
+      ],
+      "notes": "Eclipse artifact collectors; original Team Umbra."
+    },
+    {
+      "id": "BLACK_ECLIPSE_APPROACH_ACE_1",
+      "location": "Route 16",
+      "class": "Ace Trainer",
+      "name": "Eclipse",
+      "team": [
+        {"species": "Eevee", "level": 35, "moves": ["Quick Attack", "Bite"]},
+        {"species": "Ralts", "level": 36, "moves": ["Confusion", "Teleport"]},
+        {"species": "Dratini", "level": 37, "moves": ["Dragon Rage", "Thunder Wave"]}
+      ],
+      "notes": "Late approach; multi-gen design (Ralts Gen 3)."
+    }
+  ]
+}

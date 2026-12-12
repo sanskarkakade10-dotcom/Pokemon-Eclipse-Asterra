@@ -1,0 +1,14 @@
+{
+  "description": "Eclipse Intensity scaling stub, adapted from Journey ROM hack wild/trainer scaling. Scales with badges and party average, modulated by local Eclipse Cycle strength. Optional toggle. Does not affect legendaries. Works with existing saves.",
+  "enabled_by_default": false,
+  "formula_notes": "wild_level = base + (badges * 2) + (party_avg_delta / 2) * zone_intensity",
+  "zone_intensity": {
+    "early": 0.8,
+    "mid": 1.0,
+    "late": 1.3,
+    "black_eclipse": 1.6,
+    "ruins": 1.4
+  },
+  "trainer_scaling": "Teams scale similarly; Nova always competitive advantage.",
+  "implementation": "Requires pret expansion or script hooks in battle setup. Current stub for data-driven overlay."
+}
