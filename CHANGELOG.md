@@ -1,23 +1,18 @@
 # Changelog
 
+## v4.4 — Full integration pass (trainers, sprites, maps, species)
+
+- Added `tools/generate_pret_trainers.py` and `data/pret_injection/trainers/` (parties, defs, script stubs, flags) for Gym / NPC / Nova injection into pret.
+- Expanded `tools/generate_character_sprite_prompts.py` for full v2.0 character set (Gym Leaders, E4, Umbra, priority NPCs).
+- Expanded pret map registration and INDEX for Seabreeze through League / Black Eclipse Zone (early-path stubs remain fully detailed).
+- Added `data/species/asterra_species_expansion.json` (Gen 1–9 starters, zone priority species, implementation notes).
+- Added `docs/V4.4_FULL_INTEGRATION.md` describing how all four steps are applied.
+- Updated README and roadmap. Continues original story, competitive progressive Nova, official pixel map, specified sprite sources.
+
 ## v4.3 — Immersive trainers, progressive Nova, original sprites, level design
 
-- Expanded `data/trainers/gym_leaders.json` with progressive Gen 1–9 design teams, clearer level bands, sprite IDs, and Elite Four / Champion structure.
-- Greatly expanded `data/trainers/npc_trainers.json` with named trainers across early through late routes, Team Umbra grunts/admin, Ace Trainers; Gen 1–9 mix and original sprite IDs.
-- Added `data/trainers/nova_rival_teams.json` with full progressive Nova battles (starter → post-gyms → pre-League → Champion). Team size, levels, and strategy increase; dialogue tone stays strictly competitive.
-- Expanded `data/characters/character_sprite_specs.json` (v2.0) with detailed original design specs for all Gym Leaders, Elite Four, Team Umbra ranks, player, Nova, Lyra, and priority NPCs. Pokémon sprite sources locked to pokesprite + PokéAPI bulk.
-- Refined `data/mechanics/scaling.json` with recommended player level bands and difficulty goals.
-- Added `docs/TRAINER_AND_LEVEL_DESIGN.md` documenting immersion goals, level curve, and next implementation steps.
-- Updated README and roadmap. Continues original story, competitive Nova, official pixel map as geography source of truth.
-
-## v4.2 — Full Gym path (seventh/eighth) and Elite Four scaffolding
-
-- Seventh Gym (Twilight / Liora), eighth Gym (Aurora / Helios), post-sixth Nova, Elite Four stubs.
-
-## v4.1 — Fifth/Sixth Gyms, NPC trainers, scaling stubs
-
-- Iceveil / Stormpeak Gyms, post-fourth Nova, initial NPC set, scaling stub.
+- Expanded gym/NPC/Nova trainer data, character sprite specs v2.0, scaling, TRAINER_AND_LEVEL_DESIGN.md.
 
 ## Earlier
 
-See git history for v4.0 and prior (map adaptation, early Gyms, sprite pipeline, Gen 1–9 starters, Eclipse mechanics, Journey-inspired QoL).
+See git history for v4.2 and prior.

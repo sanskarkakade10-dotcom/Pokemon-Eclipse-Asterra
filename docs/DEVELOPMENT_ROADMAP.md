@@ -4,33 +4,31 @@
 
 **Status: complete (source of truth)**
 
-Full Asterra geography from the official pixel map image. Headers, connections, blockmaps, playable layouts, and pret stubs derive from it.
-
-## v4.2 — Full Gym path and Elite Four scaffolding
+## v4.3 — Immersive trainers, progressive Nova, original sprites, level design
 
 **Status: complete**
 
-Seventh/eighth Gym scripts, post-sixth Nova, Elite Four and Champion outlines.
-
-## v4.3 — Immersive trainers, progressive Nova, original sprites, level design
+## v4.4 — Full integration pass
 
 **Status: current**
 
-- Expanded Gym Leader teams with clearer Gen 1–9 design notes and progressive levels (challenging but fair).
-- Broad NPC trainer set across Route 1 through Black Eclipse approaches (Gen 1–9 mix, original sprite IDs).
-- Full progressive Nova rival teams from starter battle through Champion (team size, level, and strategy increase; never supportive).
-- Complete original character sprite specifications for player, Nova, Lyra, 8 Gym Leaders, Elite Four, Team Umbra ranks, and priority named NPCs.
-- Refined Eclipse Intensity / level-curve data and new `docs/TRAINER_AND_LEVEL_DESIGN.md`.
-- Continues original Eclipse Cycle story, competitive Nova, specified Pokémon sprite sources, Gen 1–9, Mega/Dynamax/Z as Eclipse systems, Journey-inspired QoL.
+Applied in one pass:
 
-## Next (v4.4+)
+1. **Pret trainer/script injection** — generator + parties, defs, script stubs, flags under `data/pret_injection/trainers/`
+2. **Original character sprite pipeline** — expanded prompt generator for all Gym Leaders, E4, Umbra, NPCs
+3. **Map layout path** — pret registration for all major cities/Gyms/League/Black Eclipse; early-path stubs complete; blockmaps remain source for binaries
+4. **Species expansion scaffold** — Gen 1–9 starters and zone priority species in `data/species/asterra_species_expansion.json`
 
-- Inject trainer and Nova data into pret tables and story flags.
-- Produce original character/trainer sprites from specs (or pipeline stubs to assets).
-- Full unique map layout binaries so the built ROM leaves Kanto geometry.
-- Species expansion scaffolding for Gen 2–9 playable wild/trainer species.
-- Concrete battle hooks for Eclipse Mega / Dynamax / Z-Moves.
-- Playable RC covering Aster Haven → eighth Gym → League → Black Eclipse resolution.
+See `docs/V4.4_FULL_INTEGRATION.md`.
+
+## Next (v4.5+)
+
+- Link injection outputs into pret C tables during CI/local build
+- Produce original character pixel assets from prompts
+- Convert blockmaps → layout.bin + tilesets (leave Kanto geometry)
+- Link Gen 1–9 species base and enable non-Gen1 trainer/wild entries
+- Wire Eclipse battle mechanics (Mega / Dynamax / Z)
+- Playable RC: Aster Haven → League → Black Eclipse resolution
 
 ## Long-term goal
 
