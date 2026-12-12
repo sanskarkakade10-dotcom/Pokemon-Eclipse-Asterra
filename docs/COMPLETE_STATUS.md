@@ -1,12 +1,12 @@
-# Asterra — Complete Status (v5.1)
+# Asterra — Complete Status (v5.2)
 
-## What "complete" means on a FireRed (pret) base
+## What \"complete\" means on a FireRed (pret) base
 
-This project is **design-complete** and **overlay-complete** for everything a stock pret/pokefirered tree can accept without replacing the engine. Map headers are now at v1.3 with visual notes locked to the official Asterra Region pixel map image.
+This project is **design-complete** and **overlay-complete** for everything a stock pret/pokefirered tree can accept without replacing the engine. Map headers are now at v1.4 with full visual notes locked to the official Asterra Region pixel map image.
 
 | System | In data | In overlay / built ROM | Needs external base |
 |--------|---------|------------------------|---------------------|
-| Official Asterra map **names** + visual notes | Yes (v1.3) | **Yes** | — |
+| Official Asterra map **names** + visual notes | Yes (v1.4) | **Yes** | — |
 | Wild encounters (Gen 1 tables, multi-route) | Yes | **Yes** | — |
 | Professor Lyra, city text, gym **names** | Yes | **Yes** | — |
 | Rival **Nova** identity | Yes | **Yes** | — |
@@ -24,7 +24,7 @@ This project is **design-complete** and **overlay-complete** for everything a st
 
 1. **Stock FireRed only ships Gen 1 species and moves.** Enabling Gen 2–9 in battles requires a different decomp base or a full dex expansion project.
 2. **Map walkable geometry is layout binaries + tilesets.** We have Asterra sizes, blockmap grids, warps, pret map.json stubs, and visual notes from the official pixel map; converting those to pret `layout.bin` / metatiles is a graphics pipeline, not a text overlay.
-3. **Original human sprites** must be drawn or generated as pixels; we do not ship FireRed character graphics under new names.
+3. **Original human sprites** must be drawn or generated as pixels; we do not ship FireRed character graphics under new names. Pokémon sprites come only from pokesprite and PokéAPI bulk.
 
 ### What you should treat as finished
 

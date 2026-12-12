@@ -1,20 +1,19 @@
 # Changelog
 
+## v5.2 — Full map header restoration and landmark-locked story
+
+- Restored and expanded `data/maps/asterra_map_headers.json` to v1.4 with all major locations from the official Asterra Region pixel map image, including visual notes (central river, Celestia temple, lighthouses, Black Eclipse purple field/castle, forests, desert, islands, routes 1–19).
+- Updated `docs/ASTERRA_REGION.md` as the locked geography source of truth matching the provided pixel map.
+- Strengthened `docs/STORY.md` with specific landmark ties (river conduit, highland temple, coastal beacons, Desert Ruins, Black Eclipse structure) while preserving fully original Eclipse Cycle narrative and strictly competitive non-supportive Nova.
+- Updated roadmap and complete status for continued production track.
+
+## v5.1 — Map refinement and mechanics expansion
+
+Map headers refined to v1.3 with visual notes; story strengthened; overlay ready.
+
 ## v5.0 — Completion pass
 
-- Added `docs/COMPLETE_STATUS.md` — authoritative matrix of what is in the built ROM vs production limits
-- Added `tools/generate_layout_bridge.py` + layout bridge outputs path for geometry conversion
-- Added `data/species/DUAL_MODE.md` — stock FireRed vs expanded-dex modes
-- README / roadmap updated: no false claim of Gen9 battles or custom layout binaries; clear finish line for FireRed-base work
-- Continues v4.5 overlay as the real implementation path for names, encounters, Nova, gym parties
-
-## v4.5 — Real game implementation of design data
-
-Overlay injects mapsec, wild tables, gym/city text, trainer injector, Nova, headers; CI verifies.
-
-## v4.4 / v4.3
-
-Integration scaffolding and immersive trainer/Nova design data.
+Authoritative status matrix, layout bridge, dual-mode species docs.
 
 ## Earlier
 
