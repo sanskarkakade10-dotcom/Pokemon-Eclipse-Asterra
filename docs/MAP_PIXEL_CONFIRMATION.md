@@ -1,10 +1,10 @@
 # Map Pixel Confirmation — Official Asterra Region
 
-**Source of truth**: The provided Asterra Region pixel map image (attached to the project; titled "POKÉMON ECLIPSE — ASTERRA REGION" with Poké Ball icons and compass rose).
+**Source of truth**: The provided Asterra Region pixel map image (attached to the project; titled "POKÉMON ECLIPSE — ASTERRA REGION" with Poké Ball icons and compass rose). Latest attachment (2026-12-13) fully matches prior adaptations.
 
-All map data, headers (now v1.7), blockmaps, pret stubs, region docs, and story landmark ties are locked to this image.
+All map data, headers (now v1.7), blockmaps, pret stubs, region docs, and story landmark ties (including post-game) are locked to this image.
 
-## Confirmed Landmarks Matching the Image (v1.7 refinement)
+## Confirmed Landmarks Matching the Image (v1.7 refinement + v5.6 confirmation)
 
 - **Title banner** (top-left) with Poké Ball icons and "POKÉMON ECLIPSE — ASTERRA REGION".
 - **Compass rose** (top-right) indicating N/S/E/W orientation.
@@ -26,7 +26,7 @@ All map data, headers (now v1.7), blockmaps, pret stubs, region docs, and story 
 
 - Names, relative geography, and visual notes fully adapted into `data/maps/asterra_map_headers.json` (v1.7).
 - Blockmaps, pret map stubs, and connection validation exist for the early path and are being extended.
-- Story and event scripts (early + mid + late) reference the specific landmarks visible on the image.
+- Story and event scripts (early + mid + late + post-game) reference the specific landmarks visible on the image.
 - Full unique walkable geometry still requires the production layout.bin + tileset pipeline (documented in COMPLETE_STATUS).
 
 This confirmation ensures the built ROM and design data stay faithful to the provided official pixel map.
