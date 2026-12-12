@@ -1,5 +1,13 @@
 # Changelog
 
+## v5.6 — Post-game event stubs and residual Eclipse content
+
+- Added `data/scripts/postgame_events.md` with original pret-style stubs for residual legendary encounters (Celebi, Rayquaza, Darkrai, Giratina tied to Black Eclipse / Frostpeak / Duskwood / Celestia landmarks), Elite Four and gym rematches, and Eclipse Arena concept.
+- Reinforced strictly competitive non-supportive Nova even in post-game (races independently; no help).
+- Confirmed continued full adaptation of the latest provided official Asterra Region pixel map image into headers v1.7 and all story stubs.
+- Updated roadmap, status, README, and map confirmation docs.
+- Continues original Eclipse Cycle story, Pokémon sprites from pokesprite + PokéAPI bulk only, fully original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, and Journey-inspired QoL (Intensity scaling, Companion following, open Arena) adapted from the referenced journey-v1.0.3.gba.
+
 ## v5.5 — Map header refinement v1.7 and late-story expansion
 
 - Refined `data/maps/asterra_map_headers.json` to v1.7 with additional visual precision from the official Asterra Region pixel map image (title banner with Poké Balls, compass rose, specific building styles and colors, purple energy vortex and multi-towered castle details in Black Eclipse Zone, forest lakes, desert ruins, coastal lighthouses, island docks).
