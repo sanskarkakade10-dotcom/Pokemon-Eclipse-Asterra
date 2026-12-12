@@ -1,0 +1,44 @@
+{
+  "description": "Species expansion scaffold for Gen 1–9 in Asterra. Current pret/FireRed builds only include Gen 1. This file lists design targets for wild encounters, trainers, and starters so expansion (pokeemerald-expansion / custom firered dex) can be applied systematically.",
+  "status": "scaffold",
+  "sources": {
+    "sprites": [
+      "https://msikma.github.io/pokesprite/overview/dex-gen7.html",
+      "https://pokeapi.github.io/sprites/bulk.html"
+    ]
+  },
+  "playable_now": {
+    "note": "Stock FireRed species only",
+    "generations": [1]
+  },
+  "expansion_targets": {
+    "starters_by_gen": {
+      "1": ["Bulbasaur", "Charmander", "Squirtle"],
+      "2": ["Chikorita", "Cyndaquil", "Totodile"],
+      "3": ["Treecko", "Torchic", "Mudkip"],
+      "4": ["Turtwig", "Chimchar", "Piplup"],
+      "5": ["Snivy", "Tepig", "Oshawott"],
+      "6": ["Chespin", "Fennekin", "Froakie"],
+      "7": ["Rowlet", "Litten", "Popplio"],
+      "8": ["Grookey", "Scorbunny", "Sobble"],
+      "9": ["Sprigatito", "Fuecoco", "Quaxly"]
+    },
+    "zone_priority_species": {
+      "early_routes": ["Pidgey", "Rattata", "Oddish", "Bellsprout", "Nidoran", "Spearow", "Zigzagoon", "Starly", "Fletchling"],
+      "forests": ["Caterpie", "Weedle", "Paras", "Seedot", "Shroomish", "Sewaddle"],
+      "coastal": ["Tentacool", "Krabby", "Wingull", "Buizel", "Finneon"],
+      "highlands": ["Abra", "Geodude", "Meditite", "Spoink", "Roggenrola"],
+      "mountains_ice": ["Seel", "Swinub", "Snorunt", "Cubchoo", "Bergmite"],
+      "storm_electric": ["Pikachu", "Voltorb", "Electrike", "Shinx", "Joltik"],
+      "dusk_dark": ["Zubat", "Houndour", "Poochyena", "Purrloin", "Nickit"],
+      "fire_aurora": ["Growlithe", "Vulpix", "Numel", "Torkoal", "Litleo"],
+      "black_eclipse": ["Gastly", "Absol", "Duskull", "Litwick", "Honedge"]
+    }
+  },
+  "implementation_notes": [
+    "Link a Gen 1–9 capable base (e.g. pret expansion or CFRU-class system) before enabling non-Gen1 SPECIES_*.",
+    "Keep design JSON (encounters, trainers) as source of truth; generate C/JSON tables from it.",
+    "Sprites: download via tools/download_pokemon_sprites.py --asterra-core and --starters; convert with gbagfx.",
+    "Until expansion is linked, overlay continues to use Gen 1 substitutes for higher-gen design entries."
+  ]
+}
