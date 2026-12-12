@@ -1,46 +1,43 @@
 # Pokémon Eclipse — Asterra
 
-**Version 4.5 — Real game implementation of design data**
+**Version 5.0 — Completion pass (maximized FireRed implementation)**
 
-Original FireRed-based ROM-hack. CI builds pret/pokefirered and runs `tools/apply_asterra_overlay.sh` so the **built ROM** reflects Asterra data.
+Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a real pret overlay — not data-only docs.
 
-> This repository does **not** contain the original Pokémon FireRed ROM.
+> Does **not** contain the original FireRed ROM. CI clones pret/pokefirered, runs `tools/apply_asterra_overlay.sh`, and builds.
 
-## What is implemented in the game (built ROM)
+## Implemented in the built ROM (v5.0)
 
-When you build (Actions → Build GBA on this branch, or local overlay + make):
+- **Region names** from the official Asterra pixel map (towns, routes, caves, Black Eclipse Zone, …)
+- **Wild encounters** on multiple early routes + Verdant Forest (Gen 1 Asterra mix)
+- **Professor Lyra**, city renames, **gym leader names** (Aurelia → Helios)
+- **Rival Nova** (fixed name; party levels bumped via injector)
+- **Gym/rival party injection** toward Asterra Gen-1 level curve
+- Starter **Gen I–IX data headers** installed for expansion-ready builds
 
-1. **Region names** — Aster Haven, Eclipse Haven, Seabreeze City, Harbor City, Celestia Highlands, Stormpeak City, Twilight Town, Aurora City, Tidefall Island, Black Eclipse Zone, Glacier Pass, Snowcrest Cave, Verdant Forest, Routes 1–25 labels, etc.
-2. **Wild encounters** — Route 1/2/3/4/22 and Verdant Forest use Asterra Gen-1 tables (Oddish, Bellsprout, Nidoran, Spearow, …).
-3. **Professor Lyra** — Oak text replaced in map scripts.
-4. **Gym leader names** — Brock→Aurelia, Misty→Maren, Surge→Solene, Erika→Kael, Koga→Frost, Sabrina→Vesper, Blaine→Liora, Giovanni→Helios in map text/scripts.
-5. **Gym / rival parties** — `tools/inject_trainers_into_pret.py` rewrites pret trainer party sources toward Asterra level curve and Gen-1 teams; rival levels bumped (Nova progressive difficulty).
-6. **Rival identity** — Always **Nova** (defaults and intro prompts).
-7. **Headers** — Starter Gen I–IX tables + trainer party header installed under `include/asterra/`.
+## Design-complete (repo)
 
-## Still data / future binary work
+Full map headers & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs
 
-- **Unique map geometry** — Blockmaps and pret registration exist; ROM still uses Kanto layout binaries until layout.bin conversion.
-- **Gen 2–9 species in battles** — Scaffolded; needs species-expanded pret base. Design JSON already lists them.
-- **Original character pixel art** — Specs + prompt pipeline ready; not bundled as FireRed replacements.
+## Production limits (cannot be JSON’d away)
 
-See `docs/V4.4_FULL_INTEGRATION.md` and overlay script comments.
+See **`docs/COMPLETE_STATUS.md`**:
 
-## Sprites
+1. Unique walkable map geometry needs layout.bin + tilesets from blockmaps  
+2. Gen 2–9 in battles needs an expanded-dex pret base  
+3. Original character pixels need art production  
+4. Mega/Dynamax/Z need battle-engine work on an expanded base  
 
-- Pokémon: pokesprite + PokéAPI bulk only
-- Characters: original designs only (`data/characters/character_sprite_specs.json`)
-
-## How to build
+## Build
 
 ```bash
-git clone <pret> build/pokefirered
+# CI: Actions → Build GBA on this branch
+# Local:
+git clone https://github.com/pret/pokefirered.git build/pokefirered
 ./tools/apply_asterra_overlay.sh
-# then make inside build/pokefirered
+# make inside build/pokefirered after agbcc setup
 ```
 
-Or run the **Build GBA** workflow on branch `v4.0-third-gym-script-injection` (and other v4.* branches).
+## Pillars
 
-## Design pillars
-
-Original Asterra story · Competitive progressive Nova · Gen 1–9 design · Eclipse Mega/Dynamax/Z · Official pixel map geography · Journey-inspired QoL data
+Original Eclipse Cycle story · Competitive progressive Nova · Official Asterra map · Gen 1–9 design · Eclipse battle systems (design) · No FireRed character sprite reuse · Pokémon sprites from pokesprite + PokéAPI bulk only

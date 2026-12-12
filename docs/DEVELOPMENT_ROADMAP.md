@@ -1,23 +1,24 @@
 # Development Roadmap
 
-## v4.5 — Real game implementation
+## v5.0 — Completion pass
 
 **Status: current**
 
-Overlay and injector apply design data into pret at build time:
+Maximized implementation on stock pret/FireRed:
 
-- Map names, wild encounters, Lyra, gym leader names, Nova identity
-- Gym/rival party injection (Gen 1 legal Asterra curve)
-- CI verification of implemented changes
+- Overlay implements names, encounters, Lyra, gym names, Nova, party injection
+- Layout bridge generator for binary geometry path
+- Species dual-mode documentation
+- Authoritative `docs/COMPLETE_STATUS.md`
 
-## Remaining toward complete playable Asterra
+## Post-v5.0 production track
 
-1. Custom layout binaries from blockmaps (leave Kanto geometry)
-2. Species expansion base for Gen 2–9 in wild/trainer battles
-3. Original character sprite pixels wired into overworld/trainer OW graphics
-4. Story script injection for full Eclipse Cycle / Team Umbra events
-5. Eclipse battle mechanics (Mega / Dynamax / Z) engine hooks
+1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
+2. Adopt Gen 1–9 capable base; enable Mode B species
+3. Produce original character OW/battle sprites from prompts
+4. Story script.inc full Eclipse Cycle / Umbra pass
+5. Eclipse Mega / Dynamax / Z engine hooks
 
 ## Long-term goal
 
-Original Asterra story and region, multi-gen ecosystem, advanced battle systems, polished playable ROM distinct from FireRed.
+Playable Asterra ROM that is geographically, narratively, and mechanically distinct from FireRed end-to-end.
