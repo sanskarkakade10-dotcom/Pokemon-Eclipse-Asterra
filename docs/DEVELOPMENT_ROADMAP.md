@@ -1,8 +1,15 @@
 # Development Roadmap
 
-## v5.3 — Enhanced map adaptation confirmation and expanded early story scripts
+## v5.4 — Map header refinement v1.6 and mid-story expansion
 
 **Status: current**
+
+- Map headers refined to v1.6 with tighter visual notes locked to the official Asterra Region pixel map image (river with multiple bridges, temple stairs, purple mountains/castle, forest lakes, desert details, route specifics).
+- Mid-story event stubs added with original dialogue and landmark ties; competitive Nova remains strictly non-supportive.
+- MAP_PIXEL_CONFIRMATION.md updated for v1.6.
+- Continues overlay path for names/encounters; production track for geometry and expanded-dex remains.
+
+## v5.3 — Enhanced map adaptation confirmation and expanded early story scripts
 
 - Map headers refined to v1.5 with tighter visual notes locked to the official Asterra Region pixel map image (river, purple Black Eclipse castle/field, temple, lighthouses, forests, desert, islands, compass).
 - Early story event stubs expanded with original dialogue and landmark ties; competitive Nova remains strictly non-supportive.
@@ -26,7 +33,7 @@ Maximized implementation on stock pret/FireRed:
 - Species dual-mode documentation
 - Authoritative `docs/COMPLETE_STATUS.md`
 
-## Post-v5.3 production track
+## Post-v5.4 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species

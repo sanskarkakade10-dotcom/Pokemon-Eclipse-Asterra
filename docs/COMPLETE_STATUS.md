@@ -1,12 +1,12 @@
-# Asterra — Complete Status (v5.3)
+# Asterra — Complete Status (v5.4)
 
 ## What \"complete\" means on a FireRed (pret) base
 
-This project is **design-complete** and **overlay-complete** for everything a stock pret/pokefirered tree can accept without replacing the engine. Map headers are now at v1.5 with full visual notes locked to the official Asterra Region pixel map image.
+This project is **design-complete** and **overlay-complete** for everything a stock pret/pokefirered tree can accept without replacing the engine. Map headers are now at v1.6 with full visual notes locked to the official Asterra Region pixel map image.
 
 | System | In data | In overlay / built ROM | Needs external base |
 |--------|---------|------------------------|---------------------|
-| Official Asterra map **names** + visual notes | Yes (v1.5) | **Yes** | — |
+| Official Asterra map **names** + visual notes | Yes (v1.6) | **Yes** | — |
 | Wild encounters (Gen 1 tables, multi-route) | Yes | **Yes** | — |
 | Professor Lyra, city text, gym **names** | Yes | **Yes** | — |
 | Rival **Nova** identity | Yes | **Yes** | — |
@@ -17,7 +17,7 @@ This project is **design-complete** and **overlay-complete** for everything a st
 | Gen **2–9 species** in wild/trainer battles | Scaffold | Gen1 substitutes in ROM | pokeemerald-expansion / CFRU-class dex |
 | Original **character pixels** | Specs + prompts | Not replacing OW graphics packs | Art production + gbagfx |
 | Mega / Dynamax / Z as Eclipse systems | Design docs + JSON | Not in battle engine | Engine expansion |
-| Full Eclipse Cycle / Umbra **story scripts** | Script stubs | Partial text renames | Full script.inc rewrite |
+| Full Eclipse Cycle / Umbra **story scripts** | Script stubs (early + mid) | Partial text renames | Full script.inc rewrite |
 | Journey-inspired QoL (scaling, following) | Design docs | Not in engine | Expanded base + engine hooks |
 
 ### Hard limits (cannot be removed by more JSON)
@@ -29,7 +29,7 @@ This project is **design-complete** and **overlay-complete** for everything a st
 ### What you should treat as finished
 
 - Region identity in the built ROM (names, early–mid wild tables, Lyra, Nova, gym leader names, harder rival/gym parties).
-- Full design package: map (with visual fidelity to official pixel map image), story, trainers, Nova curve, sprites sources, Eclipse mechanics design, Journey QoL design.
+- Full design package: map (with visual fidelity to official pixel map image at v1.6), story, trainers, Nova curve, sprites sources, Eclipse mechanics design, Journey QoL design.
 - CI build of a non-vanilla `.gba` with verified overlay.
 
 ### What remains as production work (not design)
