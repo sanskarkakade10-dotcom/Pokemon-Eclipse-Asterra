@@ -1,5 +1,5 @@
 {
-  "description": "Gym Leaders aligned to the official Asterra Region pixel map. Each major city/zone hosts one Gym. Story remains original to the Eclipse Cycle; leaders are not reskins of Kanto leaders. First, second, and third Gym teams detailed for playability.",
+  "description": "Gym Leaders aligned to the official Asterra Region pixel map. Each major city/zone hosts one Gym. Story remains original to the Eclipse Cycle; leaders are not reskins of Kanto leaders. First through fourth Gym teams detailed for playability.",
   "gyms": [
     {
       "id": 1,
@@ -50,7 +50,12 @@
       "type": "Steel",
       "badge": "Anchor Badge",
       "theme": "Port industry and Eclipse-affected machinery",
-      "notes": "Major southeastern port with lighthouse."
+      "notes": "Major southeastern port with lighthouse on the official pixel map. Sample Gen 1 Steel team for current playability.",
+      "team": [
+        {"species": "Magnemite", "level": 24, "moves": ["Tackle", "Thunder Shock", "Sonic Boom"]},
+        {"species": "Magnemite", "level": 25, "moves": ["Tackle", "Thunder Shock", "Supersonic"]},
+        {"species": "Magneton", "level": 26, "moves": ["Thunder Shock", "Sonic Boom", "Thunder Wave"]}
+      ]
     },
     {
       "id": 5,
