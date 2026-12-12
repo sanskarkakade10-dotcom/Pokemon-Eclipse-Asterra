@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 4.2 — Full Gym path and Elite Four scaffolding**
+**Version 4.3 — Immersive trainers, progressive Nova, original sprites, level design**
 
 Original FireRed-based ROM-hack project set in the **Asterra** region.
 
@@ -8,33 +8,35 @@ Original FireRed-based ROM-hack project set in the **Asterra** region.
 
 ## Official map
 
-The official Asterra Region pixel map is the geography source of truth. All locations (Aster Haven, Eclipse Haven, Frostpeak Mountains, Iceveil Town, Snowcrest Cave, Black Eclipse Zone, Crystalwood Forest, Celestia Highlands, Sunspire Desert, Azure Marshes, Duskwood, Tidefall Island, Mistral Isle, and the full route network) are documented in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`. Blockmaps, playable layouts, and pret stubs exist for the early path and full region draft.
+The official Asterra Region pixel map is the geography source of truth. All locations (Aster Haven, Eclipse Haven, Frostpeak Mountains, Iceveil Town, Snowcrest Cave, Black Eclipse Zone, Crystalwood Forest, Celestia Highlands, Sunspire Desert, Azure Marshes, Duskwood, Tidefall Island, Mistral Isle, and the full route network) are documented in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`. Blockmaps, playable layouts, and pret stubs exist for the early path and full region.
 
-## What is different in the current ROM build
+## What is different in the current data / ROM path
 
-On the v4.0 branch (or after merge):
+On the v4.0 branch:
 
-1. **Location names** — expanded set matching the official map (including Snowcrest Cave, Glacier Pass, Iceveil Town, Frostpeak Mountains, Routes 2–19, etc.).
-2. **Route 1** — wild Pokémon include Oddish, Bellsprout, Nidoran, Spearow.
-3. **Flavor text** — Aster Haven / Professor Lyra in opening-area text where patched.
-4. **Data layer** — Full gym scripts through eighth Gym, Elite Four stubs, NPC trainers, scaling stubs, and map headers fully adapted from the pixel map.
+1. **Location names** — full official map set.
+2. **Route 1** — wild encounters mixed for Asterra flavor.
+3. **Flavor text** — Aster Haven / Professor Lyra where patched.
+4. **Full Gym path (1–8)** with progressive Gen 1–9 design teams and level curve.
+5. **Expanded NPC trainers** across routes and cities with Gen 1–9 teams and original sprite IDs.
+6. **Progressive Nova** teams from starter fight through Champion (strictly competitive).
+7. **Original character sprite specs** for player, Nova, Lyra, all Gym Leaders, Elite Four, Team Umbra, and key NPCs.
+8. **Level scaling philosophy** and Eclipse Intensity stub (Journey-inspired).
 
-Map geometry remains based on Kanto layouts for now in the built ROM; full custom blockmaps and pret map registration are prepared for the next integration phase.
+Map geometry in the built ROM is still Kanto-based until layout binaries are fully integrated; all design data is ready for that step.
 
 ## Sprites
 
-- **Pokémon**: Use https://msikma.github.io/pokesprite/overview/dex-gen7.html and https://pokeapi.github.io/sprites/bulk.html
-- **Characters** (player, Nova, Lyra, Gym Leaders, Team Umbra, NPCs): original designs only. Do not reuse FireRed sprites.
-
-See `docs/SPRITES_AND_ASSETS.md` and `tools/download_pokemon_sprites.py`.
+- **Pokémon**: https://msikma.github.io/pokesprite/overview/dex-gen7.html and https://pokeapi.github.io/sprites/bulk.html only.
+- **Characters / trainers**: Fully original designs only (see `data/characters/character_sprite_specs.json`). No FireRed reuse.
 
 ## Design pillars
 
-- Completely original Asterra region and Eclipse Cycle story (not a Kanto retelling).
-- Competitive rival **Nova** who does not support the player.
+- Completely original Asterra region and Eclipse Cycle story.
+- Competitive rival **Nova** who never supports the player and gets progressively harder.
 - Pokémon from Generations 1–9.
 - Mega Evolution, Dynamax/Gigantamax, and Z-Moves as original Eclipse systems.
-- Mechanisms adapted from Journey ROM hack (scaling, following Pokémon, open-world QoL) while preserving original story and map.
+- Journey-inspired QoL (scaling, following Pokémon, open-world flexibility) without changing story or map identity.
 
 ## How to build
 
@@ -44,4 +46,4 @@ See `docs/SPRITES_AND_ASSETS.md` and `tools/download_pokemon_sprites.py`.
 
 ## Honest status
 
-v2.6 introduced the first visible ROM changes. Subsequent versions expand data, scripts, and map adaptation to the full official pixel map. Current focus: concrete full Gym progression (1–8), Elite Four scaffolding, NPC teams, and mechanics stubs toward a playable RC covering Aster Haven through Black Eclipse approaches and League.
+v2.6 introduced the first visible ROM changes. v4.3 locks immersive trainer, level, and sprite design on top of the full Gym path and official map data. Next: pret table injection, original sprite production, and full custom map layout binaries for a playable RC that no longer feels like Kanto.
