@@ -1,53 +1,46 @@
 # Pokémon Eclipse — Asterra
 
-**Version 4.4 — Full integration pass (trainers, sprites, maps, species)**
+**Version 4.5 — Real game implementation of design data**
 
-Original FireRed-based ROM-hack project set in the **Asterra** region.
+Original FireRed-based ROM-hack. CI builds pret/pokefirered and runs `tools/apply_asterra_overlay.sh` so the **built ROM** reflects Asterra data.
 
-> This repository does **not** contain the original Pokémon FireRed ROM. CI builds against pret/pokefirered and applies Asterra overlays.
+> This repository does **not** contain the original Pokémon FireRed ROM.
 
-## Official map
+## What is implemented in the game (built ROM)
 
-The official Asterra Region pixel map is the geography source of truth. Headers, blockmaps, playable layouts, and pret registration cover the full region. Early-path pret map.json stubs are complete; mid/late maps are registered for progressive layout binary integration.
+When you build (Actions → Build GBA on this branch, or local overlay + make):
 
-## v4.4 integration package
+1. **Region names** — Aster Haven, Eclipse Haven, Seabreeze City, Harbor City, Celestia Highlands, Stormpeak City, Twilight Town, Aurora City, Tidefall Island, Black Eclipse Zone, Glacier Pass, Snowcrest Cave, Verdant Forest, Routes 1–25 labels, etc.
+2. **Wild encounters** — Route 1/2/3/4/22 and Verdant Forest use Asterra Gen-1 tables (Oddish, Bellsprout, Nidoran, Spearow, …).
+3. **Professor Lyra** — Oak text replaced in map scripts.
+4. **Gym leader names** — Brock→Aurelia, Misty→Maren, Surge→Solene, Erika→Kael, Koga→Frost, Sabrina→Vesper, Blaine→Liora, Giovanni→Helios in map text/scripts.
+5. **Gym / rival parties** — `tools/inject_trainers_into_pret.py` rewrites pret trainer party sources toward Asterra level curve and Gen-1 teams; rival levels bumped (Nova progressive difficulty).
+6. **Rival identity** — Always **Nova** (defaults and intro prompts).
+7. **Headers** — Starter Gen I–IX tables + trainer party header installed under `include/asterra/`.
 
-| Step | Status in repo |
-|------|----------------|
-| Pret trainer/script injection | `tools/generate_pret_trainers.py` + `data/pret_injection/trainers/` |
-| Original character sprites | Specs v2.0 + expanded prompt generator → `graphics/characters/prompts/` |
-| Unique map layouts | Blockmaps + pret registration for all major cities/Gyms/League; early-path stubs ready |
-| Gen 2–9 species expansion | `data/species/asterra_species_expansion.json` scaffold + sprite download flags |
+## Still data / future binary work
 
-## What the overlay changes today
+- **Unique map geometry** — Blockmaps and pret registration exist; ROM still uses Kanto layout binaries until layout.bin conversion.
+- **Gen 2–9 species in battles** — Scaffolded; needs species-expanded pret base. Design JSON already lists them.
+- **Original character pixel art** — Specs + prompt pipeline ready; not bundled as FireRed replacements.
 
-1. Map section display names (Aster Haven, Eclipse Haven, … Black Eclipse Zone)
-2. Route 1 / Route 2 / Verdant Forest wild tables
-3. Aster Haven / Professor Lyra text
-4. Rival fixed as **Nova**
-
-Trainer parties, Nova progressive fights, and full custom geometry apply when injection outputs are linked into the pret tree at build time (see `docs/V4.4_FULL_INTEGRATION.md`).
+See `docs/V4.4_FULL_INTEGRATION.md` and overlay script comments.
 
 ## Sprites
 
-- **Pokémon**: https://msikma.github.io/pokesprite/overview/dex-gen7.html and https://pokeapi.github.io/sprites/bulk.html only
-- **Characters / trainers**: Original only — `data/characters/character_sprite_specs.json` + `tools/generate_character_sprite_prompts.py`
-
-## Design pillars
-
-- Original Asterra region and Eclipse Cycle story
-- Competitive rival Nova (progressively harder; never supportive)
-- Gen 1–9 ecosystem (Gen 1 playable now; expansion scaffolded)
-- Mega / Dynamax / Z-Moves as Eclipse systems
-- Journey-inspired QoL without changing story or map identity
+- Pokémon: pokesprite + PokéAPI bulk only
+- Characters: original designs only (`data/characters/character_sprite_specs.json`)
 
 ## How to build
 
-1. Actions → Build GBA on this branch, or
-2. Clone pret/pokefirered into `build/pokefirered`, run `./tools/apply_asterra_overlay.sh`, run trainer generator, then `make`
+```bash
+git clone <pret> build/pokefirered
+./tools/apply_asterra_overlay.sh
+# then make inside build/pokefirered
+```
 
-## Docs
+Or run the **Build GBA** workflow on branch `v4.0-third-gym-script-injection` (and other v4.* branches).
 
-- `docs/V4.4_FULL_INTEGRATION.md` — how the four steps are applied
-- `docs/TRAINER_AND_LEVEL_DESIGN.md` — level curve and trainer philosophy
-- `docs/ASTERRA_REGION.md` — map geography
+## Design pillars
+
+Original Asterra story · Competitive progressive Nova · Gen 1–9 design · Eclipse Mega/Dynamax/Z · Official pixel map geography · Journey-inspired QoL data

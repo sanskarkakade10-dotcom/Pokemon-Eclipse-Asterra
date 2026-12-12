@@ -1,18 +1,25 @@
 # Changelog
 
-## v4.4 — Full integration pass (trainers, sprites, maps, species)
+## v4.5 — Real game implementation of design data
 
-- Added `tools/generate_pret_trainers.py` and `data/pret_injection/trainers/` (parties, defs, script stubs, flags) for Gym / NPC / Nova injection into pret.
-- Expanded `tools/generate_character_sprite_prompts.py` for full v2.0 character set (Gym Leaders, E4, Umbra, priority NPCs).
-- Expanded pret map registration and INDEX for Seabreeze through League / Black Eclipse Zone (early-path stubs remain fully detailed).
-- Added `data/species/asterra_species_expansion.json` (Gen 1–9 starters, zone priority species, implementation notes).
-- Added `docs/V4.4_FULL_INTEGRATION.md` describing how all four steps are applied.
-- Updated README and roadmap. Continues original story, competitive progressive Nova, official pixel map, specified sprite sources.
+- **`tools/apply_asterra_overlay.sh` v4.5** now implements (not only documents):
+  - Expanded mapsec renames (caves, routes, islands, Black Eclipse Zone, …)
+  - Wild encounters on Route 1/2/3/4/22 + Verdant Forest
+  - Gym leader display name swaps in all map text/scripts
+  - City/professor renames across `data/maps/**/text.inc` and `scripts.inc`
+  - Calls **`tools/inject_trainers_into_pret.py`** to patch gym/rival parties in pret trainer sources
+  - Installs `include/asterra/*` headers and copies pret_injection metadata into the build tree
+- Added `tools/inject_trainers_into_pret.py` (Aurelia…Helios parties + Nova level bumps)
+- Added `src/trainers/asterra_trainer_parties.h`
+- CI: builds on `v4.*` branches; verifies Aster Haven, Eclipse Haven, Seabreeze, Black Eclipse Zone, Oddish/Bellsprout, asterra headers
+- README updated to list what the **built ROM** actually changes
 
-## v4.3 — Immersive trainers, progressive Nova, original sprites, level design
+## v4.4 — Full integration pass (scaffolding)
 
-- Expanded gym/NPC/Nova trainer data, character sprite specs v2.0, scaling, TRAINER_AND_LEVEL_DESIGN.md.
+Trainer generator, sprite prompts, map registration, species expansion scaffold.
+
+## v4.3 — Immersive trainer/Nova/level design data
 
 ## Earlier
 
-See git history for v4.2 and prior.
+See git history.

@@ -2,7 +2,7 @@ name: Build GBA
 
 on:
   push:
-    branches: [main, 'v2.*', 'v0.2-starter-system', 'test/**']
+    branches: [main, 'v2.*', 'v3.*', 'v4.*', 'v0.2-starter-system', 'test/**']
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -30,9 +30,10 @@ jobs:
           ./build.sh
           ./install.sh ../pokefirered
 
-      - name: Apply Asterra real pret overlay
+      - name: Apply Asterra real pret overlay (v4.5 full implementation)
         run: |
           chmod +x tools/apply_asterra_overlay.sh
+          chmod +x tools/inject_trainers_into_pret.py || true
           ./tools/apply_asterra_overlay.sh
 
       - name: Validate map headers (data-driven design)
@@ -51,11 +52,21 @@ jobs:
             echo "No asterra_map_headers.json; skipping design validation"
           fi
 
-      - name: Verify overlay changed pret data
+      - name: Verify overlay implemented game data
         run: |
+          set -e
           grep -q "ASTER HAVEN" build/pokefirered/src/data/region_map/region_map_sections.json
+          grep -q "ECLIPSE HAVEN" build/pokefirered/src/data/region_map/region_map_sections.json
+          grep -q "SEABREEZE CITY" build/pokefirered/src/data/region_map/region_map_sections.json
+          grep -q "BLACK ECLIPSE ZONE" build/pokefirered/src/data/region_map/region_map_sections.json
           grep -q "SPECIES_ODDISH" build/pokefirered/src/data/wild_encounters.json
-          echo "Overlay verification passed (ASTER HAVEN + Oddish on Route 1)"
+          grep -q "SPECIES_BELLSPROUT" build/pokefirered/src/data/wild_encounters.json
+          test -f build/pokefirered/include/asterra/starter_sets.h
+          test -f build/pokefirered/include/asterra/rival_logic.h
+          echo "Overlay verification passed:"
+          echo "  - Region names (Aster Haven, Eclipse Haven, Seabreeze, Black Eclipse Zone)"
+          echo "  - Wild encounters (Oddish, Bellsprout)"
+          echo "  - Asterra headers installed"
 
       - name: Build Asterra GBA image
         working-directory: build/pokefirered
