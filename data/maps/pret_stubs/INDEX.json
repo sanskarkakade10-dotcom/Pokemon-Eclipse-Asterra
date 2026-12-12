@@ -1,0 +1,17 @@
+{
+  "version": "4.2-pret-stubs",
+  "description": "pret-compatible map.json stubs for early path (11 maps)",
+  "maps": [
+    {"id": "MAP_ASTER_HAVEN", "folder": "AsterHaven", "path": "data/maps/pret_stubs/AsterHaven/map.json", "layout": "LAYOUT_ASTER_HAVEN", "width": 32, "height": 24},
+    {"id": "MAP_ROUTE1", "folder": "Route1", "path": "data/maps/pret_stubs/Route1/map.json", "layout": "LAYOUT_ROUTE1", "width": 48, "height": 24},
+    {"id": "MAP_ECLIPSE_HAVEN", "folder": "EclipseHaven", "path": "data/maps/pret_stubs/EclipseHaven/map.json", "layout": "LAYOUT_ECLIPSE_HAVEN", "width": 40, "height": 32},
+    {"id": "MAP_ASTER_HAVEN_PLAYER_HOME", "folder": "AsterHaven_PlayerHome", "layout": "LAYOUT_ASTER_HAVEN_PLAYER_HOME", "width": 20, "height": 14},
+    {"id": "MAP_ASTER_HAVEN_NOVA_HOME", "folder": "AsterHaven_NovaHome", "layout": "LAYOUT_ASTER_HAVEN_NOVA_HOME", "width": 20, "height": 14},
+    {"id": "MAP_ASTER_HAVEN_LYRA_LAB", "folder": "AsterHaven_LyraLab", "layout": "LAYOUT_ASTER_HAVEN_LYRA_LAB", "width": 24, "height": 16},
+    {"id": "MAP_ASTER_HAVEN_POKECENTER", "folder": "AsterHaven_PokemonCenter", "layout": "LAYOUT_ASTER_HAVEN_POKECENTER", "width": 20, "height": 14},
+    {"id": "MAP_ASTER_HAVEN_MART", "folder": "AsterHaven_Mart", "layout": "LAYOUT_ASTER_HAVEN_MART", "width": 20, "height": 14},
+    {"id": "MAP_ECLIPSE_HAVEN_POKECENTER", "folder": "EclipseHaven_PokemonCenter", "layout": "LAYOUT_ECLIPSE_HAVEN_POKECENTER", "width": 20, "height": 14},
+    {"id": "MAP_ECLIPSE_HAVEN_MART", "folder": "EclipseHaven_Mart", "layout": "LAYOUT_ECLIPSE_HAVEN_MART", "width": 20, "height": 14},
+    {"id": "MAP_ECLIPSE_HAVEN_GYM", "folder": "EclipseHaven_Gym", "layout": "LAYOUT_ECLIPSE_HAVEN_GYM", "width": 24, "height": 18}
+  ]
+}
