@@ -1,14 +1,14 @@
 # Pokémon Eclipse — Asterra
 
-**Version 5.1 — Map refinement and mechanics expansion**
+**Version 5.2 — Full map header restoration and landmark-locked story**
 
 Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a real pret overlay — not data-only docs.
 
 > Does **not** contain the original FireRed ROM. CI clones pret/pokefirered, runs `tools/apply_asterra_overlay.sh`, and builds.
 
-## Implemented in the built ROM (v5.1)
+## Implemented in the built ROM (v5.2)
 
-- **Region names** from the official Asterra pixel map (towns, routes, caves, Black Eclipse Zone, …) with refined visual matching
+- **Region names** from the official Asterra pixel map (all towns, routes 1–19, caves, forests, desert, Black Eclipse Zone, islands) with full visual notes locked to the provided image
 - **Wild encounters** on multiple early routes + Verdant Forest (Gen 1 Asterra mix); additional route tables scaffolded
 - **Professor Lyra**, city renames, **gym leader names** (Aurelia → Helios)
 - **Rival Nova** (fixed name; party levels bumped via injector)
@@ -17,7 +17,7 @@ Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a 
 
 ## Design-complete (repo)
 
-Full map headers (v1.3 with visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs
+Full map headers (v1.4 with visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs
 
 ## Production limits (cannot be JSON’d away)
 
@@ -25,7 +25,7 @@ See **`docs/COMPLETE_STATUS.md`**:
 
 1. Unique walkable map geometry needs layout.bin + tilesets from blockmaps  
 2. Gen 2–9 in battles needs an expanded-dex pret base  
-3. Original character pixels need art production  
+3. Original character pixels need art production (Pokémon sprites: pokesprite + PokéAPI bulk only)  
 4. Mega/Dynamax/Z need battle-engine work on an expanded base  
 
 ## Build
@@ -40,4 +40,4 @@ git clone https://github.com/pret/pokefirered.git build/pokefirered
 
 ## Pillars
 
-Original Eclipse Cycle story · Competitive progressive Nova · Official Asterra map (fully adapted from provided pixel map image) · Gen 1–9 design · Eclipse battle systems (design) · No FireRed character sprite reuse · Pokémon sprites from pokesprite + PokéAPI bulk only
+Original Eclipse Cycle story · Competitive progressive Nova (never supportive) · Official Asterra map (fully adapted from provided pixel map image) · Gen 1–9 design · Eclipse battle systems (design) · No FireRed character sprite reuse · Pokémon sprites from pokesprite + PokéAPI bulk only
