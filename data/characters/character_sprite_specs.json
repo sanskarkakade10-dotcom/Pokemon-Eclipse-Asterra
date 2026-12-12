@@ -1,30 +1,136 @@
 {
-  "version": "1.0",
-  "style_notes": "Clean GBA-era pixel art matching the official Asterra Region pixel map aesthetic. Distinct silhouettes, region-appropriate clothing, no FireRed/LeafGreen character reuse or close imitation. Competitive / scientific / regional identity.",
+  "version": "2.0",
+  "style_notes": "Clean GBA-era pixel art matching the official Asterra Region pixel map aesthetic. Distinct silhouettes, region-appropriate clothing and color accents, no FireRed/LeafGreen character reuse or close imitation. Competitive, scientific, and regional identity. All trainers and key NPCs require original overworld + battle sprites.",
+  "pokemon_sprite_sources": [
+    "https://msikma.github.io/pokesprite/overview/dex-gen7.html",
+    "https://pokeapi.github.io/sprites/bulk.html"
+  ],
   "characters": {
     "protagonist_male": {
       "role": "player",
-      "description": "Young trainer from Aster Haven. Practical layered clothing in earth and blue tones, short hair, determined expression. Overworld, front, and back sprites required."
+      "sprite_id": "player_m",
+      "description": "Young trainer from Aster Haven. Practical layered clothing in earth and blue tones, short hair, determined expression. Overworld (4-dir), front, back required."
     },
     "protagonist_female": {
       "role": "player",
-      "description": "Young trainer from Aster Haven. Practical layered clothing in earth and teal tones, ponytail, determined expression. Overworld, front, and back sprites required."
+      "sprite_id": "player_f",
+      "description": "Young trainer from Aster Haven. Practical layered clothing in earth and teal tones, ponytail, determined expression. Overworld (4-dir), front, back required."
     },
     "nova": {
       "role": "rival",
-      "description": "Competitive childhood acquaintance. Sharp features, darker color palette (black/deep purple accents), confident/smirking expression. Clothing suggests ambition rather than friendship. Never supportive pose."
+      "sprite_id": "nova",
+      "description": "Competitive childhood acquaintance. Sharp features, darker palette (black / deep purple / slate), confident or smirking expression. Clothing suggests ambition, not friendship. Never supportive pose or soft expression. Variants: early, mid, Champion."
     },
     "professor_lyra": {
       "role": "professor",
+      "sprite_id": "lyra",
       "description": "Asterra researcher. Lab coat over regional attire, glasses, focused scientific appearance. Neutral professional expression."
     },
     "gym_leaders": {
-      "note": "One per major city / ecological zone. Designs should reflect local environment (forest, desert, mountain, marsh, coastal, highland, eclipse)."
+      "aurelia": {
+        "sprite_id": "gym_aurelia",
+        "city": "Eclipse Haven",
+        "type": "Water",
+        "description": "River-city leader. Flowing blue-teal garments, calm but firm expression, subtle current motifs. Reflects Eclipse-influenced waters."
+      },
+      "maren": {
+        "sprite_id": "gym_maren",
+        "city": "Seabreeze City",
+        "type": "Flying",
+        "description": "Coastal/lighthouse leader. Wind-swept hair, light layered cloak, confident open stance. Sea and sky colors."
+      },
+      "solene": {
+        "sprite_id": "gym_solene",
+        "city": "Celestia Highlands",
+        "type": "Psychic",
+        "description": "Highland temple leader. Robes with star/eclipse embroidery, serene intense gaze, elevated posture."
+      },
+      "kael": {
+        "sprite_id": "gym_kael",
+        "city": "Harbor City",
+        "type": "Steel",
+        "description": "Port industry leader. Practical coat with metallic accents, gloves, determined engineer aesthetic."
+      },
+      "frost": {
+        "sprite_id": "gym_frost",
+        "city": "Iceveil Town",
+        "type": "Ice",
+        "description": "Mountain isolation leader. Heavy layered winter gear in white/ice-blue, stoic expression, snow motifs."
+      },
+      "vesper": {
+        "sprite_id": "gym_vesper",
+        "city": "Stormpeak City",
+        "type": "Electric",
+        "description": "Storm-city leader. Dark clothing with electric accents, dynamic pose, charged atmosphere."
+      },
+      "liora": {
+        "sprite_id": "gym_liora",
+        "city": "Twilight Town",
+        "type": "Dark",
+        "description": "Eastern coastal dusk leader. Shadowed palette, elegant but sharp silhouette, eclipse-myth motifs."
+      },
+      "helios": {
+        "sprite_id": "gym_helios",
+        "city": "Aurora City",
+        "type": "Fire",
+        "description": "Northern light/fire leader. Warm palette with dawn accents, strong upright stance, solar-eclipse dual theme."
+      }
+    },
+    "elite_four": {
+      "umbra_echo": {
+        "sprite_id": "e4_umbra_echo",
+        "theme": "Dark/Ghost",
+        "description": "Shadow of Team Umbra ideology. Cloaked, intense, Eclipse artifact details."
+      },
+      "cycle_keeper": {
+        "sprite_id": "e4_cycle_keeper",
+        "theme": "Psychic/Rock",
+        "description": "Ancient ruins scholar-warrior. Stone and psychic motifs, measured presence."
+      },
+      "frostveil": {
+        "sprite_id": "e4_frostveil",
+        "theme": "Ice/Water",
+        "description": "Mountain and glacier embodiment. Cold palette, flowing ice-water design."
+      },
+      "dawnflare": {
+        "sprite_id": "e4_dawnflare",
+        "theme": "Fire/Electric",
+        "description": "Light and storm duality. Dynamic warm/electric accents, high energy silhouette."
+      }
     },
     "team_umbra": {
-      "grunt": "Dark cloaks with subtle eclipse motifs, practical rather than cartoonish.",
-      "admin": "More elaborate gear, visible Eclipse artifacts.",
-      "leader": "Distinct silhouette, controlled intensity."
+      "grunt": {
+        "sprite_id": "umbra_grunt",
+        "description": "Dark practical cloaks with subtle eclipse motifs. Not cartoonish; competent field agents."
+      },
+      "admin": {
+        "sprite_id": "umbra_admin",
+        "description": "More elaborate gear, visible Eclipse artifacts, higher status bearing."
+      },
+      "leader": {
+        "sprite_id": "umbra_leader",
+        "description": "Distinct controlled silhouette, intense presence, Cycle-ideology focus."
+      }
+    },
+    "npc_classes": {
+      "note": "All named NPC trainers (Youngster, Hiker, Bird Keeper, Psychic, Sailor, Skier, Ace Trainer, Hex Maniac, etc.) require unique or class-consistent original sprites matching Asterra aesthetic. No FireRed defaults.",
+      "priority_named": [
+        "npc_youngster_kai",
+        "npc_hiker_rook",
+        "npc_bird_gale",
+        "npc_psychic_astra",
+        "npc_sailor_tide",
+        "npc_skier_rime",
+        "npc_ace_eclipse",
+        "npc_hex_nyx",
+        "umbra_grunt_shade",
+        "umbra_admin_obsidian"
+      ]
     }
+  },
+  "generation_pipeline": {
+    "prompts": "tools/generate_character_sprite_prompts.py",
+    "stubs": "tools/generate_character_sprite_stubs.py",
+    "output_dirs": ["graphics/characters/", "graphics/trainers/"]
   }
 }
