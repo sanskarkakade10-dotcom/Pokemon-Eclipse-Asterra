@@ -8,6 +8,17 @@ The region begins in the quiet settlement of **Aster Haven** and gradually expan
 
 This document is the geography source of truth. It is derived from the official Asterra Region pixel map and supersedes earlier provisional names.
 
+## Critical implementation note — size vs FireRed
+
+**The official Asterra pixel map is larger and topologically different from stock FireRed Kanto.**
+
+- It is not a 1:1 remap of Pallet / Viridian / Pewter / Cerulean geometry.
+- Name overlays alone on Kanto map IDs will always feel like the original game.
+- Full redesign of map headers, connections, blockmaps, region map graphic, and warp tables is required.
+- See `docs/MAP_REDESIGN.md` for the locked design decision and phases.
+
+Map IDs in `data/maps/asterra_map_headers.json` are **Asterra-local unique IDs**. Final ROM integration expands pret map tables rather than forcing Kanto layout sizes.
+
 ## Official geography (pixel map)
 
 The region is a large island with surrounding smaller islands. Major features from north to south and west to east:
@@ -115,6 +126,8 @@ The first significant settlement after Aster Haven. It is the first major story 
 - Map headers, connections, and warps are defined in `data/maps/asterra_map_headers.json`.
 - Connection graph and progression order are maintained there for stub generation and ROM integration.
 - Visual style follows Generation III pixel-art conventions (FireRed base).
-- New maps replace or overlay corresponding Kanto map IDs only where the overlay tooling requires it; new unique map IDs are preferred for Asterra content.
+- **All outdoor maps use Asterra-unique geometry** (`geometry: "asterra_unique"`). Do not assume Kanto tile dimensions.
+- New maps use unique map IDs; pret map tables are expanded at integration time.
+- Full redesign plan: `docs/MAP_REDESIGN.md`.
 
-Exact layout IDs, event scripts, and encounter tables are added progressively through the v1.x implementation branches.
+Exact layout IDs, event scripts, and encounter tables are added progressively. Playable path priority: Aster Haven → Route 1 → Eclipse Haven (Gym 1) → Seabreeze path (Gym 2) → Celestia (Gym 3) → Harbor (Gym 4) → remaining region and Black Eclipse Zone.
