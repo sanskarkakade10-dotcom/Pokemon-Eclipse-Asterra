@@ -1,5 +1,13 @@
 # Changelog
 
+## v5.3 — Enhanced map adaptation confirmation and expanded early story scripts
+
+- Refined `data/maps/asterra_map_headers.json` to v1.5 with tighter visual notes locked to the official Asterra Region pixel map image (central river conduit with bridges, purple Black Eclipse energy field and dark castle, Celestia temple stairs, coastal lighthouses, forests, desert ruins, islands, compass rose).
+- Expanded `data/scripts/early_story_events.md` with more detailed original pret-style stubs for Aster Haven wake-up, Lyra intro, competitive Nova challenge, and Route 1 Eclipse anomaly (purple shimmer near the river; Nova races ahead to claim credit; no support).
+- Added `docs/MAP_PIXEL_CONFIRMATION.md` confirming 100% adaptation of the provided pixel map image as geography source of truth.
+- Updated roadmap, complete status, and README for continued production track.
+- Continues original Eclipse Cycle story, strictly competitive non-supportive Nova, Pokémon sprites from pokesprite + PokéAPI bulk only, fully original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, and Journey-inspired QoL.
+
 ## v5.2 — Full map header restoration and landmark-locked story
 
 - Restored and expanded `data/maps/asterra_map_headers.json` to v1.4 with all major locations from the official Asterra Region pixel map image, including visual notes (central river, Celestia temple, lighthouses, Black Eclipse purple field/castle, forests, desert, islands, routes 1–19).
