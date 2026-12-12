@@ -1,12 +1,12 @@
 # Pokémon Eclipse — Asterra
 
-**Version 5.5 — Map header refinement v1.7 and late-story expansion**
+**Version 5.6 — Post-game event stubs and residual Eclipse content**
 
 Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a real pret overlay — not data-only docs.
 
 > Does **not** contain the original FireRed ROM. CI clones pret/pokefirered, runs `tools/apply_asterra_overlay.sh`, and builds.
 
-## Implemented in the built ROM (v5.5)
+## Implemented in the built ROM (v5.6)
 
 - **Region names** from the official Asterra pixel map (all towns, routes 1–19, caves, forests, desert, Black Eclipse Zone, islands) with full visual notes locked to the provided image (v1.7)
 - **Wild encounters** on multiple early routes + Verdant Forest (Gen 1 Asterra mix); additional route tables scaffolded
@@ -17,7 +17,7 @@ Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a 
 
 ## Design-complete (repo)
 
-Full map headers (v1.7 with visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs · expanded early + mid + late story stubs
+Full map headers (v1.7 with visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs · expanded early + mid + late + **post-game** story stubs
 
 ## Production limits (cannot be JSON’d away)
 
