@@ -1,5 +1,5 @@
 {
-  "description": "Gym Leaders aligned to the official Asterra Region pixel map. Each major city/zone hosts one Gym. Story remains original to the Eclipse Cycle; leaders are not reskins of Kanto leaders. First and second Gym teams detailed for playability.",
+  "description": "Gym Leaders aligned to the official Asterra Region pixel map. Each major city/zone hosts one Gym. Story remains original to the Eclipse Cycle; leaders are not reskins of Kanto leaders. First, second, and third Gym teams detailed for playability.",
   "gyms": [
     {
       "id": 1,
@@ -36,7 +36,12 @@
       "type": "Psychic",
       "badge": "Astral Badge",
       "theme": "Temple complex and high-altitude Eclipse sightings",
-      "notes": "Elevated central plateau with temple/city complex."
+      "notes": "Elevated central plateau with temple/city complex. Sample Gen 1 Psychic team for current playability.",
+      "team": [
+        {"species": "Abra", "level": 20, "moves": ["Teleport", "Confusion", "Disable"]},
+        {"species": "Kadabra", "level": 21, "moves": ["Confusion", "Kinesis", "Disable"]},
+        {"species": "Slowpoke", "level": 22, "moves": ["Confusion", "Disable", "Headbutt"]}
+      ]
     },
     {
       "id": 4,

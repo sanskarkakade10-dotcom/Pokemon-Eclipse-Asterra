@@ -125,21 +125,31 @@ First branch that changes the **built GBA ROM**:
 
 ## v3.9 — Second Gym & post-gym story expansion
 
-**Status: current**
+**Status: complete**
 
 - Concrete second Gym (Seabreeze City / Maren) script stubs and sample Flying team data.
 - Post-first-gym competitive Nova encounter stub on the western route.
 - Continued map confirmation (Seabreeze placement) from provided pixel map image.
 - Progress toward playable path through second Gym while keeping story original and Nova competitive.
 
-## Next (v4.0+)
+## v4.0 — Third Gym & script injection progress
 
-- Inject more concrete scripts into pret (story flags, Gym events for first two Gyms).
+**Status: current**
+
+- Concrete third Gym (Celestia Highlands / Solene) script stubs and sample Psychic team data.
+- Post-second-gym competitive Nova encounter stub on highland approaches.
+- Continued map confirmation (Celestia Highlands elevated plateau) from provided pixel map image.
+- Progress toward playable path through third Gym while keeping story original and Nova competitive.
+- Overlay notes expanded for story flag and Gym event injection into pret maps (Aster Haven → Route 1 → Eclipse Haven → Seabreeze → Celestia path).
+
+## Next (v4.1+)
+
+- Inject more concrete scripts into pret (story flags, Gym events for first three Gyms).
 - Unique map layout generation beyond Kanto geometry overlays.
 - Original character sprite asset creation from prompts.
 - Species expansion scaffolding for Gen 2–9.
 - Concrete battle engine hooks for Eclipse Mega / Dynamax / Z-Moves.
-- Playable RC covering Aster Haven through second Gym.
+- Playable RC covering Aster Haven through third Gym.
 
 ## Long-term goal
 

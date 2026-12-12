@@ -1,5 +1,18 @@
 # Changelog
 
+## v4.0 — Third Gym stubs & post-second-gym story expansion
+
+- Added `data/scripts/third_gym_celestia.md` with pret-style event script stubs for the Celestia Highlands Gym (Leader Solene, Psychic-type, Astral Badge). Includes original competitive dialogue tied to high-altitude Eclipse Cycle sightings.
+- Expanded Gym Leader data with sample Gen 1 Psychic team for the third Gym.
+- Added `data/scripts/post_second_gym_events.md` with competitive Nova encounter stub on the route toward Celestia Highlands (strictly non-supportive).
+- Reinforced that the provided Asterra Region pixel map image remains the definitive geography source of truth (Celestia Highlands elevated central plateau placement confirmed).
+- Pokémon sprites remain exclusively from https://msikma.github.io/pokesprite/overview/dex-gen7.html and https://pokeapi.github.io/sprites/bulk.html.
+- Character sprites continue as fully original designs (prompts via tools/generate_character_sprite_prompts.py); no FireRed reuse.
+- Rival Nova stays strictly competitive with zero supportive dialogue.
+- Eclipse Mechanics (Mega Evolution, Dynamax/Gigantamax, Z-Moves) remain unique Asterra expressions of the Eclipse Cycle.
+- Updated roadmap to mark v3.9 complete and set v4.0 as current.
+- Overlay notes expanded for future story flag and early script injection into pret maps covering the path through third Gym.
+
 ## v3.9 — Second Gym stubs & post-gym story expansion
 
 - Added `data/scripts/second_gym_seabreeze.md` with pret-style event script stubs for the Seabreeze City Gym (Leader Maren, Flying-type, Gale Badge). Includes original competitive dialogue tied to coastal Eclipse Cycle wind phenomena.
