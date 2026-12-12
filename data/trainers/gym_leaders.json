@@ -1,5 +1,6 @@
 {
-  "description": "Gym Leaders aligned to the official Asterra Region pixel map. Each major city/zone hosts one Gym. Story remains original to the Eclipse Cycle; leaders are not reskins of Kanto leaders. Teams detailed through sixth Gym; remaining use Gen 1 for current playability with Gen 1-9 design notes.",
+  "description": "Gym Leaders aligned to the official Asterra Region pixel map. Teams designed for Gen 1-9 mix with progressive level scaling (challenging but fair). Gen 1 species prioritized for current pret/FireRed playability; higher-gen species noted for expansion. Leaders are original to the Eclipse Cycle, not Kanto reskins.",
+  "level_curve_notes": "Gym 1 ~12-15, Gym 2 ~17-20, Gym 3 ~21-25, Gym 4 ~26-30, Gym 5 ~30-34, Gym 6 ~34-38, Gym 7 ~38-42, Gym 8 ~42-48. Ace/leader levels sit slightly above route average for that badge.",
   "gyms": [
     {
       "id": 1,
@@ -8,12 +9,14 @@
       "type": "Water",
       "badge": "Tide Badge",
       "theme": "River and Eclipse-influenced currents",
-      "notes": "First Gym. Location matches central river city on the pixel map. Team uses Gen 1 species for current ROM playability.",
+      "sprite_id": "gym_aurelia",
       "team": [
-        {"species": "Squirtle", "level": 12, "moves": ["Tackle", "Water Gun", "Withdraw"]},
-        {"species": "Staryu", "level": 13, "moves": ["Tackle", "Water Gun", "Harden"]},
-        {"species": "Psyduck", "level": 14, "moves": ["Scratch", "Water Gun", "Confusion"]}
-      ]
+        {"species": "Squirtle", "level": 12, "moves": ["Tackle", "Water Gun", "Withdraw", "Bubble"]},
+        {"species": "Staryu", "level": 13, "moves": ["Tackle", "Water Gun", "Harden", "Rapid Spin"]},
+        {"species": "Psyduck", "level": 14, "moves": ["Scratch", "Water Gun", "Confusion", "Disable"]},
+        {"species": "Wartortle", "level": 15, "moves": ["Water Gun", "Bite", "Withdraw", "Rapid Spin"]}
+      ],
+      "design_notes": "Gen 1 core; expansion can add Froakie line / Quaxly later."
     },
     {
       "id": 2,
@@ -22,12 +25,14 @@
       "type": "Flying",
       "badge": "Gale Badge",
       "theme": "Coastal winds and lighthouse vantage",
-      "notes": "Western port city with lighthouse on the map. Sample Gen 1 Flying team for current playability.",
+      "sprite_id": "gym_maren",
       "team": [
-        {"species": "Pidgey", "level": 16, "moves": ["Tackle", "Gust", "Sand Attack"]},
-        {"species": "Spearow", "level": 17, "moves": ["Peck", "Leer", "Fury Attack"]},
-        {"species": "Pidgeotto", "level": 18, "moves": ["Gust", "Quick Attack", "Wing Attack"]}
-      ]
+        {"species": "Pidgey", "level": 17, "moves": ["Gust", "Quick Attack", "Sand Attack", "Wing Attack"]},
+        {"species": "Spearow", "level": 18, "moves": ["Peck", "Fury Attack", "Leer", "Aerial Ace"]},
+        {"species": "Pidgeotto", "level": 19, "moves": ["Gust", "Quick Attack", "Wing Attack", "Twister"]},
+        {"species": "Fearow", "level": 20, "moves": ["Peck", "Fury Attack", "Aerial Ace", "Agility"]}
+      ],
+      "design_notes": "Expansion: Starly / Fletchling / Rookidee lines."
     },
     {
       "id": 3,
@@ -36,12 +41,14 @@
       "type": "Psychic",
       "badge": "Astral Badge",
       "theme": "Temple complex and high-altitude Eclipse sightings",
-      "notes": "Elevated central plateau with temple/city complex. Sample Gen 1 Psychic team for current playability.",
+      "sprite_id": "gym_solene",
       "team": [
-        {"species": "Abra", "level": 20, "moves": ["Teleport", "Confusion", "Disable"]},
-        {"species": "Kadabra", "level": 21, "moves": ["Confusion", "Kinesis", "Disable"]},
-        {"species": "Slowpoke", "level": 22, "moves": ["Confusion", "Disable", "Headbutt"]}
-      ]
+        {"species": "Abra", "level": 22, "moves": ["Confusion", "Teleport", "Disable"]},
+        {"species": "Kadabra", "level": 23, "moves": ["Confusion", "Kinesis", "Psybeam", "Disable"]},
+        {"species": "Slowpoke", "level": 24, "moves": ["Confusion", "Water Gun", "Headbutt", "Yawn"]},
+        {"species": "Mr. Mime", "level": 25, "moves": ["Confusion", "Barrier", "Psybeam", "Reflect"]}
+      ],
+      "design_notes": "Expansion: Ralts/Kirlia, Espurr, Hatenna."
     },
     {
       "id": 4,
@@ -50,12 +57,14 @@
       "type": "Steel",
       "badge": "Anchor Badge",
       "theme": "Port industry and Eclipse-affected machinery",
-      "notes": "Major southeastern port with lighthouse on the official pixel map. Sample Gen 1 Steel team for current playability.",
+      "sprite_id": "gym_kael",
       "team": [
-        {"species": "Magnemite", "level": 24, "moves": ["Tackle", "Thunder Shock", "Sonic Boom"]},
-        {"species": "Magnemite", "level": 25, "moves": ["Tackle", "Thunder Shock", "Supersonic"]},
-        {"species": "Magneton", "level": 26, "moves": ["Thunder Shock", "Sonic Boom", "Thunder Wave"]}
-      ]
+        {"species": "Magnemite", "level": 27, "moves": ["Thunder Shock", "Sonic Boom", "Thunder Wave", "Spark"]},
+        {"species": "Magneton", "level": 28, "moves": ["Thunder Shock", "Sonic Boom", "Thunder Wave", "Magnet Bomb"]},
+        {"species": "Onix", "level": 29, "moves": ["Rock Throw", "Bind", "Screech", "Iron Tail"]},
+        {"species": "Scizor", "level": 30, "moves": ["Fury Cutter", "Metal Claw", "Agility", "Bullet Punch"], "notes": "Gen 2 design target; use Scyther until expansion"}
+      ],
+      "design_notes": "Expansion: Aron line, Beldum, Pawniard, Togedemaru."
     },
     {
       "id": 5,
@@ -64,12 +73,14 @@
       "type": "Ice",
       "badge": "Glacier Badge",
       "theme": "Mountain isolation and permanent snow",
-      "notes": "Mountain town nestled against Frostpeak Mountains. Sample Gen 1 Ice team for current playability.",
+      "sprite_id": "gym_frost",
       "team": [
-        {"species": "Seel", "level": 28, "moves": ["Water Gun", "Aurora Beam", "Rest"]},
-        {"species": "Dewgong", "level": 29, "moves": ["Aurora Beam", "Take Down", "Ice Beam"]},
-        {"species": "Cloyster", "level": 30, "moves": ["Clamp", "Aurora Beam", "Spike Cannon"]}
-      ]
+        {"species": "Seel", "level": 31, "moves": ["Aurora Beam", "Rest", "Take Down", "Ice Shard"]},
+        {"species": "Dewgong", "level": 32, "moves": ["Aurora Beam", "Rest", "Ice Beam", "Aqua Tail"]},
+        {"species": "Cloyster", "level": 33, "moves": ["Clamp", "Aurora Beam", "Spike Cannon", "Ice Beam"]},
+        {"species": "Jynx", "level": 34, "moves": ["Powder Snow", "Lovely Kiss", "Ice Punch", "Psychic"]}
+      ],
+      "design_notes": "Expansion: Swinub/Piloswine, Snorunt, Vanillite, Cubchoo, Snom."
     },
     {
       "id": 6,
@@ -78,12 +89,14 @@
       "type": "Electric",
       "badge": "Tempest Badge",
       "theme": "Storm energy and approaching Black Eclipse influence",
-      "notes": "Northern city near mountain foothills. Sample Gen 1 Electric team for current playability.",
+      "sprite_id": "gym_vesper",
       "team": [
-        {"species": "Pikachu", "level": 32, "moves": ["Thunder Shock", "Quick Attack", "Thunder Wave"]},
-        {"species": "Voltorb", "level": 33, "moves": ["Tackle", "Thunder Shock", "Sonic Boom"]},
-        {"species": "Electrode", "level": 34, "moves": ["Thunder Shock", "Sonic Boom", "Self-Destruct"]}
-      ]
+        {"species": "Pikachu", "level": 35, "moves": ["Thunderbolt", "Quick Attack", "Thunder Wave", "Iron Tail"]},
+        {"species": "Electrode", "level": 36, "moves": ["Thunderbolt", "Sonic Boom", "Self-Destruct", "Light Screen"]},
+        {"species": "Magneton", "level": 37, "moves": ["Thunderbolt", "Flash Cannon", "Thunder Wave", "Tri Attack"]},
+        {"species": "Jolteon", "level": 38, "moves": ["Thunderbolt", "Quick Attack", "Pin Missile", "Agility"]}
+      ],
+      "design_notes": "Expansion: Electrike/Manectric, Shinx, Tynamo, Toxel, Pawmi."
     },
     {
       "id": 7,
@@ -92,12 +105,14 @@
       "type": "Dark",
       "badge": "Dusk Badge",
       "theme": "Eastern coastal shadows and Eclipse Cycle myths",
-      "notes": "Eastern coastal town. Sample Gen 1 Dark-accessible team for current playability.",
+      "sprite_id": "gym_liora",
       "team": [
-        {"species": "Zubat", "level": 36, "moves": ["Leech Life", "Supersonic", "Bite"]},
-        {"species": "Golbat", "level": 37, "moves": ["Wing Attack", "Bite", "Confuse Ray"]},
-        {"species": "Hypno", "level": 38, "moves": ["Confusion", "Hypnosis", "Dream Eater"]}
-      ]
+        {"species": "Golbat", "level": 39, "moves": ["Wing Attack", "Bite", "Confuse Ray", "Air Cutter"]},
+        {"species": "Hypno", "level": 40, "moves": ["Psychic", "Hypnosis", "Dream Eater", "Headbutt"]},
+        {"species": "Umbreon", "level": 41, "moves": ["Bite", "Confuse Ray", "Moonlight", "Faint Attack"]},
+        {"species": "Houndoom", "level": 42, "moves": ["Bite", "Flamethrower", "Smog", "Crunch"], "notes": "Gen 2 design target"}
+      ],
+      "design_notes": "Expansion: Poochyena, Purrloin, Sandile, Nickit, Impidimp."
     },
     {
       "id": 8,
@@ -106,13 +121,47 @@
       "type": "Fire",
       "badge": "Dawn Badge",
       "theme": "Northern coastal light phenomena tied to Eclipse history",
-      "notes": "Coastal city in the northwest. Sample Gen 1 Fire team for current playability.",
+      "sprite_id": "gym_helios",
       "team": [
-        {"species": "Charmander", "level": 40, "moves": ["Ember", "Scratch", "Growl"]},
-        {"species": "Vulpix", "level": 41, "moves": ["Ember", "Quick Attack", "Confuse Ray"]},
-        {"species": "Arcanine", "level": 42, "moves": ["Ember", "Take Down", "Flame Wheel"]}
-      ]
+        {"species": "Arcanine", "level": 44, "moves": ["Flamethrower", "Extreme Speed", "Crunch", "Morning Sun"]},
+        {"species": "Ninetales", "level": 45, "moves": ["Flamethrower", "Confuse Ray", "Will-O-Wisp", "Extrasensory"]},
+        {"species": "Rapidash", "level": 46, "moves": ["Fire Blast", "Stomp", "Agility", "Megahorn"]},
+        {"species": "Charizard", "level": 48, "moves": ["Flamethrower", "Air Slash", "Dragon Claw", "Slash"]}
+      ],
+      "design_notes": "Expansion: Torchic/Blaziken, Chimchar, Fennekin, Litten, Scorbunny, Fuecoco. Mega Charizard available via Eclipse Resonance late-game."
     }
   ],
-  "elite_four_notes": "Elite Four and Champion based in the Pokémon League approach near Black Eclipse Zone. Themes draw from the Eclipse Cycle rather than standard Kanto. Teams will use Gen 1-9 mix upon species expansion."
+  "elite_four": [
+    {
+      "name": "Umbra Echo",
+      "theme": "Dark/Ghost — Team Umbra shadow",
+      "sprite_id": "e4_umbra_echo",
+      "team_levels": "50-54"
+    },
+    {
+      "name": "Cycle Keeper",
+      "theme": "Psychic/Rock — ruins lore",
+      "sprite_id": "e4_cycle_keeper",
+      "team_levels": "52-56"
+    },
+    {
+      "name": "Frostveil",
+      "theme": "Ice/Water — mountain phenomena",
+      "sprite_id": "e4_frostveil",
+      "team_levels": "54-58"
+    },
+    {
+      "name": "Dawnflare",
+      "theme": "Fire/Electric — light and storm",
+      "sprite_id": "e4_dawnflare",
+      "team_levels": "56-60"
+    }
+  ],
+  "champion": {
+    "name": "Nova",
+    "theme": "Competitive mastery of Eclipse Resonance / Amplification / Catalysts",
+    "sprite_id": "nova_champion",
+    "team_levels": "58-65",
+    "notes": "Final progressive team; uses Mega / Dynamax / Z-Move expressions of the Eclipse Cycle. Strictly competitive."
+  }
 }

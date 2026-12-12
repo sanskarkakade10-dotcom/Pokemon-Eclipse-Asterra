@@ -1,0 +1,110 @@
+{
+  "description": "Progressive Nova rival teams. Strictly competitive, never supportive. Levels and team size increase with story progress. Gen 1-9 design mix; Gen 1 prioritized for current pret playability. Nova always holds a type-advantage or coverage edge relative to typical player progress.",
+  "philosophy": "Each fight should feel like a real test. Nova's team grows in size, level, and strategic depth. Final Champion team uses Eclipse mechanics (Mega / Dynamax / Z-Move expressions).",
+  "battles": [
+    {
+      "id": "NOVA_STARTER",
+      "trigger": "After starter selection (Aster Haven / Lyra Lab)",
+      "level_band": "5-7",
+      "team_size": 1,
+      "team": [
+        {"species": "TYPE_ADVANTAGE_STARTER", "level": 6, "moves": ["Tackle", "Growl"], "notes": "Opposite type to player starter from same generation"}
+      ],
+      "dialogue_tone": "Dismissive, testing"
+    },
+    {
+      "id": "NOVA_POST_FIRST_GYM",
+      "trigger": "Western routes toward Seabreeze after Tide Badge",
+      "level_band": "16-19",
+      "team_size": 3,
+      "team": [
+        {"species": "TYPE_ADVANTAGE_STARTER_EVO", "level": 17, "moves": ["Type STAB", "Quick Attack", "Bite"]},
+        {"species": "Pidgeotto", "level": 16, "moves": ["Gust", "Quick Attack", "Wing Attack"]},
+        {"species": "Eevee", "level": 18, "moves": ["Quick Attack", "Bite", "Swift"]}
+      ],
+      "dialogue_tone": "Competitive, zero praise"
+    },
+    {
+      "id": "NOVA_POST_SECOND_GYM",
+      "trigger": "Highland approaches toward Celestia after Gale Badge",
+      "level_band": "22-25",
+      "team_size": 3,
+      "team": [
+        {"species": "STARTER_STAGE2", "level": 24, "moves": ["Strong STAB", "Coverage"]},
+        {"species": "Kadabra", "level": 23, "moves": ["Psybeam", "Disable", "Recover"]},
+        {"species": "Growlithe", "level": 22, "moves": ["Ember", "Bite", "Roar"]}
+      ],
+      "dialogue_tone": "Impatient, measuring strength"
+    },
+    {
+      "id": "NOVA_POST_THIRD_GYM",
+      "trigger": "Routes toward Harbor after Astral Badge",
+      "level_band": "27-31",
+      "team_size": 4,
+      "team": [
+        {"species": "STARTER_STAGE2", "level": 30, "moves": ["Strong STAB", "Coverage", "Status"]},
+        {"species": "Magneton", "level": 28, "moves": ["Thunderbolt", "Sonic Boom", "Thunder Wave"]},
+        {"species": "Haunter", "level": 29, "moves": ["Shadow Ball", "Hypnosis", "Dream Eater"]},
+        {"species": "Scyther", "level": 27, "moves": ["Fury Cutter", "Wing Attack", "Agility"]}
+      ],
+      "dialogue_tone": "Cold, focused on personal progress"
+    },
+    {
+      "id": "NOVA_POST_FOURTH_GYM",
+      "trigger": "Northern mountain approaches after Anchor Badge",
+      "level_band": "32-36",
+      "team_size": 4,
+      "team": [
+        {"species": "STARTER_FINAL_OR_NEAR", "level": 35, "moves": ["Strong STAB", "Coverage"]},
+        {"species": "Jolteon", "level": 34, "moves": ["Thunderbolt", "Quick Attack", "Pin Missile"]},
+        {"species": "Gyarados", "level": 33, "moves": ["Bite", "Dragon Rage", "Waterfall"]},
+        {"species": "Alakazam", "level": 36, "moves": ["Psychic", "Recover", "Reflect"]}
+      ],
+      "dialogue_tone": "Dismissive of Team Umbra interference; still refuses alliance"
+    },
+    {
+      "id": "NOVA_POST_SIXTH_GYM",
+      "trigger": "Northern routes after Tempest Badge",
+      "level_band": "40-45",
+      "team_size": 5,
+      "team": [
+        {"species": "STARTER_FINAL", "level": 44, "moves": ["Strong STAB", "Coverage", "Status"]},
+        {"species": "Arcanine", "level": 42, "moves": ["Flamethrower", "Extreme Speed", "Crunch"]},
+        {"species": "Gyarados", "level": 43, "moves": ["Waterfall", "Crunch", "Dragon Dance"]},
+        {"species": "Alakazam", "level": 44, "moves": ["Psychic", "Shadow Ball", "Recover"]},
+        {"species": "Dragonair", "level": 41, "moves": ["Dragon Rage", "Thunder Wave", "Aqua Tail"]}
+      ],
+      "dialogue_tone": "Explicitly competitive; claims League first"
+    },
+    {
+      "id": "NOVA_PRE_LEAGUE",
+      "trigger": "League approach / Black Eclipse Zone perimeter",
+      "level_band": "50-55",
+      "team_size": 5,
+      "team": [
+        {"species": "STARTER_FINAL", "level": 53, "moves": ["Strong STAB", "Coverage"]},
+        {"species": "Arcanine", "level": 52, "moves": ["Flamethrower", "Extreme Speed", "Close Combat"]},
+        {"species": "Gyarados", "level": 52, "moves": ["Waterfall", "Earthquake", "Dragon Dance"]},
+        {"species": "Alakazam", "level": 54, "moves": ["Psychic", "Focus Blast", "Shadow Ball"]},
+        {"species": "Dragonite", "level": 55, "moves": ["Outrage", "Earthquake", "Fire Punch"]}
+      ],
+      "dialogue_tone": "Final pre-Champion challenge; no help offered"
+    },
+    {
+      "id": "NOVA_CHAMPION",
+      "trigger": "Pokémon League Champion battle",
+      "level_band": "58-65",
+      "team_size": 6,
+      "team": [
+        {"species": "STARTER_FINAL", "level": 62, "moves": ["Signature STAB", "Coverage", "Status"], "eclipse": "Resonance (Mega) if applicable"},
+        {"species": "Arcanine", "level": 60, "moves": ["Flare Blitz", "Extreme Speed", "Wild Charge", "Close Combat"]},
+        {"species": "Gyarados", "level": 61, "moves": ["Waterfall", "Earthquake", "Dragon Dance", "Ice Fang"]},
+        {"species": "Alakazam", "level": 63, "moves": ["Psychic", "Focus Blast", "Shadow Ball", "Energy Ball"], "eclipse": "Catalyst (Z-Move) option"},
+        {"species": "Dragonite", "level": 64, "moves": ["Outrage", "Earthquake", "Fire Punch", "Extreme Speed"]},
+        {"species": "Umbreon", "level": 59, "moves": ["Foul Play", "Wish", "Protect", "Toxic"], "notes": "Defensive pivot; Gen 2"}
+      ],
+      "dialogue_tone": "Pure competition for the title and the right to define the Cycle",
+      "eclipse_mechanics": "Nova actively uses Eclipse Resonance (Mega), Amplification (Dynamax/Gigantamax), and Catalysts (Z-Moves) as mastered tools"
+    }
+  ]
+}

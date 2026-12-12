@@ -1,83 +1,231 @@
 {
-  "description": "Sample NPC trainers across Asterra routes and towns. Teams use Gen 1-9 mix for design completeness; current pret/FireRed builds limited to Gen 1 species until expansion. All original to Eclipse Cycle story. Competitive framing; no supportive NPCs.",
+  "description": "Expanded NPC trainers across Asterra. Teams mix Gen 1-9 design intent with progressive level scaling (slightly below Gym levels for the same area). Original Eclipse Cycle framing; no supportive NPCs. Gen 1 prioritized for current ROM; higher gens noted for species expansion.",
+  "level_philosophy": "Route trainers ~2-4 levels under next Gym; Ace Trainers and Team Umbra sit closer to Gym level. Challenging but recoverable with healing and type advantage.",
   "trainers": [
+    {
+      "id": "ROUTE1_YOUNGSTER_1",
+      "location": "Route 1",
+      "class": "Youngster",
+      "name": "Kai",
+      "sprite_id": "npc_youngster_kai",
+      "team": [
+        {"species": "Rattata", "level": 5, "moves": ["Tackle", "Tail Whip"]},
+        {"species": "Pidgey", "level": 6, "moves": ["Tackle", "Gust"]}
+      ]
+    },
     {
       "id": "ROUTE1_HIKER_1",
       "location": "Route 1",
       "class": "Hiker",
       "name": "Rook",
+      "sprite_id": "npc_hiker_rook",
       "team": [
         {"species": "Geodude", "level": 8, "moves": ["Tackle", "Defense Curl"]},
         {"species": "Sandshrew", "level": 9, "moves": ["Scratch", "Sand Attack"]}
-      ],
-      "notes": "Early route; Gen 1 for playability."
+      ]
+    },
+    {
+      "id": "ROUTE1_BUGCATCHER_1",
+      "location": "Route 1",
+      "class": "Bug Catcher",
+      "name": "Leaf",
+      "sprite_id": "npc_bug_leaf",
+      "team": [
+        {"species": "Caterpie", "level": 6, "moves": ["Tackle", "String Shot"]},
+        {"species": "Weedle", "level": 7, "moves": ["Poison Sting", "String Shot"]},
+        {"species": "Metapod", "level": 8, "moves": ["Harden"]}
+      ]
+    },
+    {
+      "id": "ROUTE2_LASS_1",
+      "location": "Route 2",
+      "class": "Lass",
+      "name": "Mira",
+      "sprite_id": "npc_lass_mira",
+      "team": [
+        {"species": "Oddish", "level": 10, "moves": ["Absorb", "Sweet Scent"]},
+        {"species": "Bellsprout", "level": 11, "moves": ["Vine Whip", "Growth"]}
+      ]
     },
     {
       "id": "ROUTE11_BIRDKEEPER_1",
       "location": "Route 11",
       "class": "Bird Keeper",
       "name": "Gale",
+      "sprite_id": "npc_bird_gale",
       "team": [
         {"species": "Pidgey", "level": 15, "moves": ["Gust", "Quick Attack"]},
-        {"species": "Spearow", "level": 16, "moves": ["Peck", "Fury Attack"]}
-      ],
-      "notes": "Coastal path to Seabreeze."
+        {"species": "Spearow", "level": 16, "moves": ["Peck", "Fury Attack"]},
+        {"species": "Pidgeotto", "level": 17, "moves": ["Gust", "Wing Attack"]}
+      ]
+    },
+    {
+      "id": "ROUTE11_FISHER_1",
+      "location": "Route 11",
+      "class": "Fisherman",
+      "name": "Reed",
+      "sprite_id": "npc_fisher_reed",
+      "team": [
+        {"species": "Magikarp", "level": 12, "moves": ["Splash"]},
+        {"species": "Tentacool", "level": 15, "moves": ["Poison Sting", "Water Gun"]},
+        {"species": "Goldeen", "level": 16, "moves": ["Peck", "Supersonic"]}
+      ]
     },
     {
       "id": "CELESTIA_PSYCHIC_1",
       "location": "Celestia Highlands",
       "class": "Psychic",
       "name": "Astra",
+      "sprite_id": "npc_psychic_astra",
       "team": [
-        {"species": "Abra", "level": 19, "moves": ["Confusion", "Teleport"]},
-        {"species": "Drowzee", "level": 20, "moves": ["Confusion", "Hypnosis"]}
-      ],
-      "notes": "Highland temple approaches."
+        {"species": "Abra", "level": 20, "moves": ["Confusion", "Teleport"]},
+        {"species": "Drowzee", "level": 21, "moves": ["Confusion", "Hypnosis"]},
+        {"species": "Kadabra", "level": 22, "moves": ["Confusion", "Psybeam"]}
+      ]
+    },
+    {
+      "id": "CELESTIA_HIKER_2",
+      "location": "Celestia Highlands",
+      "class": "Hiker",
+      "name": "Cliff",
+      "sprite_id": "npc_hiker_cliff",
+      "team": [
+        {"species": "Geodude", "level": 21, "moves": ["Rock Throw", "Magnitude"]},
+        {"species": "Onix", "level": 23, "moves": ["Rock Throw", "Bind", "Screech"]}
+      ]
     },
     {
       "id": "HARBOR_SAILOR_1",
       "location": "Harbor City",
       "class": "Sailor",
       "name": "Tide",
+      "sprite_id": "npc_sailor_tide",
       "team": [
-        {"species": "Krabby", "level": 23, "moves": ["Bubble", "Vice Grip"]},
-        {"species": "Tentacool", "level": 24, "moves": ["Poison Sting", "Water Gun"]}
-      ],
-      "notes": "Port docks."
+        {"species": "Krabby", "level": 24, "moves": ["Bubble", "Vice Grip", "Harden"]},
+        {"species": "Tentacool", "level": 25, "moves": ["Poison Sting", "Water Gun", "Acid"]},
+        {"species": "Machoke", "level": 26, "moves": ["Karate Chop", "Low Kick", "Seismic Toss"]}
+      ]
+    },
+    {
+      "id": "HARBOR_ENGINEER_1",
+      "location": "Harbor City",
+      "class": "Engineer",
+      "name": "Bolt",
+      "sprite_id": "npc_engineer_bolt",
+      "team": [
+        {"species": "Magnemite", "level": 25, "moves": ["Thunder Shock", "Sonic Boom"]},
+        {"species": "Voltorb", "level": 26, "moves": ["Tackle", "Spark"]},
+        {"species": "Magneton", "level": 27, "moves": ["Thunder Shock", "Thunder Wave"]}
+      ]
     },
     {
       "id": "GLACIER_PASS_SKIER_1",
       "location": "Glacier Pass",
       "class": "Skier",
       "name": "Rime",
+      "sprite_id": "npc_skier_rime",
       "team": [
-        {"species": "Seel", "level": 27, "moves": ["Water Gun", "Aurora Beam"]},
-        {"species": "Swinub", "level": 28, "moves": ["Tackle", "Powder Snow"]}
-      ],
-      "notes": "Northern mountain crossing; Swinub as Gen 2 example for expansion."
+        {"species": "Seel", "level": 28, "moves": ["Aurora Beam", "Rest"]},
+        {"species": "Swinub", "level": 29, "moves": ["Powder Snow", "Tackle"], "notes": "Gen 2"},
+        {"species": "Dewgong", "level": 30, "moves": ["Aurora Beam", "Ice Beam"]}
+      ]
+    },
+    {
+      "id": "ICEVEIL_BOARDER_1",
+      "location": "Iceveil Town",
+      "class": "Boarder",
+      "name": "Frostbite",
+      "sprite_id": "npc_boarder_frostbite",
+      "team": [
+        {"species": "Shellder", "level": 29, "moves": ["Clamp", "Aurora Beam"]},
+        {"species": "Cloyster", "level": 31, "moves": ["Spike Cannon", "Ice Beam"]}
+      ]
+    },
+    {
+      "id": "STORMPEAK_GUITARIST_1",
+      "location": "Stormpeak City",
+      "class": "Guitarist",
+      "name": "Static",
+      "sprite_id": "npc_guitarist_static",
+      "team": [
+        {"species": "Pikachu", "level": 33, "moves": ["Thunderbolt", "Quick Attack"]},
+        {"species": "Electrode", "level": 34, "moves": ["Thunderbolt", "Self-Destruct"]},
+        {"species": "Jolteon", "level": 35, "moves": ["Thunderbolt", "Pin Missile"]}
+      ]
     },
     {
       "id": "DUSKWOOD_TEAM_UMBRA_1",
       "location": "Duskwood",
       "class": "Team Umbra Grunt",
       "name": "Shade",
+      "sprite_id": "umbra_grunt_shade",
       "team": [
-        {"species": "Zubat", "level": 25, "moves": ["Leech Life", "Supersonic"]},
-        {"species": "Houndour", "level": 26, "moves": ["Ember", "Bite"]}
-      ],
-      "notes": "Eclipse artifact collectors; original Team Umbra."
+        {"species": "Zubat", "level": 28, "moves": ["Bite", "Wing Attack"]},
+        {"species": "Houndour", "level": 29, "moves": ["Ember", "Bite"], "notes": "Gen 2"},
+        {"species": "Golbat", "level": 30, "moves": ["Bite", "Confuse Ray"]}
+      ]
     },
     {
-      "id": "BLACK_ECLIPSE_APPROACH_ACE_1",
+      "id": "DUSKWOOD_TEAM_UMBRA_2",
+      "location": "Duskwood",
+      "class": "Team Umbra Grunt",
+      "name": "Veil",
+      "sprite_id": "umbra_grunt_veil",
+      "team": [
+        {"species": "Ekans", "level": 29, "moves": ["Poison Sting", "Bite"]},
+        {"species": "Koffing", "level": 30, "moves": ["Smog", "Self-Destruct"]},
+        {"species": "Arbok", "level": 31, "moves": ["Bite", "Acid", "Glare"]}
+      ]
+    },
+    {
+      "id": "ROUTE16_ACE_1",
       "location": "Route 16",
       "class": "Ace Trainer",
       "name": "Eclipse",
+      "sprite_id": "npc_ace_eclipse",
       "team": [
-        {"species": "Eevee", "level": 35, "moves": ["Quick Attack", "Bite"]},
-        {"species": "Ralts", "level": 36, "moves": ["Confusion", "Teleport"]},
-        {"species": "Dratini", "level": 37, "moves": ["Dragon Rage", "Thunder Wave"]}
-      ],
-      "notes": "Late approach; multi-gen design (Ralts Gen 3)."
+        {"species": "Eevee", "level": 38, "moves": ["Quick Attack", "Bite", "Swift"]},
+        {"species": "Kadabra", "level": 39, "moves": ["Psybeam", "Recover", "Disable"]},
+        {"species": "Dragonair", "level": 40, "moves": ["Dragon Rage", "Thunder Wave", "Aqua Tail"]},
+        {"species": "Arcanine", "level": 41, "moves": ["Flamethrower", "Extreme Speed"]}
+      ]
+    },
+    {
+      "id": "TWILIGHT_HEX_1",
+      "location": "Twilight Town",
+      "class": "Hex Maniac",
+      "name": "Nyx",
+      "sprite_id": "npc_hex_nyx",
+      "team": [
+        {"species": "Haunter", "level": 40, "moves": ["Shadow Ball", "Hypnosis", "Dream Eater"]},
+        {"species": "Hypno", "level": 41, "moves": ["Psychic", "Hypnosis"]},
+        {"species": "Umbreon", "level": 42, "moves": ["Bite", "Confuse Ray", "Moonlight"]}
+      ]
+    },
+    {
+      "id": "AURORA_FIREBREATHER_1",
+      "location": "Aurora City",
+      "class": "Firebreather",
+      "name": "Blaze",
+      "sprite_id": "npc_fire_blaze",
+      "team": [
+        {"species": "Growlithe", "level": 42, "moves": ["Flamethrower", "Bite"]},
+        {"species": "Magmar", "level": 43, "moves": ["Flamethrower", "Fire Punch"]},
+        {"species": "Ninetales", "level": 44, "moves": ["Flamethrower", "Will-O-Wisp", "Extrasensory"]}
+      ]
+    },
+    {
+      "id": "BLACK_ECLIPSE_UMBRA_ADMIN",
+      "location": "Black Eclipse Zone approaches",
+      "class": "Team Umbra Admin",
+      "name": "Obsidian",
+      "sprite_id": "umbra_admin_obsidian",
+      "team": [
+        {"species": "Golbat", "level": 48, "moves": ["Air Cutter", "Crunch", "Confuse Ray"]},
+        {"species": "Houndoom", "level": 49, "moves": ["Flamethrower", "Crunch", "Sludge Bomb"], "notes": "Gen 2"},
+        {"species": "Weezing", "level": 50, "moves": ["Sludge Bomb", "Explosion", "Haze"]},
+        {"species": "Gengar", "level": 51, "moves": ["Shadow Ball", "Sludge Bomb", "Hypnosis"]}
+      ]
     }
   ]
 }
