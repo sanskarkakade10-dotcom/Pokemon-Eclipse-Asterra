@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 2.7 — Full Asterra map adaptation**
+**Version 4.1 — Mid-game Gym expansion and NPC trainers**
 
 Original FireRed-based ROM-hack project set in the **Asterra** region.
 
@@ -8,17 +8,18 @@ Original FireRed-based ROM-hack project set in the **Asterra** region.
 
 ## Official map
 
-The official Asterra Region pixel map is the geography source of truth. All locations (Aster Haven, Eclipse Haven, Frostpeak Mountains, Iceveil Town, Snowcrest Cave, Black Eclipse Zone, Crystalwood Forest, Celestia Highlands, Sunspire Desert, Azure Marshes, Duskwood, Tidefall Island, Mistral Isle, and the full route network) are documented in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`.
+The official Asterra Region pixel map is the geography source of truth. All locations (Aster Haven, Eclipse Haven, Frostpeak Mountains, Iceveil Town, Snowcrest Cave, Black Eclipse Zone, Crystalwood Forest, Celestia Highlands, Sunspire Desert, Azure Marshes, Duskwood, Tidefall Island, Mistral Isle, and the full route network) are documented in `docs/ASTERRA_REGION.md` and `data/maps/asterra_map_headers.json`. Blockmaps, playable layouts, and pret stubs exist for the early path and full region draft.
 
 ## What is different in the current ROM build
 
-On the v2.7 branch (or after merge):
+On the v4.0 branch (or after merge):
 
 1. **Location names** — expanded set matching the official map (including Snowcrest Cave, Glacier Pass, Iceveil Town, Frostpeak Mountains, Routes 2–19, etc.).
 2. **Route 1** — wild Pokémon include Oddish, Bellsprout, Nidoran, Spearow.
 3. **Flavor text** — Aster Haven / Professor Lyra in opening-area text where patched.
+4. **Data layer** — Full gym scripts through sixth Gym, NPC trainers, scaling stubs, and map headers fully adapted from the pixel map.
 
-Map geometry remains based on Kanto layouts for now; full custom blockmaps are the next major phase.
+Map geometry remains based on Kanto layouts for now in the built ROM; full custom blockmaps and pret map registration are prepared for the next integration phase.
 
 ## Sprites
 
@@ -33,6 +34,7 @@ See `docs/SPRITES_AND_ASSETS.md` and `tools/download_pokemon_sprites.py`.
 - Competitive rival **Nova** who does not support the player.
 - Pokémon from Generations 1–9.
 - Mega Evolution, Dynamax/Gigantamax, and Z-Moves as original Eclipse systems.
+- Mechanisms adapted from Journey ROM hack (scaling, following Pokémon, open-world QoL) while preserving original story and map.
 
 ## How to build
 
@@ -42,4 +44,4 @@ See `docs/SPRITES_AND_ASSETS.md` and `tools/download_pokemon_sprites.py`.
 
 ## Honest status
 
-v2.6 introduced the first visible ROM changes. v2.7 expands map name coverage to the full official pixel map. Next: custom map layouts, more encounter tables, original character sprites, full story scripts, and the advanced battle systems.
+v2.6 introduced the first visible ROM changes. Subsequent versions expand data, scripts, and map adaptation to the full official pixel map. Current focus: concrete mid-game Gym progression, NPC teams, and mechanics stubs toward a playable RC covering Aster Haven through northern mountains.

@@ -1,5 +1,21 @@
 # Changelog
 
+## v4.1 — Fifth/Sixth Gyms, NPC trainers, and scaling stubs
+
+- Added `data/scripts/fifth_gym_iceveil.md` with pret-style event script stubs for the Iceveil Town Gym (Leader Frost, Ice-type, Glacier Badge). Original competitive dialogue tied to Frostpeak snow and Eclipse Cycle frost.
+- Added `data/scripts/sixth_gym_stormpeak.md` with pret-style event script stubs for the Stormpeak City Gym (Leader Vesper, Electric-type, Tempest Badge). Original competitive dialogue tied to storm energy and approaching Black Eclipse.
+- Added `data/scripts/post_fourth_gym_events.md` with competitive Nova encounter stub on the northern mountain approach (strictly non-supportive).
+- Expanded `data/trainers/gym_leaders.json` with full sample Gen 1 teams for fifth through eighth Gyms.
+- Added `data/trainers/npc_trainers.json` with sample NPC trainers across routes (Route 1, Route 11, Celestia, Harbor, Glacier Pass, Duskwood Team Umbra, Route 16) using Gen 1-9 design mix.
+- Added `data/mechanics/scaling.json` stub for Eclipse Intensity scaling (adapted from Journey ROM hack wild/trainer scaling; badge + party based, zone-modulated, optional toggle).
+- Reinforced that the provided Asterra Region pixel map image remains the definitive geography source of truth.
+- Pokémon sprites remain exclusively from https://msikma.github.io/pokesprite/overview/dex-gen7.html and https://pokeapi.github.io/sprites/bulk.html.
+- Character sprites continue as fully original designs (prompts via tools/generate_character_sprite_prompts.py); no FireRed reuse.
+- Rival Nova stays strictly competitive with zero supportive dialogue.
+- Eclipse Mechanics (Mega Evolution, Dynamax/Gigantamax, Z-Moves) remain unique Asterra expressions of the Eclipse Cycle.
+- Updated roadmap to mark v4.0 complete and set v4.1 as current.
+- Overlay notes expanded for future story flag and early script injection into pret maps covering the path through sixth Gym and northern approaches.
+
 ## v4.0 — Third Gym stubs & post-second-gym story expansion
 
 - Added `data/scripts/third_gym_celestia.md` with pret-style event script stubs for the Celestia Highlands Gym (Leader Solene, Psychic-type, Astral Badge). Includes original competitive dialogue tied to high-altitude Eclipse Cycle sightings.

@@ -134,7 +134,7 @@ First branch that changes the **built GBA ROM**:
 
 ## v4.0 — Third Gym & script injection progress
 
-**Status: current**
+**Status: complete**
 
 - Concrete third Gym (Celestia Highlands / Solene) script stubs and sample Psychic team data.
 - Post-second-gym competitive Nova encounter stub on highland approaches.
@@ -142,14 +142,27 @@ First branch that changes the **built GBA ROM**:
 - Progress toward playable path through third Gym while keeping story original and Nova competitive.
 - Overlay notes expanded for story flag and Gym event injection into pret maps (Aster Haven → Route 1 → Eclipse Haven → Seabreeze → Celestia path).
 
-## Next (v4.1+)
+## v4.1 — Fifth/Sixth Gyms, NPC trainers, scaling
 
-- Inject more concrete scripts into pret (story flags, Gym events for first three Gyms).
-- Unique map layout generation beyond Kanto geometry overlays.
+**Status: current**
+
+- Concrete fifth Gym (Iceveil Town / Frost) and sixth Gym (Stormpeak City / Vesper) script stubs and sample teams.
+- Post-fourth-gym competitive Nova encounter stub on northern mountain approaches.
+- Full Gen 1 sample teams for all eight Gyms in gym_leaders.json.
+- NPC trainer samples across routes with Gen 1-9 design mix.
+- Eclipse Intensity scaling stub adapted from Journey mechanisms.
+- Continued map confirmation from provided pixel map image.
+- Progress toward playable path through sixth Gym and Black Eclipse approaches while keeping story original and Nova competitive.
+
+## Next (v4.2+)
+
+- Inject more concrete scripts into pret (story flags, Gym events for first six Gyms).
+- Unique map layout generation beyond Kanto geometry overlays (using existing blockmaps and playable layouts).
 - Original character sprite asset creation from prompts.
 - Species expansion scaffolding for Gen 2–9.
 - Concrete battle engine hooks for Eclipse Mega / Dynamax / Z-Moves.
-- Playable RC covering Aster Haven through third Gym.
+- Playable RC covering Aster Haven through sixth Gym and northern routes.
+- Further Journey-inspired QoL (following Pokémon, fast travel refinements, day/night Eclipse phases).
 
 ## Long-term goal
 

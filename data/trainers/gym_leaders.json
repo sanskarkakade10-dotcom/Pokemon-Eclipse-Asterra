@@ -1,5 +1,5 @@
 {
-  "description": "Gym Leaders aligned to the official Asterra Region pixel map. Each major city/zone hosts one Gym. Story remains original to the Eclipse Cycle; leaders are not reskins of Kanto leaders. First through fourth Gym teams detailed for playability.",
+  "description": "Gym Leaders aligned to the official Asterra Region pixel map. Each major city/zone hosts one Gym. Story remains original to the Eclipse Cycle; leaders are not reskins of Kanto leaders. Teams detailed through sixth Gym; remaining use Gen 1 for current playability with Gen 1-9 design notes.",
   "gyms": [
     {
       "id": 1,
@@ -64,7 +64,12 @@
       "type": "Ice",
       "badge": "Glacier Badge",
       "theme": "Mountain isolation and permanent snow",
-      "notes": "Mountain town nestled against Frostpeak Mountains."
+      "notes": "Mountain town nestled against Frostpeak Mountains. Sample Gen 1 Ice team for current playability.",
+      "team": [
+        {"species": "Seel", "level": 28, "moves": ["Water Gun", "Aurora Beam", "Rest"]},
+        {"species": "Dewgong", "level": 29, "moves": ["Aurora Beam", "Take Down", "Ice Beam"]},
+        {"species": "Cloyster", "level": 30, "moves": ["Clamp", "Aurora Beam", "Spike Cannon"]}
+      ]
     },
     {
       "id": 6,
@@ -73,7 +78,12 @@
       "type": "Electric",
       "badge": "Tempest Badge",
       "theme": "Storm energy and approaching Black Eclipse influence",
-      "notes": "Northern city near mountain foothills."
+      "notes": "Northern city near mountain foothills. Sample Gen 1 Electric team for current playability.",
+      "team": [
+        {"species": "Pikachu", "level": 32, "moves": ["Thunder Shock", "Quick Attack", "Thunder Wave"]},
+        {"species": "Voltorb", "level": 33, "moves": ["Tackle", "Thunder Shock", "Sonic Boom"]},
+        {"species": "Electrode", "level": 34, "moves": ["Thunder Shock", "Sonic Boom", "Self-Destruct"]}
+      ]
     },
     {
       "id": 7,
@@ -82,7 +92,12 @@
       "type": "Dark",
       "badge": "Dusk Badge",
       "theme": "Eastern coastal shadows and Eclipse Cycle myths",
-      "notes": "Eastern coastal town."
+      "notes": "Eastern coastal town. Sample Gen 1 Dark-accessible team for current playability.",
+      "team": [
+        {"species": "Zubat", "level": 36, "moves": ["Leech Life", "Supersonic", "Bite"]},
+        {"species": "Golbat", "level": 37, "moves": ["Wing Attack", "Bite", "Confuse Ray"]},
+        {"species": "Hypno", "level": 38, "moves": ["Confusion", "Hypnosis", "Dream Eater"]}
+      ]
     },
     {
       "id": 8,
@@ -91,8 +106,13 @@
       "type": "Fire",
       "badge": "Dawn Badge",
       "theme": "Northern coastal light phenomena tied to Eclipse history",
-      "notes": "Coastal city in the northwest."
+      "notes": "Coastal city in the northwest. Sample Gen 1 Fire team for current playability.",
+      "team": [
+        {"species": "Charmander", "level": 40, "moves": ["Ember", "Scratch", "Growl"]},
+        {"species": "Vulpix", "level": 41, "moves": ["Ember", "Quick Attack", "Confuse Ray"]},
+        {"species": "Arcanine", "level": 42, "moves": ["Ember", "Take Down", "Flame Wheel"]}
+      ]
     }
   ],
-  "elite_four_notes": "Elite Four and Champion based in the Pokémon League approach near Black Eclipse Zone. Themes draw from the Eclipse Cycle rather than standard Kanto."
+  "elite_four_notes": "Elite Four and Champion based in the Pokémon League approach near Black Eclipse Zone. Themes draw from the Eclipse Cycle rather than standard Kanto. Teams will use Gen 1-9 mix upon species expansion."
 }
