@@ -1,5 +1,19 @@
 # Changelog
 
+## v4.2 — Full Gym path (seventh/eighth) and Elite Four scaffolding
+
+- Added `data/scripts/seventh_gym_twilight.md` with pret-style event script stubs for the Twilight Town Gym (Leader Liora, Dark-type, Dusk Badge). Original competitive dialogue tied to eastern coastal shadows and Eclipse Cycle myths.
+- Added `data/scripts/eighth_gym_aurora.md` with pret-style event script stubs for the Aurora City Gym (Leader Helios, Fire-type, Dawn Badge). Original competitive dialogue tied to northern coastal light phenomena.
+- Added `data/scripts/post_sixth_gym_events.md` with competitive Nova encounter stub on northern routes after Tempest Badge (strictly non-supportive).
+- Added `data/scripts/elite_four_stubs.md` with outlines for four Elite Four members and Champion Nova, themed around the Eclipse Cycle (not Kanto reskins). Nova as final competitive confrontation mastering Eclipse mechanics.
+- Reinforced that the provided Asterra Region pixel map image remains the definitive geography source of truth.
+- Pokémon sprites remain exclusively from https://msikma.github.io/pokesprite/overview/dex-gen7.html and https://pokeapi.github.io/sprites/bulk.html.
+- Character sprites continue as fully original designs (prompts via tools/generate_character_sprite_prompts.py); no FireRed reuse.
+- Rival Nova stays strictly competitive with zero supportive dialogue.
+- Eclipse Mechanics (Mega Evolution, Dynamax/Gigantamax, Z-Moves) remain unique Asterra expressions of the Eclipse Cycle.
+- Updated roadmap to mark v4.1 complete and set v4.2 as current.
+- Overlay notes expanded for future story flag and Gym event injection into pret maps covering the full path through eighth Gym and League approaches.
+
 ## v4.1 — Fifth/Sixth Gyms, NPC trainers, and scaling stubs
 
 - Added `data/scripts/fifth_gym_iceveil.md` with pret-style event script stubs for the Iceveil Town Gym (Leader Frost, Ice-type, Glacier Badge). Original competitive dialogue tied to Frostpeak snow and Eclipse Cycle frost.

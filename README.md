@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 4.1 — Mid-game Gym expansion and NPC trainers**
+**Version 4.2 — Full Gym path and Elite Four scaffolding**
 
 Original FireRed-based ROM-hack project set in the **Asterra** region.
 
@@ -17,7 +17,7 @@ On the v4.0 branch (or after merge):
 1. **Location names** — expanded set matching the official map (including Snowcrest Cave, Glacier Pass, Iceveil Town, Frostpeak Mountains, Routes 2–19, etc.).
 2. **Route 1** — wild Pokémon include Oddish, Bellsprout, Nidoran, Spearow.
 3. **Flavor text** — Aster Haven / Professor Lyra in opening-area text where patched.
-4. **Data layer** — Full gym scripts through sixth Gym, NPC trainers, scaling stubs, and map headers fully adapted from the pixel map.
+4. **Data layer** — Full gym scripts through eighth Gym, Elite Four stubs, NPC trainers, scaling stubs, and map headers fully adapted from the pixel map.
 
 Map geometry remains based on Kanto layouts for now in the built ROM; full custom blockmaps and pret map registration are prepared for the next integration phase.
 
@@ -44,4 +44,4 @@ See `docs/SPRITES_AND_ASSETS.md` and `tools/download_pokemon_sprites.py`.
 
 ## Honest status
 
-v2.6 introduced the first visible ROM changes. Subsequent versions expand data, scripts, and map adaptation to the full official pixel map. Current focus: concrete mid-game Gym progression, NPC teams, and mechanics stubs toward a playable RC covering Aster Haven through northern mountains.
+v2.6 introduced the first visible ROM changes. Subsequent versions expand data, scripts, and map adaptation to the full official pixel map. Current focus: concrete full Gym progression (1–8), Elite Four scaffolding, NPC teams, and mechanics stubs toward a playable RC covering Aster Haven through Black Eclipse approaches and League.

@@ -144,7 +144,7 @@ First branch that changes the **built GBA ROM**:
 
 ## v4.1 — Fifth/Sixth Gyms, NPC trainers, scaling
 
-**Status: current**
+**Status: complete**
 
 - Concrete fifth Gym (Iceveil Town / Frost) and sixth Gym (Stormpeak City / Vesper) script stubs and sample teams.
 - Post-fourth-gym competitive Nova encounter stub on northern mountain approaches.
@@ -154,14 +154,24 @@ First branch that changes the **built GBA ROM**:
 - Continued map confirmation from provided pixel map image.
 - Progress toward playable path through sixth Gym and Black Eclipse approaches while keeping story original and Nova competitive.
 
-## Next (v4.2+)
+## v4.2 — Full Gym path (7-8) and Elite Four scaffolding
 
-- Inject more concrete scripts into pret (story flags, Gym events for first six Gyms).
+**Status: current**
+
+- Concrete seventh Gym (Twilight Town / Liora) and eighth Gym (Aurora City / Helios) script stubs.
+- Post-sixth-gym competitive Nova encounter stub on northern routes.
+- Elite Four and Champion (Nova) stubs with original Eclipse Cycle themes.
+- Continued map confirmation from provided pixel map image.
+- Progress toward complete Gym progression and League approach while keeping story original and Nova competitive.
+
+## Next (v4.3+)
+
+- Inject more concrete scripts into pret (story flags, Gym events for all eight Gyms, Elite Four).
 - Unique map layout generation beyond Kanto geometry overlays (using existing blockmaps and playable layouts).
 - Original character sprite asset creation from prompts.
 - Species expansion scaffolding for Gen 2–9.
 - Concrete battle engine hooks for Eclipse Mega / Dynamax / Z-Moves.
-- Playable RC covering Aster Haven through sixth Gym and northern routes.
+- Playable RC covering Aster Haven through eighth Gym, League, and Black Eclipse Zone.
 - Further Journey-inspired QoL (following Pokémon, fast travel refinements, day/night Eclipse phases).
 
 ## Long-term goal
