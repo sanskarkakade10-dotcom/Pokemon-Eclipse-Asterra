@@ -1,4 +1,4 @@
-# Full Story Flow Script Stubs (v6.3)
+# Full Story Flow Script Stubs (v6.4)
 
 Original pret-style consolidated sketches covering the complete Eclipse Cycle narrative in Pokémon Eclipse: Asterra.
 Strictly competitive non-supportive Nova throughout. Geography locked to the official Asterra Region pixel map image.
@@ -138,6 +138,46 @@ Aurora_Gym_EventScript_HeliosBattle:
     end
 ```
 
+## Elite Four (original Eclipse Cycle themes)
+
+```
+League_EventScript_EliteFour1:
+    lockall
+    faceplayer
+    msgbox League_Text_E4_1_CyclePulse, MSGBOX_DEFAULT
+    // E4-1: "The Cycle's first pulse tested the river and coasts. You have reached here, but strength is proven alone."
+    trainerbattle_single TRAINER_E4_1, League_Text_E4_1_Pre, League_Text_E4_1_Post
+    releaseall
+    end
+
+League_EventScript_EliteFour2:
+    lockall
+    faceplayer
+    msgbox League_Text_E4_2_TempleRecords, MSGBOX_DEFAULT
+    // E4-2: "The highlands hold records older than the Cycle itself. Only the resolute pass."
+    trainerbattle_single TRAINER_E4_2, League_Text_E4_2_Pre, League_Text_E4_2_Post
+    releaseall
+    end
+
+League_EventScript_EliteFour3:
+    lockall
+    faceplayer
+    msgbox League_Text_E4_3_StormAndShadow, MSGBOX_DEFAULT
+    // E4-3: "Storm and shadow feed the approaching Eclipse. Channel them or be consumed."
+    trainerbattle_single TRAINER_E4_3, League_Text_E4_3_Pre, League_Text_E4_3_Post
+    releaseall
+    end
+
+League_EventScript_EliteFour4:
+    lockall
+    faceplayer
+    msgbox League_Text_E4_4_FinalFlame, MSGBOX_DEFAULT
+    // E4-4: "The final flame of Aurora burns away weakness. Endure or be extinguished before the Champion."
+    trainerbattle_single TRAINER_E4_4, League_Text_E4_4_Pre, League_Text_E4_4_Post
+    releaseall
+    end
+```
+
 ## League and Champion Nova
 
 ```
@@ -158,7 +198,15 @@ League_EventScript_ChampionNova:
 Tied to the purple energy vortex (significant extent surrounding the multi-towered castle) on the official pixel map.
 Original Eclipse Cycle ideology confrontation inside the castle. Residual legendaries (Celebi, Rayquaza, Darkrai, Giratina) appear only in post-game near the purple field, Frostpeak peaks, temple stairs, and Duskwood.
 
-## Island and Side Approaches (v6.3)
+## Post-Game Residual Encounters (v6.4)
+
+- Celebi residual near Celestia temple stairs: competitive Nova race possible; no support.
+- Rayquaza residual on Frostpeak peaks / Glacier Pass: Nova claims first approach.
+- Darkrai residual in Duskwood lake shadows.
+- Giratina residual within the purple vortex surrounding the Black Eclipse castle.
+- All post-game rematches and Eclipse Arena use Journey-inspired scaling from the referenced gba.
+
+## Island and Side Approaches (v6.3+)
 
 - Tidefall Island and Mistral Isle docks face the mainland as shown on the map; competitive Nova race possible via Route 5/7 approaches.
 - Sunspire Desert and Mirage Town: residual energy near Desert Ruins; Nova claims first then races east.
@@ -167,6 +215,6 @@ Original Eclipse Cycle ideology confrontation inside the castle. Residual legend
 
 ## Notes
 
-- All dialogue original; landmarks (central river with multiple bridges, temple stairs, lighthouses, purple field/castle, forests with lakes, desert ruins, islands, Frostpeak Mountains, Glacier Pass, Snowcrest Cave) match the provided map image exactly.
+- All dialogue original; landmarks (central river with multiple bridges, temple stairs, lighthouses, purple field/castle, forests with lakes, desert ruins, islands, Frostpeak Mountains, Glacier Pass, Snowcrest Cave, Poké Ball title banner, compass rose) match the provided map image exactly.
 - Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world elements, customization) designed for post-League and adapted from the referenced journey-v1.0.3.gba.
 - Full playable geometry, Gen 2-9 battles, original character pixels, and Eclipse engine hooks remain production track (see COMPLETE_STATUS.md).

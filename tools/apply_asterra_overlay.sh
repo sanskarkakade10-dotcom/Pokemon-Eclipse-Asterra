@@ -12,7 +12,7 @@ if [[ ! -d "$PRET" ]]; then
   exit 1
 fi
 
-echo "Applying Asterra overlay (v6.3) to $PRET..."
+echo "Applying Asterra overlay (v6.4) to $PRET..."
 
 # Region map section names (from official Asterra pixel map — full region coverage matching provided image)
 if [[ -f "$PRET/include/constants/region_map_sections.h" ]]; then
@@ -77,6 +77,6 @@ if [[ -x "$REPO_ROOT/tools/inject_trainers_into_pret.py" ]]; then
   python3 "$REPO_ROOT/tools/inject_trainers_into_pret.py" --pret "$PRET" || true
 fi
 
-echo "Asterra overlay (v6.3) applied. Build with make inside $PRET."
+echo "Asterra overlay (v6.4) applied. Build with make inside $PRET."
 echo "Note: Full unique geometry, Gen 2-9 battles, original character sprites (Pokémon from pokesprite + PokéAPI bulk only), and Eclipse battle engine (Mega/Dynamax/Z as Eclipse systems) require expanded base + graphics pipeline."
 exit 0
