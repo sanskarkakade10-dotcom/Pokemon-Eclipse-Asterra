@@ -1,4 +1,4 @@
-# Post-Game Event Script Stubs (v5.6)
+# Post-Game Event Script Stubs (v6.1)
 
 Original pret-style script sketches for post-League content in Pokémon Eclipse: Asterra.
 Prioritize fully original Eclipse Cycle narrative. Rival Nova remains strictly competitive and non-supportive (even in rematches).
@@ -11,7 +11,7 @@ BlackEclipse_EventScript_ResidualCelebi:
     lockall
     msgbox BlackEclipse_Text_ResidualShimmer, MSGBOX_DEFAULT
     // Original: "A faint green shimmer remains in the purple field. The Cycle's residual energy calls something ancient."
-    // Encounter Celebi (or Eclipse-variant) at high level; Nova does not assist.
+    // Encounter Celebi (or Eclipse-variant) at high level near the vortex edge; Nova does not assist.
     releaseall
     end
 
@@ -44,7 +44,7 @@ League_EventScript_RematchAvailable:
     lockall
     msgbox League_Text_RematchChallenge, MSGBOX_DEFAULT
     // Original: "The League doors reopen for stronger challengers. Nova has already claimed a higher ranking."
-    // Rematch teams use higher levels + Eclipse Resonance expressions.
+    // Rematch teams use higher levels + Eclipse Resonance expressions. Nova remains non-supportive.
     releaseall
     end
 ```
@@ -63,7 +63,7 @@ EclipseHaven_EventScript_ArenaOpen:
 
 ## Notes
 
-- Dialogue remains original to Asterra / Eclipse Cycle and the provided pixel map landmarks.
+- Dialogue remains original to Asterra / Eclipse Cycle and the provided pixel map landmarks (purple field extent, temple multi-level, forest lakes, island docks).
 - Rival name is always Nova. Overlay enforces this. No supportive dialogue even post-game.
 - Character sprites fully original; Pokémon sprites from pokesprite + PokéAPI bulk.
 - Continues Journey-inspired QoL: Intensity scaling, Companion following, and open Arena access adapted from the referenced journey-v1.0.3.gba.

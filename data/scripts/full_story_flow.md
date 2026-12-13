@@ -1,4 +1,4 @@
-# Full Story Flow Script Stubs (v5.9)
+# Full Story Flow Script Stubs (v6.1)
 
 Original pret-style consolidated sketches covering the complete Eclipse Cycle narrative in Pokémon Eclipse: Asterra.
 Strictly competitive non-supportive Nova throughout. Geography locked to the official Asterra Region pixel map image.
@@ -7,7 +7,7 @@ Pokémon sprites from pokesprite + PokéAPI bulk; all character sprites original
 ## Opening (Aster Haven → Route 1 → Eclipse Haven)
 
 See expanded early_story_events.md for detailed wake-up, Lyra Gen 1-9 starter menu, and Nova's immediate competitive challenge.
-Nova always selects the type-advantage counter and races ahead on Route 1 to claim the first Eclipse shimmer.
+Nova always selects the type-advantage counter and races ahead on Route 1 to claim the first Eclipse shimmer near the river bridge.
 
 ## Gym 1 — Eclipse Haven / Aurelia (Water)
 
@@ -21,21 +21,22 @@ EclipseHaven_Gym_EventScript_AureliaBattle:
     trainerbattle_single TRAINER_AURELIA_1, EclipseHaven_Text_Aurelia_Pre, EclipseHaven_Text_Aurelia_Post
     setflag FLAG_BADGE01_GET
     // Nova appears outside after, already heading toward Seabreeze without waiting.
+    // Nova: "I cleared the river path first. Catch up if you can."
     releaseall
     end
 ```
 
-## Subsequent Gyms and Nova Races
+## Subsequent Gyms and Nova Races (v6.1 expansion)
 
-- Seabreeze / Maren (Flying): coastal lighthouse beacon tied to Cycle readings; Nova challenges immediately after badge.
-- Celestia Highlands / Solene (Psychic): temple stairs and ancient records; Nova races to the temple independently.
-- Harbor City / Kael (Steel): docks and industry; Nova claims credit for any residual energy.
-- Iceveil / Frost (Ice): mountain isolation; Nova pushes ahead into Glacier Pass.
-- Stormpeak / Vesper (Electric): purple mountain approach; Nova races toward Black Eclipse field.
-- Twilight / Liora (Dark): dusk lighthouse and purple forest; Nova non-supportive race.
-- Aurora / Helios (Fire): northern light; final pre-League Nova challenge.
+- Seabreeze / Maren (Flying): coastal lighthouse beacon tied to Cycle readings; Nova challenges immediately after badge on the docks, then races west without offering route info.
+- Celestia Highlands / Solene (Psychic): temple stairs and ancient records; Nova races to the temple independently and claims residual energy first.
+- Harbor City / Kael (Steel): docks and industry; Nova claims credit for any residual energy near the lighthouse.
+- Iceveil / Frost (Ice): mountain isolation; Nova pushes ahead into Glacier Pass and Snowcrest Cave approaches.
+- Stormpeak / Vesper (Electric): purple mountain approach; Nova races toward Black Eclipse field on Route 16.
+- Twilight / Liora (Dark): dusk lighthouse and purple forest; Nova non-supportive race through Duskwood.
+- Aurora / Helios (Fire): northern light; final pre-League Nova challenge near the colorful buildings.
 
-All gyms use versatile Gen 1-9 teams. After each badge, Nova appears competitively (never offers help, information, or partnership).
+All gyms use versatile Gen 1-9 teams. After each badge, Nova appears competitively (never offers help, information, or partnership). Dialogue remains original to the Eclipse Cycle and pixel map landmarks.
 
 ## League and Champion Nova
 
@@ -54,11 +55,11 @@ League_EventScript_ChampionNova:
 
 ## Black Eclipse Zone / Umbra Resolution
 
-Tied to the purple energy vortex and multi-towered castle on the pixel map. Original Eclipse Cycle ideology confrontation. Residual legendaries appear only in post-game.
+Tied to the purple energy vortex (significant extent) and multi-towered castle on the pixel map. Original Eclipse Cycle ideology confrontation. Residual legendaries appear only in post-game.
 
-## Island and Side Approaches (v5.9 expansion)
+## Island and Side Approaches (v5.9 / v6.1)
 
-Tidefall Island and Mistral Isle docks match the official map. Competitive Nova race events possible on Route 16 approach to the purple field.
+Tidefall Island and Mistral Isle docks match the official map (facing mainland). Competitive Nova race events possible on Route 16 approach to the purple field.
 
 ## Notes
 
