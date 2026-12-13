@@ -1,12 +1,12 @@
-# Asterra — Complete Status (v5.9)
+# Asterra — Complete Status (v6.0)
 
 ## What "complete" means on a FireRed (pret) base
 
-This project is **design-complete** and **overlay-complete** for everything a stock pret/pokefirered tree can accept without replacing the engine. Map headers are now at v1.8 with full visual notes locked to the official Asterra Region pixel map image. Story stubs now cover early, mid, late, post-game, full story flow, and island/endgame events.
+This project is **design-complete** and **overlay-complete** for everything a stock pret/pokefirered tree can accept without replacing the engine. Map headers are now at v1.9 with full visual notes locked to the official Asterra Region pixel map image. Story stubs now cover early, mid, late, post-game, full story flow, and island/endgame events.
 
 | System | In data | In overlay / built ROM | Needs external base |
 |--------|---------|------------------------|---------------------|
-| Official Asterra map **names** + visual notes | Yes (v1.8) | **Yes** (expanded MAPSEC including routes/specials) | — |
+| Official Asterra map **names** + visual notes | Yes (v1.9) | **Yes** (expanded MAPSEC including routes/specials) | — |
 | Wild encounters (Gen 1 tables, multi-route) | Yes | **Yes** | — |
 | Professor Lyra, city text, gym **names** | Yes | **Yes** | — |
 | Rival **Nova** identity | Yes | **Yes** | — |
@@ -29,7 +29,7 @@ This project is **design-complete** and **overlay-complete** for everything a st
 ### What you should treat as finished
 
 - Region identity in the built ROM (names, early–mid wild tables, Lyra, Nova, gym leader names, harder rival/gym parties).
-- Full design package: map (with visual fidelity to official pixel map image at v1.8), story (early through full flow + islands/endgame), trainers, Nova curve, sprites sources, Eclipse mechanics design, Journey QoL design.
+- Full design package: map (with visual fidelity to official pixel map image at v1.9), story (early through full flow + islands/endgame), trainers, Nova curve, sprites sources, Eclipse mechanics design, Journey QoL design.
 - CI build of a non-vanilla `.gba` with verified overlay.
 
 ### What remains as production work (not design)
