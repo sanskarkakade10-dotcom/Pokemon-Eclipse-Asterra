@@ -2,13 +2,13 @@
 
 **Source of truth**: The provided Asterra Region pixel map image (attached to the project; titled "POKÉMON ECLIPSE — ASTERRA REGION" with Poké Ball icons and compass rose). Latest attachment (2026-12-13) fully matches prior adaptations.
 
-All map data, headers (now v1.7), blockmaps, pret stubs, region docs, and story landmark ties (including post-game) are locked to this image.
+All map data, headers (now v1.9), blockmaps, pret stubs, region docs, and story landmark ties (including post-game) are locked to this image.
 
-## Confirmed Landmarks Matching the Image (v1.7 refinement + v5.6 confirmation)
+## Confirmed Landmarks Matching the Image (v1.9 refinement)
 
 - **Title banner** (top-left) with Poké Ball icons and "POKÉMON ECLIPSE — ASTERRA REGION".
 - **Compass rose** (top-right) indicating N/S/E/W orientation.
-- **Central river** running through the middle of the region as a natural conduit, with multiple bridges.
+- **Central river** running through the middle of the region as a natural conduit, with at least four visible bridges.
 - **Aster Haven**: South-central starting town west of the river; red roofs, blue central building.
 - **Eclipse Haven**: Central city on the river with blue structures and bridges (Gym 1).
 - **Celestia Highlands**: Elevated central temple complex with prominent stairs and multi-building layout overlooking cliffs.
@@ -24,7 +24,7 @@ All map data, headers (now v1.7), blockmaps, pret stubs, region docs, and story 
 
 ## Adaptation Status
 
-- Names, relative geography, and visual notes fully adapted into `data/maps/asterra_map_headers.json` (v1.7).
+- Names, relative geography, and visual notes fully adapted into `data/maps/asterra_map_headers.json` (v1.9).
 - Blockmaps, pret map stubs, and connection validation exist for the early path and are being extended.
 - Story and event scripts (early + mid + late + post-game) reference the specific landmarks visible on the image.
 - Full unique walkable geometry still requires the production layout.bin + tileset pipeline (documented in COMPLETE_STATUS).
