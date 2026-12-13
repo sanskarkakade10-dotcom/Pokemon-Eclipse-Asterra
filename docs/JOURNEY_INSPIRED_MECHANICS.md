@@ -47,7 +47,7 @@ The attached Pokémon Journey (v1.0.3) GBA ROM hack by strey provides modern QoL
   1. https://msikma.github.io/pokesprite/overview/dex-gen7.html
   2. https://pokeapi.github.io/sprites/bulk.html
 - Character sprites: fully original (tools/generate_character_sprite_prompts.py).
-- Map: 100% adapted from the provided Asterra Region pixel map image (headers at v1.7 with visual notes).
+- Map: 100% adapted from the provided Asterra Region pixel map image (headers at v1.9 with visual notes).
 - Story and Nova: remain original and strictly competitive.
 
 These adaptations increase replayability and modern feel without compromising the unique Eclipse Cycle narrative.
