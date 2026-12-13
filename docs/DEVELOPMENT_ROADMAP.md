@@ -1,24 +1,24 @@
 # Development Roadmap
 
-## v5.9 — Expanded overlay for full region MAPSEC, map headers v1.8, story stub extensions
+## v6.0 — Map headers v1.9, overlay v6.0, refined visual fidelity
 
 **Status: current**
+
+- Map headers refined to v1.9 with tighter visual notes (bridge counts, lighthouse placements, vortex/castle scale, temple stairs, forest/island details) locked to the official Asterra Region pixel map image.
+- Overlay script bumped to v6.0 with refined MAPSEC coverage notes.
+- Continues overlay path for names/encounters; production track for geometry and expanded-dex remains.
+- Original Eclipse Cycle, competitive non-supportive Nova, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL preserved.
+
+## v5.9 — Expanded overlay for full region MAPSEC, map headers v1.8, story stub extensions
+
+**Status: previous**
 
 - Overlay script expanded with route, forest, cave, island, and ruins MAPSEC renames matching official Asterra pixel map.
 - Map headers refined to v1.8 with tighter visual notes from the provided image.
 - Story flow stubs extended with island/side approach notes; competitive Nova preserved.
 - Continues overlay path for names/encounters; production track for geometry and expanded-dex remains.
 
-## v5.8 — Expanded overlay mapsec renames, island/endgame stubs, and continued progress
-
-**Status: previous**
-
-- Overlay script expanded with more MAPSEC renames matching official Asterra pixel map cities and endgame.
-- Island and endgame event stubs added (Tidefall, Mistral, Route 16 competitive Nova).
-- Map adaptation confirmed against official Asterra Region pixel map image (headers remain v1.7).
-- Continues overlay path for names/encounters; production track for geometry and expanded-dex remains.
-
-## Post-v5.9 production track
+## Post-v6.0 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
