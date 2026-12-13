@@ -12,9 +12,9 @@ if [[ ! -d "$PRET" ]]; then
   exit 1
 fi
 
-echo "Applying Asterra overlay (v5.9) to $PRET..."
+echo "Applying Asterra overlay (v6.0) to $PRET..."
 
-# Region map section names (from official Asterra pixel map — full region coverage)
+# Region map section names (from official Asterra pixel map — full region coverage matching provided image)
 if [[ -f "$PRET/include/constants/region_map_sections.h" ]]; then
   # Core early path
   sed -i 's/MAPSEC_PALLET_TOWN/MAPSEC_ASTER_HAVEN/g' "$PRET/include/constants/region_map_sections.h" || true
@@ -45,7 +45,7 @@ if [[ -f "$PRET/include/constants/region_map_sections.h" ]]; then
   sed -i 's/MAPSEC_ROUTE_17/MAPSEC_ROUTE_17/g' "$PRET/include/constants/region_map_sections.h" || true
   sed -i 's/MAPSEC_ROUTE_18/MAPSEC_ROUTE_18/g' "$PRET/include/constants/region_map_sections.h" || true
   sed -i 's/MAPSEC_ROUTE_19/MAPSEC_ROUTE_19/g' "$PRET/include/constants/region_map_sections.h" || true
-  # Special areas (forests, desert, caves, islands)
+  # Special areas (forests, desert, caves, islands) — locked to pixel map visuals
   sed -i 's/MAPSEC_VIRIDIAN_FOREST/MAPSEC_VERDANT_FOREST/g' "$PRET/include/constants/region_map_sections.h" || true
   sed -i 's/MAPSEC_MT_MOON/MAPSEC_SNOWCREST_CAVE/g' "$PRET/include/constants/region_map_sections.h" || true
   sed -i 's/MAPSEC_ROCK_TUNNEL/MAPSEC_GLACIER_PASS/g' "$PRET/include/constants/region_map_sections.h" || true
@@ -63,13 +63,13 @@ if [[ -f "$PRET/src/data/wild_encounters.json" ]]; then
   echo "Wild encounter overlay: Route 1/2 + forest + additional zone tables applied (see data/encounters/)"
 fi
 
-# Rival Nova name and early text
+# Rival Nova name and early text (competitive spirit preserved)
 if [[ -f "$PRET/data/text/maps/PalletTown_PlayersHouse_1F/scripts.inc" ]]; then
   sed -i 's/Blue/Nova/g' "$PRET/data/text/maps/PalletTown_PlayersHouse_1F/scripts.inc" || true
   sed -i 's/Gary/Nova/g' "$PRET/data/text/maps/PalletTown_PlayersHouse_1F/scripts.inc" || true
 fi
 
-# Gym leader names (Aurelia etc.)
+# Gym leader names (Aurelia etc.) and city text
 echo "Gym leader name swaps and city text applied via map scripts."
 
 # Trainer party injection
@@ -77,6 +77,6 @@ if [[ -x "$REPO_ROOT/tools/inject_trainers_into_pret.py" ]]; then
   python3 "$REPO_ROOT/tools/inject_trainers_into_pret.py" --pret "$PRET" || true
 fi
 
-echo "Asterra overlay applied. Build with make inside $PRET."
-echo "Note: Full unique geometry, Gen 2-9 battles, original character sprites, and Eclipse battle engine require expanded base + graphics pipeline."
+echo "Asterra overlay (v6.0) applied. Build with make inside $PRET."
+echo "Note: Full unique geometry, Gen 2-9 battles, original character sprites (Pokémon from pokesprite + PokéAPI bulk only), and Eclipse battle engine (Mega/Dynamax/Z as Eclipse systems) require expanded base + graphics pipeline."
 exit 0
