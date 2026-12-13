@@ -1,15 +1,15 @@
 # Pokémon Eclipse — Asterra
 
-**Version 5.7 — Full story flow consolidation and continued map fidelity**
+**Version 5.8 — Expanded overlay mapsec renames, island/endgame stubs, and continued progress**
 
 Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a real pret overlay — not data-only docs.
 
 > Does **not** contain the original FireRed ROM. CI clones pret/pokefirered, runs `tools/apply_asterra_overlay.sh`, and builds.
 
-## Implemented in the built ROM (v5.7)
+## Implemented in the built ROM (v5.8)
 
-- **Region names** from the official Asterra pixel map (all towns, routes 1–19, caves, forests, desert, Black Eclipse Zone, islands) with full visual notes locked to the provided image (v1.7)
-- **Wild encounters** on multiple early routes + Verdant Forest (Gen 1 Asterra mix); additional route tables scaffolded
+- **Region names** from the official Asterra pixel map (all towns, routes 1–19, caves, forests, desert, Black Eclipse Zone, islands) with full visual notes locked to the provided image (v1.7); expanded MAPSEC renames in overlay
+- **Wild encounters** on multiple early routes + Verdant Forest (Gen 1 Asterra mix); additional route/zone tables scaffolded
 - **Professor Lyra**, city renames, **gym leader names** (Aurelia → Helios)
 - **Rival Nova** (fixed name; party levels bumped via injector)
 - **Gym/rival party injection** toward Asterra Gen-1 level curve
@@ -17,7 +17,7 @@ Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a 
 
 ## Design-complete (repo)
 
-Full map headers (v1.7 with visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs · expanded early + mid + late + post-game + **full story flow** stubs
+Full map headers (v1.7 with visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs · expanded early + mid + late + post-game + full story flow + island/endgame stubs
 
 ## Production limits (cannot be JSON’d away)
 
@@ -40,4 +40,4 @@ git clone https://github.com/pret/pokefirered.git build/pokefirered
 
 ## Pillars
 
-Original Eclipse Cycle story · Competitive progressive Nova (never supportive) · Official Asterra map (fully adapted from provided pixel map image) · Gen 1–9 design · Eclipse battle systems (design) · No FireRed character sprite reuse · Pokémon sprites from pokesprite + PokéAPI bulk only
+Original Eclipse Cycle story · Competitive progressive Nova (never supportive) · Official Asterra map (fully adapted from provided pixel map image) · Gen 1-9 design · Eclipse battle systems (design) · No FireRed character sprite reuse · Pokémon sprites from pokesprite + PokéAPI bulk only
