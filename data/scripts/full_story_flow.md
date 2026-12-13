@@ -1,4 +1,4 @@
-# Full Story Flow Script Stubs (v6.2)
+# Full Story Flow Script Stubs (v6.3)
 
 Original pret-style consolidated sketches covering the complete Eclipse Cycle narrative in Pokémon Eclipse: Asterra.
 Strictly competitive non-supportive Nova throughout. Geography locked to the official Asterra Region pixel map image.
@@ -58,15 +58,85 @@ Celestia_Gym_EventScript_SoleneBattle:
     end
 ```
 
-## Subsequent Gyms and Nova Races (v6.2 expansion)
+## Gym 4 — Harbor City / Kael (Steel)
 
-- Harbor City / Kael (Steel): docks and industry near lighthouse; Nova claims residual energy near the structure then races onward.
-- Iceveil / Frost (Ice): mountain isolation at Frostpeak base; Nova pushes into Glacier Pass and Snowcrest Cave approaches alone.
-- Stormpeak / Vesper (Electric): purple mountain approach; Nova races toward Black Eclipse field on Route 16.
-- Twilight / Liora (Dark): dusk lighthouse and purple Duskwood; Nova non-supportive race through the forest.
-- Aurora / Helios (Fire): northern colorful buildings near mountain edge; final pre-League Nova challenge.
+```
+Harbor_Gym_EventScript_KaelBattle:
+    lockall
+    faceplayer
+    msgbox Harbor_Text_Kael_DockIndustry, MSGBOX_DEFAULT
+    // Kael: "The port's machinery answers the Cycle's pulse. Bend steel to your will or be crushed."
+    trainerbattle_single TRAINER_KAEL_1, Harbor_Text_Kael_Pre, Harbor_Text_Kael_Post
+    setflag FLAG_BADGE04_GET
+    // Nova claims residual energy near the lighthouse then races north without waiting.
+    // Nova: "The docks are secured. The next path is already mine."
+    releaseall
+    end
+```
 
-All gyms use versatile Gen 1-9 teams. After each badge, Nova appears competitively (never offers help, information, or partnership). Dialogue remains original to the Eclipse Cycle and pixel map landmarks (river bridges, temple stairs, lighthouses, purple field/castle, forests, desert, islands).
+## Gym 5 — Iceveil Town / Frost (Ice)
+
+```
+Iceveil_Gym_EventScript_FrostBattle:
+    lockall
+    faceplayer
+    msgbox Iceveil_Text_Frost_MountainIsolation, MSGBOX_DEFAULT
+    // Frost: "Frostpeak's silence holds the Cycle's chill. Endure the cold or freeze."
+    trainerbattle_single TRAINER_FROST_1, Iceveil_Text_Frost_Pre, Iceveil_Text_Frost_Post
+    setflag FLAG_BADGE05_GET
+    // Nova pushes alone into Glacier Pass and Snowcrest Cave approaches.
+    // Nova: "I entered the pass first. The mountains answer only the strongest."
+    releaseall
+    end
+```
+
+## Gym 6 — Stormpeak City / Vesper (Electric)
+
+```
+Stormpeak_Gym_EventScript_VesperBattle:
+    lockall
+    faceplayer
+    msgbox Stormpeak_Text_Vesper_PurpleApproach, MSGBOX_DEFAULT
+    // Vesper: "Storm energy feeds the approaching Black Eclipse. Channel it or be consumed."
+    trainerbattle_single TRAINER_VESPER_1, Stormpeak_Text_Vesper_Pre, Stormpeak_Text_Vesper_Post
+    setflag FLAG_BADGE06_GET
+    // Nova races toward the purple field on Route 16.
+    // Nova: "The field calls. I won't wait for you to catch the storm."
+    releaseall
+    end
+```
+
+## Gym 7 — Twilight Town / Liora (Dark)
+
+```
+Twilight_Gym_EventScript_LioraBattle:
+    lockall
+    faceplayer
+    msgbox Twilight_Text_Liora_DuskwoodShadows, MSGBOX_DEFAULT
+    // Liora: "Duskwood's shadows hide Cycle myths. Face the dark or be lost."
+    trainerbattle_single TRAINER_LIORA_1, Twilight_Text_Liora_Pre, Twilight_Text_Liora_Post
+    setflag FLAG_BADGE07_GET
+    // Nova non-supportive race through the purple Duskwood trees and lake.
+    // Nova: "I crossed the forest first. The shadows favor the determined."
+    releaseall
+    end
+```
+
+## Gym 8 — Aurora City / Helios (Fire)
+
+```
+Aurora_Gym_EventScript_HeliosBattle:
+    lockall
+    faceplayer
+    msgbox Aurora_Text_Helios_NorthernLight, MSGBOX_DEFAULT
+    // Helios: "Aurora's light burns with Cycle history. Master the flame or be extinguished."
+    trainerbattle_single TRAINER_HELIOS_1, Aurora_Text_Helios_Pre, Aurora_Text_Helios_Post
+    setflag FLAG_BADGE08_GET
+    // Final pre-League competitive Nova challenge near the colorful buildings and mountain edge.
+    // Nova: "The last badge is claimed. The League is my destination. Match me or fall behind."
+    releaseall
+    end
+```
 
 ## League and Champion Nova
 
@@ -85,14 +155,18 @@ League_EventScript_ChampionNova:
 
 ## Black Eclipse Zone / Umbra Resolution
 
-Tied to the purple energy vortex (significant extent) and multi-towered castle on the pixel map. Original Eclipse Cycle ideology confrontation. Residual legendaries appear only in post-game.
+Tied to the purple energy vortex (significant extent surrounding the multi-towered castle) on the official pixel map.
+Original Eclipse Cycle ideology confrontation inside the castle. Residual legendaries (Celebi, Rayquaza, Darkrai, Giratina) appear only in post-game near the purple field, Frostpeak peaks, temple stairs, and Duskwood.
 
-## Island and Side Approaches (v5.9 / v6.2)
+## Island and Side Approaches (v6.3)
 
-Tidefall Island and Mistral Isle docks match the official map (facing mainland). Competitive Nova race events possible on Route 16 approach to the purple field.
+- Tidefall Island and Mistral Isle docks face the mainland as shown on the map; competitive Nova race possible via Route 5/7 approaches.
+- Sunspire Desert and Mirage Town: residual energy near Desert Ruins; Nova claims first then races east.
+- Crystalwood Forest and Emerald Grove lakes: Nova non-supportive encounters locked to forest clearings and ponds.
+- Azure Marshes and Route 19: coastal marsh transitions with competitive Nova presence.
 
 ## Notes
 
-- All dialogue original; landmarks (central river bridges, temple stairs, lighthouses, purple field/castle, forests, desert ruins, islands) match the provided map image exactly.
-- Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena) designed for post-League.
+- All dialogue original; landmarks (central river with multiple bridges, temple stairs, lighthouses, purple field/castle, forests with lakes, desert ruins, islands, Frostpeak Mountains, Glacier Pass, Snowcrest Cave) match the provided map image exactly.
+- Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world elements, customization) designed for post-League and adapted from the referenced journey-v1.0.3.gba.
 - Full playable geometry, Gen 2-9 battles, original character pixels, and Eclipse engine hooks remain production track (see COMPLETE_STATUS.md).
