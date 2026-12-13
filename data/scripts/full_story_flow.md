@@ -1,4 +1,4 @@
-# Full Story Flow Script Stubs (v6.1)
+# Full Story Flow Script Stubs (v6.2)
 
 Original pret-style consolidated sketches covering the complete Eclipse Cycle narrative in Pokémon Eclipse: Asterra.
 Strictly competitive non-supportive Nova throughout. Geography locked to the official Asterra Region pixel map image.
@@ -26,17 +26,47 @@ EclipseHaven_Gym_EventScript_AureliaBattle:
     end
 ```
 
-## Subsequent Gyms and Nova Races (v6.1 expansion)
+## Gym 2 — Seabreeze City / Maren (Flying)
 
-- Seabreeze / Maren (Flying): coastal lighthouse beacon tied to Cycle readings; Nova challenges immediately after badge on the docks, then races west without offering route info.
-- Celestia Highlands / Solene (Psychic): temple stairs and ancient records; Nova races to the temple independently and claims residual energy first.
-- Harbor City / Kael (Steel): docks and industry; Nova claims credit for any residual energy near the lighthouse.
-- Iceveil / Frost (Ice): mountain isolation; Nova pushes ahead into Glacier Pass and Snowcrest Cave approaches.
+```
+Seabreeze_Gym_EventScript_MarenBattle:
+    lockall
+    faceplayer
+    msgbox Seabreeze_Text_Maren_LighthouseCycle, MSGBOX_DEFAULT
+    // Maren: "The lighthouse beacon reads the Cycle's winds. Soar with them or fall."
+    trainerbattle_single TRAINER_MAREN_1, Seabreeze_Text_Maren_Pre, Seabreeze_Text_Maren_Post
+    setflag FLAG_BADGE02_GET
+    // Nova races to the docks immediately after, challenges, then heads west without route advice.
+    // Nova: "The coastal path is mine. Don't expect me to wait."
+    releaseall
+    end
+```
+
+## Gym 3 — Celestia Highlands / Solene (Psychic)
+
+```
+Celestia_Gym_EventScript_SoleneBattle:
+    lockall
+    faceplayer
+    msgbox Celestia_Text_Solene_TempleStairs, MSGBOX_DEFAULT
+    // Solene: "The temple stairs hold ancient Cycle records. Only the focused may ascend."
+    trainerbattle_single TRAINER_SOLENE_1, Celestia_Text_Solene_Pre, Celestia_Text_Solene_Post
+    setflag FLAG_BADGE03_GET
+    // Nova independently claims residual energy on the stairs first.
+    // Nova: "I reached the temple peak before you. The records confirm my lead."
+    releaseall
+    end
+```
+
+## Subsequent Gyms and Nova Races (v6.2 expansion)
+
+- Harbor City / Kael (Steel): docks and industry near lighthouse; Nova claims residual energy near the structure then races onward.
+- Iceveil / Frost (Ice): mountain isolation at Frostpeak base; Nova pushes into Glacier Pass and Snowcrest Cave approaches alone.
 - Stormpeak / Vesper (Electric): purple mountain approach; Nova races toward Black Eclipse field on Route 16.
-- Twilight / Liora (Dark): dusk lighthouse and purple forest; Nova non-supportive race through Duskwood.
-- Aurora / Helios (Fire): northern light; final pre-League Nova challenge near the colorful buildings.
+- Twilight / Liora (Dark): dusk lighthouse and purple Duskwood; Nova non-supportive race through the forest.
+- Aurora / Helios (Fire): northern colorful buildings near mountain edge; final pre-League Nova challenge.
 
-All gyms use versatile Gen 1-9 teams. After each badge, Nova appears competitively (never offers help, information, or partnership). Dialogue remains original to the Eclipse Cycle and pixel map landmarks.
+All gyms use versatile Gen 1-9 teams. After each badge, Nova appears competitively (never offers help, information, or partnership). Dialogue remains original to the Eclipse Cycle and pixel map landmarks (river bridges, temple stairs, lighthouses, purple field/castle, forests, desert, islands).
 
 ## League and Champion Nova
 
@@ -57,7 +87,7 @@ League_EventScript_ChampionNova:
 
 Tied to the purple energy vortex (significant extent) and multi-towered castle on the pixel map. Original Eclipse Cycle ideology confrontation. Residual legendaries appear only in post-game.
 
-## Island and Side Approaches (v5.9 / v6.1)
+## Island and Side Approaches (v5.9 / v6.2)
 
 Tidefall Island and Mistral Isle docks match the official map (facing mainland). Competitive Nova race events possible on Route 16 approach to the purple field.
 
