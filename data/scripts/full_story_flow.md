@@ -1,4 +1,4 @@
-# Full Story Flow Script Stubs (v5.7)
+# Full Story Flow Script Stubs (v5.9)
 
 Original pret-style consolidated sketches covering the complete Eclipse Cycle narrative in Pokémon Eclipse: Asterra.
 Strictly competitive non-supportive Nova throughout. Geography locked to the official Asterra Region pixel map image.
@@ -55,6 +55,10 @@ League_EventScript_ChampionNova:
 ## Black Eclipse Zone / Umbra Resolution
 
 Tied to the purple energy vortex and multi-towered castle on the pixel map. Original Eclipse Cycle ideology confrontation. Residual legendaries appear only in post-game.
+
+## Island and Side Approaches (v5.9 expansion)
+
+Tidefall Island and Mistral Isle docks match the official map. Competitive Nova race events possible on Route 16 approach to the purple field.
 
 ## Notes
 
