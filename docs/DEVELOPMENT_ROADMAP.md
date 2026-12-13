@@ -1,24 +1,25 @@
 # Development Roadmap
 
-## v6.0 — Map headers v1.9, overlay v6.0, refined visual fidelity
+## v6.1 — Map headers v2.0, expanded story and post-game stubs, overlay v6.1
 
 **Status: current**
+
+- Map headers refined to v2.0 with further visual precision (bridge positions, purple field extent, temple multi-level detail, forest lake placements, island dock orientations) locked to the official Asterra Region pixel map image.
+- Full story flow and post-game event stubs expanded with additional competitive Nova race events and residual legendary landmark ties.
+- Overlay script bumped to v6.1 with refined MAPSEC coverage notes.
+- Continues overlay path for names/encounters; production track for geometry and expanded-dex remains.
+- Original Eclipse Cycle, competitive non-supportive Nova, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL preserved.
+
+## v6.0 — Map headers v1.9, overlay v6.0, refined visual fidelity
+
+**Status: previous**
 
 - Map headers refined to v1.9 with tighter visual notes (bridge counts, lighthouse placements, vortex/castle scale, temple stairs, forest/island details) locked to the official Asterra Region pixel map image.
 - Overlay script bumped to v6.0 with refined MAPSEC coverage notes.
 - Continues overlay path for names/encounters; production track for geometry and expanded-dex remains.
 - Original Eclipse Cycle, competitive non-supportive Nova, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL preserved.
 
-## v5.9 — Expanded overlay for full region MAPSEC, map headers v1.8, story stub extensions
-
-**Status: previous**
-
-- Overlay script expanded with route, forest, cave, island, and ruins MAPSEC renames matching official Asterra pixel map.
-- Map headers refined to v1.8 with tighter visual notes from the provided image.
-- Story flow stubs extended with island/side approach notes; competitive Nova preserved.
-- Continues overlay path for names/encounters; production track for geometry and expanded-dex remains.
-
-## Post-v6.0 production track
+## Post-v6.1 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
