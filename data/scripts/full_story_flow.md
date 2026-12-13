@@ -1,4 +1,4 @@
-# Full Story Flow Script Stubs (v6.4)
+# Full Story Flow Script Stubs (v6.5)
 
 Original pret-style consolidated sketches covering the complete Eclipse Cycle narrative in Pokémon Eclipse: Asterra.
 Strictly competitive non-supportive Nova throughout. Geography locked to the official Asterra Region pixel map image.
@@ -198,12 +198,35 @@ League_EventScript_ChampionNova:
 Tied to the purple energy vortex (significant extent surrounding the multi-towered castle) on the official pixel map.
 Original Eclipse Cycle ideology confrontation inside the castle. Residual legendaries (Celebi, Rayquaza, Darkrai, Giratina) appear only in post-game near the purple field, Frostpeak peaks, temple stairs, and Duskwood.
 
-## Post-Game Residual Encounters (v6.4)
+## Additional Route-Specific Competitive Nova Races (v6.5)
+
+- Route 11 / Seabreeze coastal: Nova claims first lighthouse residual energy then races west without waiting.
+- Route 12 / central river bridges: Nova crosses first and challenges near the highland approach.
+- Route 13 / Crystalwood Forest edge: Nova races through the lake clearing alone.
+- Route 15 / Frostpeak mountain path: Nova pushes into Snowcrest Cave approaches first.
+- Route 16 / purple mountain approach: Nova enters the energy field periphery alone.
+- Route 18 / Duskwood transition: Nova non-supportive challenge near the purple trees.
+- Route 19 / Azure Marshes: Nova races through the marsh paths claiming residual shimmer.
+- Route 4 / Sunspire Desert: Nova claims Desert Ruins residual first then heads east.
+- Route 7 / southern coastal: Nova crosses the southern bridge first.
+
+## Expanded NPC Trainer Interactions (v6.5)
+
+Additional named trainers with Gen 1-9 mixed teams placed on routes and areas matching the official pixel map:
+- Crystalwood Forest Ace (Psychic/Fairy Gen 6-9) near the central lake.
+- Duskwood Shadow Trainer (Dark/Ghost Gen 5-7) near the lake.
+- Sunspire Desert Ruins Guardian (Ground/Rock Gen 3-8).
+- Frostpeak Peak Climber (Ice/Dragon Gen 4-9).
+- Harbor Dock Worker (Steel/Water Gen 1-6).
+- All strictly competitive; no supportive dialogue. Eclipse Resonance expressions possible in post-game.
+
+## Post-Game Residual Encounters (v6.5 expanded)
 
 - Celebi residual near Celestia temple stairs: competitive Nova race possible; no support.
 - Rayquaza residual on Frostpeak peaks / Glacier Pass: Nova claims first approach.
 - Darkrai residual in Duskwood lake shadows.
 - Giratina residual within the purple vortex surrounding the Black Eclipse castle.
+- Additional residual shimmer on Tidefall Island and Mistral Isle docks for side post-game exploration.
 - All post-game rematches and Eclipse Arena use Journey-inspired scaling from the referenced gba.
 
 ## Island and Side Approaches (v6.3+)
