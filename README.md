@@ -1,14 +1,14 @@
 # Pokémon Eclipse — Asterra
 
-**Version 6.5 — Expanded route Nova races, additional NPC trainers, map headers v2.2, overlay v6.5**
+**Version 6.6 — Expanded remaining route events, island stubs, additional NPC trainers, map headers v2.3, overlay v6.6**
 
 Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a real pret overlay — not data-only docs.
 
 > Does **not** contain the original FireRed ROM. CI clones pret/pokefirered, runs `tools/apply_asterra_overlay.sh`, and builds.
 
-## Implemented in the built ROM (v6.5)
+## Implemented in the built ROM (v6.6)
 
-- **Region names** from the official Asterra pixel map (all towns, routes 1–19, caves, forests, desert, Black Eclipse Zone, islands) with full visual notes locked to the provided image (v2.2); expanded MAPSEC renames in overlay covering routes and special areas
+- **Region names** from the official Asterra pixel map (all towns, routes 1–19, caves, forests, desert, Black Eclipse Zone, islands) with full visual notes locked to the provided image (v2.3); expanded MAPSEC renames in overlay covering routes and special areas
 - **Wild encounters** on multiple early routes + Verdant Forest (Gen 1 Asterra mix); additional route/zone tables scaffolded
 - **Professor Lyra**, city renames, **gym leader names** (Aurelia → Helios)
 - **Rival Nova** (fixed name; party levels bumped via injector)
@@ -17,7 +17,7 @@ Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a 
 
 ## Design-complete (repo)
 
-Full map headers (v2.2 with visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs · expanded early + mid + late + post-game + full story flow (v6.5 with route Nova races and NPC interactions) + island/endgame stubs
+Full map headers (v2.3 with visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs · expanded early + mid + late + post-game + full story flow (v6.6 with remaining route Nova races, island stubs, and NPC interactions) + island/endgame stubs
 
 ## Production limits (cannot be JSON’d away)
 

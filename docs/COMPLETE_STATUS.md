@@ -1,12 +1,12 @@
-# Asterra — Complete Status (v6.5)
+# Asterra — Complete Status (v6.6)
 
 ## What "complete" means on a FireRed (pret) base
 
-This project is **design-complete** and **overlay-complete** for everything a stock pret/pokefirered tree can accept without replacing the engine. Map headers are now at v2.2 with full visual notes locked to the official Asterra Region pixel map image. Story stubs now cover early, mid, late, post-game (expanded), full story flow (v6.5 with route-specific Nova races and additional NPC trainers), and island/endgame events.
+This project is **design-complete** and **overlay-complete** for everything a stock pret/pokefirered tree can accept without replacing the engine. Map headers are now at v2.3 with full visual notes locked to the official Asterra Region pixel map image. Story stubs now cover early, mid, late, post-game (expanded), full story flow (v6.6 with remaining route Nova races, island stubs, and additional NPC trainers), and island/endgame events.
 
 | System | In data | In overlay / built ROM | Needs external base |
 |--------|---------|------------------------|---------------------|
-| Official Asterra map **names** + visual notes | Yes (v2.2) | **Yes** (expanded MAPSEC including routes/specials) | — |
+| Official Asterra map **names** + visual notes | Yes (v2.3) | **Yes** (expanded MAPSEC including routes/specials) | — |
 | Wild encounters (Gen 1 tables, multi-route) | Yes | **Yes** | — |
 | Professor Lyra, city text, gym **names** | Yes | **Yes** | — |
 | Rival **Nova** identity | Yes | **Yes** | — |
@@ -17,7 +17,7 @@ This project is **design-complete** and **overlay-complete** for everything a st
 | Gen **2–9 species** in wild/trainer battles | Scaffold | Gen1 substitutes in ROM | pokeemerald-expansion / CFRU-class dex |
 | Original **character pixels** | Specs + prompts | Not replacing OW graphics packs | Art production + gbagfx |
 | Mega / Dynamax / Z as Eclipse systems | Design docs + JSON | Not in battle engine | Engine expansion |
-| Full Eclipse Cycle / Umbra / post-game **story scripts** | Script stubs (early + mid + late + postgame expanded + full flow v6.5 + islands) | Partial text renames | Full script.inc rewrite |
+| Full Eclipse Cycle / Umbra / post-game **story scripts** | Script stubs (early + mid + late + postgame expanded + full flow v6.6 + islands) | Partial text renames | Full script.inc rewrite |
 | Journey-inspired QoL (scaling, following, Arena) | Design docs | Not in engine | Expanded base + engine hooks |
 
 ### Hard limits (cannot be removed by more JSON)
@@ -29,7 +29,7 @@ This project is **design-complete** and **overlay-complete** for everything a st
 ### What you should treat as finished
 
 - Region identity in the built ROM (names, early–mid wild tables, Lyra, Nova, gym leader names, harder rival/gym parties).
-- Full design package: map (with visual fidelity to official pixel map image at v2.2), story (early through full flow v6.5 + islands/endgame expanded), trainers, Nova curve, sprites sources, Eclipse mechanics design, Journey QoL design.
+- Full design package: map (with visual fidelity to official pixel map image at v2.3), story (early through full flow v6.6 + islands/endgame expanded), trainers, Nova curve, sprites sources, Eclipse mechanics design, Journey QoL design.
 - CI build of a non-vanilla `.gba` with verified overlay.
 
 ### What remains as production work (not design)
