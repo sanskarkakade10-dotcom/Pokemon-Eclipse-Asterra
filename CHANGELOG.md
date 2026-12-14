@@ -1,5 +1,22 @@
 # Changelog
 
+## v6.8 — CI publishes the built ROM into `build/rom`
+
+- `Build GBA` now copies its output back into the repo on pushes and manual runs:
+  `build/rom/pokefirered.gba`, `build/rom/pokefirered.gba.sha256` and
+  `build/rom/BUILD_INFO.json` (source commit, pret commit, run link, size, checksum), committed
+  by `github-actions[bot]` to the triggering branch. Pull-request runs only build and upload the
+  artifact.
+- Publishing is idempotent: an identical ROM from the same source commit commits nothing, and an
+  identical ROM from a new commit reuses the existing git blob (no history growth from the ROM).
+  A rejected push is rebased once and retried before the job fails.
+- Workflow now requests `permissions: contents: write` and checks out full history so the bot can
+  push; `build/rom/README.md` documents provenance, verification and the ROM-hack disclaimer.
+- `.gitignore` still ignores stray `*.gba` everywhere except the intentionally tracked
+  `build/rom/pokefirered.gba`.
+- Verified the publish step locally against a scratch repo with a bare remote: fresh publish,
+  no-op re-run, blob reuse on a new commit, and checksum validation all behave as above.
+
 ## v6.7 — Build repair: working pret overlay + CI map-header validation
 
 - Fixed the red `Build GBA` workflow. The v6.6 overlay regressed to `sed` edits of

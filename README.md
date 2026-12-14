@@ -38,6 +38,26 @@ git clone https://github.com/pret/pokefirered.git build/pokefirered
 # make inside build/pokefirered after agbcc setup
 ```
 
+## Prebuilt ROM (published by CI)
+
+A green `Build GBA` run on a pushed branch (or a manual `workflow_dispatch`) copies its output
+back into the repo, so the playable ROM lives in git — no need to dig through the Actions tab:
+
+| Path | What |
+|---|---|
+| `build/rom/pokefirered.gba` | the built ROM |
+| `build/rom/pokefirered.gba.sha256` | checksum (`sha256sum -c pokefirered.gba.sha256`) |
+| `build/rom/BUILD_INFO.json` | source commit, pret commit, run link, size, timestamp |
+
+`git log -1 -- build/rom/pokefirered.gba` shows which commit produced the current file.
+Publishing is idempotent: an identical ROM from the same source commit commits nothing, and a
+rebuild from a new commit reuses the existing git blob, so history does not grow with the ROM.
+The same file is also attached to each run as the `Pokemon-Eclipse-Asterra-GBA-build` artifact
+(90-day retention); `build/rom/` is the durable copy.
+
+> This is a ROM-hack build (pret/pokefirered + the Asterra overlay) containing Nintendo-derived
+> assets, not a Nintendo release. See `build/rom/README.md` and `docs/RELEASE_PROCESS.md`.
+
 ## Pillars
 
 Original Eclipse Cycle story · Competitive progressive Nova (never supportive) · Official Asterra map (fully adapted from provided pixel map image) · Gen 1-9 design · Eclipse battle systems (design) · No FireRed character sprite reuse · Pokémon sprites from pokesprite + PokéAPI bulk only
