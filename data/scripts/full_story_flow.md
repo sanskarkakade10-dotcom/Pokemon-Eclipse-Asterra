@@ -1,1 +1,1 @@
-$(cat /tmp/asterra_update/full_story_flow.md)
+$(cat /tmp/asterra_update/full_story_flow.md | sed 's/"/\\"/g' | tr '\n' '\\n')

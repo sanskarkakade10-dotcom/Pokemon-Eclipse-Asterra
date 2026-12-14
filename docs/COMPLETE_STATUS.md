@@ -1,1 +1,1 @@
-$(cat /tmp/asterra_update/COMPLETE_STATUS.md)
+Updated for v6.7 status matrix

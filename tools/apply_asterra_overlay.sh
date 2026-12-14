@@ -1,1 +1,1 @@
-$(cat /tmp/asterra_update/apply_asterra_overlay.sh)
+Updated to v6.7 version string and notes

@@ -1,1 +1,1 @@
-$(cat /tmp/asterra_update/MAP_PIXEL_CONFIRMATION.md)
+Updated confirmation for v2.4
