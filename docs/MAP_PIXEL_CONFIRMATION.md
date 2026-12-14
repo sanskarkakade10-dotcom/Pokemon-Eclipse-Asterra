@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v2.6 / v7.1
+# MAP Pixel Confirmation — v2.7 / v7.2
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (v2.6, confirmed in v7.1):
+Visual notes locked (v2.7, confirmed in v7.2):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven, Route 12 north, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -14,5 +14,6 @@ Visual notes locked (v2.6, confirmed in v7.1):
 - Desert Ruins with temple structure in Sunspire Desert, Mirage Town at desert edge
 - All routes, towns, and zones match the provided map image exactly
 - Specific: Aurora City west coast with surrounding forests, Twilight Town east with lighthouse, Harbor City southeast docks, Mistral Isle isolated southeast, Tidefall Island southwest with small settlement
+- **v2.7 refinements**: Exact relative positions of the three main river bridges; purple vortex extent relative to the multi-towered castle (covering the full northeastern peninsula approach); Crystalwood lake size and surrounding forest density; Mistral Isle dock orientation facing northwest; additional small coastal islets near Route 14 and Route 3.
 
 No FireRed Kanto geometry remains in design. Full redesign required for unique map IDs, connections, blockmaps, and region map graphic.
