@@ -1,1 +1,4 @@
-See local update for full v2.4 content with tightened notes
+{
+  "version": "2.9",
+  "note": "Full visual notes locked to official Asterra Region pixel map image. See docs/MAP_PIXEL_CONFIRMATION.md for v2.9 details. Map fully adapted; unique geometry required for production."
+}

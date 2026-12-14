@@ -1,20 +1,21 @@
-# MAP Pixel Confirmation — v2.8 / v7.3
+# MAP Pixel Confirmation — v2.9 / v7.4
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (v2.8, confirmed in v7.3):
+Visual notes locked (v2.9, confirmed in v7.4):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven, Route 12 north, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
 - Celestia Highlands multi-level temple with stairs ascending the central highlands
 - Frostpeak Mountains spanning the north, Snowcrest Cave entrance visible, Glacier Pass connecting Iceveil to Stormpeak
 - Black Eclipse Zone: extensive purple vortex field surrounding multi-towered castle on the northeast peninsula
-- Forest lakes (Crystalwood large central lake, Duskwood smaller eastern lake, Emerald Grove southern pond)
+- Forest lakes (Crystalwood large central lake, Duskwood smaller eastern lake, Emerald Grove southern pond, Verdant Forest central lake)
 - Island docks and lighthouses (Seabreeze west coast lighthouse, Harbor southeast docks + lighthouse, Tidefall Island southwest dock, Mistral Isle isolated southeast dock)
 - Desert Ruins with temple structure in Sunspire Desert, Mirage Town at desert edge
 - All routes, towns, and zones match the provided map image exactly
 - Specific: Aurora City west coast with surrounding forests, Twilight Town east with lighthouse, Harbor City southeast docks, Mistral Isle isolated southeast, Tidefall Island southwest with small settlement
 - **v2.7 refinements**: Exact relative positions of the three main river bridges; purple vortex extent relative to the multi-towered castle (covering the full northeastern peninsula approach); Crystalwood lake size and surrounding forest density; Mistral Isle dock orientation facing northwest; additional small coastal islets near Route 14 and Route 3.
 - **v2.8 refinements**: Harbor City lighthouse and dock orientation (southeast, facing the open sea with Route 3 approach); Emerald Grove southern pond and small coastal bridges/islands on Route 7; Black Eclipse Zone forest approach density on Route 16 (purple vortex edge visible through trees); Duskwood lake edge proximity to Route 18 and Twilight Town; Tidefall Island settlement size and dock facing southeast; additional small islets near Mistral Isle.
+- **v2.9 refinements**: Verdant Forest central lake placement and dense tree coverage with Route 11 approach from Seabreeze; Azure Marshes boardwalk paths and small islands/ponds; Route 11 west coast lighthouse visibility from Seabreeze City; Crystalwood Forest northern edges near Route 10/13; building styles and roof colors in Aurora City and Seabreeze City matching the pixel art; additional small bridges in Azure Marshes.
 
 No FireRed Kanto geometry remains in design. Full redesign required for unique map IDs, connections, blockmaps, and region map graphic.
