@@ -4,10 +4,10 @@
 |---|---|
 | Branch | `arena/57060de9-pokemon-eclipse-asterra` |
 | Base | `8d5827e` (v6.6, from `v4.0-third-gym-script-injection`) |
-| Verified commits | `66c20ce` (v6.7 — build repair) · `30e0a92` (v6.8 — ROM publication) |
+| Verified commits | `66c20ce` (v6.7 — build repair) · `30e0a92` (v6.8 — ROM publication) · `4402020` (publish policy: only on ROM change, skip marker) |
 | Pull request | [#9](https://github.com/sanskarkakade10-dotcom/Pokemon-Eclipse-Asterra/pull/9) (OPEN, MERGEABLE) |
 | Workflow | `Build GBA` (`.github/workflows/build-gba.yml`) |
-| Last updated | 2026-12-14 07:52 UTC |
+| Last updated | 2026-12-14 08:00 UTC |
 | Status | **Green and shipped** — pipeline verified, and the built ROM is published in `build/rom/` (reproducible across rebuilds) |
 
 This file is a running record. Each step below was executed, its output captured, and the
