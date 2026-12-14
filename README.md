@@ -1,14 +1,14 @@
 # Pokémon Eclipse — Asterra
 
-**Version 7.1 — Expanded full story flow with detailed Elite Four/Champion Nova stubs, additional competitive Nova races on remaining routes, more named Gen 1-9 NPCs, refined postgame residual legendaries, Journey QoL deepening, overlay v7.1**
+**Version 7.2 — Expanded full story flow with additional landmark-tied Nova races (Routes 12/14, Sunspire Desert), more Gen 1-9 NPCs, refined residual legendaries with competitive Nova interruptions, Journey QoL deepening, overlay v7.2, MAP confirmation v2.7**
 
 Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a real pret overlay — not data-only docs.
 
 > Does **not** contain the original FireRed ROM. CI clones pret/pokefirered, runs `tools/apply_asterra_overlay.sh`, and builds.
 
-## Implemented in the built ROM (v7.1)
+## Implemented in the built ROM (v7.2)
 
-- **Region names** from the official Asterra pixel map (all towns, routes 1–19, caves, forests, desert, Black Eclipse Zone, islands) with full visual notes locked to the provided image (v2.6); expanded MAPSEC renames in overlay covering routes and special areas
+- **Region names** from the official Asterra pixel map (all towns, routes 1–19, caves, forests, desert, Black Eclipse Zone, islands) with full visual notes locked to the provided image (v2.7); expanded MAPSEC renames in overlay covering routes and special areas
 - **Wild encounters** on multiple early routes + Verdant Forest (Gen 1 Asterra mix); additional route/zone tables scaffolded
 - **Professor Lyra**, city renames, **gym leader names** (Aurelia → Helios)
 - **Rival Nova** (fixed name; party levels bumped via injector)
@@ -17,7 +17,7 @@ Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a 
 
 ## Design-complete (repo)
 
-Full map headers (v2.6 with visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs · expanded full story flow (v7.1 with detailed Elite Four/Champion Nova stubs, additional route Nova races, more named Gen 1-9 NPCs, residual legendaries, and Journey QoL ties)
+Full map headers (v2.7 with visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs · expanded full story flow (v7.2 with detailed Elite Four/Champion Nova stubs, additional route Nova races including Route 12/14 and desert, more named Gen 1-9 NPCs, residual legendaries, and Journey QoL ties)
 
 ## Production limits (cannot be JSON’d away)
 
