@@ -1,19 +1,19 @@
 # Development Roadmap
 
-## v7.4 — Expanded full story flow with additional landmark-tied Nova races (Routes 9/10/11, Verdant Forest, Azure Marshes), more Gen 1-9 NPCs, refined residual legendaries with competitive Nova interruptions, Journey QoL deepening, overlay v7.4, MAP confirmation v2.9
+## v7.5 — Expanded full story flow with additional landmark-tied Nova races (Routes 2/4/8/13/15), more Gen 1-9 NPCs, refined residual legendaries with competitive Nova interruptions, Journey QoL deepening, overlay v7.5, MAP confirmation v3.0
 
 **Status: current**
 
-- Expanded full story flow to v7.4 with additional pret-style stubs for competitive Nova races on Route 9/10/11, Verdant Forest lake, Azure Marshes, plus refined residual legendary ties and more named Gen 1-9 NPCs locked to official pixel map landmarks.
+- Expanded full story flow to v7.5 with additional pret-style stubs for competitive Nova races on Route 2/4/8/13/15, plus refined residual legendary ties and more named Gen 1-9 NPCs locked to official pixel map landmarks.
 - Strengthened Journey-inspired QoL and residual legendary commentary with competitive Nova.
 - Continues overlay path for names/encounters; production track for geometry and expanded-dex remains.
 - Original Eclipse Cycle, competitive non-supportive Nova, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL preserved.
 
-## v7.3 — Expanded full story flow with additional landmark-tied Nova races (Routes 3/7/16/18, islands), more Gen 1-9 NPCs, refined residual legendaries with competitive Nova interruptions, Journey QoL deepening, overlay v7.3, MAP confirmation v2.8
+## v7.4 — Expanded full story flow with additional landmark-tied Nova races (Routes 9/10/11, Verdant Forest, Azure Marshes), more Gen 1-9 NPCs, refined residual legendaries with competitive Nova interruptions, Journey QoL deepening, overlay v7.4, MAP confirmation v2.9
 
 **Status: previous**
 
-## Post-v7.4 production track
+## Post-v7.5 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
