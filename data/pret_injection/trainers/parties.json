@@ -1,0 +1,54 @@
+{
+  "gyms": [
+    {"id": "TRAINER_GYM_AURELIA", "leader": "Aurelia", "city": "Eclipse Haven", "badge": "Tide Badge", "sprite_id": "gym_aurelia", "party": [
+      {"species": "Squirtle", "species_token": "SPECIES_SQUIRTLE", "level": 12, "moves": ["Tackle", "Water Gun", "Withdraw", "Bubble"], "needs_species_expansion": false},
+      {"species": "Staryu", "species_token": "SPECIES_STARYU", "level": 13, "moves": ["Tackle", "Water Gun", "Harden", "Rapid Spin"], "needs_species_expansion": false},
+      {"species": "Psyduck", "species_token": "SPECIES_PSYDUCK", "level": 14, "moves": ["Scratch", "Water Gun", "Confusion", "Disable"], "needs_species_expansion": false},
+      {"species": "Wartortle", "species_token": "SPECIES_WARTORTLE", "level": 15, "moves": ["Water Gun", "Bite", "Withdraw", "Rapid Spin"], "needs_species_expansion": false}
+    ]},
+    {"id": "TRAINER_GYM_MAREN", "leader": "Maren", "city": "Seabreeze City", "badge": "Gale Badge", "sprite_id": "gym_maren", "party": [
+      {"species": "Pidgey", "species_token": "SPECIES_PIDGEY", "level": 17, "moves": ["Gust", "Quick Attack", "Sand Attack", "Wing Attack"], "needs_species_expansion": false},
+      {"species": "Spearow", "species_token": "SPECIES_SPEAROW", "level": 18, "moves": ["Peck", "Fury Attack", "Leer", "Aerial Ace"], "needs_species_expansion": false},
+      {"species": "Pidgeotto", "species_token": "SPECIES_PIDGEOTTO", "level": 19, "moves": ["Gust", "Quick Attack", "Wing Attack", "Twister"], "needs_species_expansion": false},
+      {"species": "Fearow", "species_token": "SPECIES_FEAROW", "level": 20, "moves": ["Peck", "Fury Attack", "Aerial Ace", "Agility"], "needs_species_expansion": false}
+    ]},
+    {"id": "TRAINER_GYM_SOLENE", "leader": "Solene", "city": "Celestia Highlands", "badge": "Astral Badge", "sprite_id": "gym_solene", "party": [
+      {"species": "Abra", "species_token": "SPECIES_ABRA", "level": 22, "moves": ["Teleport", "Confusion", "Disable"], "needs_species_expansion": false},
+      {"species": "Kadabra", "species_token": "SPECIES_KADABRA", "level": 23, "moves": ["Confusion", "Kinesis", "Psybeam", "Disable"], "needs_species_expansion": false},
+      {"species": "Slowpoke", "species_token": "SPECIES_SLOWPOKE", "level": 24, "moves": ["Confusion", "Water Gun", "Headbutt", "Yawn"], "needs_species_expansion": false},
+      {"species": "Mr. Mime", "species_token": "SPECIES_MR_MIME", "level": 25, "moves": ["Confusion", "Barrier", "Psybeam", "Reflect"], "needs_species_expansion": false}
+    ]},
+    {"id": "TRAINER_GYM_KAEL", "leader": "Kael", "city": "Harbor City", "badge": "Anchor Badge", "sprite_id": "gym_kael", "party": [
+      {"species": "Magnemite", "species_token": "SPECIES_MAGNEMITE", "level": 27, "moves": ["Thunder Shock", "Sonic Boom", "Thunder Wave", "Spark"], "needs_species_expansion": false},
+      {"species": "Magneton", "species_token": "SPECIES_MAGNETON", "level": 28, "moves": ["Thunder Shock", "Sonic Boom", "Thunder Wave", "Magnet Bomb"], "needs_species_expansion": false},
+      {"species": "Onix", "species_token": "SPECIES_ONIX", "level": 29, "moves": ["Rock Throw", "Bind", "Screech", "Iron Tail"], "needs_species_expansion": false},
+      {"species": "Scizor", "species_token": "/* EXPAND */ SPECIES_SCIZOR", "level": 30, "moves": ["Fury Cutter", "Metal Claw", "Agility", "Bullet Punch"], "needs_species_expansion": true, "notes": "use Scyther until expansion"}
+    ]},
+    {"id": "TRAINER_GYM_FROST", "leader": "Frost", "city": "Iceveil Town", "badge": "Glacier Badge", "sprite_id": "gym_frost", "party": [
+      {"species": "Seel", "species_token": "SPECIES_SEEL", "level": 31, "moves": ["Aurora Beam", "Rest", "Take Down", "Ice Shard"], "needs_species_expansion": false},
+      {"species": "Dewgong", "species_token": "SPECIES_DEWGONG", "level": 32, "moves": ["Aurora Beam", "Rest", "Ice Beam", "Aqua Tail"], "needs_species_expansion": false},
+      {"species": "Cloyster", "species_token": "SPECIES_CLOYSTER", "level": 33, "moves": ["Clamp", "Aurora Beam", "Spike Cannon", "Ice Beam"], "needs_species_expansion": false},
+      {"species": "Jynx", "species_token": "SPECIES_JYNX", "level": 34, "moves": ["Powder Snow", "Lovely Kiss", "Ice Punch", "Psychic"], "needs_species_expansion": false}
+    ]},
+    {"id": "TRAINER_GYM_VESPER", "leader": "Vesper", "city": "Stormpeak City", "badge": "Tempest Badge", "sprite_id": "gym_vesper", "party": [
+      {"species": "Pikachu", "species_token": "SPECIES_PIKACHU", "level": 35, "moves": ["Thunderbolt", "Quick Attack", "Thunder Wave", "Iron Tail"], "needs_species_expansion": false},
+      {"species": "Electrode", "species_token": "SPECIES_ELECTRODE", "level": 36, "moves": ["Thunderbolt", "Sonic Boom", "Self-Destruct", "Light Screen"], "needs_species_expansion": false},
+      {"species": "Magneton", "species_token": "SPECIES_MAGNETON", "level": 37, "moves": ["Thunderbolt", "Flash Cannon", "Thunder Wave", "Tri Attack"], "needs_species_expansion": false},
+      {"species": "Jolteon", "species_token": "SPECIES_JOLTEON", "level": 38, "moves": ["Thunderbolt", "Quick Attack", "Pin Missile", "Agility"], "needs_species_expansion": false}
+    ]},
+    {"id": "TRAINER_GYM_LIORA", "leader": "Liora", "city": "Twilight Town", "badge": "Dusk Badge", "sprite_id": "gym_liora", "party": [
+      {"species": "Golbat", "species_token": "SPECIES_GOLBAT", "level": 39, "moves": ["Wing Attack", "Bite", "Confuse Ray", "Air Cutter"], "needs_species_expansion": false},
+      {"species": "Hypno", "species_token": "SPECIES_HYPNO", "level": 40, "moves": ["Psychic", "Hypnosis", "Dream Eater", "Headbutt"], "needs_species_expansion": false},
+      {"species": "Umbreon", "species_token": "SPECIES_UMBREON", "level": 41, "moves": ["Bite", "Confuse Ray", "Moonlight", "Faint Attack"], "needs_species_expansion": false},
+      {"species": "Houndoom", "species_token": "/* EXPAND */ SPECIES_HOUNDOOM", "level": 42, "moves": ["Bite", "Flamethrower", "Smog", "Crunch"], "needs_species_expansion": true}
+    ]},
+    {"id": "TRAINER_GYM_HELIOS", "leader": "Helios", "city": "Aurora City", "badge": "Dawn Badge", "sprite_id": "gym_helios", "party": [
+      {"species": "Arcanine", "species_token": "SPECIES_ARCANINE", "level": 44, "moves": ["Flamethrower", "Extreme Speed", "Crunch", "Morning Sun"], "needs_species_expansion": false},
+      {"species": "Ninetales", "species_token": "SPECIES_NINETALES", "level": 45, "moves": ["Flamethrower", "Confuse Ray", "Will-O-Wisp", "Extrasensory"], "needs_species_expansion": false},
+      {"species": "Rapidash", "species_token": "SPECIES_RAPIDASH", "level": 46, "moves": ["Fire Blast", "Stomp", "Agility", "Megahorn"], "needs_species_expansion": false},
+      {"species": "Charizard", "species_token": "SPECIES_CHARIZARD", "level": 48, "moves": ["Flamethrower", "Air Slash", "Dragon Claw", "Slash"], "needs_species_expansion": false}
+    ]}
+  ],
+  "npcs": "See data/trainers/npc_trainers.json — run tools/generate_pret_trainers.py to refresh full NPC party list.",
+  "nova": "See data/trainers/nova_rival_teams.json — progressive teams from NOVA_STARTER through NOVA_CHAMPION."
+}

@@ -1,84 +1,64 @@
 # Pokémon Eclipse — Asterra
 
-**Version 0.1 — Foundation Build**
+**Version 6.7 — Build repair: working pret overlay, CI map-header validation, overlay/README truth sync (content at v6.6)**
 
-Pokémon Eclipse is an original FireRed-based ROM-hack project set in the new **Asterra** region.
+Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a real pret overlay — not data-only docs.
 
-> This repository contains project documentation, source/data work, tools, and patches. It does **not** contain the original Pokémon FireRed ROM.
+> Does **not** contain the original FireRed ROM. CI clones pret/pokefirered, runs `tools/apply_asterra_overlay.sh`, and builds.
 
-## Current status
+## Implemented in the built ROM (v6.7 overlay)
 
-### v0.1 Foundation
+- **Region names** from the official Asterra pixel map, applied as pret region-map section names: Aster Haven, Eclipse Haven, Seabreeze City, Aurora City, Harbor City, Twilight Town, Stormpeak City, Iceveil Town, Celestia Highlands, Mirage Town, Black Eclipse Zone, Verdant Forest, Snowcrest Cave, Glacier Pass, Tidefall Island, Desert Ruins (routes keep their canonical `ROUTE n` names)
+- **Wild encounters** on Route 1, Route 2 and Verdant Forest (Gen 1 Asterra mix — Oddish, Bellsprout and friends)
+- **Aster Haven town sign + Professor Lyra** text in Pallet Town and the lab
+- Starter **Gen I–IX data headers** installed under `include/asterra/` for expansion-ready builds
 
-- Asterra project identity established.
-- Opening concept introduced.
-- First town renamed to **Aster Haven**.
-- Rival concept established as **Nova**.
-- **Bulbasaur, Charmander, and Squirtle remain the classic starter trio.**
-- Route 1 is being used as the first bridge into a multi-generation Pokémon ecosystem.
-- Route 1 encounter design currently showcases Pokémon from Generations I–III.
+Design-ready but **not** applied by the stock CI build (needs an expanded pret base or verified injector): gym leader renames (Aurelia → Helios), rival Nova naming/party tuning (`data/pret_injection/`), gym/rival party injection, unique walkable geometry.
 
-### Core story
+## Design-complete (repo)
 
-Asterra is experiencing a mysterious phenomenon known as the **Eclipse Cycle**. During a rare event called the **Black Eclipse**, Pokémon begin displaying strange changes that appear connected to ancient forces beneath the region.
+Full map headers (v2.3 with visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs · expanded early + mid + late + post-game + full story flow (v6.6 with remaining route Nova races, island stubs, and NPC interactions) + island/endgame stubs
 
-The player and rival **Nova** become involved after the phenomenon reaches their home. A new professor, **Lyra**, begins investigating the event while the mysterious organization **Team Umbra** attempts to exploit it.
+## Production limits (cannot be JSON’d away)
 
-## Design pillars
+See **`docs/COMPLETE_STATUS.md`**:
 
-- A genuinely new region and adventure rather than a retelling of Kanto.
-- Strong exploration and environmental storytelling.
-- A modernized Pokémon selection while preserving the classic Kanto starters.
-- Original towns, routes, characters, events, gyms, Elite Four and post-game content.
-- Quality-of-life improvements while retaining the feel of a Generation III Pokémon game.
+1. Unique walkable map geometry needs layout.bin + tilesets from blockmaps  
+2. Gen 2–9 in battles needs an expanded-dex pret base  
+3. Original character pixels need art production (Pokémon sprites: pokesprite + PokéAPI bulk only)  
+4. Mega/Dynamax/Z need battle-engine work on an expanded base  
 
-## Repository layout
+## Build
 
-```text
-├── README.md
-├── CHANGELOG.md
-├── .gitignore
-├── docs/
-│   ├── GAME_DESIGN.md
-│   ├── ASTERRA_REGION.md
-│   ├── STORY.md
-│   ├── CHARACTERS.md
-│   └── DEVELOPMENT_ROADMAP.md
-├── data/
-│   ├── pokemon/
-│   ├── encounters/
-│   ├── trainers/
-│   └── maps/
-├── graphics/
-│   ├── pokemon/
-│   ├── trainers/
-│   ├── overworld/
-│   ├── maps/
-│   └── ui/
-├── scripts/
-├── src/
-├── tools/
-└── patches/
-    └── v0.1/
+```bash
+# CI: Actions → Build GBA on this branch
+# Local:
+git clone https://github.com/pret/pokefirered.git build/pokefirered
+./tools/apply_asterra_overlay.sh
+# make inside build/pokefirered after agbcc setup
 ```
 
-## Base ROM
+## Prebuilt ROM (published by CI)
 
-Development targets the **English Pokémon FireRed v1.0 (BPRE)** base. The original ROM is not distributed in this repository. Builds/patches are intended to be applied to the user's own legally obtained compatible base ROM.
+A green `Build GBA` run on a pushed branch (or a manual `workflow_dispatch`) copies its output
+back into the repo, so the playable ROM lives in git — no need to dig through the Actions tab:
 
-## Asset policy
+| Path | What |
+|---|---|
+| `build/rom/pokefirered.gba` | the built ROM |
+| `build/rom/pokefirered.gba.sha256` | checksum (`sha256sum -c pokefirered.gba.sha256`) |
+| `build/rom/BUILD_INFO.json` | source commit, pret commit, run link, size, timestamp |
 
-Pokémon Eclipse may use Pokémon-related references/assets during development where appropriate, but the repository should avoid redistributing the original copyrighted FireRed ROM. PokéSprite is planned as a reference/source for sprite work; see its licensing/copyright notices at https://msikma.github.io/pokesprite/.
+`git log -1 -- build/rom/pokefirered.gba` shows which commit produced the current file.
+Publishing is idempotent: a build that reproduces the published ROM publishes nothing (so
+docs-only pushes leave the branch head alone), the ROM blob is therefore stored once, and the
+publish commit carries `[skip ci]` so it never queues another workflow run.
+The same file is also attached to each run as the `Pokemon-Eclipse-Asterra-GBA-build` artifact
+(90-day retention); `build/rom/` is the durable copy.
 
-## Development roadmap
+> This is a ROM-hack build (pret/pokefirered + the Asterra overlay) containing Nintendo-derived
+> assets, not a Nintendo release. See `build/rom/README.md` and `docs/RELEASE_PROCESS.md`.
 
-1. **v0.1** — Foundation and first-route prototype
-2. **v0.2** — Real multi-generation starter-selection system
-3. **v0.3** — Asterra opening and first original town
-4. **v0.4** — Route 1 and first major exploration area
-5. **v0.5** — Team Umbra introduction and first major story event
-6. **v0.6+** — Gyms, expanded region, Eclipse storyline, Elite Four, Champion and post-game
+## Pillars
 
-## Development principle
-
-Every major feature should be implemented as an actual game-system change where possible—not merely a text or cosmetic replacement.
+Original Eclipse Cycle story · Competitive progressive Nova (never supportive) · Official Asterra map (fully adapted from provided pixel map image) · Gen 1-9 design · Eclipse battle systems (design) · No FireRed character sprite reuse · Pokémon sprites from pokesprite + PokéAPI bulk only

@@ -1,0 +1,9 @@
+{
+  "version": "5.0-final",
+  "status": "FINAL",
+  "map_count": 39,
+  "geometry_policy": "asterra_unique",
+  "starting_map": "MAP_ASTER_HAVEN",
+  "validation": {"ok": true},
+  "note": "Each map has full rows grid in data/maps/blockmaps/maps/<name>.json. Run python3 tools/generate_map_blockmaps.py to regenerate all."
+}

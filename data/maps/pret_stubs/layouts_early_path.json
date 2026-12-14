@@ -1,0 +1,17 @@
+{
+  "layouts_table_label": "gMapLayouts_AsterraEarly",
+  "note": "Merge entries into pret data/layouts/layouts.json; blockdata paths are placeholders",
+  "layouts": [
+    {"id": "LAYOUT_ASTER_HAVEN", "name": "AsterHaven", "width": 32, "height": 24, "primary_tileset": "gTileset_General", "secondary_tileset": "gTileset_PalletTown"},
+    {"id": "LAYOUT_ROUTE1", "name": "Route1", "width": 48, "height": 24, "primary_tileset": "gTileset_General", "secondary_tileset": "gTileset_PalletTown"},
+    {"id": "LAYOUT_ECLIPSE_HAVEN", "name": "EclipseHaven", "width": 40, "height": 32, "primary_tileset": "gTileset_General", "secondary_tileset": "gTileset_ViridianCity"},
+    {"id": "LAYOUT_ASTER_HAVEN_PLAYER_HOME", "name": "AsterHaven_PlayerHome", "width": 20, "height": 14, "primary_tileset": "gTileset_Building", "secondary_tileset": "gTileset_PalletTown"},
+    {"id": "LAYOUT_ASTER_HAVEN_NOVA_HOME", "name": "AsterHaven_NovaHome", "width": 20, "height": 14, "primary_tileset": "gTileset_Building", "secondary_tileset": "gTileset_PalletTown"},
+    {"id": "LAYOUT_ASTER_HAVEN_LYRA_LAB", "name": "AsterHaven_LyraLab", "width": 24, "height": 16, "primary_tileset": "gTileset_Building", "secondary_tileset": "gTileset_PalletTown"},
+    {"id": "LAYOUT_ASTER_HAVEN_POKECENTER", "name": "AsterHaven_PokemonCenter", "width": 20, "height": 14, "primary_tileset": "gTileset_Building", "secondary_tileset": "gTileset_PalletTown"},
+    {"id": "LAYOUT_ASTER_HAVEN_MART", "name": "AsterHaven_Mart", "width": 20, "height": 14, "primary_tileset": "gTileset_Building", "secondary_tileset": "gTileset_PalletTown"},
+    {"id": "LAYOUT_ECLIPSE_HAVEN_POKECENTER", "name": "EclipseHaven_PokemonCenter", "width": 20, "height": 14, "primary_tileset": "gTileset_Building", "secondary_tileset": "gTileset_ViridianCity"},
+    {"id": "LAYOUT_ECLIPSE_HAVEN_MART", "name": "EclipseHaven_Mart", "width": 20, "height": 14, "primary_tileset": "gTileset_Building", "secondary_tileset": "gTileset_ViridianCity"},
+    {"id": "LAYOUT_ECLIPSE_HAVEN_GYM", "name": "EclipseHaven_Gym", "width": 24, "height": 18, "primary_tileset": "gTileset_Building", "secondary_tileset": "gTileset_ViridianCity"}
+  ]
+}

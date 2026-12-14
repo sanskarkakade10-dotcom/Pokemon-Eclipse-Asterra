@@ -1,0 +1,108 @@
+{
+ "version": "4.2-playable",
+ "part": "outdoor_1",
+ "maps": {
+  "MAP_ASTER_HAVEN": {
+   "name": "Aster Haven", "type": "town", "zone": "central_spine",
+   "w": 32, "h": 24, "spawn": {"x": 8, "y": 16}, "priority": 1,
+   "warps": [
+    {"id": "conn_east", "kind": "map_connection", "x": 30, "y": 12, "target_map": "MAP_ROUTE1", "target_direction": "west", "target_x": 1, "target_y": 12},
+    {"id": "warp_pokecenter", "kind": "door", "x": 10, "y": 9, "target_map": "MAP_ASTER_HAVEN_POKECENTER", "target_x": 9, "target_y": 12},
+    {"id": "warp_mart", "kind": "door", "x": 22, "y": 9, "target_map": "MAP_ASTER_HAVEN_MART", "target_x": 9, "target_y": 12},
+    {"id": "warp_player_home", "kind": "door", "x": 8, "y": 17, "target_map": "MAP_ASTER_HAVEN_PLAYER_HOME", "target_x": 9, "target_y": 12},
+    {"id": "warp_nova_home", "kind": "door", "x": 16, "y": 17, "target_map": "MAP_ASTER_HAVEN_NOVA_HOME", "target_x": 9, "target_y": 12},
+    {"id": "warp_lyra_lab", "kind": "door", "x": 25, "y": 14, "target_map": "MAP_ASTER_HAVEN_LYRA_LAB", "target_x": 12, "target_y": 13}
+   ],
+   "landmarks": [
+    {"id": "pokecenter", "x": 8, "y": 6, "w": 5, "h": 4},
+    {"id": "mart", "x": 20, "y": 6, "w": 5, "h": 4},
+    {"id": "player_home", "x": 6, "y": 14, "w": 5, "h": 4},
+    {"id": "nova_home", "x": 14, "y": 14, "w": 5, "h": 4},
+    {"id": "lyra_lab", "x": 22, "y": 10, "w": 7, "h": 5}
+   ]
+  },
+  "MAP_ROUTE1": {
+   "name": "Route 1", "type": "route", "zone": "central_spine",
+   "w": 48, "h": 24, "spawn": {"x": 3, "y": 12}, "priority": 1,
+   "warps": [
+    {"id": "conn_west", "kind": "map_connection", "x": 1, "y": 12, "target_map": "MAP_ASTER_HAVEN", "target_direction": "east", "target_x": 30, "target_y": 12},
+    {"id": "conn_east", "kind": "map_connection", "x": 46, "y": 12, "target_map": "MAP_ECLIPSE_HAVEN", "target_direction": "west", "target_x": 1, "target_y": 16}
+   ],
+   "landmarks": []
+  },
+  "MAP_ECLIPSE_HAVEN": {
+   "name": "Eclipse Haven", "type": "city", "zone": "central_spine",
+   "w": 40, "h": 32, "spawn": {"x": 2, "y": 16}, "priority": 2,
+   "warps": [
+    {"id": "conn_west", "kind": "map_connection", "x": 1, "y": 16, "target_map": "MAP_ROUTE1", "target_direction": "east", "target_x": 46, "target_y": 12},
+    {"id": "conn_east", "kind": "map_connection", "x": 38, "y": 16, "target_map": "MAP_ROUTE2", "target_direction": "west", "target_x": 1, "target_y": 12},
+    {"id": "conn_north", "kind": "map_connection", "x": 20, "y": 1, "target_map": "MAP_ROUTE12", "target_direction": "south", "target_x": 24, "target_y": 22},
+    {"id": "warp_pokecenter", "kind": "door", "x": 12, "y": 13, "target_map": "MAP_ECLIPSE_HAVEN_POKECENTER", "target_x": 9, "target_y": 12},
+    {"id": "warp_mart", "kind": "door", "x": 26, "y": 13, "target_map": "MAP_ECLIPSE_HAVEN_MART", "target_x": 9, "target_y": 12},
+    {"id": "warp_gym", "kind": "door", "x": 20, "y": 25, "target_map": "MAP_ECLIPSE_HAVEN_GYM", "target_x": 11, "target_y": 16}
+   ],
+   "landmarks": [
+    {"id": "pokecenter", "x": 10, "y": 10, "w": 5, "h": 4},
+    {"id": "mart", "x": 24, "y": 10, "w": 5, "h": 4},
+    {"id": "gym", "x": 16, "y": 20, "w": 8, "h": 6}
+   ]
+  },
+  "MAP_ROUTE2": {
+   "name": "Route 2", "type": "route", "zone": "central_spine",
+   "w": 48, "h": 24, "spawn": {"x": 3, "y": 12}, "priority": 3,
+   "warps": [
+    {"id": "conn_west", "kind": "map_connection", "x": 1, "y": 12, "target_map": "MAP_ECLIPSE_HAVEN", "target_direction": "east", "target_x": 38, "target_y": 16},
+    {"id": "conn_east", "kind": "map_connection", "x": 46, "y": 12, "target_map": "MAP_AZURE_MARSHES", "target_direction": "west", "target_x": 1, "target_y": 16}
+   ],
+   "landmarks": []
+  },
+  "MAP_ROUTE12": {
+   "name": "Route 12", "type": "route", "zone": "central_spine",
+   "w": 48, "h": 24, "spawn": {"x": 24, "y": 22}, "priority": 4,
+   "warps": [
+    {"id": "conn_south", "kind": "map_connection", "x": 24, "y": 22, "target_map": "MAP_ECLIPSE_HAVEN", "target_direction": "north", "target_x": 20, "target_y": 1},
+    {"id": "conn_north", "kind": "map_connection", "x": 24, "y": 1, "target_map": "MAP_CELESTIA_HIGHLANDS", "target_direction": "south", "target_x": 20, "target_y": 30}
+   ],
+   "landmarks": []
+  },
+  "MAP_CELESTIA_HIGHLANDS": {
+   "name": "Celestia Highlands", "type": "city", "zone": "central_spine",
+   "w": 40, "h": 32, "spawn": {"x": 20, "y": 30}, "priority": 5,
+   "warps": [
+    {"id": "conn_south", "kind": "map_connection", "x": 20, "y": 30, "target_map": "MAP_ROUTE12", "target_direction": "north", "target_x": 24, "target_y": 1},
+    {"id": "conn_north", "kind": "map_connection", "x": 20, "y": 1, "target_map": "MAP_GLACIER_PASS", "target_direction": "south", "target_x": 24, "target_y": 22},
+    {"id": "conn_east", "kind": "map_connection", "x": 38, "y": 16, "target_map": "MAP_ROUTE17", "target_direction": "west", "target_x": 1, "target_y": 12},
+    {"id": "warp_gym", "kind": "door", "x": 20, "y": 13, "target_map": "MAP_CELESTIA_HIGHLANDS_GYM", "target_x": 11, "target_y": 16}
+   ],
+   "landmarks": [
+    {"id": "gym", "x": 16, "y": 8, "w": 8, "h": 6},
+    {"id": "temple", "x": 15, "y": 4, "w": 10, "h": 6}
+   ]
+  },
+  "MAP_SEABREEZE_CITY": {
+   "name": "Seabreeze City", "type": "city", "zone": "western_forests",
+   "w": 40, "h": 32, "spawn": {"x": 37, "y": 16}, "priority": 4,
+   "warps": [
+    {"id": "warp_gym", "kind": "door", "x": 20, "y": 25, "target_map": "MAP_SEABREEZE_CITY_GYM", "target_x": 11, "target_y": 16},
+    {"id": "warp_pokecenter", "kind": "door", "x": 12, "y": 13, "target_map": "MAP_SEABREEZE_CITY_POKECENTER", "target_x": 9, "target_y": 12}
+   ],
+   "landmarks": [{"id": "gym", "x": 16, "y": 20, "w": 8, "h": 6}, {"id": "lighthouse", "x": 4, "y": 4, "w": 4, "h": 6}]
+  },
+  "MAP_HARBOR_CITY": {
+   "name": "Harbor City", "type": "city", "zone": "eastern_wetlands",
+   "w": 40, "h": 32, "spawn": {"x": 2, "y": 16}, "priority": 5,
+   "warps": [
+    {"id": "warp_gym", "kind": "door", "x": 20, "y": 25, "target_map": "MAP_HARBOR_CITY_GYM", "target_x": 11, "target_y": 16}
+   ],
+   "landmarks": [{"id": "gym", "x": 16, "y": 20, "w": 8, "h": 6}, {"id": "docks", "x": 2, "y": 24, "w": 12, "h": 5}]
+  },
+  "MAP_BLACK_ECLIPSE_ZONE": {
+   "name": "Black Eclipse Zone", "type": "endgame", "zone": "black_eclipse",
+   "w": 48, "h": 40, "spawn": {"x": 2, "y": 20}, "priority": 10,
+   "warps": [
+    {"id": "conn_west", "kind": "map_connection", "x": 1, "y": 20, "target_map": "MAP_ROUTE16", "target_direction": "east", "target_x": 46, "target_y": 12}
+   ],
+   "landmarks": [{"id": "eclipse_citadel", "x": 16, "y": 12, "w": 16, "h": 14}]
+  }
+ }
+}

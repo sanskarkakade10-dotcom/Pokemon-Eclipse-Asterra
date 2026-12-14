@@ -1,0 +1,16 @@
+{
+  "version": "4.2-playable",
+  "starting_map": "MAP_ASTER_HAVEN",
+  "starting_spawn": {"x": 8, "y": 16},
+  "outdoor_map_count": 39,
+  "indoor_map_count": 31,
+  "total_maps": 70,
+  "geometry_policy": "asterra_unique",
+  "files": [
+    "data/maps/playable_layouts_outdoor_1.json",
+    "data/maps/playable_layouts_outdoor_2.json",
+    "data/maps/playable_layouts_indoor.json"
+  ],
+  "regenerate": "python3 tools/generate_playable_layouts.py",
+  "docs": "docs/PLAYABLE_LAYOUTS.md"
+}

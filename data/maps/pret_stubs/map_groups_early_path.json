@@ -1,0 +1,17 @@
+{
+  "group_order": ["gMapGroup_AsterraEarlyPath"],
+  "gMapGroup_AsterraEarlyPath": [
+    "MAP_ASTER_HAVEN",
+    "MAP_ROUTE1",
+    "MAP_ECLIPSE_HAVEN",
+    "MAP_ASTER_HAVEN_PLAYER_HOME",
+    "MAP_ASTER_HAVEN_NOVA_HOME",
+    "MAP_ASTER_HAVEN_LYRA_LAB",
+    "MAP_ASTER_HAVEN_POKECENTER",
+    "MAP_ASTER_HAVEN_MART",
+    "MAP_ECLIPSE_HAVEN_POKECENTER",
+    "MAP_ECLIPSE_HAVEN_MART",
+    "MAP_ECLIPSE_HAVEN_GYM"
+  ],
+  "note": "Merge into pret data/maps/map_groups.json when integrating"
+}
