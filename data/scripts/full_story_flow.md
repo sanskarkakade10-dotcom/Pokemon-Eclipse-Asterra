@@ -1,4 +1,4 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v7.5)
+# Full Story Flow — Pokémon Eclipse: Asterra (v7.6)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
@@ -22,7 +22,7 @@ AsterHaven_EventScript_NovaChallenge::
 ## Route 1 → Eclipse Haven (Gym 1 / Aurelia)
 Detailed competitive Nova race on Route 1 bridge; wild encounters Gen 1 mix; Gym 1 battle with Water-type team.
 
-## Mid-game highlights (v7.5 expansion)
+## Mid-game highlights (v7.6 expansion)
 - **Crystalwood Forest lake**: Nova challenges player with Gen 3-6 team; NPC trainers with mixed Gen 1-9 (e.g., Bug Catcher, Ace Trainer).
 - **Celestia Highlands temple stairs**: Solene (Psychic) foreshadow; competitive Nova race on multi-level stairs; Psychic NPCs.
 - **Frostpeak Mountains / Snowcrest Cave / Glacier Pass**: Expanded Nova events and Ice-type NPCs; residual legendary foreshadow.
@@ -35,7 +35,7 @@ Detailed competitive Nova race on Route 1 bridge; wild encounters Gen 1 mix; Gym
 - **Twilight Town / Liora (Gym 7)**: Dark-type; Nova race near Duskwood edge.
 - **Aurora City / Helios (Gym 8)**: Fire-type; Nova final pre-League race.
 
-## Additional competitive Nova races (v7.5)
+## Additional competitive Nova races (v7.6)
 - Route 5 (near Tidefall Island dock): Nova challenges with Gen 2-4 team, comments on the island's isolation.
 - Route 6 (Emerald Grove): Nova race near the southern pond; refuses help with the surrounding grass.
 - Route 8/9 (near Azure Marshes): Competitive battle with mixed Gen 1-5; Nova notes the marsh's Eclipse resonance.
@@ -56,11 +56,17 @@ Detailed competitive Nova race on Route 1 bridge; wild encounters Gen 1 mix; Gym
 - **v7.4**: Route 11 (Seabreeze west coast near lighthouse): Flying/Water competitive Nova with Gen 1-7 team; notes the lighthouse and coastal islets without travel tips.
 - **v7.4**: Verdant Forest interior (central lake): Grass-focused Nova challenge with Gen 3-9 team; NPC Bug Catcher and Ace Trainer nearby with mixed Gen 1-9.
 - **v7.4**: Azure Marshes boardwalks: Water Ace NPC and competitive Nova interruption with Gen 1-5 team, emphasizing competition over cooperation.
-- **New v7.5**: Route 2 (east of Eclipse Haven toward Azure Marshes): Competitive Nova with Water/Electric Gen 1-6 mix near the river fork and small bridges; comments on the central river flow without sharing any route data.
-- **New v7.5**: Route 4 (Sunspire Desert western approach near Mirage Town): Rock/Ground competitive Nova with Gen 2-7 team near the desert ruins edge; notes the isolation of Mirage Town without offering guidance.
-- **New v7.5**: Route 8 (near Crystalwood southern edges / central highlands approach): Mixed Gen 3-8 Nova race with Psychic/Grass focus; refuses any notes on the temple stairs visibility.
-- **New v7.5**: Route 13 (northern Crystalwood / Glacier Pass southern edge): Ice/Grass competitive Nova with Gen 4-9 team near the mountain base; comments on Frostpeak visibility without alliance talk.
-- **New v7.5**: Route 15 (Snowcrest Cave approach / Frostpeak foothills): Expanded Ice-type Nova challenge with Gen 5-9 team; residual legendary foreshadow near the cave entrance, competitive only.
+- **v7.5**: Route 2 (east of Eclipse Haven toward Azure Marshes): Competitive Nova with Water/Electric Gen 1-6 mix near the river fork and small bridges; comments on the central river flow without sharing any route data.
+- **v7.5**: Route 4 (Sunspire Desert western approach near Mirage Town): Rock/Ground competitive Nova with Gen 2-7 team near the desert ruins edge; notes the isolation of Mirage Town without offering guidance.
+- **v7.5**: Route 8 (near Crystalwood southern edges / central highlands approach): Mixed Gen 3-8 Nova race with Psychic/Grass focus; refuses any notes on the temple stairs visibility.
+- **v7.5**: Route 13 (northern Crystalwood / Glacier Pass southern edge): Ice/Grass competitive Nova with Gen 4-9 team near the mountain base; comments on Frostpeak visibility without alliance talk.
+- **v7.5**: Route 15 (Snowcrest Cave approach / Frostpeak foothills): Expanded Ice-type Nova challenge with Gen 5-9 team; residual legendary foreshadow near the cave entrance, competitive only.
+- **New v7.6**: Route 1 (central river bridges south of Eclipse Haven): Detailed competitive Nova race with Gen 1-4 mixed team while crossing the multiple bridges; comments on the river's path toward Aster Haven without any shared encounter tips or support.
+- **New v7.6**: Route 17 (Celestia Highlands multi-level temple stairs): Expanded Psychic-focused Nova with Gen 4-8 team ascending the stairs; notes the temple's Eclipse resonance without offering guidance on the highlands.
+- **New v7.6**: Tidefall Island interior / Mistral Isle settlement: Late-game competitive Nova challenges with Gen 6-9 teams near the docks and small settlements; emphasizes isolation and pure competition, no alliance against residual threats.
+- **New v7.6**: Black Eclipse Zone purple vortex edge forests (Route 16/19 approach): Dark/Ghost competitive Nova with Gen 7-9 team at the vortex gradient edge; comments on the castle towers and Umbra without any supportive talk.
+- **New v7.6**: Stormpeak City approach / Electric Ace NPC: Competitive Nova interruption with Electric Gen 3-7 mix near the city; Electric Ace trainer with Gen 1-9 team nearby.
+- **New v7.6**: Duskwood edge / Dark Ace NPC: Competitive Nova near the small lake with Dark Gen 4-8 team; Dark Ace NPC with mixed Gen 1-9, competitive only.
 
 ## Endgame — Elite Four & Champion Nova
 ```
@@ -106,7 +112,7 @@ BlackEclipse_EventScript_UmbraApproach::
 	end
 ```
 
-## Post-game (expanded v7.5)
+## Post-game (expanded v7.6)
 Residual legendary encounters locked to landmarks:
 - Celebi residual near Crystalwood Forest lake (time-based or post-Champion; Nova competitive commentary if encountered nearby).
 - Rayquaza residual above Frostpeak Mountains peaks.
@@ -115,6 +121,6 @@ Residual legendary encounters locked to landmarks:
 
 Gym rematches, Elite Four rematches, and Eclipse Arena (Journey-inspired competitive facility with Intensity scaling and companion following enabled). Additional post-game NPC trainers on islands (Tidefall, Mistral) with Gen 1-9 teams. More named Aces on remaining routes.
 
-**v7.5 additions**: Expanded residual legendary dialogue stubs with map-specific competitive Nova interruptions on Routes 2/4/8/13/15; additional desert/mountain post-game trainers (Rock Ace near Desert Ruins, Ice Ace near Snowcrest Cave); Journey QoL notes for companion following near all residual sites and Eclipse Arena progressive teams with Gen 1-9.
+**v7.6 additions**: Expanded residual legendary dialogue stubs with map-specific competitive Nova interruptions on Route 1, Route 17, islands, and Black Eclipse vortex edge; additional island and vortex post-game trainers (Electric Ace near Stormpeak, Dark Ace near Duskwood); Journey QoL notes for companion following near all residual sites, islands, and Eclipse Arena progressive teams with Gen 1-9.
 
 All character sprites original. Pokémon sprites exclusively from pokesprite (Gen 7 overview) + PokéAPI bulk. Map fully adapted from provided official pixel map image — no FireRed geometry.
