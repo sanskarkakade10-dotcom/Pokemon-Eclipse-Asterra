@@ -1,19 +1,19 @@
 # Pokémon Eclipse — Asterra
 
-**Version 6.6 — Expanded remaining route events, island stubs, additional NPC trainers, map headers v2.3, overlay v6.6**
+**Version 6.7 — Build repair: working pret overlay, CI map-header validation, overlay/README truth sync (content at v6.6)**
 
 Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a real pret overlay — not data-only docs.
 
 > Does **not** contain the original FireRed ROM. CI clones pret/pokefirered, runs `tools/apply_asterra_overlay.sh`, and builds.
 
-## Implemented in the built ROM (v6.6)
+## Implemented in the built ROM (v6.7 overlay)
 
-- **Region names** from the official Asterra pixel map (all towns, routes 1–19, caves, forests, desert, Black Eclipse Zone, islands) with full visual notes locked to the provided image (v2.3); expanded MAPSEC renames in overlay covering routes and special areas
-- **Wild encounters** on multiple early routes + Verdant Forest (Gen 1 Asterra mix); additional route/zone tables scaffolded
-- **Professor Lyra**, city renames, **gym leader names** (Aurelia → Helios)
-- **Rival Nova** (fixed name; party levels bumped via injector)
-- **Gym/rival party injection** toward Asterra Gen-1 level curve
-- Starter **Gen I–IX data headers** installed for expansion-ready builds
+- **Region names** from the official Asterra pixel map, applied as pret region-map section names: Aster Haven, Eclipse Haven, Seabreeze City, Aurora City, Harbor City, Twilight Town, Stormpeak City, Iceveil Town, Celestia Highlands, Mirage Town, Black Eclipse Zone, Verdant Forest, Snowcrest Cave, Glacier Pass, Tidefall Island, Desert Ruins (routes keep their canonical `ROUTE n` names)
+- **Wild encounters** on Route 1, Route 2 and Verdant Forest (Gen 1 Asterra mix — Oddish, Bellsprout and friends)
+- **Aster Haven town sign + Professor Lyra** text in Pallet Town and the lab
+- Starter **Gen I–IX data headers** installed under `include/asterra/` for expansion-ready builds
+
+Design-ready but **not** applied by the stock CI build (needs an expanded pret base or verified injector): gym leader renames (Aurelia → Helios), rival Nova naming/party tuning (`data/pret_injection/`), gym/rival party injection, unique walkable geometry.
 
 ## Design-complete (repo)
 

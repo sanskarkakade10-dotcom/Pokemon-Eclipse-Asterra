@@ -1,5 +1,30 @@
 # Changelog
 
+## v6.7 — Build repair: working pret overlay + CI map-header validation
+
+- Fixed the red `Build GBA` workflow. The v6.6 overlay regressed to `sed` edits of
+  `include/constants/region_map_sections.h`, a header pret only *generates* during
+  the build: before the build the file does not exist (all edits no-ops), and after
+  it exists renaming the `MAPSEC_*` constants would break every C reference. The
+  step therefore produced a vanilla tree and CI failed at
+  “Verify overlay implemented game data”.
+- `tools/apply_asterra_overlay.sh` (v6.7) is now data-first and idempotent:
+  - renames region-map section **display names** in
+    `src/data/region_map/region_map_sections.json`, the jsonproc source for the
+    `sMapsecName_*` symbols and the in-game map-name strings;
+  - syncs `src/region_map.c` for the dungeon/area sections it hard-references
+    (Verdant Forest, Snowcrest Cave, Glacier Pass, Tidefall Island, Desert Ruins);
+  - writes Gen-1 Asterra land encounter tables for Route 1, Route 2 and Verdant
+    Forest into `src/data/wild_encounters.json`;
+  - installs the Gen I–IX starter headers under `include/asterra/` and applies the
+    Aster Haven / Prof. Lyra text patches;
+  - fails loudly instead of silently skipping when a required pret file is missing.
+- CI map-header validation now reads the actual v2.3 schema (`maps` as a list plus
+  `starting_map`) instead of the pre-v2.5 dict schema, and asserts the landmark
+  maps still exist. `data/maps/asterra_map_headers.json` declares
+  `"starting_map": "MAP_ASTER_HAVEN"`.
+- Workflow builds also run on `arena/**` branches.
+
 ## v6.6 — Expanded remaining route events, island stubs, additional NPC trainers, map headers v2.3, overlay v6.6
 
 - Expanded `data/scripts/full_story_flow.md` to v6.6 with additional route-specific competitive Nova race events (Routes 14, 17) and island-specific stubs for Tidefall and Mistral, plus expanded named NPC trainer interactions with Gen 1-9 mixed teams locked to official pixel map landmarks.

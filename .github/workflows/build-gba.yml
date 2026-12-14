@@ -2,7 +2,14 @@ name: Build GBA
 
 on:
   push:
-    branches: [main, 'v2.*', 'v3.*', 'v4.*', 'v0.2-starter-system', 'test/**']
+    branches:
+      - main
+      - 'v2.*'
+      - 'v3.*'
+      - 'v4.*'
+      - 'v0.2-starter-system'
+      - 'test/**'
+      - 'arena/**'
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -30,27 +37,42 @@ jobs:
           ./build.sh
           ./install.sh ../pokefirered
 
-      - name: Apply Asterra real pret overlay (v4.5 full implementation)
+      - name: Apply Asterra pret overlay (v6.7)
         run: |
           chmod +x tools/apply_asterra_overlay.sh
-          chmod +x tools/inject_trainers_into_pret.py || true
-          ./tools/apply_asterra_overlay.sh
+          ./tools/apply_asterra_overlay.sh --pret build/pokefirered
 
       - name: Validate map headers (data-driven design)
         run: |
-          if [ -f data/maps/asterra_map_headers.json ]; then
-            python3 -c "
+          python3 - <<'PY'
           import json
-          with open('data/maps/asterra_map_headers.json') as f:
-              d = json.load(f)
-          assert d.get('starting_map') == 'MAP_ASTER_HAVEN'
-          n = len(d.get('maps', {}))
-          assert n >= 30, n
-          print(f'Map headers OK: {n} maps, starting MAP_ASTER_HAVEN')
-          "
-          else
-            echo "No asterra_map_headers.json; skipping design validation"
-          fi
+
+          with open('data/maps/asterra_map_headers.json', encoding='utf-8') as f:
+              data = json.load(f)
+
+          maps = data.get('maps') or []
+          # The canonical design file lists maps as an array; older revisions
+          # keyed them by id. Accept either so this check never blocks the build.
+          if isinstance(maps, dict):
+              ids = list(maps)
+          else:
+              ids = [m.get('id') for m in maps if isinstance(m, dict)]
+
+          assert ids, 'asterra_map_headers.json defines no maps'
+          assert all(ids), f'every map needs an id, got {ids!r}'
+          assert len(ids) == len(set(ids)), 'duplicate map ids in asterra_map_headers.json'
+          assert len(ids) >= 30, f'expected >= 30 maps, found {len(ids)}'
+          assert 'MAP_ASTER_HAVEN' in ids, 'starting map MAP_ASTER_HAVEN missing'
+
+          declared = data.get('starting_map')
+          assert declared in (None, 'MAP_ASTER_HAVEN'), f'unexpected starting_map {declared!r}'
+
+          required = {'MAP_ROUTE1', 'MAP_ECLIPSE_HAVEN', 'MAP_BLACK_ECLIPSE_ZONE'}
+          missing = sorted(required - set(ids))
+          assert not missing, f'missing landmark maps: {missing}'
+
+          print(f'Map headers OK: {len(ids)} maps, starting MAP_ASTER_HAVEN, v{data.get("version")}')
+          PY
 
       - name: Verify overlay implemented game data
         run: |
@@ -61,11 +83,14 @@ jobs:
           grep -q "BLACK ECLIPSE ZONE" build/pokefirered/src/data/region_map/region_map_sections.json
           grep -q "SPECIES_ODDISH" build/pokefirered/src/data/wild_encounters.json
           grep -q "SPECIES_BELLSPROUT" build/pokefirered/src/data/wild_encounters.json
+          grep -q "sMapsecName_VERDANT_FOREST" build/pokefirered/src/region_map.c
           test -f build/pokefirered/include/asterra/starter_sets.h
           test -f build/pokefirered/include/asterra/rival_logic.h
+          test -f build/pokefirered/data/maps/asterra/asterra_map_headers.json
           echo "Overlay verification passed:"
           echo "  - Region names (Aster Haven, Eclipse Haven, Seabreeze, Black Eclipse Zone)"
           echo "  - Wild encounters (Oddish, Bellsprout)"
+          echo "  - region_map.c dungeon symbol sync"
           echo "  - Asterra headers installed"
 
       - name: Build Asterra GBA image
