@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v2.5 / v6.9
+# MAP Pixel Confirmation — v2.5 / v7.0
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (v2.5, confirmed in v6.9):
+Visual notes locked (v2.5, confirmed in v7.0):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1, Route 12, Route 3/6 areas)
