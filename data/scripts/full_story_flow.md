@@ -1,4 +1,4 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v7.0)
+# Full Story Flow — Pokémon Eclipse: Asterra (v7.1)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
@@ -22,7 +22,7 @@ AsterHaven_EventScript_NovaChallenge::
 ## Route 1 → Eclipse Haven (Gym 1 / Aurelia)
 Detailed competitive Nova race on Route 1 bridge; wild encounters Gen 1 mix; Gym 1 battle with Water-type team.
 
-## Mid-game highlights (v7.0 expansion)
+## Mid-game highlights (v7.1 expansion)
 - **Crystalwood Forest lake**: Nova challenges player with Gen 3-6 team; NPC trainers with mixed Gen 1-9 (e.g., Bug Catcher, Ace Trainer).
 - **Celestia Highlands temple stairs**: Solene (Psychic) foreshadow; competitive Nova race on multi-level stairs; Psychic NPCs.
 - **Frostpeak Mountains / Snowcrest Cave / Glacier Pass**: Expanded Nova events and Ice-type NPCs; residual legendary foreshadow.
@@ -35,7 +35,50 @@ Detailed competitive Nova race on Route 1 bridge; wild encounters Gen 1 mix; Gym
 - **Twilight Town / Liora (Gym 7)**: Dark-type; Nova race near Duskwood edge.
 - **Aurora City / Helios (Gym 8)**: Fire-type; Nova final pre-League race.
 
-## Endgame — Black Eclipse Zone & Umbra
+## Additional competitive Nova races (v7.1)
+- Route 5 (near Tidefall Island dock): Nova challenges with Gen 2-4 team, comments on the island's isolation.
+- Route 6 (Emerald Grove): Nova race near the southern pond; refuses help with the surrounding grass.
+- Route 8/9 (near Azure Marshes): Competitive battle with mixed Gen 1-5; Nova notes the marsh's Eclipse resonance.
+- Route 10/13 (Crystalwood edges): Nova with Gen 4-7 team near the large lake.
+- Route 15 (near Snowcrest Cave): Ice-type competitive challenge.
+- Route 17 (Celestia approach): Psychic-focused Nova race on the stairs.
+- Route 19 (near Harbor / Black Eclipse approach): Final pre-League competitive Nova, refusing any alliance against Umbra.
+
+## Endgame — Elite Four & Champion Nova
+```
+EliteFour_EventScript_Resonance::
+	msgbox EliteFour_Text_ResonanceTheme, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_E4_RESONANCE, EliteFour_Text_ResonancePre, EliteFour_Text_ResonancePost
+	setflag FLAG_E4_1_DEFEATED
+	end
+
+EliteFour_EventScript_Amplification::
+	msgbox EliteFour_Text_AmplificationTheme, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_E4_AMPLIFICATION, EliteFour_Text_AmplificationPre, EliteFour_Text_AmplificationPost
+	setflag FLAG_E4_2_DEFEATED
+	end
+
+EliteFour_EventScript_Catalyst::
+	msgbox EliteFour_Text_CatalystTheme, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_E4_CATALYST, EliteFour_Text_CatalystPre, EliteFour_Text_CatalystPost
+	setflag FLAG_E4_3_DEFEATED
+	end
+
+EliteFour_EventScript_EclipseCore::
+	msgbox EliteFour_Text_EclipseCoreTheme, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_E4_ECLIPSE_CORE, EliteFour_Text_EclipseCorePre, EliteFour_Text_EclipseCorePost
+	setflag FLAG_E4_4_DEFEATED
+	end
+
+Champion_EventScript_NovaFinal::
+	msgbox Champion_Text_NovaCompetitiveFinal, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_NOVA_CHAMPION, Champion_Text_NovaPre, Champion_Text_NovaPost
+	msgbox Champion_Text_NovaLeavesNoSupport, MSGBOX_DEFAULT
+	setflag FLAG_NOVA_CHAMPION_DEFEATED
+	end
+```
+
+## Black Eclipse Zone & Umbra
 ```
 BlackEclipse_EventScript_UmbraApproach::
 	msgbox BlackEclipse_Text_UmbraCompetitive, MSGBOX_DEFAULT
@@ -45,13 +88,13 @@ BlackEclipse_EventScript_UmbraApproach::
 	end
 ```
 
-## Post-game (expanded v7.0)
+## Post-game (expanded v7.1)
 Residual legendary encounters locked to landmarks:
-- Celebi residual near Crystalwood Forest lake (time-based or post-Champion).
+- Celebi residual near Crystalwood Forest lake (time-based or post-Champion; Nova competitive commentary if encountered nearby).
 - Rayquaza residual above Frostpeak Mountains peaks.
 - Darkrai residual in Duskwood lake area.
 - Giratina residual within the purple vortex near Black Eclipse castle.
 
-Gym rematches, Elite Four rematches, and Eclipse Arena (Journey-inspired competitive facility with Intensity scaling and companion following enabled). Additional post-game NPC trainers on islands (Tidefall, Mistral) with Gen 1-9 teams.
+Gym rematches, Elite Four rematches, and Eclipse Arena (Journey-inspired competitive facility with Intensity scaling and companion following enabled). Additional post-game NPC trainers on islands (Tidefall, Mistral) with Gen 1-9 teams. More named Aces on remaining routes.
 
 All character sprites original. Pokémon sprites exclusively from pokesprite (Gen 7 overview) + PokéAPI bulk. Map fully adapted from provided official pixel map image — no FireRed geometry.

@@ -1,19 +1,19 @@
 # Development Roadmap
 
-## v7.0 — Expanded full story flow with complete pret-style stubs for all major landmarks, additional route NPCs, refined postgame residual legendaries, Journey QoL deepening, overlay v7.0
+## v7.1 — Expanded full story flow with detailed Elite Four/Champion Nova stubs, additional competitive Nova races on remaining routes, more named Gen 1-9 NPCs, refined postgame residual legendaries, Journey QoL deepening, overlay v7.1
 
 **Status: current**
 
-- Expanded full story flow to v7.0 with detailed pret-style stubs for all major landmarks, gyms, Nova races, and additional route NPCs locked to official pixel map.
-- Strengthened Journey-inspired QoL and residual legendary ties.
+- Expanded full story flow to v7.1 with detailed pret-style stubs for Elite Four (Eclipse Cycle themes), Champion Nova, additional route Nova races, and more named Gen 1-9 NPCs locked to official pixel map landmarks.
+- Strengthened Journey-inspired QoL and residual legendary ties with competitive Nova commentary.
 - Continues overlay path for names/encounters; production track for geometry and expanded-dex remains.
 - Original Eclipse Cycle, competitive non-supportive Nova, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL preserved.
 
-## v6.9 — Expanded postgame residual legendary encounters, additional route NPCs, overlay v6.9
+## v7.0 — Expanded full story flow with complete pret-style stubs for all major landmarks, additional route NPCs, refined postgame residual legendaries, Journey QoL deepening, overlay v7.0
 
 **Status: previous**
 
-## Post-v7.0 production track
+## Post-v7.1 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
