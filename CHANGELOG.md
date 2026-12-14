@@ -7,15 +7,17 @@
   `build/rom/BUILD_INFO.json` (source commit, pret commit, run link, size, checksum), committed
   by `github-actions[bot]` to the triggering branch. Pull-request runs only build and upload the
   artifact.
-- Publishing is idempotent: an identical ROM from the same source commit commits nothing, and an
-  identical ROM from a new commit reuses the existing git blob (no history growth from the ROM).
-  A rejected push is rebased once and retried before the job fails.
+- Publishing is idempotent: a build that reproduces the published checksum commits nothing (so
+  docs pushes never move the branch head), the ROM blob is stored once, and the publish commit
+  carries `[skip ci]` so it never queues another run. A rejected push is rebased once and retried
+  before the job fails.
 - Workflow now requests `permissions: contents: write` and checks out full history so the bot can
   push; `build/rom/README.md` documents provenance, verification and the ROM-hack disclaimer.
 - `.gitignore` still ignores stray `*.gba` everywhere except the intentionally tracked
   `build/rom/pokefirered.gba`.
-- Verified the publish step locally against a scratch repo with a bare remote: fresh publish,
-  no-op re-run, blob reuse on a new commit, and checksum validation all behave as above.
+- Verified the publish step locally against a scratch repo with a bare remote (4 scenarios):
+  fresh publish, no-op re-run, same ROM on a new commit skipping the publish, and a changed ROM
+  re-publishing with a valid checksum.
 
 ## v6.7 — Build repair: working pret overlay + CI map-header validation
 

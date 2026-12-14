@@ -132,14 +132,16 @@ jobs:
           target = pathlib.Path("build/rom/pokefirered.gba")
           info_path = pathlib.Path("build/rom/BUILD_INFO.json")
 
-          # Idempotent: the same ROM from the same source commit publishes nothing.
+          # Idempotent: a build that reproduces the published ROM publishes nothing, so
+          # documentation pushes never move the branch head and BUILD_INFO keeps the
+          # provenance of the build that actually produced these bytes.
           if target.is_file() and info_path.is_file():
               try:
                   old = json.loads(info_path.read_text())
               except json.JSONDecodeError:
                   old = {}
-              if old.get("sha256") == digest and old.get("source_commit") == source_commit:
-                  print(f"build/rom already up to date ({digest[:16]}... from {source_commit[:7]}); nothing to publish.")
+              if old.get("sha256") == digest:
+                  print(f"build/rom already holds this exact ROM ({digest[:16]}...); nothing to publish.")
                   raise SystemExit(0)
 
           target.parent.mkdir(parents=True, exist_ok=True)
@@ -176,7 +178,8 @@ jobs:
             exit 0
           fi
 
-          git commit -m "build: publish pokefirered.gba from ${GITHUB_SHA::7} (run ${GITHUB_RUN_ID})"
+          # [skip ci]: the publish commit is build output only, so it must not queue another run
+          git commit -m "build: publish pokefirered.gba from ${GITHUB_SHA::7} (run ${GITHUB_RUN_ID}) [skip ci]"
           git push origin "HEAD:${GITHUB_REF_NAME}" || {
             echo "push rejected; rebasing onto the branch tip and retrying once"
             git pull --rebase --autostash origin "${GITHUB_REF_NAME}"

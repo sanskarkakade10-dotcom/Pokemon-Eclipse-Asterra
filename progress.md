@@ -7,7 +7,7 @@
 | Verified commits | `66c20ce` (v6.7 — build repair) · `30e0a92` (v6.8 — ROM publication) |
 | Pull request | [#9](https://github.com/sanskarkakade10-dotcom/Pokemon-Eclipse-Asterra/pull/9) (OPEN, MERGEABLE) |
 | Workflow | `Build GBA` (`.github/workflows/build-gba.yml`) |
-| Last updated | 2026-12-14 07:45 UTC |
+| Last updated | 2026-12-14 07:52 UTC |
 | Status | **Green and shipped** — pipeline verified, and the built ROM is published in `build/rom/` (reproducible across rebuilds) |
 
 This file is a running record. Each step below was executed, its output captured, and the
@@ -201,16 +201,18 @@ artifact. `.gitignore` keeps ignoring `*.gba` everywhere except the intentionall
 
 | ID | Check | Result |
 |---|---|---|
-| V11 | Publish step simulated locally (scratch repo + bare remote, 4 scenarios) | **PASS** — fresh publish commits; re-run with same ROM+commit **skips** with no diff; new commit with same ROM **reuses the blob**; changed ROM writes a new checksum that `sha256sum -c` validates |
+| V11 | Publish step simulated locally (scratch repo + bare remote, 4 scenarios) | **PASS** — fresh publish commits; same ROM + same commit **skips**; same ROM on a **new commit also skips** (docs pushes no longer move the head); a changed ROM re-publishes and `sha256sum -c` validates |
 | V12 | Real CI publish | **PASS** — bot commit `e618721`: `build/rom/pokefirered.gba` = **16 777 216 B**, `BUILD_INFO.json` records source `30e0a92`, pret `ce6406d`, run `49236616304` |
 | V13 | The bytes really are a GBA ROM | **PASS** — Nintendo logo bytes `24ffae51`, title `POKEMON FIRE`, game code `BPRE`, maker `01`, fixed byte `0x96`, ARM branch at 0x0000 |
 | V14 | Checksums agree | **PASS** — sha256 of the committed blob == `BUILD_INFO.sha256` == `build/rom/pokefirered.gba.sha256` (`d2886003…5fbc17`) |
 | V15 | PR runs must not publish | **PASS** — run `49236622582` (PR #9): build/verify/upload `success`, publish step **`skipped`** |
-| V16 | Rebuilds must not grow history | **PASS** — a second independent build (`workflow_dispatch`, run `49236978111`) produced the **same sha256**, the **same git blob** `3f5eb76b2685`, and the 16 MB object is stored **once** on disk (5.58 MiB loose) |
+| V16 | Rebuilds must not churn history | **PASS** — a second independent build (`workflow_dispatch`, run `49236978111`) produced the **same sha256**, the **same git blob** `3f5eb76b2685`, and that 16 MB object is stored **once** (5.58 MiB loose). Under the V11 rule the second build now publishes nothing at all |
+| V17 | Publish commits must not queue runs | **PASS (by construction + simulated)** — the commit message ends with `[skip ci]`, which GitHub ignores for `push`/`pull_request`. Needed because bot pushes had queued three `pull_request` runs stuck in `action_required` (`49236874989`, `49237284291`, `49237673916`) |
 
-> **Reproducibility is the load-bearing fact here.** Because two independent CI runs produced a
-> byte-identical ROM, "publish every build" is safe: git deduplicates the ROM object and only the
-> ~1 KB `BUILD_INFO.json` changes per source commit.
+> **Reproducibility is the load-bearing fact here.** Two independent CI runs produced a
+> byte-identical ROM, which is what makes "publish only when the ROM changes" meaningful: a rebuild,
+> a re-run, or a docs push leaves `build/rom` untouched, and the branch head stays on the commit
+> that CI actually tested.
 
 Artifact for the same run remains available separately: `Pokemon-Eclipse-Asterra-GBA-build`
 (5.13 MB zipped, 90-day retention).
@@ -233,6 +235,7 @@ Artifact for the same run remains available separately: `Pokemon-Eclipse-Asterra
 | D10 | Publish the ROM **from CI** into the repo | Commit it locally; link the Actions artifact only | Artifact bytes are unreachable from this environment, and a ROM nobody can download is not delivered | V12, `gh run download` failure, §3.1 |
 | D11 | Track exactly one path (`build/rom/pokefirered.gba`) via a `.gitignore` negation | Un-ignore all `*.gba`, or delete the ignore rule | Keeps stray/local ROMs and pret's own `build/pokefirered/pokefirered.gba` untracked while making the published ROM reachable | V12, `git check-ignore` matrix |
 | D12 | Idempotent publication: same ROM + same source commit ⇒ no commit; same ROM on a new commit ⇒ reuse the blob | Commit on every run | Prevents empty churn and unbounded history growth; verified reproducible, so the blob is genuinely shared | V11, V16 |
+| D13 | Publish **only when the ROM bytes change**, and mark publish commits `[skip ci]` | Commit `BUILD_INFO.json` on every source commit | Bot pushes were queuing `pull_request` runs that land in `action_required` (approval-gated for `github-actions[bot]`), so PR #9's head showed no checks. Skipping the no-op publish keeps the head on the tested commit, and `[skip ci]` stops the publish commit from queuing anything | V11 (S3), V17 |
 
 ---
 
@@ -255,6 +258,14 @@ Artifact for the same run remains available separately: `Pokemon-Eclipse-Asterra
    That is a deliberate trade-off: reachable builds and full provenance in exchange for repo size,
    and the ROM is a ROM-hack build containing Nintendo-derived assets. `docs/RELEASE_PROCESS.md`
    still prefers patch/source distribution for public releases.
+6. **Three historical runs stay in `action_required`** (`49236874989`, `49237284291`,
+   `49237673916`) — superseded bot-push runs from before D13. They cannot be cancelled
+   (`Cannot cancel a workflow run that is completed`) and only affect older SHAs, not the head.
+7. **A commit message that literally quotes the skip marker suppresses its own build.** The commit
+   that introduced D13 described the marker in its subject line and queued **zero** runs
+   (`2895e96`, confirmed via `actions/runs?head_sha=…` → `total_count: 0`). The message was
+   reworded ("skip marker") and force-pushed. Keep the literal token out of commit subjects; it is
+   harmless inside files.
 
 ---
 
@@ -282,3 +293,4 @@ Artifact for the same run remains available separately: `Pokemon-Eclipse-Asterra
 |---|---|---|
 | 2026-12-14 | Arena agent | Created: baseline, strategy, local verification V1–V10, CI build test, decision log |
 | 2026-12-14 | Arena agent | Added Step 6 (ROM publication to `build/rom`), checks V11–V16, decisions D10–D12, updated limits and open items |
+| 2026-12-14 | Arena agent | Publication refined: publish only when the ROM changes (`[skip ci]` publish commits), check V17, decision D13, limit 6 |

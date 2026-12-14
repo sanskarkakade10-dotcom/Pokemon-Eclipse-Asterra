@@ -50,8 +50,9 @@ back into the repo, so the playable ROM lives in git — no need to dig through 
 | `build/rom/BUILD_INFO.json` | source commit, pret commit, run link, size, timestamp |
 
 `git log -1 -- build/rom/pokefirered.gba` shows which commit produced the current file.
-Publishing is idempotent: an identical ROM from the same source commit commits nothing, and a
-rebuild from a new commit reuses the existing git blob, so history does not grow with the ROM.
+Publishing is idempotent: a build that reproduces the published ROM publishes nothing (so
+docs-only pushes leave the branch head alone), the ROM blob is therefore stored once, and the
+publish commit carries `[skip ci]` so it never queues another workflow run.
 The same file is also attached to each run as the `Pokemon-Eclipse-Asterra-GBA-build` artifact
 (90-day retention); `build/rom/` is the durable copy.
 

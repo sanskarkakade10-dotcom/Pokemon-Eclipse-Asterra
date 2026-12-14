@@ -38,7 +38,9 @@ sha256sum -c pokefirered.gba.sha256     # integrity
   `pret/pokefirered` (a decompilation of Pokémon FireRed) plus the Asterra overlay, and it
   contains Nintendo-derived assets. `docs/RELEASE_PROCESS.md` still prefers patch/source
   distribution for public releases; this folder exists for convenience and testing.
-- Rebuilding the *same* source commit with an identical ROM checksum publishes nothing — the
-  publish step exits early instead of committing a duplicate.
+- Any build that reproduces the published ROM checksum publishes nothing — the publish step exits
+  early, so `BUILD_INFO.json` keeps the provenance of the build that actually produced these
+  bytes and docs-only pushes never move the branch head. The publish commit carries `[skip ci]`,
+  so it never queues another workflow run either.
 - Do not edit these files manually. Local builds stay ignored by `.gitignore` (`*.gba`) and are
   only tracked under `build/rom/`.
