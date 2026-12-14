@@ -1,15 +1,15 @@
-# Complete Status — v6.8
+# Complete Status — v6.9
 
 ## What the built ROM currently delivers
-- Asterra region names and visual identity via overlay (v6.8)
+- Asterra region names and visual identity via overlay (v6.9)
 - Early route encounters and gym/rival name/party injection
 - Starter Gen I-IX scaffolding
 
 ## Design-complete scaffolding
 - Official Asterra pixel map fully adapted into headers (v2.5), blockmaps, playable layouts
-- Original Eclipse Cycle story stubs through endgame / Umbra (full_story_flow.md v6.8)
+- Original Eclipse Cycle story stubs through endgame / Umbra / postgame (full_story_flow.md v6.9)
 - Competitive non-supportive Nova teams and events
-- Gen 1-9 trainer/NPC data
+- Gen 1-9 trainer/NPC data (expanded route NPCs)
 - Eclipse Mega / Dynamax / Z design + Journey-inspired QoL (Intensity, Companion, Arena) from journey-v1.0.3.gba
 - Character sprite specs (original only); Pokémon sprites specified from pokesprite + PokéAPI bulk
 
