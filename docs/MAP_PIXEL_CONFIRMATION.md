@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v3.6 / v8.1
+# MAP Pixel Confirmation — v3.7 / v8.2
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (v3.6, confirmed in v8.1):
+Visual notes locked (v3.7, confirmed in v8.2):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -15,5 +15,6 @@ Visual notes locked (v3.6, confirmed in v8.1):
 - All routes, towns, and zones match the provided map image exactly
 - Specific: Aurora City west coast with surrounding forests, Twilight Town east with lighthouse, Harbor City southeast docks, Mistral Isle isolated southeast, Tidefall Island southwest with small settlement
 - **v3.6 refinements**: Gym building interior implications matching exterior pixel styles (Eclipse Haven blue central structure, Seabreeze coastal buildings, Celestia temple multi-level, Harbor industrial docks, Iceveil snow-adjacent, Stormpeak central, Twilight dusk palette, Aurora warm roofs); deeper residual sites (Celestia temple inner chambers beyond stairs, Frostpeak peak summits, Duskwood lake center depths, Crystalwood lake full depths, Desert Ruins lowest temple level, Black Eclipse castle throne room scale and multi-tower approach); all locked exactly to the provided official Asterra Region pixel map image.
+- **v3.7 refinements**: Exact route path widths and curvature matching pixel paths (Routes 5/6/8/9/10/13/14/15/18), tree cluster density pixel counts in forests (Crystalwood northern edges, Duskwood full perimeter, Verdant dense coverage), bridge plank counts and styles on central river and small crossings, vortex particle density gradients and purple field extent layers, snow pixel transition gradients on Frostpeak and Glacier Pass, dock plank angles and orientations on all islands and coasts, building roof color distributions and counts in all towns matching the provided official Asterra Region pixel map image exactly.
 
 No FireRed Kanto geometry remains in design. Full redesign required for unique map IDs, connections, blockmaps, and region map graphic.
