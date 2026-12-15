@@ -1,5 +1,5 @@
 {
-  "description": "Expanded NPC trainers across Asterra. Teams mix Gen 1-9 design intent with progressive level scaling (slightly below Gym levels for the same area). Original Eclipse Cycle framing; no supportive NPCs. Gen 1 prioritized for current ROM; higher gens noted for species expansion.",
+  "description": "Expanded NPC trainers across Asterra (v7.7). Teams mix Gen 1-9 design intent with progressive level scaling (slightly below Gym levels for the same area). Original Eclipse Cycle framing; no supportive NPCs. Gen 1 prioritized for current ROM; higher gens noted for species expansion. Locked to official pixel map landmarks.",
   "level_philosophy": "Route trainers ~2-4 levels under next Gym; Ace Trainers and Team Umbra sit closer to Gym level. Challenging but recoverable with healing and type advantage.",
   "trainers": [
     {
@@ -48,6 +48,60 @@
       ]
     },
     {
+      "id": "ROUTE5_FISHER_1",
+      "location": "Route 5",
+      "class": "Fisherman",
+      "name": "Cove",
+      "sprite_id": "npc_fisher_cove",
+      "team": [
+        {"species": "Magikarp", "level": 14, "moves": ["Splash"]},
+        {"species": "Tentacool", "level": 16, "moves": ["Poison Sting", "Water Gun"]},
+        {"species": "Goldeen", "level": 17, "moves": ["Peck", "Supersonic"]}]
+    },
+    {
+      "id": "ROUTE6_BUGCATCHER_2",
+      "location": "Route 6",
+      "class": "Bug Catcher",
+      "name": "Grove",
+      "sprite_id": "npc_bug_grove",
+      "team": [
+        {"species": "Caterpie", "level": 15, "moves": ["Tackle", "String Shot"]},
+        {"species": "Weedle", "level": 16, "moves": ["Poison Sting", "String Shot"]},
+        {"species": "Butterfree", "level": 18, "moves": ["Confusion", "Sleep Powder"]}]
+    },
+    {
+      "id": "ROUTE7_BIRDKEEPER_2",
+      "location": "Route 7",
+      "class": "Bird Keeper",
+      "name": "Isle",
+      "sprite_id": "npc_bird_isle",
+      "team": [
+        {"species": "Pidgey", "level": 16, "moves": ["Gust", "Quick Attack"]},
+        {"species": "Spearow", "level": 17, "moves": ["Peck", "Fury Attack"]},
+        {"species": "Pidgeotto", "level": 19, "moves": ["Gust", "Wing Attack"]}]
+    },
+    {
+      "id": "ROUTE9_LASS_2",
+      "location": "Route 9",
+      "class": "Lass",
+      "name": "Marsh",
+      "sprite_id": "npc_lass_marsh",
+      "team": [
+        {"species": "Oddish", "level": 18, "moves": ["Absorb", "Sweet Scent"]},
+        {"species": "Bellsprout", "level": 19, "moves": ["Vine Whip", "Growth"]},
+        {"species": "Gloom", "level": 21, "moves": ["Absorb", "Poison Powder"]}]
+    },
+    {
+      "id": "ROUTE10_HIKER_2",
+      "location": "Route 10",
+      "class": "Hiker",
+      "name": "Ridge",
+      "sprite_id": "npc_hiker_ridge",
+      "team": [
+        {"species": "Geodude", "level": 20, "moves": ["Rock Throw", "Magnitude"]},
+        {"species": "Onix", "level": 22, "moves": ["Rock Throw", "Bind", "Screech"]}]
+    },
+    {
       "id": "ROUTE11_BIRDKEEPER_1",
       "location": "Route 11",
       "class": "Bird Keeper",
@@ -70,6 +124,68 @@
         {"species": "Tentacool", "level": 15, "moves": ["Poison Sting", "Water Gun"]},
         {"species": "Goldeen", "level": 16, "moves": ["Peck", "Supersonic"]}
       ]
+    },
+    {
+      "id": "ROUTE12_ACE_1",
+      "location": "Route 12",
+      "class": "Ace Trainer",
+      "name": "Current",
+      "sprite_id": "npc_ace_current",
+      "team": [
+        {"species": "Staryu", "level": 22, "moves": ["Water Gun", "Rapid Spin"]},
+        {"species": "Psyduck", "level": 23, "moves": ["Confusion", "Water Gun"]},
+        {"species": "Wartortle", "level": 25, "moves": ["Water Gun", "Bite", "Withdraw"]}]
+    },
+    {
+      "id": "ROUTE13_SKIER_1",
+      "location": "Route 13",
+      "class": "Skier",
+      "name": "Peak",
+      "sprite_id": "npc_skier_peak",
+      "team": [
+        {"species": "Seel", "level": 24, "moves": ["Aurora Beam", "Rest"]},
+        {"species": "Swinub", "level": 25, "moves": ["Powder Snow", "Tackle"], "notes": "Gen 2"},
+        {"species": "Dewgong", "level": 27, "moves": ["Aurora Beam", "Ice Beam"]}]
+    },
+    {
+      "id": "ROUTE14_BIRDKEEPER_3",
+      "location": "Route 14",
+      "class": "Bird Keeper",
+      "name": "Coast",
+      "sprite_id": "npc_bird_coast",
+      "team": [
+        {"species": "Pidgeotto", "level": 26, "moves": ["Gust", "Wing Attack"]},
+        {"species": "Fearow", "level": 28, "moves": ["Peck", "Fury Attack", "Aerial Ace"]}]
+    },
+    {
+      "id": "ROUTE15_BOARDER_1",
+      "location": "Route 15",
+      "class": "Boarder",
+      "name": "Glacier",
+      "sprite_id": "npc_boarder_glacier",
+      "team": [
+        {"species": "Shellder", "level": 27, "moves": ["Clamp", "Aurora Beam"]},
+        {"species": "Cloyster", "level": 29, "moves": ["Spike Cannon", "Ice Beam"]}]
+    },
+    {
+      "id": "ROUTE18_HEX_1",
+      "location": "Route 18",
+      "class": "Hex Maniac",
+      "name": "Shadow",
+      "sprite_id": "npc_hex_shadow",
+      "team": [
+        {"species": "Gastly", "level": 28, "moves": ["Lick", "Hypnosis"]},
+        {"species": "Haunter", "level": 30, "moves": ["Shadow Ball", "Hypnosis"]}]
+    },
+    {
+      "id": "ROUTE19_SAILOR_1",
+      "location": "Route 19",
+      "class": "Sailor",
+      "name": "Dock",
+      "sprite_id": "npc_sailor_dock",
+      "team": [
+        {"species": "Krabby", "level": 30, "moves": ["Bubble", "Vice Grip"]},
+        {"species": "Tentacruel", "level": 32, "moves": ["Poison Sting", "Water Gun", "Acid"]}]
     },
     {
       "id": "CELESTIA_PSYCHIC_1",
@@ -225,6 +341,78 @@
         {"species": "Houndoom", "level": 49, "moves": ["Flamethrower", "Crunch", "Sludge Bomb"], "notes": "Gen 2"},
         {"species": "Weezing", "level": 50, "moves": ["Sludge Bomb", "Explosion", "Haze"]},
         {"species": "Gengar", "level": 51, "moves": ["Shadow Ball", "Sludge Bomb", "Hypnosis"]}
+      ]
+    },
+    {
+      "id": "FAIRY_ACE_1",
+      "location": "Route 14 forests / Aurora approach",
+      "class": "Ace Trainer",
+      "name": "Lumina",
+      "sprite_id": "npc_ace_lumina",
+      "team": [
+        {"species": "Clefairy", "level": 35, "moves": ["Moonlight", "Metronome"]},
+        {"species": "Jigglypuff", "level": 36, "moves": ["Sing", "Body Slam"]},
+        {"species": "Togetic", "level": 38, "moves": ["Metronome", "Ancient Power"], "notes": "Gen 2"}
+      ]
+    },
+    {
+      "id": "GHOST_ACE_1",
+      "location": "Duskwood / Route 18",
+      "class": "Ace Trainer",
+      "name": "Wraith",
+      "sprite_id": "npc_ace_wraith",
+      "team": [
+        {"species": "Gastly", "level": 36, "moves": ["Lick", "Hypnosis"]},
+        {"species": "Haunter", "level": 38, "moves": ["Shadow Ball", "Hypnosis"]},
+        {"species": "Gengar", "level": 40, "moves": ["Shadow Ball", "Sludge Bomb"]}
+      ]
+    },
+    {
+      "id": "DRAGON_ACE_1",
+      "location": "Black Eclipse vortex edge / Route 16",
+      "class": "Ace Trainer",
+      "name": "Scale",
+      "sprite_id": "npc_ace_scale",
+      "team": [
+        {"species": "Dratini", "level": 38, "moves": ["Dragon Rage", "Thunder Wave"]},
+        {"species": "Dragonair", "level": 40, "moves": ["Dragon Rage", "Aqua Tail"]},
+        {"species": "Dragonite", "level": 42, "moves": ["Dragon Claw", "Wing Attack"], "notes": "Gen 1 core; higher gens for expansion"}
+      ]
+    },
+    {
+      "id": "DESERT_RUINS_EXPLORER_1",
+      "location": "Sunspire Desert / Desert Ruins",
+      "class": "Ruin Maniac",
+      "name": "Dune",
+      "sprite_id": "npc_ruin_dune",
+      "team": [
+        {"species": "Sandshrew", "level": 28, "moves": ["Scratch", "Sand Attack"]},
+        {"species": "Cubone", "level": 30, "moves": ["Bone Club", "Headbutt"]},
+        {"species": "Marowak", "level": 32, "moves": ["Bone Club", "Thrash"]}
+      ]
+    },
+    {
+      "id": "TIDEFALL_ISLAND_SETTLER_1",
+      "location": "Tidefall Island",
+      "class": "Sailor",
+      "name": "Isle",
+      "sprite_id": "npc_sailor_isle",
+      "team": [
+        {"species": "Tentacool", "level": 34, "moves": ["Poison Sting", "Water Gun"]},
+        {"species": "Krabby", "level": 35, "moves": ["Bubble", "Vice Grip"]},
+        {"species": "Kingler", "level": 37, "moves": ["Crabhammer", "Harden"]}
+      ]
+    },
+    {
+      "id": "MISTRAL_ISLE_SETTLER_1",
+      "location": "Mistral Isle",
+      "class": "Bird Keeper",
+      "name": "Wind",
+      "sprite_id": "npc_bird_wind",
+      "team": [
+        {"species": "Pidgeotto", "level": 36, "moves": ["Gust", "Wing Attack"]},
+        {"species": "Fearow", "level": 38, "moves": ["Peck", "Aerial Ace"]},
+        {"species": "Dodrio", "level": 40, "moves": ["Tri Attack", "Fury Attack"]}
       ]
     }
   ]
