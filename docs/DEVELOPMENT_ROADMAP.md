@@ -1,19 +1,19 @@
 # Development Roadmap
 
-## v8.1 — Expanded full story flow with detailed pret-style competitive Nova races inside all gym interiors and additional residual legendary sites (Celestia temple inner chambers, Frostpeak peak summits, Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest level, Black Eclipse castle throne room), more specialized Gen 1-9 NPCs, refined residual legendary interruptions with competitive Nova, Journey QoL deepening, overlay v8.1, MAP confirmation v3.6
+## v8.2 — Expanded full story flow with additional detailed pret-style competitive Nova races on remaining routes and landmarks (Route 5/6/8/9/10/13/14/15/18, Crystalwood northern edges, Duskwood full paths, Azure Marshes full network refinements, island approaches), more specialized Gen 1-9 NPCs, refined residual legendary interruptions with competitive Nova, Journey QoL deepening, overlay v8.2, MAP confirmation v3.7
 
 **Status: current**
 
-- Expanded full story flow to v8.1 with additional pret-style stubs for competitive Nova races on gym interiors and deeper residual sites, plus refined residual legendary ties and more named Gen 1-9 NPCs locked to official pixel map landmarks.
+- Expanded full story flow to v8.2 with additional pret-style stubs for competitive Nova races on remaining routes and landmark edges, plus refined residual legendary ties and more named Gen 1-9 NPCs locked to official pixel map landmarks.
 - Strengthened Journey-inspired QoL and residual legendary commentary with competitive Nova.
 - Continues overlay path for names/encounters; production track for geometry and expanded-dex remains.
 - Original Eclipse Cycle, competitive non-supportive Nova, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL preserved.
 
-## v8.0 — Expanded full story flow with additional detailed pret-style competitive Nova races on remaining landmarks (Route 19 full coastal, Emerald Grove ponds, Desert Ruins full interiors, Snowcrest Cave full chambers, Black Eclipse outer vortex field, post-Champion residual expansions), more specialized Gen 1-9 NPCs, refined residual legendary interruptions with competitive Nova, Journey QoL deepening, overlay v8.0, MAP confirmation v3.5
+## v8.1 — Expanded full story flow with detailed pret-style competitive Nova races inside all gym interiors and additional residual legendary sites (Celestia temple inner chambers, Frostpeak peak summits, Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest level, Black Eclipse castle throne room), more specialized Gen 1-9 NPCs, refined residual legendary interruptions with competitive Nova, Journey QoL deepening, overlay v8.1, MAP confirmation v3.6
 
 **Status: previous**
 
-## Post-v8.1 production track
+## Post-v8.2 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
