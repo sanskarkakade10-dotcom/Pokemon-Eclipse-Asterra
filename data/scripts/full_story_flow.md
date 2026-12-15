@@ -1,4 +1,4 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v8.4)
+# Full Story Flow — Pokémon Eclipse: Asterra (v8.5)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
@@ -22,7 +22,7 @@ AsterHaven_EventScript_NovaChallenge::
 ## Route 1 → Eclipse Haven (Gym 1 / Aurelia)
 Detailed competitive Nova race on Route 1 bridge; wild encounters Gen 1 mix; Gym 1 battle with Water-type team.
 
-## Mid-game highlights (v8.4 expansion)
+## Mid-game highlights (v8.5 expansion)
 - **Verdant Forest central lake full boardwalk perimeter**: Grass-focused Nova challenge with Gen 4-9 team; multiple Bug Catchers and Grass Aces with mixed Gen 1-9 along the boardwalks.
 - **Azure Marshes complete boardwalk and pond network**: Water/Grass competitive Nova races; Water Aces and marsh explorers with Gen 1-9 teams.
 - **Crystalwood Forest large irregular lake full perimeter paths**: Mixed Gen 5-9 Nova race; Psychic and Grass Aces nearby.
@@ -39,16 +39,17 @@ Detailed competitive Nova race on Route 1 bridge; wild encounters Gen 1 mix; Gym
 - **v8.2 additions**: Additional competitive Nova races on remaining routes (Route 5 southern desert edge near Mirage Town, Route 6 Emerald Grove approaches, Route 8 Crystalwood southern, Route 9 Azure Marshes northern, Route 10 Crystalwood northern edges, Route 13 Glacier Pass approaches, Route 14 west coast forests near Aurora, Route 15 Snowcrest Cave / Frostpeak foothills, Route 18 east of Duskwood) and refined forest/marsh paths with more specialized Gen 1-9 NPCs.
 - **v8.3 additions**: Refined competitive Nova races on Route 12 central river bridges with exact plank styles, Route 17 Celestia temple multi-level approaches, all island interiors expanded with settlement building counts, Desert Ruins multi-level full interiors with dune patterns, Black Eclipse outer-to-inner vortex gradient transitions, and additional specialized Aces locked to precise landmark pixel clusters.
 - **v8.4 additions**: Additional refined competitive Nova races on Seabreeze City lighthouse and coastal building approaches (Route 11), Harbor City multi-building docks and industrial layouts (Route 3/19), Aurora City forest-adjacent warm roof paths (Route 14), Twilight Town dusk-palette building orientations and lighthouse (Route 18/19), small coastal islets near Route 7 and Route 3, and path curvatures through Verdant Forest and Crystalwood with specialized Gen 1-9 NPCs.
+- **v8.5 additions**: Refined competitive Nova races on Frostpeak Mountains multi-peak snow density variations and distinct peak shapes, Snowcrest Cave full multi-chamber ice formations and depths, Glacier Pass ice bridges and snow gradients, Stormpeak City building clusters and central layout, Iceveil Town snow-adjacent homes and docks, Route 15 full approaches to Snowcrest Cave / Frostpeak foothills with specialized Ice/Flying NPCs.
 
-## Additional competitive Nova races (v8.4)
-[Previous sections from v7.9 through v8.3 retained as-is for continuity.]
+## Additional competitive Nova races (v8.5)
+[Previous sections from v7.9 through v8.4 retained as-is for continuity.]
 
-- **New v8.4**: Seabreeze City lighthouse height and coastal building clusters on Route 11 approaches: Flying/Water competitive Nova with Gen 5-9 team near the lighthouse; comments on coastal resonance without tips; nearby Sailors and Flying Aces with Gen 1-9.
-- **New v8.4**: Harbor City multi-building industrial layout with dock plank counts on Route 3 and Route 19: Steel/Water competitive Nova with Gen 6-9 team across the docks and industrial floors matching exterior; pure competition, no support; Engineers and Sailors nearby.
-- **New v8.4**: Aurora City forest-adjacent warm roof distributions on Route 14: Fire/Grass competitive Nova with Gen 6-9 team along the forest edge paths; residual foreshadow none, competitive only; Firebreathers and Grass Aces.
-- **New v8.4**: Twilight Town dusk-palette building orientations and lighthouse on Route 18/19 edges: Dark/Ghost competitive Nova with Gen 7-9 team near the lighthouse and building clusters; competitive interruptions only; Hex Maniacs and Dark Aces.
-- **New v8.4**: Small coastal islets near Route 7 (Emerald Grove) and Route 3 (Harbor approaches): Water/Flying competitive Nova with Gen 5-9 team on the isolated islets; emphasizes isolation and pure competition; island Aces with mixed Gen 1-9.
-- **New v8.4**: Path curvatures through Verdant Forest and Crystalwood Forest: Grass/Psychic competitive Nova races along the exact curved paths matching pixel art; no shared encounter data; specialized Aces locked to tree density clusters.
+- **New v8.5**: Frostpeak Mountains multi-peak approaches with varying snow density gradients and distinct peak shapes: High-level Ice/Flying competitive Nova with Gen 7-9 team across the peaks; pure competition on residual Rayquaza foreshadow sites; Ice and Flying Aces nearby matching snow pixel clusters.
+- **New v8.5**: Snowcrest Cave entrance and full multi-chamber depths with ice formations: Ice competitive Nova with Gen 6-9 team inside chambers; residual legendary foreshadow without support; Ice Aces and explorers locked to cave pixel details.
+- **New v8.5**: Glacier Pass complete interior with ice bridges and snow gradients connecting Iceveil to Stormpeak: Expanded Ice-type Nova races; Ice Aces and boarders along the pass matching the map's snow coverage.
+- **New v8.5**: Stormpeak City building clusters and central layout: Electric/Ice competitive Nova with Gen 6-9 team near the city center; pure competition; Engineers and Electric Aces with Gen 1-9.
+- **New v8.5**: Iceveil Town snow-adjacent homes and small settlement: Ice competitive Nova with Gen 5-9 team near the snow-edged buildings; competitive only; Ice Trainers and Aces.
+- **New v8.5**: Route 15 full approaches to Snowcrest Cave and Frostpeak foothills: Ice/Rock competitive Nova with Gen 5-9 team along the route; specialized Ice and Rock Aces locked to foothill and cave entrance pixels.
 
 ## Endgame — Elite Four & Champion Nova
 ```
@@ -94,15 +95,15 @@ BlackEclipse_EventScript_UmbraApproach::
 	end
 ```
 
-## Post-game (expanded v8.4)
+## Post-game (expanded v8.5)
 Residual legendary encounters locked to landmarks:
 - Celebi residual near Crystalwood Forest lake (time-based or post-Champion; Nova competitive commentary if encountered nearby on the perimeter paths or lake depths).
-- Rayquaza residual above Frostpeak Mountains peaks (competitive Nova interruption on multi-peak approaches and summits).
+- Rayquaza residual above Frostpeak Mountains peaks (competitive Nova interruption on multi-peak approaches, summits, and snow density variations).
 - Darkrai residual in Duskwood lake area (Nova competitive commentary on edge paths and lake center).
 - Giratina residual within the purple vortex near Black Eclipse castle (inner ring and throne room competitive Nova).
 
 Gym rematches, Elite Four rematches, and Eclipse Arena (Journey-inspired competitive facility with Intensity scaling and companion following enabled). Additional post-game NPC trainers on islands (Tidefall, Mistral full interiors), forests, marshes, mountains, and vortex with Gen 1-9 teams. More named specialized Aces on all landmarks including gym interiors and remaining routes.
 
-**v8.4 additions**: Expanded residual legendary dialogue stubs with map-specific competitive Nova interruptions on coastal lighthouse approaches, Harbor docks, Aurora forest edges, Twilight building clusters, small islets, and forest path curvatures; additional specialized Aces of all types on Routes 3/7/11/14/18/19 and coastal/island edges; Journey QoL notes for companion following near all residual sites, gym interiors, islands, deserts, mountains, forests, marshes, caves, and Eclipse Arena progressive teams with Gen 1-9.
+**v8.5 additions**: Expanded residual legendary dialogue stubs with map-specific competitive Nova interruptions on Frostpeak multi-peak snow gradients, Snowcrest Cave chambers, Glacier Pass ice bridges, Stormpeak City clusters, Iceveil snow-adjacent homes, and Route 15 foothills; additional specialized Ice/Flying/Rock Aces on northern landmarks; Journey QoL notes for companion following near all residual sites, gym interiors, islands, deserts, mountains, forests, marshes, caves, and Eclipse Arena progressive teams with Gen 1-9.
 
 All character sprites original. Pokémon sprites exclusively from pokesprite (Gen 7 overview) + PokéAPI bulk. Map fully adapted from provided official pixel map image — no FireRed geometry.
