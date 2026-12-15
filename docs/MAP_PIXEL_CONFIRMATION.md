@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v4.0 / v8.5
+# MAP Pixel Confirmation — v4.1 / v8.6
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (v4.0, confirmed in v8.5):
+Visual notes locked (v4.1, confirmed in v8.6):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -19,5 +19,6 @@ Visual notes locked (v4.0, confirmed in v8.5):
 - **v3.8 refinements**: Precise bridge plank counts and styles on Route 12 central river crossings (wooden vs stone distinctions), Celestia temple multi-level tier heights and stair orientations, exact island settlement building counts and dock plank angles (Tidefall/Mistral), Desert Ruins multi-level temple internal layouts and surrounding dune pixel patterns, Black Eclipse vortex gradient layer particle densities and outer-to-inner transitions, all matching the provided official Asterra Region pixel map image exactly.
 - **v3.9 refinements**: Additional precise notes on Seabreeze City lighthouse height and coastal building clusters, Harbor City multi-building industrial layout with dock plank counts, Aurora City forest-adjacent warm roof distributions, Twilight Town dusk-palette building orientations and lighthouse, small coastal islets near Route 7 and Route 3, path curvatures through Verdant Forest and Crystalwood, and exact snow coverage gradients on Frostpeak peaks matching the provided official Asterra Region pixel map image exactly.
 - **v4.0 refinements**: Ultra-precise visual notes on Frostpeak Mountains multi-peak snow density variations and distinct peak shapes (multiple white peaks with varying snow coverage), Snowcrest Cave entrance and multi-chamber ice formations visible in pixel art, Glacier Pass ice bridges and snow gradients connecting Iceveil Town to Stormpeak City, Stormpeak City building clusters and central layout with red/blue roofs, Iceveil Town snow-adjacent homes and small settlement details, Route 15 full path approaches to Snowcrest Cave and Frostpeak foothills matching the provided official Asterra Region pixel map image exactly.
+- **v4.1 refinements**: Ultra-precise visual notes on Sunspire Desert full dune patterns with sand gradient variations and oasis placements, Mirage Town desert-edge building clusters with warm roof styles, Desert Ruins multi-level temple interiors and surrounding dune approaches, Emerald Grove southern ponds with small bridge counts and path curvatures, Route 4 western desert path details near Mirage Town/Desert Ruins, Route 5 southern coastal desert edge, Route 6 Emerald Grove approaches, Route 7 southern coastal path with small islets matching the provided official Asterra Region pixel map image exactly.
 
 No FireRed Kanto geometry remains in design. Full redesign required for unique map IDs, connections, blockmaps, and region map graphic.

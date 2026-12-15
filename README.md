@@ -1,14 +1,14 @@
 # Pokémon Eclipse — Asterra
 
-**Version 8.5 — Expanded full story flow with refined pret-style competitive Nova races on northern mountain/cave/pass landmarks (Frostpeak multi-peak snow gradients, Snowcrest Cave chambers, Glacier Pass ice bridges, Stormpeak City clusters, Iceveil snow-adjacent homes, Route 15 foothills), more specialized Ice/Flying/Rock Gen 1-9 NPCs, refined residual legendary interruptions with competitive Nova, Journey QoL deepening, overlay v8.5, MAP confirmation v4.0**
+**Version 8.6 — Expanded full story flow with refined pret-style competitive Nova races on southern desert/central landmarks (Sunspire Desert dunes, Mirage Town, Desert Ruins multi-level, Emerald Grove ponds/bridges, Routes 4/5/6/7), more specialized Ground/Rock/Fire/Grass Gen 1-9 NPCs, refined residual legendary interruptions with competitive Nova, Journey QoL deepening, overlay v8.6, MAP confirmation v4.1**
 
 Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a real pret overlay — not data-only docs.
 
 > Does **not** contain the original FireRed ROM. CI clones pret/pokefirered, runs `tools/apply_asterra_overlay.sh`, and builds.
 
-## Implemented in the built ROM (v8.5)
+## Implemented in the built ROM (v8.6)
 
-- **Region names** from the official Asterra pixel map (all towns, routes 1–19, caves, forests, desert, Black Eclipse Zone, islands) with full visual notes locked to the provided image (v4.0); expanded MAPSEC renames in overlay covering routes and special areas
+- **Region names** from the official Asterra pixel map (all towns, routes 1–19, caves, forests, desert, Black Eclipse Zone, islands) with full visual notes locked to the provided image (v4.1); expanded MAPSEC renames in overlay covering routes and special areas
 - **Wild encounters** on multiple early routes + Verdant Forest (Gen 1 Asterra mix); additional route/zone tables scaffolded
 - **Professor Lyra**, city renames, **gym leader names** (Aurelia → Helios)
 - **Rival Nova** (fixed name; party levels bumped via injector)
@@ -17,7 +17,7 @@ Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a 
 
 ## Design-complete (repo)
 
-Full map headers (v4.0 with visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs · expanded full story flow (v8.5 with detailed Elite Four/Champion Nova stubs, additional refined and deeper landmark Nova races including northern mountains/caves/passes, residual sites, more named Gen 1-9 NPCs, residual legendaries, and Journey QoL ties)
+Full map headers (v4.1 with visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs · expanded full story flow (v8.6 with detailed Elite Four/Champion Nova stubs, additional refined and deeper landmark Nova races including southern deserts/central areas, residual sites, more named Gen 1-9 NPCs, residual legendaries, and Journey QoL ties)
 
 ## Production limits (cannot be JSON’d away)
 
