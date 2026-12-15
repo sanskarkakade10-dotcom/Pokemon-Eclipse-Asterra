@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v3.2 / v7.7
+# MAP Pixel Confirmation — v3.3 / v7.8
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (v3.2, confirmed in v7.7):
+Visual notes locked (v3.3, confirmed in v7.8):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -20,5 +20,6 @@ Visual notes locked (v3.2, confirmed in v7.7):
 - **v3.0 refinements**: Frostpeak Mountains peak count and snow coverage density across the northern range; Snowcrest Cave entrance scale and Glacier Pass path width; Iceveil Town building cluster size and proximity to the mountain base; Stormpeak City layout with central structures near Route 15/16; Route 2 river fork details east of Eclipse Haven; Sunspire Desert dunes and Desert Ruins temple multi-level detail near Mirage Town; additional small coastal islets near Route 14 west of Aurora and Route 5 south of Tidefall; purple vortex inner ring detail around the Black Eclipse castle towers.
 - **v3.1 refinements**: Route 1 bridge count (multiple distinct crossings south of Eclipse Haven) and styles matching pixel art; Celestia Highlands temple stair levels (multi-tier ascending) and surrounding highland tree density; Tidefall Island and Mistral Isle settlement sizes, building counts, and dock orientations (Tidefall facing southeast, Mistral isolated); Black Eclipse purple vortex gradient (inner ring to outer field) and multi-towered castle details; forest tree densities in Verdant, Crystalwood, Duskwood; building roof colors and styles across Aurora, Seabreeze, Harbor, Twilight matching the provided pixel map image exactly.
 - **v3.2 refinements**: Exact bridge styles and counts on the central river (wooden vs stone crossings); Celestia temple stair tiers and precise highland tree density; Frostpeak snow gradients and distinct peak shapes; Black Eclipse vortex gradient layers and castle tower height variations; forest lake sizes and boardwalk densities; island settlement building counts and exact dock angles; desert dune patterns and Ruins temple multi-level detail; building roof colors and styles across all cities matching the provided pixel map image exactly.
+- **v3.3 refinements**: Precise river bridge counts and styles on central (Route 1/12) and secondary rivers (Route 3/6/7); Celestia temple stair tier counts and highland tree density gradients matching pixel art; Frostpeak peak shapes and snow coverage density variations across the northern range; Black Eclipse vortex gradient layers (inner ring intensity to outer field fade) and castle tower height/width variations; forest lake shapes (Crystalwood large irregular, Duskwood circular, Emerald Grove pond) and boardwalk densities; island dock angles (Tidefall southeast, Mistral northwest-facing) and settlement building styles/roof colors; desert dune patterns and Desert Ruins temple multi-level detail locked exactly to the provided official Asterra Region pixel map image.
 
 No FireRed Kanto geometry remains in design. Full redesign required for unique map IDs, connections, blockmaps, and region map graphic.
