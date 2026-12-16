@@ -1,8 +1,8 @@
 {
-  "version": "4.4",
+  "version": "4.5",
   "starting_map": "MAP_ASTER_HAVEN",
   "source": "Official Pok\u00e9mon Eclipse Asterra Region pixel map. Not Kanto. Not FireRed geometry.",
-  "note": "Walkable layouts still use a pret scaffold for the display-name overlay (pret_scaffold_mapsec). These ids, connections, and landmarks are the Asterra region itself: central river and bridges (multiple wooden/stone), Celestia multi-tier temple, Frostpeak multi-peak snow gradients, Black Eclipse purple vortex layers + multi-tower castle, desert dunes/ruins, islands with specific dock angles, and routes as drawn. Visual notes refined in v4.4.",
+  "note": "Walkable layouts still use a pret scaffold for the display-name overlay (pret_scaffold_mapsec). These ids, connections, and landmarks are the Asterra region itself: central river and bridges (multiple wooden/stone), Celestia multi-tier temple, Frostpeak multi-peak snow gradients, Black Eclipse purple vortex layers + multi-tower castle, desert dunes/ruins, islands with specific dock angles, and routes as drawn. Visual notes refined in v4.5.",
   "map_count": 55,
   "maps": [
     {
@@ -65,7 +65,8 @@
         "MAP_ASTER_HAVEN",
         "MAP_ECLIPSE_HAVEN"
       ],
-      "pixel_notes": "East from Aster Haven across several (4-5) wooden and stone bridges on the central river into Eclipse Haven. Nova races here and refuses to share items. River is the main conduit."
+      "pixel_notes": "East from Aster Haven across several (4-5) wooden and stone bridges on the central river into Eclipse Haven. Nova races here and refuses to share items. River is the main conduit.",
+      "pret_scaffold_mapsec": null
     },
     {
       "id": "MAP_ECLIPSE_HAVEN",
