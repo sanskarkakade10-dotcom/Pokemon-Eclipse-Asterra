@@ -1,16 +1,16 @@
-# Complete Status — v8.7
+# Complete Status — v9.0
 
 ## Built ROM (vanilla pret/pokefirered + overlay)
 
-- Asterra display names on the region map
-- Route 1, Route 2, and Verdant Forest land encounters
+- Asterra display names on the region map (full official pixel map adaptation)
+- Route 1, Route 2, Route 3, Route 4, Route 11, Route 22, and Verdant Forest land encounters
 - Professor Lyra / Aster Haven opening text
 - Gen I–IX starter tables and Nova's type-advantage picker installed as headers
 - Eclipse Resonance / Amplification / Catalyst and Journey-style QoL flags installed, not yet called by the battle engine
 
 ## Region
 
-`data/maps/asterra_map_headers.json` v4.2 is the official pixel map: Aster Haven start, 55 connected maps, no Kanto layout. The ROM still uses FireRed blocks under the new names until custom `layout.bin` files replace them.
+`data/maps/asterra_map_headers.json` v4.4 is the official pixel map: Aster Haven start, 55 connected maps, refined visual notes matching the provided image (central river bridges, Celestia temple, Frostpeak, purple vortex/castle, islands, desert, forests). The ROM still uses FireRed blocks under the new names until custom `layout.bin` files replace them.
 
 ## Parties and story
 
@@ -18,6 +18,7 @@
 - Elite Four and Champion Nova use mixed generations and Eclipse mechanics
 - Nova never supports the player (lab battle, Route 1 race, later checks)
 - Pokémon art from pokesprite and PokéAPI; character sheets in `graphics/characters/` are original
+- Story stubs in `data/scripts/full_story_flow.md` (v9.0) cover full Eclipse Cycle locked to map landmarks
 
 ## Still required for a finished cartridge
 
