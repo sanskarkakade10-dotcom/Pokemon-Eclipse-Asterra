@@ -1,43 +1,41 @@
 # Pokémon Eclipse — Asterra
 
-**Version 8.6 — Expanded full story flow with refined pret-style competitive Nova races on southern desert/central landmarks (Sunspire Desert dunes, Mirage Town, Desert Ruins multi-level, Emerald Grove ponds/bridges, Routes 4/5/6/7), more specialized Ground/Rock/Fire/Grass Gen 1-9 NPCs, refined residual legendary interruptions with competitive Nova, Journey QoL deepening, overlay v8.6, MAP confirmation v4.1**
+**Version 8.7 — Build repair and official region map**
 
-Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a real pret overlay — not data-only docs.
+Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
-> Does **not** contain the original FireRed ROM. CI clones pret/pokefirered, runs `tools/apply_asterra_overlay.sh`, and builds.
+> The repo does **not** contain a FireRed ROM. GitHub Actions clones [pret/pokefirered](https://github.com/pret/pokefirered), runs `tools/apply_asterra_overlay.sh`, and builds a GBA.
 
-## Implemented in the built ROM (v8.6)
+## What the built ROM changes
 
-- **Region names** from the official Asterra pixel map (all towns, routes 1–19, caves, forests, desert, Black Eclipse Zone, islands) with full visual notes locked to the provided image (v4.1); expanded MAPSEC renames in overlay covering routes and special areas
-- **Wild encounters** on multiple early routes + Verdant Forest (Gen 1 Asterra mix); additional route/zone tables scaffolded
-- **Professor Lyra**, city renames, **gym leader names** (Aurelia → Helios)
-- **Rival Nova** (fixed name; party levels bumped via injector)
-- **Gym/rival party injection** toward Asterra Gen-1 level curve
-- Starter **Gen I–IX data headers** installed for expansion-ready builds
+- Town and landmark **names** from the Asterra pixel map (Aster Haven, Eclipse Haven, Seabreeze City, Black Eclipse Zone, Verdant Forest, Snowcrest Cave, Glacier Pass, Tidefall Island, Desert Ruins, and the other renamed sections)
+- **Route 1, Route 2, and Verdant Forest** land encounters (Oddish, Bellsprout, and the rest of the early Asterra table)
+- **Professor Lyra** and **Aster Haven** text in the opening lab
+- Installed headers for **Gen I–IX starters**, Nova's type-advantage pick, and Eclipse system flags
 
-## Design-complete (repo)
+Nova's name is fixed. She picks the starter that beats the player's and does not help, heal, or travel with them.
 
-Full map headers (v4.1 with visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs · expanded full story flow (v8.6 with detailed Elite Four/Champion Nova stubs, additional refined and deeper landmark Nova races including southern deserts/central areas, residual sites, more named Gen 1-9 NPCs, residual legendaries, and Journey QoL ties)
+## Official map
 
-## Production limits (cannot be JSON’d away)
+[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) (v4.2) is the region from the pixel map: 55 maps, start at Aster Haven, central river, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed.
 
-See **`docs/COMPLETE_STATUS.md`**:
+The compiled ROM still walks the FireRed layouts under those new names. Unique block geometry is the next engine step; the headers are the map the game is being built to.
 
-1. Unique walkable map geometry needs layout.bin + tilesets from blockmaps  
-2. Gen 2–9 in battles needs an expanded-dex pret base  
-3. Original character pixels need art production (Pokémon sprites: pokesprite + PokéAPI bulk only)  
-4. Mega/Dynamax/Z need battle-engine work on an expanded base  
+## Also in this repo
+
+- Gym leaders Aurelia, Maren, Solene, Kael, Frost, Vesper, Liora, and Helios — each team mixes generations 1–9
+- More route NPCs on Crystalwood, Verdant Forest, Emerald Grove, Azure Marshes, Seabreeze, and Sunspire
+- Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), and Catalysts (Z-Moves), plus Journey-style wild scaling, a following companion, and town-map warps — designed from journey v1.0.3, not copied
+- Pokémon sprites from [pokesprite](https://msikma.github.io/pokesprite/overview/dex-gen7.html) and [PokéAPI bulk sprites](https://pokeapi.github.io/sprites/bulk.html), fetched by `tools/download_pokemon_sprites.py`
+- Original character sheets in `graphics/characters/` (player, Nova, Lyra, gym leaders). They are not FireRed protagonists
 
 ## Build
 
+Pushing this branch runs **Build GBA**. Locally, clone pret into `build/pokefirered`, install agbcc, then:
+
 ```bash
-# CI: Actions → Build GBA on this branch
-# Local:
-git clone https://github.com/pret/pokefirered.git build/pokefirered
 ./tools/apply_asterra_overlay.sh
-# make inside build/pokefirered after agbcc setup
+make -C build/pokefirered -j2
 ```
 
-## Pillars
-
-Original Eclipse Cycle story · Competitive progressive Nova (never supportive) · Official Asterra map (fully adapted from provided pixel map image) · Gen 1-9 design · Eclipse battle systems (design) · No FireRed character sprite reuse · Pokémon sprites from pokesprite + PokéAPI bulk only
+Gen 2–9 cannot battle inside vanilla pokefirered. Their data is in the repo; linking them needs an expanded dex base. The overlay does not inject those species, which is what kept earlier builds from compiling.

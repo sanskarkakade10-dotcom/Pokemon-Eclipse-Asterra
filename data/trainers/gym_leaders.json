@@ -1,5 +1,5 @@
 {
-  "description": "Gym Leaders aligned to the official Asterra Region pixel map. Teams designed for Gen 1-9 mix with progressive level scaling (challenging but fair). Gen 1 species prioritized for current pret/FireRed playability; higher-gen species noted for expansion. Leaders are original to the Eclipse Cycle, not Kanto reskins.",
+  "description": "Original Asterra gym leaders. Every badge team contains Pok\u00e9mon from more than one generation (1\u20139). Nova is the rival and later Champion, never a supporter.",
   "level_curve_notes": "Gym 1 ~12-15, Gym 2 ~17-20, Gym 3 ~21-25, Gym 4 ~26-30, Gym 5 ~30-34, Gym 6 ~34-38, Gym 7 ~38-42, Gym 8 ~42-48. Ace/leader levels sit slightly above route average for that badge.",
   "gyms": [
     {
@@ -11,12 +11,48 @@
       "theme": "River and Eclipse-influenced currents",
       "sprite_id": "gym_aurelia",
       "team": [
-        {"species": "Squirtle", "level": 12, "moves": ["Tackle", "Water Gun", "Withdraw", "Bubble"]},
-        {"species": "Staryu", "level": 13, "moves": ["Tackle", "Water Gun", "Harden", "Rapid Spin"]},
-        {"species": "Psyduck", "level": 14, "moves": ["Scratch", "Water Gun", "Confusion", "Disable"]},
-        {"species": "Wartortle", "level": 15, "moves": ["Water Gun", "Bite", "Withdraw", "Rapid Spin"]}
+        {
+          "species": "Squirtle",
+          "level": 12,
+          "generation": 1,
+          "moves": [
+            "Tackle",
+            "Water Gun",
+            "Withdraw"
+          ]
+        },
+        {
+          "species": "Buizel",
+          "level": 13,
+          "generation": 4,
+          "moves": [
+            "Water Gun",
+            "Quick Attack",
+            "Growl"
+          ]
+        },
+        {
+          "species": "Froakie",
+          "level": 14,
+          "generation": 6,
+          "moves": [
+            "Bubble",
+            "Quick Attack",
+            "Lick"
+          ]
+        },
+        {
+          "species": "Quaxly",
+          "level": 15,
+          "generation": 9,
+          "moves": [
+            "Water Gun",
+            "Work Up",
+            "Wing Attack"
+          ]
+        }
       ],
-      "design_notes": "Gen 1 core; expansion can add Froakie line / Quaxly later."
+      "design_notes": "Playable team mixes generations 1\u20139. Pret scaffold ROM can only battle Gen 1 species until the expanded dex is linked. Leaders are original; Nova is not on this roster and does not assist the challenger."
     },
     {
       "id": 2,
@@ -27,12 +63,48 @@
       "theme": "Coastal winds and lighthouse vantage",
       "sprite_id": "gym_maren",
       "team": [
-        {"species": "Pidgey", "level": 17, "moves": ["Gust", "Quick Attack", "Sand Attack", "Wing Attack"]},
-        {"species": "Spearow", "level": 18, "moves": ["Peck", "Fury Attack", "Leer", "Aerial Ace"]},
-        {"species": "Pidgeotto", "level": 19, "moves": ["Gust", "Quick Attack", "Wing Attack", "Twister"]},
-        {"species": "Fearow", "level": 20, "moves": ["Peck", "Fury Attack", "Aerial Ace", "Agility"]}
+        {
+          "species": "Fletchling",
+          "level": 17,
+          "generation": 6,
+          "moves": [
+            "Peck",
+            "Growl",
+            "Quick Attack"
+          ]
+        },
+        {
+          "species": "Rookidee",
+          "level": 18,
+          "generation": 8,
+          "moves": [
+            "Peck",
+            "Power Trip",
+            "Hone Claws"
+          ]
+        },
+        {
+          "species": "Staravia",
+          "level": 19,
+          "generation": 4,
+          "moves": [
+            "Wing Attack",
+            "Quick Attack",
+            "Double Team"
+          ]
+        },
+        {
+          "species": "Fearow",
+          "level": 20,
+          "generation": 1,
+          "moves": [
+            "Aerial Ace",
+            "Fury Attack",
+            "Leer"
+          ]
+        }
       ],
-      "design_notes": "Expansion: Starly / Fletchling / Rookidee lines."
+      "design_notes": "Playable team mixes generations 1\u20139. Pret scaffold ROM can only battle Gen 1 species until the expanded dex is linked. Leaders are original; Nova is not on this roster and does not assist the challenger."
     },
     {
       "id": 3,
@@ -43,12 +115,48 @@
       "theme": "Temple complex and high-altitude Eclipse sightings",
       "sprite_id": "gym_solene",
       "team": [
-        {"species": "Abra", "level": 22, "moves": ["Confusion", "Teleport", "Disable"]},
-        {"species": "Kadabra", "level": 23, "moves": ["Confusion", "Kinesis", "Psybeam", "Disable"]},
-        {"species": "Slowpoke", "level": 24, "moves": ["Confusion", "Water Gun", "Headbutt", "Yawn"]},
-        {"species": "Mr. Mime", "level": 25, "moves": ["Confusion", "Barrier", "Psybeam", "Reflect"]}
+        {
+          "species": "Ralts",
+          "level": 22,
+          "generation": 3,
+          "moves": [
+            "Confusion",
+            "Disarming Voice",
+            "Double Team"
+          ]
+        },
+        {
+          "species": "Espurr",
+          "level": 23,
+          "generation": 6,
+          "moves": [
+            "Psybeam",
+            "Fake Out",
+            "Light Screen"
+          ]
+        },
+        {
+          "species": "Hatenna",
+          "level": 24,
+          "generation": 8,
+          "moves": [
+            "Psybeam",
+            "Life Dew",
+            "Calm Mind"
+          ]
+        },
+        {
+          "species": "Kadabra",
+          "level": 25,
+          "generation": 1,
+          "moves": [
+            "Psybeam",
+            "Disable",
+            "Kinesis"
+          ]
+        }
       ],
-      "design_notes": "Expansion: Ralts/Kirlia, Espurr, Hatenna."
+      "design_notes": "Playable team mixes generations 1\u20139. Pret scaffold ROM can only battle Gen 1 species until the expanded dex is linked. Leaders are original; Nova is not on this roster and does not assist the challenger."
     },
     {
       "id": 4,
@@ -59,12 +167,48 @@
       "theme": "Port industry and Eclipse-affected machinery",
       "sprite_id": "gym_kael",
       "team": [
-        {"species": "Magnemite", "level": 27, "moves": ["Thunder Shock", "Sonic Boom", "Thunder Wave", "Spark"]},
-        {"species": "Magneton", "level": 28, "moves": ["Thunder Shock", "Sonic Boom", "Thunder Wave", "Magnet Bomb"]},
-        {"species": "Onix", "level": 29, "moves": ["Rock Throw", "Bind", "Screech", "Iron Tail"]},
-        {"species": "Scizor", "level": 30, "moves": ["Fury Cutter", "Metal Claw", "Agility", "Bullet Punch"], "notes": "Gen 2 design target; use Scyther until expansion"}
+        {
+          "species": "Magnemite",
+          "level": 27,
+          "generation": 1,
+          "moves": [
+            "Thunder Shock",
+            "Sonic Boom",
+            "Thunder Wave"
+          ]
+        },
+        {
+          "species": "Aron",
+          "level": 28,
+          "generation": 3,
+          "moves": [
+            "Metal Claw",
+            "Rock Tomb",
+            "Mud-Slap"
+          ]
+        },
+        {
+          "species": "Pawniard",
+          "level": 29,
+          "generation": 5,
+          "moves": [
+            "Metal Claw",
+            "Fury Cutter",
+            "Scary Face"
+          ]
+        },
+        {
+          "species": "Tinkatuff",
+          "level": 30,
+          "generation": 9,
+          "moves": [
+            "Play Rough",
+            "Metal Claw",
+            "Brutal Swing"
+          ]
+        }
       ],
-      "design_notes": "Expansion: Aron line, Beldum, Pawniard, Togedemaru."
+      "design_notes": "Playable team mixes generations 1\u20139. Pret scaffold ROM can only battle Gen 1 species until the expanded dex is linked. Leaders are original; Nova is not on this roster and does not assist the challenger."
     },
     {
       "id": 5,
@@ -75,12 +219,48 @@
       "theme": "Mountain isolation and permanent snow",
       "sprite_id": "gym_frost",
       "team": [
-        {"species": "Seel", "level": 31, "moves": ["Aurora Beam", "Rest", "Take Down", "Ice Shard"]},
-        {"species": "Dewgong", "level": 32, "moves": ["Aurora Beam", "Rest", "Ice Beam", "Aqua Tail"]},
-        {"species": "Cloyster", "level": 33, "moves": ["Clamp", "Aurora Beam", "Spike Cannon", "Ice Beam"]},
-        {"species": "Jynx", "level": 34, "moves": ["Powder Snow", "Lovely Kiss", "Ice Punch", "Psychic"]}
+        {
+          "species": "Snom",
+          "level": 31,
+          "generation": 8,
+          "moves": [
+            "Powder Snow",
+            "Struggle Bug",
+            "Protect"
+          ]
+        },
+        {
+          "species": "Snorunt",
+          "level": 32,
+          "generation": 3,
+          "moves": [
+            "Ice Shard",
+            "Bite",
+            "Double Team"
+          ]
+        },
+        {
+          "species": "Cubchoo",
+          "level": 33,
+          "generation": 5,
+          "moves": [
+            "Ice Punch",
+            "Fury Swipes",
+            "Charm"
+          ]
+        },
+        {
+          "species": "Dewgong",
+          "level": 34,
+          "generation": 1,
+          "moves": [
+            "Aurora Beam",
+            "Aqua Jet",
+            "Rest"
+          ]
+        }
       ],
-      "design_notes": "Expansion: Swinub/Piloswine, Snorunt, Vanillite, Cubchoo, Snom."
+      "design_notes": "Playable team mixes generations 1\u20139. Pret scaffold ROM can only battle Gen 1 species until the expanded dex is linked. Leaders are original; Nova is not on this roster and does not assist the challenger."
     },
     {
       "id": 6,
@@ -91,12 +271,48 @@
       "theme": "Storm energy and approaching Black Eclipse influence",
       "sprite_id": "gym_vesper",
       "team": [
-        {"species": "Pikachu", "level": 35, "moves": ["Thunderbolt", "Quick Attack", "Thunder Wave", "Iron Tail"]},
-        {"species": "Electrode", "level": 36, "moves": ["Thunderbolt", "Sonic Boom", "Self-Destruct", "Light Screen"]},
-        {"species": "Magneton", "level": 37, "moves": ["Thunderbolt", "Flash Cannon", "Thunder Wave", "Tri Attack"]},
-        {"species": "Jolteon", "level": 38, "moves": ["Thunderbolt", "Quick Attack", "Pin Missile", "Agility"]}
+        {
+          "species": "Pawmi",
+          "level": 35,
+          "generation": 9,
+          "moves": [
+            "Spark",
+            "Nuzzle",
+            "Bite"
+          ]
+        },
+        {
+          "species": "Luxio",
+          "level": 36,
+          "generation": 4,
+          "moves": [
+            "Spark",
+            "Bite",
+            "Thunder Wave"
+          ]
+        },
+        {
+          "species": "Toxel",
+          "level": 37,
+          "generation": 8,
+          "moves": [
+            "Nuzzle",
+            "Acid",
+            "Flail"
+          ]
+        },
+        {
+          "species": "Jolteon",
+          "level": 38,
+          "generation": 1,
+          "moves": [
+            "Thunderbolt",
+            "Quick Attack",
+            "Pin Missile"
+          ]
+        }
       ],
-      "design_notes": "Expansion: Electrike/Manectric, Shinx, Tynamo, Toxel, Pawmi."
+      "design_notes": "Playable team mixes generations 1\u20139. Pret scaffold ROM can only battle Gen 1 species until the expanded dex is linked. Leaders are original; Nova is not on this roster and does not assist the challenger."
     },
     {
       "id": 7,
@@ -107,12 +323,48 @@
       "theme": "Eastern coastal shadows and Eclipse Cycle myths",
       "sprite_id": "gym_liora",
       "team": [
-        {"species": "Golbat", "level": 39, "moves": ["Wing Attack", "Bite", "Confuse Ray", "Air Cutter"]},
-        {"species": "Hypno", "level": 40, "moves": ["Psychic", "Hypnosis", "Dream Eater", "Headbutt"]},
-        {"species": "Umbreon", "level": 41, "moves": ["Bite", "Confuse Ray", "Moonlight", "Faint Attack"]},
-        {"species": "Houndoom", "level": 42, "moves": ["Bite", "Flamethrower", "Smog", "Crunch"], "notes": "Gen 2 design target"}
+        {
+          "species": "Nickit",
+          "level": 39,
+          "generation": 8,
+          "moves": [
+            "Snarl",
+            "Assurance",
+            "Hone Claws"
+          ]
+        },
+        {
+          "species": "Impidimp",
+          "level": 40,
+          "generation": 8,
+          "moves": [
+            "Fake Out",
+            "Bite",
+            "Swagger"
+          ]
+        },
+        {
+          "species": "Umbreon",
+          "level": 41,
+          "generation": 2,
+          "moves": [
+            "Foul Play",
+            "Confuse Ray",
+            "Moonlight"
+          ]
+        },
+        {
+          "species": "Houndoom",
+          "level": 42,
+          "generation": 2,
+          "moves": [
+            "Crunch",
+            "Flamethrower",
+            "Nasty Plot"
+          ]
+        }
       ],
-      "design_notes": "Expansion: Poochyena, Purrloin, Sandile, Nickit, Impidimp."
+      "design_notes": "Playable team mixes generations 1\u20139. Pret scaffold ROM can only battle Gen 1 species until the expanded dex is linked. Leaders are original; Nova is not on this roster and does not assist the challenger."
     },
     {
       "id": 8,
@@ -123,38 +375,164 @@
       "theme": "Northern coastal light phenomena tied to Eclipse history",
       "sprite_id": "gym_helios",
       "team": [
-        {"species": "Arcanine", "level": 44, "moves": ["Flamethrower", "Extreme Speed", "Crunch", "Morning Sun"]},
-        {"species": "Ninetales", "level": 45, "moves": ["Flamethrower", "Confuse Ray", "Will-O-Wisp", "Extrasensory"]},
-        {"species": "Rapidash", "level": 46, "moves": ["Fire Blast", "Stomp", "Agility", "Megahorn"]},
-        {"species": "Charizard", "level": 48, "moves": ["Flamethrower", "Air Slash", "Dragon Claw", "Slash"]}
+        {
+          "species": "Torracat",
+          "level": 44,
+          "generation": 7,
+          "moves": [
+            "Fire Fang",
+            "Double Kick",
+            "Leer"
+          ]
+        },
+        {
+          "species": "Crocalor",
+          "level": 45,
+          "generation": 9,
+          "moves": [
+            "Incinerate",
+            "Snarl",
+            "Yawn"
+          ]
+        },
+        {
+          "species": "Ninetales",
+          "level": 46,
+          "generation": 1,
+          "moves": [
+            "Flamethrower",
+            "Will-O-Wisp",
+            "Extrasensory"
+          ]
+        },
+        {
+          "species": "Charizard",
+          "level": 48,
+          "generation": 1,
+          "moves": [
+            "Flamethrower",
+            "Air Slash",
+            "Dragon Claw"
+          ],
+          "eclipse": "Resonance"
+        }
       ],
-      "design_notes": "Expansion: Torchic/Blaziken, Chimchar, Fennekin, Litten, Scorbunny, Fuecoco. Mega Charizard available via Eclipse Resonance late-game."
+      "design_notes": "Playable team mixes generations 1\u20139. Pret scaffold ROM can only battle Gen 1 species until the expanded dex is linked. Leaders are original; Nova is not on this roster and does not assist the challenger."
     }
   ],
   "elite_four": [
     {
       "name": "Umbra Echo",
-      "theme": "Dark/Ghost — Team Umbra shadow",
+      "theme": "Dark/Ghost \u2014 Team Umbra shadow",
       "sprite_id": "e4_umbra_echo",
-      "team_levels": "50-54"
+      "team_levels": "50-54",
+      "team": [
+        {
+          "species": "Mismagius",
+          "level": 52,
+          "generation": 4
+        },
+        {
+          "species": "Spiritomb",
+          "level": 53,
+          "generation": 4
+        },
+        {
+          "species": "Grimmsnarl",
+          "level": 54,
+          "generation": 8
+        },
+        {
+          "species": "Gengar",
+          "level": 54,
+          "generation": 1
+        }
+      ]
     },
     {
       "name": "Cycle Keeper",
-      "theme": "Psychic/Rock — ruins lore",
+      "theme": "Psychic/Rock \u2014 ruins lore",
       "sprite_id": "e4_cycle_keeper",
-      "team_levels": "52-56"
+      "team_levels": "52-56",
+      "team": [
+        {
+          "species": "Slowking",
+          "level": 54,
+          "generation": 2
+        },
+        {
+          "species": "Armarouge",
+          "level": 55,
+          "generation": 9
+        },
+        {
+          "species": "Lycanroc",
+          "level": 55,
+          "generation": 7
+        },
+        {
+          "species": "Alakazam",
+          "level": 56,
+          "generation": 1,
+          "eclipse": "Catalyst"
+        }
+      ]
     },
     {
       "name": "Frostveil",
-      "theme": "Ice/Water — mountain phenomena",
+      "theme": "Ice/Water \u2014 mountain phenomena",
       "sprite_id": "e4_frostveil",
-      "team_levels": "54-58"
+      "team_levels": "54-58",
+      "team": [
+        {
+          "species": "Frosmoth",
+          "level": 56,
+          "generation": 8
+        },
+        {
+          "species": "Baxcalibur",
+          "level": 57,
+          "generation": 9
+        },
+        {
+          "species": "Walrein",
+          "level": 57,
+          "generation": 3
+        },
+        {
+          "species": "Cloyster",
+          "level": 58,
+          "generation": 1
+        }
+      ]
     },
     {
       "name": "Dawnflare",
-      "theme": "Fire/Electric — light and storm",
+      "theme": "Fire/Electric \u2014 light and storm",
       "sprite_id": "e4_dawnflare",
-      "team_levels": "56-60"
+      "team_levels": "56-60",
+      "team": [
+        {
+          "species": "Kilowattrel",
+          "level": 58,
+          "generation": 9
+        },
+        {
+          "species": "Arcanine",
+          "level": 59,
+          "generation": 1
+        },
+        {
+          "species": "Magnezone",
+          "level": 59,
+          "generation": 4
+        },
+        {
+          "species": "Volcarona",
+          "level": 60,
+          "generation": 5
+        }
+      ]
     }
   ],
   "champion": {
@@ -162,6 +540,41 @@
     "theme": "Competitive mastery of Eclipse Resonance / Amplification / Catalysts",
     "sprite_id": "nova_champion",
     "team_levels": "58-65",
-    "notes": "Final progressive team; uses Mega / Dynamax / Z-Move expressions of the Eclipse Cycle. Strictly competitive."
+    "notes": "Champion Nova uses Eclipse Resonance, Amplification, and a Catalyst. She does not heal, coach, or side with the player before or after the fight.",
+    "team": [
+      {
+        "species": "STARTER_FINAL",
+        "level": 63,
+        "eclipse": "Resonance",
+        "notes": "Type that beats the player's starter. Same generation."
+      },
+      {
+        "species": "Garchomp",
+        "level": 62,
+        "generation": 4
+      },
+      {
+        "species": "Corviknight",
+        "level": 61,
+        "generation": 8
+      },
+      {
+        "species": "Kingambit",
+        "level": 62,
+        "generation": 9
+      },
+      {
+        "species": "Alakazam",
+        "level": 64,
+        "generation": 1,
+        "eclipse": "Catalyst"
+      },
+      {
+        "species": "Gyarados",
+        "level": 65,
+        "generation": 1,
+        "eclipse": "Amplification"
+      }
+    ]
   }
 }

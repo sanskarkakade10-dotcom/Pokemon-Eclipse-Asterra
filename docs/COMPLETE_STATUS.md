@@ -1,22 +1,27 @@
-# Complete Status — v8.6
+# Complete Status — v8.7
 
-## What the built ROM currently delivers
-- Asterra region names and visual identity via overlay (v8.6)
-- Early route encounters and gym/rival name/party injection
-- Starter Gen I-IX scaffolding
+## Built ROM (vanilla pret/pokefirered + overlay)
 
-## Design-complete scaffolding
-- Official Asterra pixel map fully adapted into headers (v4.1), blockmaps, playable layouts
-- Original Eclipse Cycle story stubs through endgame / Umbra / postgame (full_story_flow.md v8.6 with detailed Elite Four/Champion Nova stubs, additional refined and deeper landmark Nova races including southern deserts/central areas, residual sites, more named Gen 1-9 NPCs, refined residual legendaries)
-- Competitive non-supportive Nova teams and events
-- Gen 1-9 trainer/NPC data (expanded route, island, desert, mountain, forest, marsh, cave, and vortex NPCs)
-- Eclipse Mega / Dynamax / Z design + Journey-inspired QoL (Intensity, Companion, Arena) from journey-v1.0.3.gba
-- Character sprite specs (original only); Pokémon sprites specified from pokesprite + PokéAPI bulk
+- Asterra display names on the region map
+- Route 1, Route 2, and Verdant Forest land encounters
+- Professor Lyra / Aster Haven opening text
+- Gen I–IX starter tables and Nova's type-advantage picker installed as headers
+- Eclipse Resonance / Amplification / Catalyst and Journey-style QoL flags installed, not yet called by the battle engine
 
-## Remaining production track
-1. Custom layout.bin + tilesets for unique map geometry
-2. Expanded-dex pret base for Gen 2-9 battles
-3. Original character sprite art production
-4. Battle engine hooks for Eclipse Mega / Dynamax / Z and Journey QoL
+## Region
 
-Map remains fully adapted from the provided official Asterra Region pixel map image.
+`data/maps/asterra_map_headers.json` v4.2 is the official pixel map: Aster Haven start, 55 connected maps, no Kanto layout. The ROM still uses FireRed blocks under the new names until custom `layout.bin` files replace them.
+
+## Parties and story
+
+- Eight original gym leaders with mixed Gen 1–9 teams
+- Elite Four and Champion Nova use mixed generations and Eclipse mechanics
+- Nova never supports the player (lab battle, Route 1 race, later checks)
+- Pokémon art from pokesprite and PokéAPI; character sheets in `graphics/characters/` are original
+
+## Still required for a finished cartridge
+
+1. Custom layouts and tilesets for the Asterra geometry
+2. An expanded dex so Gen 2–9 parties can be linked
+3. Indexed GBA sprites from the character sheets (the sheets are reference art, not 4bpp overworlds yet)
+4. Battle-engine code for Resonance, Amplification, Gigantamax forms, and Catalysts

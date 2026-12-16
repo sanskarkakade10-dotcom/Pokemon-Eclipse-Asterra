@@ -1,114 +1,83 @@
 #!/usr/bin/env python3
-"""
-Pokémon sprite pipeline for Asterra.
+"""Download Asterra Pokémon sprites from the two approved sources.
 
-Sources (as specified):
-1. https://msikma.github.io/pokesprite/overview/dex-gen7.html (and related pokesprite pages for other gens)
-2. https://pokeapi.github.io/sprites/bulk.html
+1. pokesprite (msikma) — menu icons and gen8 battle sprites
+   https://msikma.github.io/pokesprite/overview/dex-gen7.html
+2. PokéAPI sprites bulk
+   https://pokeapi.github.io/sprites/bulk.html
 
-This script scaffolds organization and mapping. Actual bulk downloads must be run
-locally respecting licenses of the source sites. Do not redistribute copyrighted
-assets in the repository.
-
-Usage:
-  python tools/download_pokemon_sprites.py --species oddish,pidgey --out graphics/pokemon/
-  python tools/download_pokemon_sprites.py --asterra-core  # uses regional early-game species
-  python tools/download_pokemon_sprites.py --starters     # Gen 1-9 starter set
+Does not vendor the FireRed ROM. Re-run is safe (skips existing files).
 """
 
 import argparse
-import json
+import urllib.request
 from pathlib import Path
 
-POKEAPI_BULK = "https://pokeapi.github.io/sprites/bulk.html"
-POKESPRITE_OVERVIEW = "https://msikma.github.io/pokesprite/overview/dex-gen7.html"
+POKEAPI = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/{dex}.png"
+POKESPRITE_ICON = "https://raw.githubusercontent.com/msikma/pokesprite/master/icons/pokemon/regular/{name}.png"
+POKESPRITE_GEN8 = "https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/regular/{name}.png"
 
-# Representative early / mid-game species themed to Asterra zones (Gen 1-9 mix)
-ASTERRA_CORE_SPECIES = [
-    "oddish", "bellsprout", "nidoran-f", "nidoran-m", "spearow", "pidgey", "rattata",
-    "sentret", "hoothoot", "ledyba", "spinarak", "chinchou",
-    "zigzagoon", "wurmple", "lotad", "seedot", "taillow",
-    "bidoof", "starly", "shinx", "buizel", "combee",
-    "pidove", "patrat", "lillipup", "purrloin", "munna",
-    "bunnelby", "fletchling", "scatterbug", "flabebe", "skiddo",
-    "pikipek", "yungoos", "grubbin", "rockruff", "morelull",
-    "skwovet", "rookidee", "blipbug", "nickit", "wooloo",
-    "leechseed", "pawmi", "smoliv", "fidough", "nacli", "wattrel"
-]
+# National dex ids. Starters Gen I–IX plus the early Asterra land table.
+SPECIES = {
+    "bulbasaur": 1, "charmander": 4, "squirtle": 7,
+    "chikorita": 152, "cyndaquil": 155, "totodile": 158,
+    "treecko": 252, "torchic": 255, "mudkip": 258,
+    "turtwig": 387, "chimchar": 390, "piplup": 393,
+    "snivy": 495, "tepig": 498, "oshawott": 501,
+    "chespin": 650, "fennekin": 653, "froakie": 656,
+    "rowlet": 722, "litten": 725, "popplio": 728,
+    "grookey": 810, "scorbunny": 813, "sobble": 816,
+    "sprigatito": 906, "fuecoco": 909, "quaxly": 912,
+    "pidgey": 16, "rattata": 19, "spearow": 21,
+    "oddish": 43, "paras": 46, "bellsprout": 69,
+    "nidoran-f": 29, "nidoran-m": 32,
+    "caterpie": 10, "metapod": 11, "weedle": 13, "kakuna": 14,
+}
 
-# Gen 1-9 starter species for selection system
-STARTER_SPECIES = [
-    # Gen 1
-    "bulbasaur", "charmander", "squirtle",
-    # Gen 2
-    "chikorita", "cyndaquil", "totodile",
-    # Gen 3
-    "treecko", "torchic", "mudkip",
-    # Gen 4
-    "turtwig", "chimchar", "piplup",
-    # Gen 5
-    "snivy", "tepig", "oshawott",
-    # Gen 6
-    "chespin", "fennekin", "froakie",
-    # Gen 7
-    "rowlet", "litten", "popplio",
-    # Gen 8
-    "grookey", "scorbunny", "sobble",
-    # Gen 9
-    "sprigatito", "fuecoco", "quaxly"
-]
+GEN8 = {"grookey", "scorbunny", "sobble"}
 
-def main():
-    parser = argparse.ArgumentParser(description="Asterra Pokémon sprite pipeline")
-    parser.add_argument("--species", help="Comma-separated species list")
-    parser.add_argument("--asterra-core", action="store_true", help="Use Asterra regional core species list")
-    parser.add_argument("--starters", action="store_true", help="Use Gen 1-9 starter species list")
-    parser.add_argument("--out", default="graphics/pokemon", help="Output directory")
-    parser.add_argument("--source", choices=["pokeapi", "pokesprite"], default="pokeapi")
+
+def fetch(url: str, dest: Path) -> str:
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    if dest.exists() and dest.stat().st_size > 0:
+        return "skip"
+    try:
+        urllib.request.urlretrieve(url, dest)
+    except Exception as exc:  # network or 404
+        if dest.exists():
+            dest.unlink()
+        return f"miss ({exc.__class__.__name__})"
+    if dest.stat().st_size < 32:
+        dest.unlink()
+        return "miss (empty)"
+    return "ok"
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--out", default="graphics/pokemon")
     args = parser.parse_args()
-
     out = Path(args.out)
-    out.mkdir(parents=True, exist_ok=True)
+    ok = miss = skip = 0
+    for name, dex in SPECIES.items():
+        results = [
+            fetch(POKEAPI.format(dex=dex), out / "pokeapi" / f"{name}.png"),
+            fetch(POKESPRITE_ICON.format(name=name), out / "pokesprite" / "icon" / f"{name}.png"),
+        ]
+        if name in GEN8:
+            results.append(fetch(POKESPRITE_GEN8.format(name=name), out / "pokesprite" / "gen8" / f"{name}.png"))
+        for result in results:
+            if result == "ok":
+                ok += 1
+            elif result == "skip":
+                skip += 1
+            else:
+                miss += 1
+                print(f"  {name}: {result}")
+    print(f"sprites: {ok} downloaded, {skip} already present, {miss} unavailable")
+    if ok + skip == 0:
+        raise SystemExit(1)
 
-    print("Asterra sprite pipeline")
-    print(f"Primary sources:")
-    print(f"  - {POKESPRITE_OVERVIEW}")
-    print(f"  - {POKEAPI_BULK}")
-    print(f"Output: {out}")
-    print()
-    print("NOTE: Stub only. Implement download logic locally. Respect licenses.")
-    print("Pokémon sprites: use the two specified sites.")
-    print("Character sprites: original designs only (see tools/generate_character_sprite_prompts.py).")
-    print()
-
-    species = []
-    if args.starters:
-        species = STARTER_SPECIES
-        print(f"Using Gen 1-9 starter species list ({len(species)} entries)")
-    elif args.asterra_core:
-        species = ASTERRA_CORE_SPECIES
-        print(f"Using Asterra core species list ({len(species)} entries)")
-    elif args.species:
-        species = [s.strip().lower() for s in args.species.split(",") if s.strip()]
-        print(f"Processing custom list: {species}")
-    else:
-        print("No species specified. Use --species, --asterra-core, or --starters.")
-        return
-
-    mapping = {s: f"{s}.png" for s in species}
-    (out / "sprite_mapping.json").write_text(json.dumps(mapping, indent=2))
-    print(f"Wrote sprite_mapping.json with {len(mapping)} entries")
-
-    # Placeholder README in output
-    (out / "README.md").write_text(
-        "# Pokémon Sprites (local)\n\n"
-        "Generated mapping only. Download actual sprites from:\n"
-        f"- {POKESPRITE_OVERVIEW}\n"
-        f"- {POKEAPI_BULK}\n\n"
-        "Convert to GBA-compatible indexed PNGs before pret integration.\n"
-        "Supports Gen 1-9 via the specified sources.\n"
-    )
-    print("Wrote local README.md")
 
 if __name__ == "__main__":
     main()

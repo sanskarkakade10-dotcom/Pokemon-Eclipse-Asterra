@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "style_notes": "Clean GBA-era pixel art matching the official Asterra Region pixel map aesthetic. Distinct silhouettes, region-appropriate clothing and color accents, no FireRed/LeafGreen character reuse or close imitation. Competitive, scientific, and regional identity. All trainers and key NPCs require original overworld + battle sprites.",
   "pokemon_sprite_sources": [
     "https://msikma.github.io/pokesprite/overview/dex-gen7.html",
@@ -131,6 +131,16 @@
   "generation_pipeline": {
     "prompts": "tools/generate_character_sprite_prompts.py",
     "stubs": "tools/generate_character_sprite_stubs.py",
-    "output_dirs": ["graphics/characters/", "graphics/trainers/"]
-  }
+    "output_dirs": [
+      "graphics/characters/",
+      "graphics/trainers/"
+    ]
+  },
+  "reference_sheets": {
+    "player": "graphics/characters/player_asterra.jpg",
+    "nova": "graphics/characters/nova_rival.jpg",
+    "professor_lyra": "graphics/characters/professor_lyra.jpg",
+    "gym_leaders": "graphics/characters/gym_leaders_aurelia_maren_solene_helios.jpg"
+  },
+  "note": "Sheets are original designs. Nova's sheet is a rival, not a partner. Convert to GBA 4bpp before swapping engine sprites."
 }

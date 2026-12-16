@@ -1,5 +1,5 @@
 {
-  "description": "Expanded NPC trainers across Asterra (v7.7). Teams mix Gen 1-9 design intent with progressive level scaling (slightly below Gym levels for the same area). Original Eclipse Cycle framing; no supportive NPCs. Gen 1 prioritized for current ROM; higher gens noted for species expansion. Locked to official pixel map landmarks.",
+  "description": "NPC trainers across the official Asterra pixel map. Teams mix generations 1\u20139. None of them are allied with the player against Nova.",
   "level_philosophy": "Route trainers ~2-4 levels under next Gym; Ace Trainers and Team Umbra sit closer to Gym level. Challenging but recoverable with healing and type advantage.",
   "trainers": [
     {
@@ -9,8 +9,22 @@
       "name": "Kai",
       "sprite_id": "npc_youngster_kai",
       "team": [
-        {"species": "Rattata", "level": 5, "moves": ["Tackle", "Tail Whip"]},
-        {"species": "Pidgey", "level": 6, "moves": ["Tackle", "Gust"]}
+        {
+          "species": "Rattata",
+          "level": 5,
+          "moves": [
+            "Tackle",
+            "Tail Whip"
+          ]
+        },
+        {
+          "species": "Pidgey",
+          "level": 6,
+          "moves": [
+            "Tackle",
+            "Gust"
+          ]
+        }
       ]
     },
     {
@@ -20,8 +34,22 @@
       "name": "Rook",
       "sprite_id": "npc_hiker_rook",
       "team": [
-        {"species": "Geodude", "level": 8, "moves": ["Tackle", "Defense Curl"]},
-        {"species": "Sandshrew", "level": 9, "moves": ["Scratch", "Sand Attack"]}
+        {
+          "species": "Geodude",
+          "level": 8,
+          "moves": [
+            "Tackle",
+            "Defense Curl"
+          ]
+        },
+        {
+          "species": "Sandshrew",
+          "level": 9,
+          "moves": [
+            "Scratch",
+            "Sand Attack"
+          ]
+        }
       ]
     },
     {
@@ -31,9 +59,29 @@
       "name": "Leaf",
       "sprite_id": "npc_bug_leaf",
       "team": [
-        {"species": "Caterpie", "level": 6, "moves": ["Tackle", "String Shot"]},
-        {"species": "Weedle", "level": 7, "moves": ["Poison Sting", "String Shot"]},
-        {"species": "Metapod", "level": 8, "moves": ["Harden"]}
+        {
+          "species": "Caterpie",
+          "level": 6,
+          "moves": [
+            "Tackle",
+            "String Shot"
+          ]
+        },
+        {
+          "species": "Weedle",
+          "level": 7,
+          "moves": [
+            "Poison Sting",
+            "String Shot"
+          ]
+        },
+        {
+          "species": "Metapod",
+          "level": 8,
+          "moves": [
+            "Harden"
+          ]
+        }
       ]
     },
     {
@@ -43,8 +91,22 @@
       "name": "Mira",
       "sprite_id": "npc_lass_mira",
       "team": [
-        {"species": "Oddish", "level": 10, "moves": ["Absorb", "Sweet Scent"]},
-        {"species": "Bellsprout", "level": 11, "moves": ["Vine Whip", "Growth"]}
+        {
+          "species": "Oddish",
+          "level": 10,
+          "moves": [
+            "Absorb",
+            "Sweet Scent"
+          ]
+        },
+        {
+          "species": "Bellsprout",
+          "level": 11,
+          "moves": [
+            "Vine Whip",
+            "Growth"
+          ]
+        }
       ]
     },
     {
@@ -54,9 +116,30 @@
       "name": "Cove",
       "sprite_id": "npc_fisher_cove",
       "team": [
-        {"species": "Magikarp", "level": 14, "moves": ["Splash"]},
-        {"species": "Tentacool", "level": 16, "moves": ["Poison Sting", "Water Gun"]},
-        {"species": "Goldeen", "level": 17, "moves": ["Peck", "Supersonic"]}]
+        {
+          "species": "Magikarp",
+          "level": 14,
+          "moves": [
+            "Splash"
+          ]
+        },
+        {
+          "species": "Tentacool",
+          "level": 16,
+          "moves": [
+            "Poison Sting",
+            "Water Gun"
+          ]
+        },
+        {
+          "species": "Goldeen",
+          "level": 17,
+          "moves": [
+            "Peck",
+            "Supersonic"
+          ]
+        }
+      ]
     },
     {
       "id": "ROUTE6_BUGCATCHER_2",
@@ -65,9 +148,31 @@
       "name": "Grove",
       "sprite_id": "npc_bug_grove",
       "team": [
-        {"species": "Caterpie", "level": 15, "moves": ["Tackle", "String Shot"]},
-        {"species": "Weedle", "level": 16, "moves": ["Poison Sting", "String Shot"]},
-        {"species": "Butterfree", "level": 18, "moves": ["Confusion", "Sleep Powder"]}]
+        {
+          "species": "Caterpie",
+          "level": 15,
+          "moves": [
+            "Tackle",
+            "String Shot"
+          ]
+        },
+        {
+          "species": "Weedle",
+          "level": 16,
+          "moves": [
+            "Poison Sting",
+            "String Shot"
+          ]
+        },
+        {
+          "species": "Butterfree",
+          "level": 18,
+          "moves": [
+            "Confusion",
+            "Sleep Powder"
+          ]
+        }
+      ]
     },
     {
       "id": "ROUTE7_BIRDKEEPER_2",
@@ -76,9 +181,31 @@
       "name": "Isle",
       "sprite_id": "npc_bird_isle",
       "team": [
-        {"species": "Pidgey", "level": 16, "moves": ["Gust", "Quick Attack"]},
-        {"species": "Spearow", "level": 17, "moves": ["Peck", "Fury Attack"]},
-        {"species": "Pidgeotto", "level": 19, "moves": ["Gust", "Wing Attack"]}]
+        {
+          "species": "Pidgey",
+          "level": 16,
+          "moves": [
+            "Gust",
+            "Quick Attack"
+          ]
+        },
+        {
+          "species": "Spearow",
+          "level": 17,
+          "moves": [
+            "Peck",
+            "Fury Attack"
+          ]
+        },
+        {
+          "species": "Pidgeotto",
+          "level": 19,
+          "moves": [
+            "Gust",
+            "Wing Attack"
+          ]
+        }
+      ]
     },
     {
       "id": "ROUTE9_LASS_2",
@@ -87,9 +214,31 @@
       "name": "Marsh",
       "sprite_id": "npc_lass_marsh",
       "team": [
-        {"species": "Oddish", "level": 18, "moves": ["Absorb", "Sweet Scent"]},
-        {"species": "Bellsprout", "level": 19, "moves": ["Vine Whip", "Growth"]},
-        {"species": "Gloom", "level": 21, "moves": ["Absorb", "Poison Powder"]}]
+        {
+          "species": "Oddish",
+          "level": 18,
+          "moves": [
+            "Absorb",
+            "Sweet Scent"
+          ]
+        },
+        {
+          "species": "Bellsprout",
+          "level": 19,
+          "moves": [
+            "Vine Whip",
+            "Growth"
+          ]
+        },
+        {
+          "species": "Gloom",
+          "level": 21,
+          "moves": [
+            "Absorb",
+            "Poison Powder"
+          ]
+        }
+      ]
     },
     {
       "id": "ROUTE10_HIKER_2",
@@ -98,8 +247,24 @@
       "name": "Ridge",
       "sprite_id": "npc_hiker_ridge",
       "team": [
-        {"species": "Geodude", "level": 20, "moves": ["Rock Throw", "Magnitude"]},
-        {"species": "Onix", "level": 22, "moves": ["Rock Throw", "Bind", "Screech"]}]
+        {
+          "species": "Geodude",
+          "level": 20,
+          "moves": [
+            "Rock Throw",
+            "Magnitude"
+          ]
+        },
+        {
+          "species": "Onix",
+          "level": 22,
+          "moves": [
+            "Rock Throw",
+            "Bind",
+            "Screech"
+          ]
+        }
+      ]
     },
     {
       "id": "ROUTE11_BIRDKEEPER_1",
@@ -108,9 +273,30 @@
       "name": "Gale",
       "sprite_id": "npc_bird_gale",
       "team": [
-        {"species": "Pidgey", "level": 15, "moves": ["Gust", "Quick Attack"]},
-        {"species": "Spearow", "level": 16, "moves": ["Peck", "Fury Attack"]},
-        {"species": "Pidgeotto", "level": 17, "moves": ["Gust", "Wing Attack"]}
+        {
+          "species": "Pidgey",
+          "level": 15,
+          "moves": [
+            "Gust",
+            "Quick Attack"
+          ]
+        },
+        {
+          "species": "Spearow",
+          "level": 16,
+          "moves": [
+            "Peck",
+            "Fury Attack"
+          ]
+        },
+        {
+          "species": "Pidgeotto",
+          "level": 17,
+          "moves": [
+            "Gust",
+            "Wing Attack"
+          ]
+        }
       ]
     },
     {
@@ -120,9 +306,29 @@
       "name": "Reed",
       "sprite_id": "npc_fisher_reed",
       "team": [
-        {"species": "Magikarp", "level": 12, "moves": ["Splash"]},
-        {"species": "Tentacool", "level": 15, "moves": ["Poison Sting", "Water Gun"]},
-        {"species": "Goldeen", "level": 16, "moves": ["Peck", "Supersonic"]}
+        {
+          "species": "Magikarp",
+          "level": 12,
+          "moves": [
+            "Splash"
+          ]
+        },
+        {
+          "species": "Tentacool",
+          "level": 15,
+          "moves": [
+            "Poison Sting",
+            "Water Gun"
+          ]
+        },
+        {
+          "species": "Goldeen",
+          "level": 16,
+          "moves": [
+            "Peck",
+            "Supersonic"
+          ]
+        }
       ]
     },
     {
@@ -132,9 +338,32 @@
       "name": "Current",
       "sprite_id": "npc_ace_current",
       "team": [
-        {"species": "Staryu", "level": 22, "moves": ["Water Gun", "Rapid Spin"]},
-        {"species": "Psyduck", "level": 23, "moves": ["Confusion", "Water Gun"]},
-        {"species": "Wartortle", "level": 25, "moves": ["Water Gun", "Bite", "Withdraw"]}]
+        {
+          "species": "Staryu",
+          "level": 22,
+          "moves": [
+            "Water Gun",
+            "Rapid Spin"
+          ]
+        },
+        {
+          "species": "Psyduck",
+          "level": 23,
+          "moves": [
+            "Confusion",
+            "Water Gun"
+          ]
+        },
+        {
+          "species": "Wartortle",
+          "level": 25,
+          "moves": [
+            "Water Gun",
+            "Bite",
+            "Withdraw"
+          ]
+        }
+      ]
     },
     {
       "id": "ROUTE13_SKIER_1",
@@ -143,9 +372,32 @@
       "name": "Peak",
       "sprite_id": "npc_skier_peak",
       "team": [
-        {"species": "Seel", "level": 24, "moves": ["Aurora Beam", "Rest"]},
-        {"species": "Swinub", "level": 25, "moves": ["Powder Snow", "Tackle"], "notes": "Gen 2"},
-        {"species": "Dewgong", "level": 27, "moves": ["Aurora Beam", "Ice Beam"]}]
+        {
+          "species": "Seel",
+          "level": 24,
+          "moves": [
+            "Aurora Beam",
+            "Rest"
+          ]
+        },
+        {
+          "species": "Swinub",
+          "level": 25,
+          "moves": [
+            "Powder Snow",
+            "Tackle"
+          ],
+          "notes": "Gen 2"
+        },
+        {
+          "species": "Dewgong",
+          "level": 27,
+          "moves": [
+            "Aurora Beam",
+            "Ice Beam"
+          ]
+        }
+      ]
     },
     {
       "id": "ROUTE14_BIRDKEEPER_3",
@@ -154,8 +406,24 @@
       "name": "Coast",
       "sprite_id": "npc_bird_coast",
       "team": [
-        {"species": "Pidgeotto", "level": 26, "moves": ["Gust", "Wing Attack"]},
-        {"species": "Fearow", "level": 28, "moves": ["Peck", "Fury Attack", "Aerial Ace"]}]
+        {
+          "species": "Pidgeotto",
+          "level": 26,
+          "moves": [
+            "Gust",
+            "Wing Attack"
+          ]
+        },
+        {
+          "species": "Fearow",
+          "level": 28,
+          "moves": [
+            "Peck",
+            "Fury Attack",
+            "Aerial Ace"
+          ]
+        }
+      ]
     },
     {
       "id": "ROUTE15_BOARDER_1",
@@ -164,8 +432,23 @@
       "name": "Glacier",
       "sprite_id": "npc_boarder_glacier",
       "team": [
-        {"species": "Shellder", "level": 27, "moves": ["Clamp", "Aurora Beam"]},
-        {"species": "Cloyster", "level": 29, "moves": ["Spike Cannon", "Ice Beam"]}]
+        {
+          "species": "Shellder",
+          "level": 27,
+          "moves": [
+            "Clamp",
+            "Aurora Beam"
+          ]
+        },
+        {
+          "species": "Cloyster",
+          "level": 29,
+          "moves": [
+            "Spike Cannon",
+            "Ice Beam"
+          ]
+        }
+      ]
     },
     {
       "id": "ROUTE18_HEX_1",
@@ -174,8 +457,23 @@
       "name": "Shadow",
       "sprite_id": "npc_hex_shadow",
       "team": [
-        {"species": "Gastly", "level": 28, "moves": ["Lick", "Hypnosis"]},
-        {"species": "Haunter", "level": 30, "moves": ["Shadow Ball", "Hypnosis"]}]
+        {
+          "species": "Gastly",
+          "level": 28,
+          "moves": [
+            "Lick",
+            "Hypnosis"
+          ]
+        },
+        {
+          "species": "Haunter",
+          "level": 30,
+          "moves": [
+            "Shadow Ball",
+            "Hypnosis"
+          ]
+        }
+      ]
     },
     {
       "id": "ROUTE19_SAILOR_1",
@@ -184,8 +482,24 @@
       "name": "Dock",
       "sprite_id": "npc_sailor_dock",
       "team": [
-        {"species": "Krabby", "level": 30, "moves": ["Bubble", "Vice Grip"]},
-        {"species": "Tentacruel", "level": 32, "moves": ["Poison Sting", "Water Gun", "Acid"]}]
+        {
+          "species": "Krabby",
+          "level": 30,
+          "moves": [
+            "Bubble",
+            "Vice Grip"
+          ]
+        },
+        {
+          "species": "Tentacruel",
+          "level": 32,
+          "moves": [
+            "Poison Sting",
+            "Water Gun",
+            "Acid"
+          ]
+        }
+      ]
     },
     {
       "id": "CELESTIA_PSYCHIC_1",
@@ -194,9 +508,30 @@
       "name": "Astra",
       "sprite_id": "npc_psychic_astra",
       "team": [
-        {"species": "Abra", "level": 20, "moves": ["Confusion", "Teleport"]},
-        {"species": "Drowzee", "level": 21, "moves": ["Confusion", "Hypnosis"]},
-        {"species": "Kadabra", "level": 22, "moves": ["Confusion", "Psybeam"]}
+        {
+          "species": "Abra",
+          "level": 20,
+          "moves": [
+            "Confusion",
+            "Teleport"
+          ]
+        },
+        {
+          "species": "Drowzee",
+          "level": 21,
+          "moves": [
+            "Confusion",
+            "Hypnosis"
+          ]
+        },
+        {
+          "species": "Kadabra",
+          "level": 22,
+          "moves": [
+            "Confusion",
+            "Psybeam"
+          ]
+        }
       ]
     },
     {
@@ -206,8 +541,23 @@
       "name": "Cliff",
       "sprite_id": "npc_hiker_cliff",
       "team": [
-        {"species": "Geodude", "level": 21, "moves": ["Rock Throw", "Magnitude"]},
-        {"species": "Onix", "level": 23, "moves": ["Rock Throw", "Bind", "Screech"]}
+        {
+          "species": "Geodude",
+          "level": 21,
+          "moves": [
+            "Rock Throw",
+            "Magnitude"
+          ]
+        },
+        {
+          "species": "Onix",
+          "level": 23,
+          "moves": [
+            "Rock Throw",
+            "Bind",
+            "Screech"
+          ]
+        }
       ]
     },
     {
@@ -217,9 +567,33 @@
       "name": "Tide",
       "sprite_id": "npc_sailor_tide",
       "team": [
-        {"species": "Krabby", "level": 24, "moves": ["Bubble", "Vice Grip", "Harden"]},
-        {"species": "Tentacool", "level": 25, "moves": ["Poison Sting", "Water Gun", "Acid"]},
-        {"species": "Machoke", "level": 26, "moves": ["Karate Chop", "Low Kick", "Seismic Toss"]}
+        {
+          "species": "Krabby",
+          "level": 24,
+          "moves": [
+            "Bubble",
+            "Vice Grip",
+            "Harden"
+          ]
+        },
+        {
+          "species": "Tentacool",
+          "level": 25,
+          "moves": [
+            "Poison Sting",
+            "Water Gun",
+            "Acid"
+          ]
+        },
+        {
+          "species": "Machoke",
+          "level": 26,
+          "moves": [
+            "Karate Chop",
+            "Low Kick",
+            "Seismic Toss"
+          ]
+        }
       ]
     },
     {
@@ -229,9 +603,30 @@
       "name": "Bolt",
       "sprite_id": "npc_engineer_bolt",
       "team": [
-        {"species": "Magnemite", "level": 25, "moves": ["Thunder Shock", "Sonic Boom"]},
-        {"species": "Voltorb", "level": 26, "moves": ["Tackle", "Spark"]},
-        {"species": "Magneton", "level": 27, "moves": ["Thunder Shock", "Thunder Wave"]}
+        {
+          "species": "Magnemite",
+          "level": 25,
+          "moves": [
+            "Thunder Shock",
+            "Sonic Boom"
+          ]
+        },
+        {
+          "species": "Voltorb",
+          "level": 26,
+          "moves": [
+            "Tackle",
+            "Spark"
+          ]
+        },
+        {
+          "species": "Magneton",
+          "level": 27,
+          "moves": [
+            "Thunder Shock",
+            "Thunder Wave"
+          ]
+        }
       ]
     },
     {
@@ -241,9 +636,31 @@
       "name": "Rime",
       "sprite_id": "npc_skier_rime",
       "team": [
-        {"species": "Seel", "level": 28, "moves": ["Aurora Beam", "Rest"]},
-        {"species": "Swinub", "level": 29, "moves": ["Powder Snow", "Tackle"], "notes": "Gen 2"},
-        {"species": "Dewgong", "level": 30, "moves": ["Aurora Beam", "Ice Beam"]}
+        {
+          "species": "Seel",
+          "level": 28,
+          "moves": [
+            "Aurora Beam",
+            "Rest"
+          ]
+        },
+        {
+          "species": "Swinub",
+          "level": 29,
+          "moves": [
+            "Powder Snow",
+            "Tackle"
+          ],
+          "notes": "Gen 2"
+        },
+        {
+          "species": "Dewgong",
+          "level": 30,
+          "moves": [
+            "Aurora Beam",
+            "Ice Beam"
+          ]
+        }
       ]
     },
     {
@@ -253,8 +670,22 @@
       "name": "Frostbite",
       "sprite_id": "npc_boarder_frostbite",
       "team": [
-        {"species": "Shellder", "level": 29, "moves": ["Clamp", "Aurora Beam"]},
-        {"species": "Cloyster", "level": 31, "moves": ["Spike Cannon", "Ice Beam"]}
+        {
+          "species": "Shellder",
+          "level": 29,
+          "moves": [
+            "Clamp",
+            "Aurora Beam"
+          ]
+        },
+        {
+          "species": "Cloyster",
+          "level": 31,
+          "moves": [
+            "Spike Cannon",
+            "Ice Beam"
+          ]
+        }
       ]
     },
     {
@@ -264,9 +695,30 @@
       "name": "Static",
       "sprite_id": "npc_guitarist_static",
       "team": [
-        {"species": "Pikachu", "level": 33, "moves": ["Thunderbolt", "Quick Attack"]},
-        {"species": "Electrode", "level": 34, "moves": ["Thunderbolt", "Self-Destruct"]},
-        {"species": "Jolteon", "level": 35, "moves": ["Thunderbolt", "Pin Missile"]}
+        {
+          "species": "Pikachu",
+          "level": 33,
+          "moves": [
+            "Thunderbolt",
+            "Quick Attack"
+          ]
+        },
+        {
+          "species": "Electrode",
+          "level": 34,
+          "moves": [
+            "Thunderbolt",
+            "Self-Destruct"
+          ]
+        },
+        {
+          "species": "Jolteon",
+          "level": 35,
+          "moves": [
+            "Thunderbolt",
+            "Pin Missile"
+          ]
+        }
       ]
     },
     {
@@ -276,9 +728,31 @@
       "name": "Shade",
       "sprite_id": "umbra_grunt_shade",
       "team": [
-        {"species": "Zubat", "level": 28, "moves": ["Bite", "Wing Attack"]},
-        {"species": "Houndour", "level": 29, "moves": ["Ember", "Bite"], "notes": "Gen 2"},
-        {"species": "Golbat", "level": 30, "moves": ["Bite", "Confuse Ray"]}
+        {
+          "species": "Zubat",
+          "level": 28,
+          "moves": [
+            "Bite",
+            "Wing Attack"
+          ]
+        },
+        {
+          "species": "Houndour",
+          "level": 29,
+          "moves": [
+            "Ember",
+            "Bite"
+          ],
+          "notes": "Gen 2"
+        },
+        {
+          "species": "Golbat",
+          "level": 30,
+          "moves": [
+            "Bite",
+            "Confuse Ray"
+          ]
+        }
       ]
     },
     {
@@ -288,9 +762,31 @@
       "name": "Veil",
       "sprite_id": "umbra_grunt_veil",
       "team": [
-        {"species": "Ekans", "level": 29, "moves": ["Poison Sting", "Bite"]},
-        {"species": "Koffing", "level": 30, "moves": ["Smog", "Self-Destruct"]},
-        {"species": "Arbok", "level": 31, "moves": ["Bite", "Acid", "Glare"]}
+        {
+          "species": "Ekans",
+          "level": 29,
+          "moves": [
+            "Poison Sting",
+            "Bite"
+          ]
+        },
+        {
+          "species": "Koffing",
+          "level": 30,
+          "moves": [
+            "Smog",
+            "Self-Destruct"
+          ]
+        },
+        {
+          "species": "Arbok",
+          "level": 31,
+          "moves": [
+            "Bite",
+            "Acid",
+            "Glare"
+          ]
+        }
       ]
     },
     {
@@ -300,10 +796,41 @@
       "name": "Eclipse",
       "sprite_id": "npc_ace_eclipse",
       "team": [
-        {"species": "Eevee", "level": 38, "moves": ["Quick Attack", "Bite", "Swift"]},
-        {"species": "Kadabra", "level": 39, "moves": ["Psybeam", "Recover", "Disable"]},
-        {"species": "Dragonair", "level": 40, "moves": ["Dragon Rage", "Thunder Wave", "Aqua Tail"]},
-        {"species": "Arcanine", "level": 41, "moves": ["Flamethrower", "Extreme Speed"]}
+        {
+          "species": "Eevee",
+          "level": 38,
+          "moves": [
+            "Quick Attack",
+            "Bite",
+            "Swift"
+          ]
+        },
+        {
+          "species": "Kadabra",
+          "level": 39,
+          "moves": [
+            "Psybeam",
+            "Recover",
+            "Disable"
+          ]
+        },
+        {
+          "species": "Dragonair",
+          "level": 40,
+          "moves": [
+            "Dragon Rage",
+            "Thunder Wave",
+            "Aqua Tail"
+          ]
+        },
+        {
+          "species": "Arcanine",
+          "level": 41,
+          "moves": [
+            "Flamethrower",
+            "Extreme Speed"
+          ]
+        }
       ]
     },
     {
@@ -313,9 +840,32 @@
       "name": "Nyx",
       "sprite_id": "npc_hex_nyx",
       "team": [
-        {"species": "Haunter", "level": 40, "moves": ["Shadow Ball", "Hypnosis", "Dream Eater"]},
-        {"species": "Hypno", "level": 41, "moves": ["Psychic", "Hypnosis"]},
-        {"species": "Umbreon", "level": 42, "moves": ["Bite", "Confuse Ray", "Moonlight"]}
+        {
+          "species": "Haunter",
+          "level": 40,
+          "moves": [
+            "Shadow Ball",
+            "Hypnosis",
+            "Dream Eater"
+          ]
+        },
+        {
+          "species": "Hypno",
+          "level": 41,
+          "moves": [
+            "Psychic",
+            "Hypnosis"
+          ]
+        },
+        {
+          "species": "Umbreon",
+          "level": 42,
+          "moves": [
+            "Bite",
+            "Confuse Ray",
+            "Moonlight"
+          ]
+        }
       ]
     },
     {
@@ -325,9 +875,31 @@
       "name": "Blaze",
       "sprite_id": "npc_fire_blaze",
       "team": [
-        {"species": "Growlithe", "level": 42, "moves": ["Flamethrower", "Bite"]},
-        {"species": "Magmar", "level": 43, "moves": ["Flamethrower", "Fire Punch"]},
-        {"species": "Ninetales", "level": 44, "moves": ["Flamethrower", "Will-O-Wisp", "Extrasensory"]}
+        {
+          "species": "Growlithe",
+          "level": 42,
+          "moves": [
+            "Flamethrower",
+            "Bite"
+          ]
+        },
+        {
+          "species": "Magmar",
+          "level": 43,
+          "moves": [
+            "Flamethrower",
+            "Fire Punch"
+          ]
+        },
+        {
+          "species": "Ninetales",
+          "level": 44,
+          "moves": [
+            "Flamethrower",
+            "Will-O-Wisp",
+            "Extrasensory"
+          ]
+        }
       ]
     },
     {
@@ -337,10 +909,43 @@
       "name": "Obsidian",
       "sprite_id": "umbra_admin_obsidian",
       "team": [
-        {"species": "Golbat", "level": 48, "moves": ["Air Cutter", "Crunch", "Confuse Ray"]},
-        {"species": "Houndoom", "level": 49, "moves": ["Flamethrower", "Crunch", "Sludge Bomb"], "notes": "Gen 2"},
-        {"species": "Weezing", "level": 50, "moves": ["Sludge Bomb", "Explosion", "Haze"]},
-        {"species": "Gengar", "level": 51, "moves": ["Shadow Ball", "Sludge Bomb", "Hypnosis"]}
+        {
+          "species": "Golbat",
+          "level": 48,
+          "moves": [
+            "Air Cutter",
+            "Crunch",
+            "Confuse Ray"
+          ]
+        },
+        {
+          "species": "Houndoom",
+          "level": 49,
+          "moves": [
+            "Flamethrower",
+            "Crunch",
+            "Sludge Bomb"
+          ],
+          "notes": "Gen 2"
+        },
+        {
+          "species": "Weezing",
+          "level": 50,
+          "moves": [
+            "Sludge Bomb",
+            "Explosion",
+            "Haze"
+          ]
+        },
+        {
+          "species": "Gengar",
+          "level": 51,
+          "moves": [
+            "Shadow Ball",
+            "Sludge Bomb",
+            "Hypnosis"
+          ]
+        }
       ]
     },
     {
@@ -350,9 +955,31 @@
       "name": "Lumina",
       "sprite_id": "npc_ace_lumina",
       "team": [
-        {"species": "Clefairy", "level": 35, "moves": ["Moonlight", "Metronome"]},
-        {"species": "Jigglypuff", "level": 36, "moves": ["Sing", "Body Slam"]},
-        {"species": "Togetic", "level": 38, "moves": ["Metronome", "Ancient Power"], "notes": "Gen 2"}
+        {
+          "species": "Clefairy",
+          "level": 35,
+          "moves": [
+            "Moonlight",
+            "Metronome"
+          ]
+        },
+        {
+          "species": "Jigglypuff",
+          "level": 36,
+          "moves": [
+            "Sing",
+            "Body Slam"
+          ]
+        },
+        {
+          "species": "Togetic",
+          "level": 38,
+          "moves": [
+            "Metronome",
+            "Ancient Power"
+          ],
+          "notes": "Gen 2"
+        }
       ]
     },
     {
@@ -362,9 +989,30 @@
       "name": "Wraith",
       "sprite_id": "npc_ace_wraith",
       "team": [
-        {"species": "Gastly", "level": 36, "moves": ["Lick", "Hypnosis"]},
-        {"species": "Haunter", "level": 38, "moves": ["Shadow Ball", "Hypnosis"]},
-        {"species": "Gengar", "level": 40, "moves": ["Shadow Ball", "Sludge Bomb"]}
+        {
+          "species": "Gastly",
+          "level": 36,
+          "moves": [
+            "Lick",
+            "Hypnosis"
+          ]
+        },
+        {
+          "species": "Haunter",
+          "level": 38,
+          "moves": [
+            "Shadow Ball",
+            "Hypnosis"
+          ]
+        },
+        {
+          "species": "Gengar",
+          "level": 40,
+          "moves": [
+            "Shadow Ball",
+            "Sludge Bomb"
+          ]
+        }
       ]
     },
     {
@@ -374,9 +1022,31 @@
       "name": "Scale",
       "sprite_id": "npc_ace_scale",
       "team": [
-        {"species": "Dratini", "level": 38, "moves": ["Dragon Rage", "Thunder Wave"]},
-        {"species": "Dragonair", "level": 40, "moves": ["Dragon Rage", "Aqua Tail"]},
-        {"species": "Dragonite", "level": 42, "moves": ["Dragon Claw", "Wing Attack"], "notes": "Gen 1 core; higher gens for expansion"}
+        {
+          "species": "Dratini",
+          "level": 38,
+          "moves": [
+            "Dragon Rage",
+            "Thunder Wave"
+          ]
+        },
+        {
+          "species": "Dragonair",
+          "level": 40,
+          "moves": [
+            "Dragon Rage",
+            "Aqua Tail"
+          ]
+        },
+        {
+          "species": "Dragonite",
+          "level": 42,
+          "moves": [
+            "Dragon Claw",
+            "Wing Attack"
+          ],
+          "notes": "Gen 1 core; higher gens for expansion"
+        }
       ]
     },
     {
@@ -386,9 +1056,30 @@
       "name": "Dune",
       "sprite_id": "npc_ruin_dune",
       "team": [
-        {"species": "Sandshrew", "level": 28, "moves": ["Scratch", "Sand Attack"]},
-        {"species": "Cubone", "level": 30, "moves": ["Bone Club", "Headbutt"]},
-        {"species": "Marowak", "level": 32, "moves": ["Bone Club", "Thrash"]}
+        {
+          "species": "Sandshrew",
+          "level": 28,
+          "moves": [
+            "Scratch",
+            "Sand Attack"
+          ]
+        },
+        {
+          "species": "Cubone",
+          "level": 30,
+          "moves": [
+            "Bone Club",
+            "Headbutt"
+          ]
+        },
+        {
+          "species": "Marowak",
+          "level": 32,
+          "moves": [
+            "Bone Club",
+            "Thrash"
+          ]
+        }
       ]
     },
     {
@@ -398,9 +1089,30 @@
       "name": "Isle",
       "sprite_id": "npc_sailor_isle",
       "team": [
-        {"species": "Tentacool", "level": 34, "moves": ["Poison Sting", "Water Gun"]},
-        {"species": "Krabby", "level": 35, "moves": ["Bubble", "Vice Grip"]},
-        {"species": "Kingler", "level": 37, "moves": ["Crabhammer", "Harden"]}
+        {
+          "species": "Tentacool",
+          "level": 34,
+          "moves": [
+            "Poison Sting",
+            "Water Gun"
+          ]
+        },
+        {
+          "species": "Krabby",
+          "level": 35,
+          "moves": [
+            "Bubble",
+            "Vice Grip"
+          ]
+        },
+        {
+          "species": "Kingler",
+          "level": 37,
+          "moves": [
+            "Crabhammer",
+            "Harden"
+          ]
+        }
       ]
     },
     {
@@ -410,9 +1122,169 @@
       "name": "Wind",
       "sprite_id": "npc_bird_wind",
       "team": [
-        {"species": "Pidgeotto", "level": 36, "moves": ["Gust", "Wing Attack"]},
-        {"species": "Fearow", "level": 38, "moves": ["Peck", "Aerial Ace"]},
-        {"species": "Dodrio", "level": 40, "moves": ["Tri Attack", "Fury Attack"]}
+        {
+          "species": "Pidgeotto",
+          "level": 36,
+          "moves": [
+            "Gust",
+            "Wing Attack"
+          ]
+        },
+        {
+          "species": "Fearow",
+          "level": 38,
+          "moves": [
+            "Peck",
+            "Aerial Ace"
+          ]
+        },
+        {
+          "species": "Dodrio",
+          "level": 40,
+          "moves": [
+            "Tri Attack",
+            "Fury Attack"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRYSTALWOOD_ACE",
+      "location": "Crystalwood Forest",
+      "class": "Ace Trainer",
+      "name": "Sable",
+      "sprite_id": "npc_ace_sable",
+      "team": [
+        {
+          "species": "Leafeon",
+          "level": 22,
+          "generation": 4
+        },
+        {
+          "species": "Applin",
+          "level": 21,
+          "generation": 8
+        },
+        {
+          "species": "Oddish",
+          "level": 20,
+          "generation": 1
+        }
+      ]
+    },
+    {
+      "id": "VERDANT_BREEDER",
+      "location": "Verdant Forest",
+      "class": "Pok\u00e9mon Breeder",
+      "name": "Moss",
+      "sprite_id": "npc_breeder_moss",
+      "team": [
+        {
+          "species": "Sewaddle",
+          "level": 16,
+          "generation": 5
+        },
+        {
+          "species": "Scatterbug",
+          "level": 15,
+          "generation": 6
+        },
+        {
+          "species": "Caterpie",
+          "level": 14,
+          "generation": 1
+        }
+      ]
+    },
+    {
+      "id": "EMERALD_PICNICKER",
+      "location": "Emerald Grove",
+      "class": "Picnicker",
+      "name": "Brook",
+      "sprite_id": "npc_picnicker_brook",
+      "team": [
+        {
+          "species": "Smoliv",
+          "level": 24,
+          "generation": 9
+        },
+        {
+          "species": "Budew",
+          "level": 23,
+          "generation": 4
+        },
+        {
+          "species": "Bellsprout",
+          "level": 22,
+          "generation": 1
+        }
+      ]
+    },
+    {
+      "id": "AZURE_SWIMMER",
+      "location": "Azure Marshes",
+      "class": "Swimmer",
+      "name": "Reed",
+      "sprite_id": "npc_swimmer_reed",
+      "team": [
+        {
+          "species": "Clauncher",
+          "level": 26,
+          "generation": 6
+        },
+        {
+          "species": "Lotad",
+          "level": 25,
+          "generation": 3
+        },
+        {
+          "species": "Psyduck",
+          "level": 24,
+          "generation": 1
+        }
+      ]
+    },
+    {
+      "id": "SEABREEZE_BIRDKEEPER",
+      "location": "Seabreeze City",
+      "class": "Bird Keeper",
+      "name": "Gale",
+      "sprite_id": "npc_bird_gale",
+      "team": [
+        {
+          "species": "Wattrel",
+          "level": 19,
+          "generation": 9
+        },
+        {
+          "species": "Pidgeotto",
+          "level": 18,
+          "generation": 1
+        }
+      ]
+    },
+    {
+      "id": "SUNSPIRE_RUIN_MANIAC",
+      "location": "Sunspire Desert",
+      "class": "Ruin Maniac",
+      "name": "Dune",
+      "sprite_id": "npc_ruin_dune",
+      "team": [
+        {
+          "species": "Sandile",
+          "level": 28,
+          "generation": 5
+        },
+        {
+          "species": "Nacli",
+          "level": 27,
+          "generation": 9
+        },
+        {
+          "species": "Sandshrew",
+          "level": 26,
+          "generation": 1
+        }
       ]
     }
   ]
