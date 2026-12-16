@@ -1,8 +1,8 @@
 {
-  "version": "4.5",
+  "version": "4.6",
   "starting_map": "MAP_ASTER_HAVEN",
   "source": "Official Pok\u00e9mon Eclipse Asterra Region pixel map. Not Kanto. Not FireRed geometry.",
-  "note": "Walkable layouts still use a pret scaffold for the display-name overlay (pret_scaffold_mapsec). These ids, connections, and landmarks are the Asterra region itself: central river and bridges (multiple wooden/stone), Celestia multi-tier temple, Frostpeak multi-peak snow gradients, Black Eclipse purple vortex layers + multi-tower castle, desert dunes/ruins, islands with specific dock angles, and routes as drawn. Visual notes refined in v4.5.",
+  "note": "Walkable layouts still use a pret scaffold for the display-name overlay (pret_scaffold_mapsec). These ids, connections, and landmarks are the Asterra region itself: central river and bridges (multiple wooden/stone), Celestia multi-tier temple, Frostpeak multi-peak snow gradients, Black Eclipse purple vortex layers + multi-tower castle, desert dunes/ruins, islands with specific dock angles, and routes as drawn. Visual notes refined in v4.6 for gym building exteriors and residual legendary site chambers matching the official pixel map.",
   "map_count": 55,
   "maps": [
     {
@@ -91,7 +91,7 @@
       "connections": [
         "MAP_ECLIPSE_HAVEN"
       ],
-      "pixel_notes": "Aurelia, Water, Tide Badge. Team mixes Gen 1\u20139."
+      "pixel_notes": "Aurelia, Water, Tide Badge. Team mixes Gen 1\u20139. Exterior matches large blue civic building on map."
     },
     {
       "id": "MAP_ECLIPSE_HAVEN_POKEMON_CENTER",
@@ -151,7 +151,7 @@
         "MAP_ROUTE13",
         "MAP_ROUTE14"
       ],
-      "pixel_notes": "Northwest forest. Large central blue lake, heavy tree cover, path toward Aurora and the highlands."
+      "pixel_notes": "Northwest forest. Large central blue lake, heavy tree cover, path toward Aurora and the highlands. Residual Celebi site in lake depths."
     },
     {
       "id": "MAP_ROUTE13",
@@ -195,7 +195,7 @@
       "connections": [
         "MAP_SEABREEZE_CITY"
       ],
-      "pixel_notes": "Maren, Flying, Gale Badge."
+      "pixel_notes": "Maren, Flying, Gale Badge. Exterior matches lighthouse-adjacent building cluster."
     },
     {
       "id": "MAP_ROUTE11",
@@ -227,7 +227,7 @@
       "connections": [
         "MAP_AURORA_CITY"
       ],
-      "pixel_notes": "Helios, Fire, Dawn Badge. Eclipse Resonance available on the ace."
+      "pixel_notes": "Helios, Fire, Dawn Badge. Eclipse Resonance available on the ace. Exterior matches warm-roof cluster."
     },
     {
       "id": "MAP_CELESTIA_HIGHLANDS",
@@ -239,7 +239,7 @@
         "MAP_ROUTE17",
         "MAP_CELESTIA_GYM"
       ],
-      "pixel_notes": "Central highlands. Multi-tier temple with stairs, dense highland trees. Psychic Gym.",
+      "pixel_notes": "Central highlands. Multi-tier temple with stairs, dense highland trees. Psychic Gym. Residual site in temple inner chambers.",
       "pret_scaffold_mapsec": "MAPSEC_SAFFRON_CITY",
       "gym": "Solene"
     },
@@ -270,7 +270,7 @@
         "MAP_ROUTE17",
         "MAP_ROUTE18"
       ],
-      "pixel_notes": "Eastern purple forest with a smaller lake than Crystalwood."
+      "pixel_notes": "Eastern purple forest with a smaller lake than Crystalwood. Residual Darkrai site at lake center."
     },
     {
       "id": "MAP_ROUTE18",
@@ -302,7 +302,7 @@
       "connections": [
         "MAP_TWILIGHT_TOWN"
       ],
-      "pixel_notes": "Liora, Dark, Dusk Badge."
+      "pixel_notes": "Liora, Dark, Dusk Badge. Exterior matches purple-roof cluster with lighthouse."
     },
     {
       "id": "MAP_ROUTE19",
@@ -346,7 +346,7 @@
       "connections": [
         "MAP_HARBOR_CITY"
       ],
-      "pixel_notes": "Kael, Steel, Anchor Badge."
+      "pixel_notes": "Kael, Steel, Anchor Badge. Exterior matches industrial dock building cluster."
     },
     {
       "id": "MAP_ROUTE3",
@@ -356,7 +356,7 @@
         "MAP_HARBOR_CITY",
         "MAP_EMERALD_GROVE"
       ],
-      "pixel_notes": "Coastal road west of Harbor toward Emerald Grove."
+      "pixel_notes": "Coastal road west of Harbor toward Emerald Grove. Small coastal islets nearby."
     },
     {
       "id": "MAP_EMERALD_GROVE",
@@ -438,7 +438,7 @@
       "connections": [
         "MAP_SUNSPIRE_DESERT"
       ],
-      "pixel_notes": "Multi-level desert temple. Eclipse Catalyst fragments in the lower floors.",
+      "pixel_notes": "Multi-level desert temple. Eclipse Catalyst fragments in the lower floors. Residual site at lowest level.",
       "pret_scaffold_mapsec": "MAPSEC_POKEMON_MANSION"
     },
     {
@@ -492,7 +492,7 @@
         "MAP_SNOWCREST_CAVE",
         "MAP_GLACIER_PASS"
       ],
-      "pixel_notes": "Northern range. Multiple white peaks with uneven snow cover."
+      "pixel_notes": "Northern range. Multiple white peaks with uneven snow cover. Residual Rayquaza site at peak summits."
     },
     {
       "id": "MAP_SNOWCREST_CAVE",
@@ -548,7 +548,7 @@
       "connections": [
         "MAP_ICEVEIL_TOWN"
       ],
-      "pixel_notes": "Frost, Ice, Glacier Badge."
+      "pixel_notes": "Frost, Ice, Glacier Badge. Exterior matches snow-adjacent home cluster."
     },
     {
       "id": "MAP_STORMPEAK_CITY",
@@ -571,7 +571,7 @@
       "connections": [
         "MAP_STORMPEAK_CITY"
       ],
-      "pixel_notes": "Vesper, Electric, Tempest Badge."
+      "pixel_notes": "Vesper, Electric, Tempest Badge. Exterior matches red/blue roof cluster."
     },
     {
       "id": "MAP_ROUTE16",
@@ -590,7 +590,7 @@
       "connections": [
         "MAP_ROUTE16"
       ],
-      "pixel_notes": "Northeast peninsula. Purple vortex in multiple layers/gradient around a multi-tower castle (purple roofs). League and Eclipse Amplification site. Outer field to inner ring to courtyard.",
+      "pixel_notes": "Northeast peninsula. Purple vortex in multiple layers/gradient around a multi-tower castle (purple roofs). League and Eclipse Amplification site. Outer field to inner ring to courtyard. Residual Giratina site in throne room.",
       "pret_scaffold_mapsec": "MAPSEC_INDIGO_PLATEAU"
     }
   ]
