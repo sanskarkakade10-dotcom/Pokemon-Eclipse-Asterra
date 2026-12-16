@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 9.1 — Expanded original story stubs + refined map adaptation**
+**Version 9.2 — Expanded original story stubs + refined map adaptation + build alignment**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -17,7 +17,7 @@ Nova's name is fixed. She picks the starter that beats the player's and does not
 
 ## Official map
 
-[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) (v4.4) is the region from the pixel map: 55 maps, start at Aster Haven, central river and bridges, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed. Visual notes refined for bridge counts, vortex layers, lake shapes, dock angles, building styles, and snow gradients.
+[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) (v4.5) is the region from the pixel map: 55 maps, start at Aster Haven, central river and bridges, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed. Visual notes refined for bridge counts, vortex layers, lake shapes, dock angles, building styles, and snow gradients.
 
 The compiled ROM still walks the FireRed layouts under those new names. Unique block geometry is the next engine step; the headers are the map the game is being built to.
 
@@ -40,4 +40,4 @@ make -C build/pokefirered -j2
 
 Gen 2–9 cannot battle inside vanilla pokefirered. Their data is in the repo; linking them needs an expanded dex base. The overlay does not inject those species, which is what kept earlier builds from compiling.
 
-v9.1 preserves the v8.9 region_map.c symbol sync so the full GBA build succeeds.
+v9.2 preserves the v8.9 region_map.c symbol sync so the full GBA build succeeds.

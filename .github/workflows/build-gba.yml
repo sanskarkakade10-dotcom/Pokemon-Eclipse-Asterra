@@ -30,7 +30,7 @@ jobs:
           ./build.sh
           ./install.sh ../pokefirered
 
-      - name: Apply Asterra overlay (v8.9 fixed symbol sync)
+      - name: Apply Asterra overlay (v9.2 data-first with symbol sync)
         run: |
           chmod +x tools/apply_asterra_overlay.sh
           chmod +x tools/inject_trainers_into_pret.py || true
@@ -60,12 +60,14 @@ jobs:
           grep -q "ECLIPSE HAVEN" build/pokefirered/src/data/region_map/region_map_sections.json
           grep -q "SEABREEZE CITY" build/pokefirered/src/data/region_map/region_map_sections.json
           grep -q "BLACK ECLIPSE ZONE" build/pokefirered/src/data/region_map/region_map_sections.json
+          grep -q "VERDANT FOREST" build/pokefirered/src/data/region_map/region_map_sections.json
+          grep -q "FROSTPEAK MOUNTAINS" build/pokefirered/src/data/region_map/region_map_sections.json
           grep -q "SPECIES_ODDISH" build/pokefirered/src/data/wild_encounters.json
           grep -q "SPECIES_BELLSPROUT" build/pokefirered/src/data/wild_encounters.json
           test -f build/pokefirered/include/asterra/starter_sets.h
           test -f build/pokefirered/include/asterra/rival_logic.h
           echo "Overlay verification passed:"
-          echo "  - Region names (Aster Haven, Eclipse Haven, Seabreeze, Black Eclipse Zone)"
+          echo "  - Region names (Aster Haven, Eclipse Haven, Seabreeze, Black Eclipse Zone, Verdant Forest, Frostpeak Mountains)"
           echo "  - Wild encounters (Oddish, Bellsprout)"
           echo "  - Asterra headers installed"
 
