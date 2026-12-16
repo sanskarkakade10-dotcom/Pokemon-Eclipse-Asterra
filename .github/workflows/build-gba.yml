@@ -30,7 +30,7 @@ jobs:
           ./build.sh
           ./install.sh ../pokefirered
 
-      - name: Apply Asterra overlay (v9.3 data-first with symbol sync)
+      - name: Apply Asterra overlay (v9.4 data-first with symbol sync)
         run: |
           chmod +x tools/apply_asterra_overlay.sh
           chmod +x tools/inject_trainers_into_pret.py || true
