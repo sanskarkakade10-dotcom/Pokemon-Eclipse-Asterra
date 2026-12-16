@@ -1,19 +1,20 @@
 # Development Roadmap
 
-## v8.6 — Expanded full story flow with refined pret-style competitive Nova races on southern desert/central landmarks (Sunspire Desert dunes, Mirage Town, Desert Ruins multi-level, Emerald Grove ponds/bridges, Routes 4/5/6/7), more specialized Ground/Rock/Fire/Grass Gen 1-9 NPCs, refined residual legendary interruptions with competitive Nova, Journey QoL deepening, overlay v8.6, MAP confirmation v4.1
+## v8.7 — Restore a compiling overlay and lock the official Asterra map
 
 **Status: current**
 
-- Expanded full story flow to v8.6 with additional pret-style stubs for competitive Nova races on refined southern desert and central landmarks, plus refined residual legendary ties and more named Gen 1-9 NPCs locked to official pixel map landmarks.
-- Strengthened Journey-inspired QoL and residual legendary commentary with competitive Nova.
-- Continues overlay path for names/encounters; production track for geometry and expanded-dex remains.
-- Original Eclipse Cycle, competitive non-supportive Nova, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL preserved.
+- Overlay v8.7 again renames region-map display names (Aster Haven through Black Eclipse Zone and key landmarks), syncs `region_map.c` symbols, writes Route 1 / Route 2 / Verdant Forest Gen-1 land encounters, and installs starter + Eclipse headers. Idempotent against current pret/pokefirered. Does not inject Gen 2+ species into the vanilla linker (that is what previously broke builds).
+- Map headers v4.2: 55 maps from the official pixel map, `starting_map` `MAP_ASTER_HAVEN`, connections for the river, forests, desert, islands, Frostpeak, and Black Eclipse Zone. Validation now matches the real schema.
+- Gym, Elite Four, Champion Nova, and NPC teams contain mixed Gen 1–9 Pokémon. Nova remains strictly competitive and non-supportive.
+- Pokémon sprites from pokesprite + PokéAPI bulk; original character sheets for player, Nova, Lyra, and gym leaders.
+- Continues original Eclipse Cycle story, Gen 1–9 content, Eclipse Mega/Dynamax/Z as Resonance/Amplification/Catalysts, and Journey-inspired QoL.
 
-## v8.5 — Expanded full story flow with refined pret-style competitive Nova races on northern mountain/cave/pass landmarks (Frostpeak multi-peak snow gradients, Snowcrest Cave chambers, Glacier Pass ice bridges, Stormpeak City clusters, Iceveil snow-adjacent homes, Route 15 foothills), more specialized Ice/Flying/Rock Gen 1-9 NPCs, refined residual legendary interruptions with competitive Nova, Journey QoL deepening, overlay v8.5, MAP confirmation v4.0
+## v8.6 — Expanded full story flow with refined pret-style competitive Nova races on southern desert/central landmarks
 
 **Status: previous**
 
-## Post-v8.6 production track
+## Post-v8.7 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species

@@ -30,7 +30,7 @@ jobs:
           ./build.sh
           ./install.sh ../pokefirered
 
-      - name: Apply Asterra real pret overlay (v4.5 full implementation)
+      - name: Apply Asterra overlay (v8.7 compiling data-first)
         run: |
           chmod +x tools/apply_asterra_overlay.sh
           chmod +x tools/inject_trainers_into_pret.py || true
@@ -44,7 +44,8 @@ jobs:
           with open('data/maps/asterra_map_headers.json') as f:
               d = json.load(f)
           assert d.get('starting_map') == 'MAP_ASTER_HAVEN'
-          n = len(d.get('maps', {}))
+          maps = d.get('maps', [])
+          n = len(maps) if isinstance(maps, list) else len(maps)
           assert n >= 30, n
           print(f'Map headers OK: {n} maps, starting MAP_ASTER_HAVEN')
           "
