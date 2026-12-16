@@ -1,20 +1,18 @@
 # Development Roadmap
 
-## v8.7 — Restore a compiling overlay and lock the official Asterra map
+## v8.8 — Expand Asterra map adaptation in compiling overlay + more Gen-1 encounters
 
 **Status: current**
 
-- Overlay v8.7 again renames region-map display names (Aster Haven through Black Eclipse Zone and key landmarks), syncs `region_map.c` symbols, writes Route 1 / Route 2 / Verdant Forest Gen-1 land encounters, and installs starter + Eclipse headers. Idempotent against current pret/pokefirered. Does not inject Gen 2+ species into the vanilla linker (that is what previously broke builds).
-- Map headers v4.2: 55 maps from the official pixel map, `starting_map` `MAP_ASTER_HAVEN`, connections for the river, forests, desert, islands, Frostpeak, and Black Eclipse Zone. Validation now matches the real schema.
-- Gym, Elite Four, Champion Nova, and NPC teams contain mixed Gen 1–9 Pokémon. Nova remains strictly competitive and non-supportive.
-- Pokémon sprites from pokesprite + PokéAPI bulk; original character sheets for player, Nova, Lyra, and gym leaders.
-- Continues original Eclipse Cycle story, Gen 1–9 content, Eclipse Mega/Dynamax/Z as Resonance/Amplification/Catalysts, and Journey-inspired QoL.
+- Overlay v8.8: expanded region-map display-name renames locked to the official Asterra Region pixel map image (full set of towns, forests, desert, islands, Frostpeak, Black Eclipse Zone). Syncs `region_map.c` symbols. Writes Gen-1 land encounters for Route 1/2/3/4/11/22 + Verdant Forest. Idempotent against current pret/pokefirered. Does not inject Gen 2+ species into the vanilla linker.
+- Map headers v4.3: 55 maps from the official pixel map, `starting_map` `MAP_ASTER_HAVEN`, tighter visual notes (bridges, temple tiers, vortex layers, lakes, docks, roofs, snow). Validation matches the real schema.
+- Continues original Eclipse Cycle story, strictly competitive non-supportive Nova, Pokémon sprites from pokesprite + PokéAPI bulk, original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## v8.6 — Expanded full story flow with refined pret-style competitive Nova races on southern desert/central landmarks
+## v8.7 — Restore a compiling overlay and lock the official Asterra map
 
 **Status: previous**
 
-## Post-v8.7 production track
+## Post-v8.8 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species

@@ -4,17 +4,15 @@
 # Run from the Asterra repo root after cloning pret into build/pokefirered:
 #   ./tools/apply_asterra_overlay.sh [--pret PATH]
 #
-# v8.7 — restores the data-first overlay that actually compiles.
-# v8.2–v8.6 had reduced this script to an echo, so CI died on map-header
-# validation before make ever ran. This version:
-#   1. Renames region-map *display names* in region_map_sections.json.
-#      MAPSEC ids stay put. jsonproc derives sMapsecName_* from the names.
-#   2. Syncs the dungeon symbols region_map.c hard-references.
-#   3. Writes Gen-1 Asterra land tables for Route 1, Route 2, Verdant Forest.
-#      Gen 2–9 species are data-only until an expanded dex base exists.
-#   4. Installs Gen I–IX starter headers, Eclipse system flags, and the
-#      official Asterra map headers (pixel-map geography).
-#   5. Patches Aster Haven / Professor Lyra text.
+# v8.8 — expanded data-first overlay that compiles.
+# Renames region-map *display names* in region_map_sections.json.
+# MAPSEC ids stay put. jsonproc derives sMapsecName_* from the names.
+# Syncs the dungeon symbols region_map.c hard-references.
+# Writes Gen-1 Asterra land tables for early routes and forests.
+# Gen 2–9 species remain data-only until an expanded dex base exists.
+# Installs Gen I–IX starter headers, Eclipse system flags, and the
+# official Asterra map headers (pixel-map geography).
+# Patches Aster Haven / Professor Lyra text.
 #
 # Idempotent. Does not inject trainer parties (those name Gen 2+ species
 # that vanilla pokefirered cannot link).
@@ -58,7 +56,7 @@ MECH_SRC="$ROOT/src/mechanics/eclipse_systems.h"
 [[ -f "$MAPSEC" ]] || die 1 "missing $MAPSEC"
 [[ -f "$WILD" ]] || die 1 "missing $WILD"
 
-echo "Applying Asterra overlay (v8.7) to $PRET..."
+echo "Applying Asterra overlay (v8.8) to $PRET..."
 
 python3 - "$MAPSEC" <<'PY'
 import json
@@ -74,6 +72,7 @@ if not sections:
 
 # Display names only. Ids stay so the FireRed engine still links.
 # Geography of the real region lives in data/maps/asterra_map_headers.json.
+# Expanded for full official Asterra pixel map adaptation.
 RENAMES = {
     "MAPSEC_PALLET_TOWN": "ASTER HAVEN",
     "MAPSEC_VIRIDIAN_CITY": "ECLIPSE HAVEN",
@@ -91,6 +90,11 @@ RENAMES = {
     "MAPSEC_ROCK_TUNNEL": "GLACIER PASS",
     "MAPSEC_SEAFOAM_ISLANDS": "TIDEFALL ISLAND",
     "MAPSEC_POKEMON_MANSION": "DESERT RUINS",
+    "MAPSEC_POKEMON_TOWER": "DUSKWOOD",
+    "MAPSEC_POWER_PLANT": "AZURE MARSHES",
+    "MAPSEC_DIGLETTS_CAVE": "CRYSTALWOOD FOREST",
+    "MAPSEC_KANTO_SAFARI_ZONE": "EMERALD GROVE",
+    "MAPSEC_CERULEAN_CAVE": "FROSTPEAK MOUNTAINS",
 }
 
 by_id = {sec["id"]: sec for sec in sections if "id" in sec}
@@ -159,8 +163,13 @@ if [[ -f "$REGION_MAP_C" ]]; then
     sync_symbol "sMapsecName_ROCK_TUNNEL" "sMapsecName_GLACIER_PASS"
     sync_symbol "sMapsecName_SEAFOAM_ISLANDS" "sMapsecName_TIDEFALL_ISLAND"
     sync_symbol "sMapsecName_POK__MON_MANSION" "sMapsecName_DESERT_RUINS"
+    sync_symbol "sMapsecName_POK__MON_TOWER" "sMapsecName_DUSKWOOD"
+    sync_symbol "sMapsecName_POWER_PLANT" "sMapsecName_AZURE_MARSHES"
+    sync_symbol "sMapsecName_DIGLETTS_CAVE" "sMapsecName_CRYSTALWOOD_FOREST"
+    sync_symbol "sMapsecName_KANTO_SAFARI_ZONE" "sMapsecName_EMERALD_GROVE"
+    sync_symbol "sMapsecName_CERULEAN_CAVE" "sMapsecName_FROSTPEAK_MOUNTAINS"
 
-    stale=$(grep -oE "sMapsecName_(VIRIDIAN_FOREST|MT__MOON|ROCK_TUNNEL|SEAFOAM_ISLANDS|POK__MON_MANSION)\\b" "$REGION_MAP_C" | sort -u || true)
+    stale=$(grep -oE "sMapsecName_(VIRIDIAN_FOREST|MT__MOON|ROCK_TUNNEL|SEAFOAM_ISLANDS|POK__MON_MANSION|POK__MON_TOWER|POWER_PLANT|DIGLETTS_CAVE|KANTO_SAFARI_ZONE|CERULEAN_CAVE)\\b" "$REGION_MAP_C" | sort -u || true)
     [[ -z "$stale" ]] || die 2 "region_map.c still references renamed symbols: $stale"
 else
     echo "note: $REGION_MAP_C not found; skipping symbol sync"
@@ -226,6 +235,74 @@ TABLES = {
             {"min_level": 7, "max_level": 10, "species": "SPECIES_ODDISH"},
         ],
     },
+    "MAP_ROUTE3": {
+        "encounter_rate": 20,
+        "mons": [
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_SPEAROW"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_PIDGEY"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_RATTATA"},
+            {"min_level": 7, "max_level": 9, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 7, "max_level": 9, "species": "SPECIES_NIDORAN_M"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_MANKEY"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_SPEAROW"},
+            {"min_level": 7, "max_level": 9, "species": "SPECIES_PIDGEY"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_RATTATA"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_MANKEY"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_SPEAROW"},
+        ],
+    },
+    "MAP_ROUTE4": {
+        "encounter_rate": 20,
+        "mons": [
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_SANDSHREW"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_EKANS"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_RATTATA"},
+            {"min_level": 7, "max_level": 9, "species": "SPECIES_SPEAROW"},
+            {"min_level": 7, "max_level": 9, "species": "SPECIES_MANKEY"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_SANDSHREW"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_EKANS"},
+            {"min_level": 7, "max_level": 9, "species": "SPECIES_RATTATA"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_SPEAROW"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_MANKEY"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_SANDSHREW"},
+            {"min_level": 7, "max_level": 9, "species": "SPECIES_EKANS"},
+        ],
+    },
+    "MAP_ROUTE11": {
+        "encounter_rate": 20,
+        "mons": [
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_PIDGEY"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_SPEAROW"},
+            {"min_level": 7, "max_level": 9, "species": "SPECIES_RATTATA"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_NIDORAN_M"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_ODDISH"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_PIDGEY"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_SPEAROW"},
+            {"min_level": 7, "max_level": 9, "species": "SPECIES_RATTATA"},
+            {"min_level": 10, "max_level": 12, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_ODDISH"},
+        ],
+    },
+    "MAP_ROUTE22": {
+        "encounter_rate": 20,
+        "mons": [
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_RATTATA"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_SPEAROW"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_PIDGEY"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_NIDORAN_M"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_MANKEY"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_RATTATA"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_SPEAROW"},
+            {"min_level": 4, "max_level": 6, "species": "SPECIES_PIDGEY"},
+            {"min_level": 7, "max_level": 9, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 5, "max_level": 7, "species": "SPECIES_MANKEY"},
+            {"min_level": 6, "max_level": 8, "species": "SPECIES_SPEAROW"},
+        ],
+    },
 }
 
 seen = set()
@@ -286,8 +363,8 @@ patch_text "$PRET/data/maps/PalletTown/text.inc"
 patch_text "$PRET/data/maps/PalletTown_ProfessorOaksLab/text.inc"
 
 echo ""
-echo "Asterra overlay (v8.7) applied."
-echo "  Region names, Route 1/2/Verdant Forest encounters, Lyra text, starter headers."
+echo "Asterra overlay (v8.8) applied."
+echo "  Region names (expanded for official pixel map), early route encounters, Lyra text, starter headers."
 echo "  Official map geography is in data/maps/asterra_map_headers.json."
 echo "  Gen 2-9 battles, unique layouts, and Eclipse Mega/Dynamax/Z still need an expanded base."
 exit 0

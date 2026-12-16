@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 8.7 — Build repair and official region map**
+**Version 8.8 — Expanded official region map adaptation**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -8,8 +8,8 @@ Original FireRed ROM hack. The region, story, rival, gyms, and battle systems ar
 
 ## What the built ROM changes
 
-- Town and landmark **names** from the Asterra pixel map (Aster Haven, Eclipse Haven, Seabreeze City, Black Eclipse Zone, Verdant Forest, Snowcrest Cave, Glacier Pass, Tidefall Island, Desert Ruins, and the other renamed sections)
-- **Route 1, Route 2, and Verdant Forest** land encounters (Oddish, Bellsprout, and the rest of the early Asterra table)
+- Town and landmark **names** from the Asterra pixel map (Aster Haven, Eclipse Haven, Seabreeze City, Aurora City, Harbor City, Twilight Town, Stormpeak City, Iceveil Town, Celestia Highlands, Mirage Town, Black Eclipse Zone, Verdant Forest, Snowcrest Cave, Glacier Pass, Tidefall Island, Desert Ruins, Duskwood, Azure Marshes, Crystalwood Forest, Emerald Grove, Frostpeak Mountains, and the other renamed sections)
+- **Route 1, Route 2, Route 3, Route 4, Route 11, Route 22, and Verdant Forest** land encounters (Oddish, Bellsprout, Nidoran, Spearow, and the rest of the early Asterra table)
 - **Professor Lyra** and **Aster Haven** text in the opening lab
 - Installed headers for **Gen I–IX starters**, Nova's type-advantage pick, and Eclipse system flags
 
@@ -17,7 +17,7 @@ Nova's name is fixed. She picks the starter that beats the player's and does not
 
 ## Official map
 
-[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) (v4.2) is the region from the pixel map: 55 maps, start at Aster Haven, central river, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed.
+[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) (v4.3) is the region from the pixel map: 55 maps, start at Aster Haven, central river and bridges, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed.
 
 The compiled ROM still walks the FireRed layouts under those new names. Unique block geometry is the next engine step; the headers are the map the game is being built to.
 
