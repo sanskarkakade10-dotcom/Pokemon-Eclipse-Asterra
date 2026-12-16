@@ -4,10 +4,11 @@
 # Run from the Asterra repo root after cloning pret into build/pokefirered:
 #   ./tools/apply_asterra_overlay.sh [--pret PATH]
 #
-# v8.8 — expanded data-first overlay that compiles.
+# v8.9 — fixed symbol sync so region_map.c compiles after display-name renames.
 # Renames region-map *display names* in region_map_sections.json.
 # MAPSEC ids stay put. jsonproc derives sMapsecName_* from the names.
-# Syncs the dungeon symbols region_map.c hard-references.
+# Syncs the dungeon symbols region_map.c hard-references (using the actual
+# pret-generated identifiers, including DIGLETT_S_CAVE and SAFARI_ZONE).
 # Writes Gen-1 Asterra land tables for early routes and forests.
 # Gen 2–9 species remain data-only until an expanded dex base exists.
 # Installs Gen I–IX starter headers, Eclipse system flags, and the
@@ -56,7 +57,7 @@ MECH_SRC="$ROOT/src/mechanics/eclipse_systems.h"
 [[ -f "$MAPSEC" ]] || die 1 "missing $MAPSEC"
 [[ -f "$WILD" ]] || die 1 "missing $WILD"
 
-echo "Applying Asterra overlay (v8.8) to $PRET..."
+echo "Applying Asterra overlay (v8.9) to $PRET..."
 
 python3 - "$MAPSEC" <<'PY'
 import json
@@ -158,6 +159,7 @@ if [[ -f "$REGION_MAP_C" ]]; then
             echo "region_map.c: ${old} -> ${new}"
         fi
     }
+    # Actual pret-generated symbols (jsonproc replaces non-ASCII / punctuation)
     sync_symbol "sMapsecName_VIRIDIAN_FOREST" "sMapsecName_VERDANT_FOREST"
     sync_symbol "sMapsecName_MT__MOON" "sMapsecName_SNOWCREST_CAVE"
     sync_symbol "sMapsecName_ROCK_TUNNEL" "sMapsecName_GLACIER_PASS"
@@ -165,11 +167,11 @@ if [[ -f "$REGION_MAP_C" ]]; then
     sync_symbol "sMapsecName_POK__MON_MANSION" "sMapsecName_DESERT_RUINS"
     sync_symbol "sMapsecName_POK__MON_TOWER" "sMapsecName_DUSKWOOD"
     sync_symbol "sMapsecName_POWER_PLANT" "sMapsecName_AZURE_MARSHES"
-    sync_symbol "sMapsecName_DIGLETTS_CAVE" "sMapsecName_CRYSTALWOOD_FOREST"
-    sync_symbol "sMapsecName_KANTO_SAFARI_ZONE" "sMapsecName_EMERALD_GROVE"
+    sync_symbol "sMapsecName_DIGLETT_S_CAVE" "sMapsecName_CRYSTALWOOD_FOREST"
+    sync_symbol "sMapsecName_SAFARI_ZONE" "sMapsecName_EMERALD_GROVE"
     sync_symbol "sMapsecName_CERULEAN_CAVE" "sMapsecName_FROSTPEAK_MOUNTAINS"
 
-    stale=$(grep -oE "sMapsecName_(VIRIDIAN_FOREST|MT__MOON|ROCK_TUNNEL|SEAFOAM_ISLANDS|POK__MON_MANSION|POK__MON_TOWER|POWER_PLANT|DIGLETTS_CAVE|KANTO_SAFARI_ZONE|CERULEAN_CAVE)\\b" "$REGION_MAP_C" | sort -u || true)
+    stale=$(grep -oE "sMapsecName_(VIRIDIAN_FOREST|MT__MOON|ROCK_TUNNEL|SEAFOAM_ISLANDS|POK__MON_MANSION|POK__MON_TOWER|POWER_PLANT|DIGLETT_S_CAVE|SAFARI_ZONE|CERULEAN_CAVE)\\b" "$REGION_MAP_C" | sort -u || true)
     [[ -z "$stale" ]] || die 2 "region_map.c still references renamed symbols: $stale"
 else
     echo "note: $REGION_MAP_C not found; skipping symbol sync"
@@ -363,7 +365,7 @@ patch_text "$PRET/data/maps/PalletTown/text.inc"
 patch_text "$PRET/data/maps/PalletTown_ProfessorOaksLab/text.inc"
 
 echo ""
-echo "Asterra overlay (v8.8) applied."
+echo "Asterra overlay (v8.9) applied."
 echo "  Region names (expanded for official pixel map), early route encounters, Lyra text, starter headers."
 echo "  Official map geography is in data/maps/asterra_map_headers.json."
 echo "  Gen 2-9 battles, unique layouts, and Eclipse Mega/Dynamax/Z still need an expanded base."
