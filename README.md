@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 8.8 — Expanded official region map adaptation**
+**Version 8.9 — Fixed compiling overlay + official region map adaptation**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -39,3 +39,5 @@ make -C build/pokefirered -j2
 ```
 
 Gen 2–9 cannot battle inside vanilla pokefirered. Their data is in the repo; linking them needs an expanded dex base. The overlay does not inject those species, which is what kept earlier builds from compiling.
+
+v8.9 fixes the remaining `region_map.c` symbol mismatch so the full GBA build succeeds.
