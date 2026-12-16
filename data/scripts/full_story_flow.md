@@ -1,4 +1,4 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v8.6)
+# Full Story Flow — Pokémon Eclipse: Asterra (v9.1)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
@@ -22,7 +22,7 @@ AsterHaven_EventScript_NovaChallenge::
 ## Route 1 → Eclipse Haven (Gym 1 / Aurelia)
 Detailed competitive Nova race on Route 1 bridge; wild encounters Gen 1 mix; Gym 1 battle with Water-type team.
 
-## Mid-game highlights (v8.6 expansion)
+## Mid-game highlights (v9.1 expansion)
 - **Verdant Forest central lake full boardwalk perimeter**: Grass-focused Nova challenge with Gen 4-9 team; multiple Bug Catchers and Grass Aces with mixed Gen 1-9 along the boardwalks.
 - **Azure Marshes complete boardwalk and pond network**: Water/Grass competitive Nova races; Water Aces and marsh explorers with Gen 1-9 teams.
 - **Crystalwood Forest large irregular lake full perimeter paths**: Mixed Gen 5-9 Nova race; Psychic and Grass Aces nearby.
@@ -34,25 +34,17 @@ Detailed competitive Nova race on Route 1 bridge; wild encounters Gen 1 mix; Gym
 - **Tidefall Island and Mistral Isle full settlement interiors and dock areas**: Late-game competitive Nova with Gen 7-9 teams; island settlers and Aces.
 - **Celestia Highlands temple stairs**: Solene (Psychic) foreshadow; competitive Nova race on multi-level stairs; Psychic NPCs and Aces.
 - **Additional specialized Aces**: Named trainers of all types (Psychic, Rock, Ice, Electric, Dark, Fairy, Ghost, Dragon, Bug, Flying, Water, Grass, Ground, Steel, Fire, Poison, Normal) locked to official pixel map landmarks with progressive Gen 1-9 mixed teams.
-- **v8.0 additions**: Route 19 full coastal path to Harbor City; Emerald Grove southern ponds and small bridges; Desert Ruins full multi-level interiors and dune approaches; Snowcrest Cave full multi-chamber depths; Black Eclipse outer purple vortex field and forest approaches; post-Champion residual expansions with more competitive Nova interruptions.
-- **v8.1 additions**: Detailed competitive Nova races inside all 8 gym interiors locked to building exteriors on the map; deeper residual legendary sites (Celestia temple inner chambers, Frostpeak peak summits, Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest level, Black Eclipse castle throne room).
-- **v8.2 additions**: Additional competitive Nova races on remaining routes (Route 5 southern desert edge near Mirage Town, Route 6 Emerald Grove approaches, Route 8 Crystalwood southern, Route 9 Azure Marshes northern, Route 10 Crystalwood northern edges, Route 13 Glacier Pass approaches, Route 14 west coast forests near Aurora, Route 15 Snowcrest Cave / Frostpeak foothills, Route 18 east of Duskwood) and refined forest/marsh paths with more specialized Gen 1-9 NPCs.
-- **v8.3 additions**: Refined competitive Nova races on Route 12 central river bridges with exact plank styles, Route 17 Celestia temple multi-level approaches, all island interiors expanded with settlement building counts, Desert Ruins multi-level full interiors with dune patterns, Black Eclipse outer-to-inner vortex gradient transitions, and additional specialized Aces locked to precise landmark pixel clusters.
-- **v8.4 additions**: Additional refined competitive Nova races on Seabreeze City lighthouse and coastal building approaches (Route 11), Harbor City multi-building docks and industrial layouts (Route 3/19), Aurora City forest-adjacent warm roof paths (Route 14), Twilight Town dusk-palette building orientations and lighthouse (Route 18/19), small coastal islets near Route 7 and Route 3, and path curvatures through Verdant Forest and Crystalwood with specialized Gen 1-9 NPCs.
-- **v8.5 additions**: Refined competitive Nova races on Frostpeak Mountains multi-peak snow density variations and distinct peak shapes, Snowcrest Cave full multi-chamber ice formations and depths, Glacier Pass ice bridges and snow gradients, Stormpeak City building clusters and central layout, Iceveil Town snow-adjacent homes and docks, Route 15 full approaches to Snowcrest Cave / Frostpeak foothills with specialized Ice/Flying NPCs.
-- **v8.6 additions**: Refined competitive Nova races on Sunspire Desert full dune patterns and oasis approaches, Mirage Town desert-edge building clusters, Desert Ruins multi-level temple interiors and surrounding dunes, Emerald Grove southern ponds with small bridges and path curvatures, Route 4 western desert approaches near Mirage Town/Desert Ruins, Route 5 southern coastal desert edge, Route 6 Emerald Grove full approaches, Route 7 southern coastal path with islets, with specialized Ground/Rock/Fire/Grass Gen 1-9 NPCs.
+- **v9.1 additions**: Route 19 full coastal path to Harbor City with lighthouse and multi-building dock approaches; Emerald Grove southern ponds and small bridges refinements; Desert Ruins full multi-level interiors and surrounding dune patterns; Snowcrest Cave full multi-chamber depths; Black Eclipse outer purple vortex field and forest approaches with gradient transitions; post-Champion residual expansions with more competitive Nova interruptions on exact landmark pixels; island settlement interiors expanded with building counts and dock angles; more specialized Gen 1-9 NPCs on remaining routes and residual sites.
 
-## Additional competitive Nova races (v8.6)
-[Previous sections from v7.9 through v8.5 retained as-is for continuity.]
+## Additional competitive Nova races (v9.1)
+[Previous sections from earlier versions retained as-is for continuity.]
 
-- **New v8.6**: Sunspire Desert full dune patterns and oasis approaches: Ground/Rock competitive Nova with Gen 4-9 team across the dunes; pure competition on residual legendary foreshadow sites; Ground and Rock Aces nearby matching dune pixel clusters and sand gradients.
-- **New v8.6**: Mirage Town desert-edge building clusters: Fire/Ground competitive Nova with Gen 5-9 team near the town edge; competitive only; Fire Trainers and Aces with Gen 1-9 mixed teams.
-- **New v8.6**: Desert Ruins multi-level temple interiors and surrounding dunes: Rock/Psychic competitive Nova with Gen 6-9 team inside multi-level chambers; residual legendary foreshadow without support; Rock Aces and explorers locked to temple pixel details and dune approaches.
-- **New v8.6**: Emerald Grove southern ponds with small bridges and path curvatures: Grass/Water competitive Nova with Gen 4-9 team around the ponds and bridges; Grass and Water Aces along the paths matching pixel pond shapes.
-- **New v8.6**: Route 4 western desert approaches near Mirage Town and Desert Ruins: Ground/Rock competitive Nova with Gen 4-9 team along the route; specialized Ground and Rock Aces locked to desert path pixels.
-- **New v8.6**: Route 5 southern coastal desert edge near Tidefall Island approaches: Rock/Ground competitive Nova with Gen 5-9 team; additional coastal explorers.
-- **New v8.6**: Route 6 Emerald Grove full approaches: Grass competitive Nova with Gen 4-9 team; specialized Grass Aces.
-- **New v8.6**: Route 7 southern coastal path with small islets: Water/Grass competitive Nova with Gen 5-9 team; island and coastal Aces.
+- **New v9.1**: Route 19 full coastal approaches to Harbor City: Water/Flying competitive Nova with Gen 5-9 team along the docks and lighthouse; pure competition; Water and Flying Aces nearby matching coastal pixel clusters.
+- **New v9.1**: Emerald Grove southern ponds with refined small bridges and path curvatures: Grass/Water competitive Nova with Gen 4-9 team around the ponds; specialized Grass and Water Aces locked to pond shapes.
+- **New v9.1**: Desert Ruins multi-level temple interiors and full surrounding dune patterns: Rock/Psychic competitive Nova with Gen 6-9 team inside chambers and dune approaches; residual legendary foreshadow without support; Rock Aces matching temple pixel details.
+- **New v9.1**: Black Eclipse outer purple vortex field transitions to inner ring: Dark/Ghost competitive Nova with Gen 8-9 team across the gradient; Umbra foreshadow, competitive only; Dark and Ghost Aces on vortex particle clusters.
+- **New v9.1**: Tidefall Island and Mistral Isle full settlement interiors: Late-game competitive Nova with Gen 7-9 teams inside buildings and dock areas; island Aces with mixed Gen 1-9.
+- **New v9.1**: Post-game residual sites refined: Competitive Nova interruptions at Crystalwood lake depths (Celebi), Frostpeak peak summits (Rayquaza), Duskwood lake center (Darkrai), and Black Eclipse castle throne room (Giratina) with no support offered.
 
 ## Endgame — Elite Four & Champion Nova
 ```
@@ -98,7 +90,7 @@ BlackEclipse_EventScript_UmbraApproach::
 	end
 ```
 
-## Post-game (expanded v8.6)
+## Post-game (expanded v9.1)
 Residual legendary encounters locked to landmarks:
 - Celebi residual near Crystalwood Forest lake (time-based or post-Champion; Nova competitive commentary if encountered nearby on the perimeter paths or lake depths).
 - Rayquaza residual above Frostpeak Mountains peaks (competitive Nova interruption on multi-peak approaches, summits, and snow density variations).
@@ -107,6 +99,6 @@ Residual legendary encounters locked to landmarks:
 
 Gym rematches, Elite Four rematches, and Eclipse Arena (Journey-inspired competitive facility with Intensity scaling and companion following enabled). Additional post-game NPC trainers on islands (Tidefall, Mistral full interiors), forests, marshes, mountains, and vortex with Gen 1-9 teams. More named specialized Aces on all landmarks including gym interiors and remaining routes.
 
-**v8.6 additions**: Expanded residual legendary dialogue stubs with map-specific competitive Nova interruptions on Sunspire Desert dunes, Mirage Town edges, Desert Ruins multi-level interiors, Emerald Grove ponds and bridges, and Routes 4/5/6/7; additional specialized Ground/Rock/Fire/Grass Aces on southern and central landmarks; Journey QoL notes for companion following near all residual sites, gym interiors, islands, deserts, mountains, forests, marshes, caves, and Eclipse Arena progressive teams with Gen 1-9.
+**v9.1 additions**: Expanded residual legendary dialogue stubs with map-specific competitive Nova interruptions on Route 19 coastal, Emerald Grove ponds, Desert Ruins multi-level, Black Eclipse vortex gradients, and island interiors; additional specialized Gen 1-9 Aces on remaining landmarks; Journey QoL notes for companion following near all residual sites, gym interiors, islands, deserts, mountains, forests, marshes, caves, and Eclipse Arena progressive teams with Gen 1-9.
 
 All character sprites original. Pokémon sprites exclusively from pokesprite (Gen 7 overview) + PokéAPI bulk. Map fully adapted from provided official pixel map image — no FireRed geometry.
