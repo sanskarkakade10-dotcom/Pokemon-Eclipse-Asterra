@@ -1,4 +1,4 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v10.1)
+# Full Story Flow — Pokémon Eclipse: Asterra (v10.2)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
@@ -22,18 +22,19 @@ AsterHaven_EventScript_NovaChallenge::
 ## Route 1 → Eclipse Haven (Gym 1 / Aurelia)
 Detailed competitive Nova race on Route 1 bridge; wild encounters Gen 1 mix; Gym 1 battle with Water-type team.
 
-## Mid-game highlights (v10.1 expansion)
-- **Route 12 central river bridges**: Exact bridge positions, plank styles, river conduit details from official pixel map; competitive Nova races with mixed Gen 1-9 teams; specialized Aces along the path.
-- **Celestia Highlands temple multi-level approaches**: Stair counts, multi-tier structures, tree density clusters; Psychic/Gen 1-9 competitive Nova races.
-- **Deeper residual legendary site chambers**: Frostpeak summits with snow gradients, Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest levels, Black Eclipse castle throne room + inner vortex particle layers; competitive Nova interruptions.
-- **v10.1 additions**: Refined competitive Nova races on Route 12 central river bridges (exact bridge positions, plank styles, river conduit details), Celestia Highlands temple multi-level approaches and stair counts, deeper residual legendary site chambers, and additional specialized Gen 1-9 NPCs locked to official pixel map landmarks; Journey QoL deepening for following companions near all residual chambers, temple approaches, and central river bridges.
+## Mid-game highlights (v10.2 expansion)
+- **Route 16 Black Eclipse approach**: Forest-to-vortex transitions, purple field edge details, competitive Nova races with mixed Gen 1-9 teams.
+- **Route 18 Duskwood to Twilight**: Purple forest path curvatures, lake edge approaches, competitive Nova races.
+- **Black Eclipse outer vortex field**: Particle density layers, gradient transitions from outer field to inner ring, competitive Nova interruptions.
+- **Tidefall / Mistral island settlement interiors**: Precise dock angles, building roof clusters, interior paths matching official pixel map.
+- **v10.2 additions**: Refined competitive Nova races on Route 16 (Black Eclipse approach forests and vortex edge), Route 18 (Duskwood full paths to Twilight), Black Eclipse outer-to-inner vortex gradient, expanded island settlement interiors (Tidefall/Mistral with exact dock plank angles and building counts), and additional specialized Gen 1-9 NPCs locked to official pixel map landmarks; Journey QoL deepening for following companions near vortex edges, island docks, and purple forest paths.
 
-## Additional competitive Nova races (v10.1)
+## Additional competitive Nova races (v10.2)
 [Previous sections from earlier versions retained as-is for continuity.]
 
-- **New v10.1**: Route 12 central river bridges — competitive Nova races with commentary at exact pixel landmarks: bridge positions, plank styles, river conduit details. No support offered.
-- **New v10.1**: Celestia Highlands temple multi-level approaches — competitive Nova races with Psychic/Gen 1-9 teams matching stair counts, multi-tier structures, and tree density clusters from the official map.
-- **New v10.1**: Deeper residual legendary site chambers with competitive Nova interruptions locked to official pixel map details (Frostpeak summits, Duskwood lake center, Crystalwood depths, Desert Ruins lowest levels, Black Eclipse castle throne room + inner vortex).
+- **New v10.2**: Route 16 Black Eclipse approach — competitive Nova races with commentary at exact pixel landmarks: forest density clusters, vortex outer field particle layers, gradient transitions. No support offered.
+- **New v10.2**: Route 18 Duskwood to Twilight Town — competitive Nova races with Dark/Gen 1-9 teams matching purple forest path curvatures, lake edge, and lighthouse approaches from the official map.
+- **New v10.2**: Black Eclipse outer vortex field and island settlement interiors with competitive Nova interruptions locked to official pixel map details (vortex particle density, dock plank angles, building roof clusters).
 
 ## Endgame — Elite Four & Champion Nova
 ```
@@ -79,7 +80,7 @@ BlackEclipse_EventScript_UmbraApproach::
 	end
 ```
 
-## Post-game (expanded v10.1)
+## Post-game (expanded v10.2)
 Residual legendary encounters locked to landmarks:
 - Celebi residual near Crystalwood Forest lake (time-based or post-Champion; Nova competitive commentary if encountered nearby on the perimeter paths, boardwalks, lake depths, or inner chambers).
 - Rayquaza residual above Frostpeak Mountains peaks (competitive Nova interruption on multi-peak approaches, summits, snow density variations, foothills, and peak interiors).
@@ -88,6 +89,6 @@ Residual legendary encounters locked to landmarks:
 
 Gym rematches, Elite Four rematches, and Eclipse Arena (Journey-inspired competitive facility with Intensity scaling and companion following enabled). Additional post-game NPC trainers on islands (Tidefall, Mistral full interiors and docks), forests, marshes, mountains, and vortex with Gen 1-9 teams. More named specialized Aces on all landmarks including gym interiors, residual full sites, and remaining routes.
 
-**v10.1 additions**: Expanded residual legendary dialogue stubs with map-specific competitive Nova interruptions on Route 12 central river bridges and Celestia temple approaches; additional specialized Gen 1-9 Aces on remaining landmarks and residual chambers; Journey QoL notes for companion following near all residual chambers, temple multi-level approaches, central river bridges, and Eclipse Arena progressive teams with Gen 1-9.
+**v10.2 additions**: Expanded residual legendary dialogue stubs with map-specific competitive Nova interruptions on Route 16 vortex edge and Route 18 purple paths; additional specialized Gen 1-9 Aces on island settlements and outer vortex; Journey QoL notes for companion following near all vortex gradients, island docks, purple forest paths, and Eclipse Arena progressive teams with Gen 1-9.
 
 All character sprites original. Pokémon sprites exclusively from pokesprite (Gen 7 overview) + PokéAPI bulk. Map fully adapted from provided official pixel map image — no FireRed geometry.

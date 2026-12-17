@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v10.1 — Route 12 central river bridge refinements, Celestia temple multi-level approaches, residual chamber expansions, and expanded specialized Aces
+## v10.2 — Route 16/18 refinements, Black Eclipse outer vortex details, island settlement expansions, and expanded specialized Aces
 
 **Status: current**
 
-- Story stubs expanded for Route 12 bridges, Celestia temple approaches, residual chambers, and more specialized NPCs locked to official pixel map.
+- Story stubs expanded for Route 16/18, outer vortex gradients, island settlements, and more specialized NPCs locked to official pixel map.
 - Overlay remains data-first; GBA CI green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v10.1 production track
+## Post-v10.2 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
