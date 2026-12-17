@@ -1,4 +1,4 @@
-# Complete Status — v9.8
+# Complete Status — v9.9
 
 ## Built ROM (vanilla pret/pokefirered + overlay)
 
@@ -10,7 +10,7 @@
 
 ## Region
 
-`data/maps/asterra_map_headers.json` v4.8 is the official pixel map: Aster Haven start, 55 connected maps, refined visual notes matching the provided image (central river bridges, Celestia temple, Frostpeak, purple vortex/castle, islands, desert, forests, gym interiors matching exteriors, residual full site chambers). The ROM still uses FireRed blocks under the new names until custom `layout.bin` files replace them.
+`data/maps/asterra_map_headers.json` v4.9 is the official pixel map: Aster Haven start, 55 connected maps, refined visual notes matching the provided image (central river bridges with plank styles, Celestia temple tiers, Frostpeak snow gradients, purple vortex layers, islands with dock angles, desert dunes, forests with lake densities, gym interiors matching exteriors, residual full site chambers). The ROM still uses FireRed blocks under the new names until custom `layout.bin` files replace them.
 
 ## Parties and story
 
@@ -18,7 +18,7 @@
 - Elite Four and Champion Nova use mixed generations and Eclipse mechanics
 - Nova never supports the player (lab battle, Route 1 race, later checks)
 - Pokémon art from pokesprite and PokéAPI; character sheets in `graphics/characters/` are original
-- Story stubs in `data/scripts/full_story_flow.md` (v9.8) cover full Eclipse Cycle locked to map landmarks, including gym interiors, residual full site chambers, island interiors, and route edges
+- Story stubs in `data/scripts/full_story_flow.md` (v9.9) cover full Eclipse Cycle locked to map landmarks, including ultra-precise residual chambers, island interiors with dock angles, and route edge refinements
 
 ## Still required for a finished cartridge
 
