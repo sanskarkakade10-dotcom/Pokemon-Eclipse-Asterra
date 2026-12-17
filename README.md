@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 9.9 — Ultra-precise residual chambers, island dock angles, route bridge refinements, and expanded specialized Aces**
+**Version 10.0 — Route 19 coastal refinements, Emerald Grove pond network, post-Champion residual expansions, and expanded specialized Aces**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -17,7 +17,7 @@ Nova's name is fixed. She picks the starter that beats the player's and does not
 
 ## Official map
 
-[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) (v4.9) is the region from the pixel map: 55 maps, start at Aster Haven, central river and bridges, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed. Visual notes refined for exact bridge plank styles and counts, vortex particle density layers, lake boardwalk densities, dock plank angles, snow pixel gradients, building roof color clusters, gym interiors matching exteriors, and residual full site chambers with stair counts.
+[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) (v5.0) is the region from the pixel map: 55 maps, start at Aster Haven, central river and bridges, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed. Visual notes refined for exact building roof color counts, tree density pixel clusters, bridge plank styles, vortex particle density layers, lake boardwalk densities, dock plank angles, snow pixel gradients, gym interiors matching exteriors, and residual full site chambers with stair counts.
 
 The compiled ROM still walks the FireRed layouts under those new names. Unique block geometry is the next engine step; the headers are the map the game is being built to.
 
@@ -40,4 +40,4 @@ make -C build/pokefirered -j2
 
 Gen 2–9 cannot battle inside vanilla pokefirered. Their data is in the repo; linking them needs an expanded dex base. The overlay does not inject those species, which is what kept earlier builds from compiling.
 
-v9.9 continues the data-first overlay with preserved symbol sync so the full GBA build succeeds.
+v10.0 continues the data-first overlay with preserved symbol sync so the full GBA build succeeds.

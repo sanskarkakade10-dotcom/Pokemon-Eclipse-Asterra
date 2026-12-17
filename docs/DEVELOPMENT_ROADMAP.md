@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v9.9 — Ultra-precise residual chambers, island dock angles, route bridge refinements, and expanded specialized Aces
+## v10.0 — Route 19 coastal refinements, Emerald Grove pond network, post-Champion residual expansions, and expanded specialized Aces
 
 **Status: current**
 
-- Story stubs expanded for ultra-precise residual legendary full chambers, island dock angles, and route refinements locked to official pixel map.
+- Story stubs expanded for Route 19 coastal path, Emerald Grove ponds, residual post-game, and gym rematches locked to official pixel map.
 - Overlay remains data-first; GBA CI green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v9.9 production track
+## Post-v10.0 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
