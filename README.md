@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 10.2 — Route 16/18 refinements, Black Eclipse outer vortex details, island settlement expansions, and expanded specialized Aces**
+**Version 10.3 — Route 19 coastal refinements, Emerald Grove pond network, residual chamber expansions, and expanded specialized Aces**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -17,7 +17,7 @@ Nova's name is fixed. She picks the starter that beats the player's and does not
 
 ## Official map
 
-[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) (v5.2) is the region from the pixel map: 55 maps, start at Aster Haven, central river and bridges, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed. Visual notes refined for exact building roof color counts, tree density pixel clusters, bridge plank styles and positions, vortex particle density layers, lake boardwalk densities, dock plank angles, snow pixel gradients, gym interiors matching exteriors, residual full site chambers with stair counts, and outer vortex gradients.
+[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) (v5.3) is the region from the pixel map: 55 maps, start at Aster Haven, central river and bridges, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed. Visual notes refined for exact building roof color counts, tree density pixel clusters, bridge plank styles and positions, vortex particle density layers, lake boardwalk densities, dock plank angles, snow pixel gradients, gym interiors matching exteriors, residual full site chambers with stair counts, outer vortex gradients, coastal path details, and pond network densities.
 
 The compiled ROM still walks the FireRed layouts under those new names. Unique block geometry is the next engine step; the headers are the map the game is being built to.
 
@@ -40,4 +40,4 @@ make -C build/pokefirered -j2
 
 Gen 2–9 cannot battle inside vanilla pokefirered. Their data is in the repo; linking them needs an expanded dex base. The overlay does not inject those species, which is what kept earlier builds from compiling.
 
-v10.2 continues the data-first overlay with preserved symbol sync so the full GBA build succeeds.
+v10.3 continues the data-first overlay with preserved symbol sync so the full GBA build succeeds.

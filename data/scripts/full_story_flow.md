@@ -1,4 +1,4 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v10.2)
+# Full Story Flow — Pokémon Eclipse: Asterra (v10.3)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
@@ -22,19 +22,18 @@ AsterHaven_EventScript_NovaChallenge::
 ## Route 1 → Eclipse Haven (Gym 1 / Aurelia)
 Detailed competitive Nova race on Route 1 bridge; wild encounters Gen 1 mix; Gym 1 battle with Water-type team.
 
-## Mid-game highlights (v10.2 expansion)
-- **Route 16 Black Eclipse approach**: Forest-to-vortex transitions, purple field edge details, competitive Nova races with mixed Gen 1-9 teams.
-- **Route 18 Duskwood to Twilight**: Purple forest path curvatures, lake edge approaches, competitive Nova races.
-- **Black Eclipse outer vortex field**: Particle density layers, gradient transitions from outer field to inner ring, competitive Nova interruptions.
-- **Tidefall / Mistral island settlement interiors**: Precise dock angles, building roof clusters, interior paths matching official pixel map.
-- **v10.2 additions**: Refined competitive Nova races on Route 16 (Black Eclipse approach forests and vortex edge), Route 18 (Duskwood full paths to Twilight), Black Eclipse outer-to-inner vortex gradient, expanded island settlement interiors (Tidefall/Mistral with exact dock plank angles and building counts), and additional specialized Gen 1-9 NPCs locked to official pixel map landmarks; Journey QoL deepening for following companions near vortex edges, island docks, and purple forest paths.
+## Mid-game highlights (v10.3 expansion)
+- **Route 19 full coastal path**: Southeast marsh and coast road linking Twilight, Azure Marshes, and Harbor City with precise lighthouse, dock, and boardwalk details.
+- **Emerald Grove pond network**: Southern green grove full pond, small bridges, dense tree coverage, and path curvatures matching the official pixel map.
+- **Residual legendary site chambers**: Deeper expansions for Celestia temple inner tiers (stair counts), Frostpeak multi-peak summits (snow gradients), Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest levels, and Black Eclipse castle throne room + inner vortex.
+- **v10.3 additions**: Refined competitive Nova races on Route 19 (coastal path, marsh boardwalks, Harbor lighthouse approaches), Emerald Grove full pond network and bridges, deeper residual chamber interruptions, and additional specialized Gen 1-9 NPCs locked to official pixel map landmarks; Journey QoL deepening for following companions near coastal paths, pond networks, and residual sites.
 
-## Additional competitive Nova races (v10.2)
+## Additional competitive Nova races (v10.3)
 [Previous sections from earlier versions retained as-is for continuity.]
 
-- **New v10.2**: Route 16 Black Eclipse approach — competitive Nova races with commentary at exact pixel landmarks: forest density clusters, vortex outer field particle layers, gradient transitions. No support offered.
-- **New v10.2**: Route 18 Duskwood to Twilight Town — competitive Nova races with Dark/Gen 1-9 teams matching purple forest path curvatures, lake edge, and lighthouse approaches from the official map.
-- **New v10.2**: Black Eclipse outer vortex field and island settlement interiors with competitive Nova interruptions locked to official pixel map details (vortex particle density, dock plank angles, building roof clusters).
+- **New v10.3**: Route 19 full coastal path — competitive Nova races with commentary at exact pixel landmarks: marsh boardwalks, coastal islets, Harbor lighthouse and docks, Twilight approach. No support offered.
+- **New v10.3**: Emerald Grove pond network — competitive Nova races with Grass/Gen 1-9 teams matching southern pond, small bridges, dense tree clusters, and path curvatures from the official map.
+- **New v10.3**: Deeper residual legendary site chambers with competitive Nova interruptions locked to official pixel map details (temple stair counts, snow pixel gradients, vortex particle layers, dock angles, lake centers).
 
 ## Endgame — Elite Four & Champion Nova
 ```
@@ -80,7 +79,7 @@ BlackEclipse_EventScript_UmbraApproach::
 	end
 ```
 
-## Post-game (expanded v10.2)
+## Post-game (expanded v10.3)
 Residual legendary encounters locked to landmarks:
 - Celebi residual near Crystalwood Forest lake (time-based or post-Champion; Nova competitive commentary if encountered nearby on the perimeter paths, boardwalks, lake depths, or inner chambers).
 - Rayquaza residual above Frostpeak Mountains peaks (competitive Nova interruption on multi-peak approaches, summits, snow density variations, foothills, and peak interiors).
@@ -89,6 +88,6 @@ Residual legendary encounters locked to landmarks:
 
 Gym rematches, Elite Four rematches, and Eclipse Arena (Journey-inspired competitive facility with Intensity scaling and companion following enabled). Additional post-game NPC trainers on islands (Tidefall, Mistral full interiors and docks), forests, marshes, mountains, and vortex with Gen 1-9 teams. More named specialized Aces on all landmarks including gym interiors, residual full sites, and remaining routes.
 
-**v10.2 additions**: Expanded residual legendary dialogue stubs with map-specific competitive Nova interruptions on Route 16 vortex edge and Route 18 purple paths; additional specialized Gen 1-9 Aces on island settlements and outer vortex; Journey QoL notes for companion following near all vortex gradients, island docks, purple forest paths, and Eclipse Arena progressive teams with Gen 1-9.
+**v10.3 additions**: Expanded residual legendary dialogue stubs with map-specific competitive Nova interruptions on Route 19 coastal path and Emerald Grove pond network; additional specialized Gen 1-9 Aces on coastal routes, groves, and residual chambers; Journey QoL notes for companion following near all coastal paths, pond networks, residual sites, and Eclipse Arena progressive teams with Gen 1-9.
 
 All character sprites original. Pokémon sprites exclusively from pokesprite (Gen 7 overview) + PokéAPI bulk. Map fully adapted from provided official pixel map image — no FireRed geometry.

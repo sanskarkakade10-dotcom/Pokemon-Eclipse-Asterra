@@ -1,4 +1,4 @@
-# Complete Status — v10.2
+# Complete Status — v10.3
 
 ## Built ROM (vanilla pret/pokefirered + overlay)
 
@@ -10,7 +10,7 @@
 
 ## Region
 
-`data/maps/asterra_map_headers.json` v5.2 is the official pixel map: Aster Haven start, 55 connected maps, refined visual notes matching the provided image (central river bridges with plank styles and positions, Celestia temple tiers and stair counts, Frostpeak snow gradients, purple vortex layers and outer gradients, islands with dock angles and settlement interiors, desert dunes, forests with lake densities, gym interiors matching exteriors, residual full site chambers). The ROM still uses FireRed blocks under the new names until custom `layout.bin` files replace them.
+`data/maps/asterra_map_headers.json` v5.3 is the official pixel map: Aster Haven start, 55 connected maps, refined visual notes matching the provided image (central river bridges with plank styles and positions, Celestia temple tiers and stair counts, Frostpeak snow gradients, purple vortex layers and outer gradients, islands with dock angles and settlement interiors, desert dunes, forests with lake densities, gym interiors matching exteriors, residual full site chambers, coastal path and pond network details). The ROM still uses FireRed blocks under the new names until custom `layout.bin` files replace them.
 
 ## Parties and story
 
@@ -18,7 +18,7 @@
 - Elite Four and Champion Nova use mixed generations and Eclipse mechanics
 - Nova never supports the player (lab battle, Route 1 race, later checks)
 - Pokémon art from pokesprite and PokéAPI; character sheets in `graphics/characters/` are original
-- Story stubs in `data/scripts/full_story_flow.md` (v10.2) cover full Eclipse Cycle locked to map landmarks, including Route 16/18, outer vortex, island settlements, residual chamber expansions, and more specialized NPCs
+- Story stubs in `data/scripts/full_story_flow.md` (v10.3) cover full Eclipse Cycle locked to map landmarks, including Route 19 coastal refinements, Emerald Grove pond network, residual chamber expansions, and more specialized NPCs
 
 ## Still required for a finished cartridge
 
