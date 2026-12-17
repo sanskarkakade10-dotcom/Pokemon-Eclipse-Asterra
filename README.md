@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 9.7 — Deeper residual site chambers, island interiors, and refined competitive Nova races**
+**Version 9.8 — Deeper residual site chambers, island interiors, refined competitive Nova races, and route-edge expansions**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -40,4 +40,4 @@ make -C build/pokefirered -j2
 
 Gen 2–9 cannot battle inside vanilla pokefirered. Their data is in the repo; linking them needs an expanded dex base. The overlay does not inject those species, which is what kept earlier builds from compiling.
 
-v9.7 continues the data-first overlay with preserved symbol sync so the full GBA build succeeds.
+v9.8 continues the data-first overlay with preserved symbol sync so the full GBA build succeeds.

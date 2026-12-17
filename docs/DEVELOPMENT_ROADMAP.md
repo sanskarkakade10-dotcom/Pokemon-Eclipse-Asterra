@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v9.7 — Deeper residual site chambers and island interiors
+## v9.8 — Deeper residual site chambers, island interiors, refined competitive Nova races, and route-edge expansions
 
 **Status: current**
 
-- Story stubs expanded for residual legendary full chambers and island settlement interiors locked to official pixel map.
+- Story stubs expanded for residual legendary full chambers, island settlement interiors, and remaining route edges locked to official pixel map.
 - Overlay remains data-first; GBA CI green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v9.7 production track
+## Post-v9.8 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
