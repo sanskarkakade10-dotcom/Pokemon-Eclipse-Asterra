@@ -1,5 +1,12 @@
 # Changelog
 
+## v9.7 — Deeper residual site chambers, island interiors, and refined Nova races
+
+- Expanded `data/scripts/full_story_flow.md` to v9.7 with refined pret-style competitive Nova races on residual legendary full chambers (Celestia temple inner multi-tier, Frostpeak peak summits with snow gradients, Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest levels, Black Eclipse castle throne room + inner vortex layers) and expanded Tidefall/Mistral island settlement interiors with exact dock angles and building clusters.
+- Additional specialized Gen 1-9 NPCs locked to these sites.
+- Docs (README, roadmap, status) updated; overlay remains data-first with symbol sync preserved so GBA CI stays green.
+- Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL from journey-v1.0.3.gba. Map fully adapted from provided official Asterra Region pixel map image.
+
 ## v9.6 — Expanded city/landmark text patches + Gen-1 cave encounters
 
 - Overlay expanded to v9.6: broader in-game text renames for major cities and landmarks (Eclipse Haven, Seabreeze, Aurora, Harbor, Twilight, Stormpeak, Iceveil, Celestia, Mirage, Black Eclipse Zone, Verdant Forest, Snowcrest Cave, Glacier Pass) while keeping MAPSEC ids and region_map.c symbol sync from v8.9.
