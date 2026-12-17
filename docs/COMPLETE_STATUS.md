@@ -1,4 +1,4 @@
-# Complete Status — v9.6
+# Complete Status — v9.7
 
 ## Built ROM (vanilla pret/pokefirered + overlay)
 
@@ -18,7 +18,7 @@
 - Elite Four and Champion Nova use mixed generations and Eclipse mechanics
 - Nova never supports the player (lab battle, Route 1 race, later checks)
 - Pokémon art from pokesprite and PokéAPI; character sheets in `graphics/characters/` are original
-- Story stubs in `data/scripts/full_story_flow.md` (v9.5) cover full Eclipse Cycle locked to map landmarks, including gym interiors, residual full sites, route edges, Desert Ruins, and islets
+- Story stubs in `data/scripts/full_story_flow.md` (v9.7) cover full Eclipse Cycle locked to map landmarks, including gym interiors, residual full site chambers, island interiors, and route edges
 
 ## Still required for a finished cartridge
 
