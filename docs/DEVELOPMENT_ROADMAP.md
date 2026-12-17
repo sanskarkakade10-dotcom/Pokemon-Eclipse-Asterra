@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v10.3 — Route 19 coastal refinements, Emerald Grove pond network, residual chamber expansions, and expanded specialized Aces
+## v10.4 — Tidefall/Mistral island interior expansions, Route 12 bridge refinements, Black Eclipse vortex details, and more specialized Aces
 
 **Status: current**
 
-- Story stubs expanded for Route 19 coastal path, Emerald Grove pond network, residual chambers, and more specialized NPCs locked to official pixel map.
+- Story stubs expanded for Tidefall/Mistral island interiors, Route 12 bridges, Black Eclipse vortex details, and more specialized NPCs locked to official pixel map.
 - Overlay remains data-first; GBA CI green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v10.3 production track
+## Post-v10.4 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
