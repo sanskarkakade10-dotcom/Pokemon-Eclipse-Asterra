@@ -1,15 +1,15 @@
 # Development Roadmap
 
-## v9.4 — Expanded landmark approach races + refined map adaptation + overlay bump
+## v9.5 — Deeper gym interior and residual site full interior story stubs + refined map adaptation + overlay bump
 
 **Status: current**
 
-- Story flow expanded to v9.4 with detailed pret-style competitive Nova races on remaining route edges, Desert Ruins full interiors, small coastal islets, gym exterior approach paths, and residual site outer approaches locked to the official Asterra Region pixel map image.
-- Overlay v9.4 (version bump only; v8.9/v9.3 symbol sync and data-first logic preserved so GBA build succeeds). Gen-1 encounters only.
-- Map headers refined to v4.7 with tighter visual notes.
+- Story flow expanded to v9.5 with detailed pret-style competitive Nova races inside all 8 gym interiors and full residual legendary site interiors locked to the official Asterra Region pixel map image.
+- Overlay v9.5 (version bump only; v8.9/v9.4 symbol sync and data-first logic preserved so GBA build succeeds). Gen-1 encounters only.
+- Map headers refined to v4.8 with tighter visual notes.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v9.4 production track
+## Post-v9.5 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
