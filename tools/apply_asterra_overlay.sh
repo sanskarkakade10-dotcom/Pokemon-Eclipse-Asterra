@@ -4,7 +4,7 @@
 # Run from the Asterra repo root after cloning pret into build/pokefirered:
 #   ./tools/apply_asterra_overlay.sh [--pret PATH]
 #
-# v10.9 -- version bump. Symbol sync from v8.9 preserved so region_map.c compiles after display-name renames.
+# v11.0 -- version bump. Symbol sync from v8.9 preserved so region_map.c compiles after display-name renames.
 # Renames region-map *display names* in region_map_sections.json.
 # MAPSEC ids stay put. jsonproc derives sMapsecName_* from the names.
 # Syncs the dungeon symbols region_map.c hard-references (using the actual
@@ -57,7 +57,7 @@ MECH_SRC="$ROOT/src/mechanics/eclipse_systems.h"
 [[ -f "$MAPSEC" ]] || die 1 "missing $MAPSEC"
 [[ -f "$WILD" ]] || die 1 "missing $WILD"
 
-echo "Applying Asterra overlay (v10.9) to $PRET..."
+echo "Applying Asterra overlay (v11.0) to $PRET..."
 
 python3 - "$MAPSEC" <<'PY'
 import json
@@ -271,6 +271,57 @@ TABLES = {
             {"min_level": 7, "max_level": 9, "species": "SPECIES_EKANS"},
         ],
     },
+    "MAP_ROUTE5": {
+        "encounter_rate": 20,
+        "mons": [
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_SANDSHREW"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_EKANS"},
+            {"min_level": 7, "max_level": 9, "species": "SPECIES_RATTATA"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_SPEAROW"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_MANKEY"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_SANDSHREW"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_EKANS"},
+            {"min_level": 7, "max_level": 9, "species": "SPECIES_RATTATA"},
+            {"min_level": 10, "max_level": 12, "species": "SPECIES_SPEAROW"},
+            {"min_level": 10, "max_level": 12, "species": "SPECIES_MANKEY"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_SANDSHREW"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_EKANS"},
+        ],
+    },
+    "MAP_ROUTE6": {
+        "encounter_rate": 20,
+        "mons": [
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_PIDGEY"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_SPEAROW"},
+            {"min_level": 7, "max_level": 9, "species": "SPECIES_ODDISH"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_PARAS"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_PIDGEY"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_SPEAROW"},
+            {"min_level": 7, "max_level": 9, "species": "SPECIES_ODDISH"},
+            {"min_level": 10, "max_level": 12, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 10, "max_level": 12, "species": "SPECIES_PARAS"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_PIDGEY"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_SPEAROW"},
+        ],
+    },
+    "MAP_ROUTE7": {
+        "encounter_rate": 20,
+        "mons": [
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_PIDGEY"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_SPEAROW"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_ODDISH"},
+            {"min_level": 10, "max_level": 12, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 10, "max_level": 12, "species": "SPECIES_PARAS"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_PIDGEY"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_SPEAROW"},
+            {"min_level": 8, "max_level": 10, "species": "SPECIES_ODDISH"},
+            {"min_level": 11, "max_level": 13, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 11, "max_level": 13, "species": "SPECIES_PARAS"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_PIDGEY"},
+            {"min_level": 10, "max_level": 12, "species": "SPECIES_SPEAROW"},
+        ],
+    },
     "MAP_ROUTE11": {
         "encounter_rate": 20,
         "mons": [
@@ -286,6 +337,125 @@ TABLES = {
             {"min_level": 10, "max_level": 12, "species": "SPECIES_NIDORAN_F"},
             {"min_level": 8, "max_level": 10, "species": "SPECIES_BELLSPROUT"},
             {"min_level": 9, "max_level": 11, "species": "SPECIES_ODDISH"},
+        ],
+    },
+    "MAP_ROUTE12": {
+        "encounter_rate": 20,
+        "mons": [
+            {"min_level": 10, "max_level": 12, "species": "SPECIES_PIDGEY"},
+            {"min_level": 10, "max_level": 12, "species": "SPECIES_SPEAROW"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_ODDISH"},
+            {"min_level": 11, "max_level": 13, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 11, "max_level": 13, "species": "SPECIES_PARAS"},
+            {"min_level": 10, "max_level": 12, "species": "SPECIES_PIDGEY"},
+            {"min_level": 10, "max_level": 12, "species": "SPECIES_SPEAROW"},
+            {"min_level": 9, "max_level": 11, "species": "SPECIES_ODDISH"},
+            {"min_level": 12, "max_level": 14, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 12, "max_level": 14, "species": "SPECIES_PARAS"},
+            {"min_level": 10, "max_level": 12, "species": "SPECIES_PIDGEY"},
+            {"min_level": 11, "max_level": 13, "species": "SPECIES_SPEAROW"},
+        ],
+    },
+    "MAP_ROUTE13": {
+        "encounter_rate": 20,
+        "mons": [
+            {"min_level": 12, "max_level": 14, "species": "SPECIES_PIDGEY"},
+            {"min_level": 12, "max_level": 14, "species": "SPECIES_SPEAROW"},
+            {"min_level": 11, "max_level": 13, "species": "SPECIES_ODDISH"},
+            {"min_level": 13, "max_level": 15, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 13, "max_level": 15, "species": "SPECIES_PARAS"},
+            {"min_level": 12, "max_level": 14, "species": "SPECIES_PIDGEY"},
+            {"min_level": 12, "max_level": 14, "species": "SPECIES_SPEAROW"},
+            {"min_level": 11, "max_level": 13, "species": "SPECIES_ODDISH"},
+            {"min_level": 14, "max_level": 16, "species": "SPECIES_BELLSPROUT"},
+            {"min_level": 14, "max_level": 16, "species": "SPECIES_PARAS"},
+            {"min_level": 12, "max_level": 14, "species": "SPECIES_PIDGEY"},
+            {"min_level": 13, "max_level": 15, "species": "SPECIES_SPEAROW"},
+        ],
+    },
+    "MAP_ROUTE15": {
+        "encounter_rate": 20,
+        "mons": [
+            {"min_level": 14, "max_level": 16, "species": "SPECIES_PIDGEY"},
+            {"min_level": 14, "max_level": 16, "species": "SPECIES_SPEAROW"},
+            {"min_level": 13, "max_level": 15, "species": "SPECIES_RATTATA"},
+            {"min_level": 15, "max_level": 17, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 15, "max_level": 17, "species": "SPECIES_NIDORAN_M"},
+            {"min_level": 14, "max_level": 16, "species": "SPECIES_MANKEY"},
+            {"min_level": 14, "max_level": 16, "species": "SPECIES_PIDGEY"},
+            {"min_level": 14, "max_level": 16, "species": "SPECIES_SPEAROW"},
+            {"min_level": 13, "max_level": 15, "species": "SPECIES_RATTATA"},
+            {"min_level": 16, "max_level": 18, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 14, "max_level": 16, "species": "SPECIES_MANKEY"},
+            {"min_level": 15, "max_level": 17, "species": "SPECIES_SPEAROW"},
+        ],
+    },
+    "MAP_ROUTE16": {
+        "encounter_rate": 20,
+        "mons": [
+            {"min_level": 15, "max_level": 17, "species": "SPECIES_PIDGEY"},
+            {"min_level": 15, "max_level": 17, "species": "SPECIES_SPEAROW"},
+            {"min_level": 14, "max_level": 16, "species": "SPECIES_RATTATA"},
+            {"min_level": 16, "max_level": 18, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 16, "max_level": 18, "species": "SPECIES_NIDORAN_M"},
+            {"min_level": 15, "max_level": 17, "species": "SPECIES_MANKEY"},
+            {"min_level": 15, "max_level": 17, "species": "SPECIES_PIDGEY"},
+            {"min_level": 15, "max_level": 17, "species": "SPECIES_SPEAROW"},
+            {"min_level": 14, "max_level": 16, "species": "SPECIES_RATTATA"},
+            {"min_level": 17, "max_level": 19, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 15, "max_level": 17, "species": "SPECIES_MANKEY"},
+            {"min_level": 16, "max_level": 18, "species": "SPECIES_SPEAROW"},
+        ],
+    },
+    "MAP_ROUTE17": {
+        "encounter_rate": 20,
+        "mons": [
+            {"min_level": 16, "max_level": 18, "species": "SPECIES_PIDGEY"},
+            {"min_level": 16, "max_level": 18, "species": "SPECIES_SPEAROW"},
+            {"min_level": 15, "max_level": 17, "species": "SPECIES_RATTATA"},
+            {"min_level": 17, "max_level": 19, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 17, "max_level": 19, "species": "SPECIES_NIDORAN_M"},
+            {"min_level": 16, "max_level": 18, "species": "SPECIES_MANKEY"},
+            {"min_level": 16, "max_level": 18, "species": "SPECIES_PIDGEY"},
+            {"min_level": 16, "max_level": 18, "species": "SPECIES_SPEAROW"},
+            {"min_level": 15, "max_level": 17, "species": "SPECIES_RATTATA"},
+            {"min_level": 18, "max_level": 20, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 16, "max_level": 18, "species": "SPECIES_MANKEY"},
+            {"min_level": 17, "max_level": 19, "species": "SPECIES_SPEAROW"},
+        ],
+    },
+    "MAP_ROUTE18": {
+        "encounter_rate": 20,
+        "mons": [
+            {"min_level": 17, "max_level": 19, "species": "SPECIES_PIDGEY"},
+            {"min_level": 17, "max_level": 19, "species": "SPECIES_SPEAROW"},
+            {"min_level": 16, "max_level": 18, "species": "SPECIES_RATTATA"},
+            {"min_level": 18, "max_level": 20, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 18, "max_level": 20, "species": "SPECIES_NIDORAN_M"},
+            {"min_level": 17, "max_level": 19, "species": "SPECIES_MANKEY"},
+            {"min_level": 17, "max_level": 19, "species": "SPECIES_PIDGEY"},
+            {"min_level": 17, "max_level": 19, "species": "SPECIES_SPEAROW"},
+            {"min_level": 16, "max_level": 18, "species": "SPECIES_RATTATA"},
+            {"min_level": 19, "max_level": 21, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 17, "max_level": 19, "species": "SPECIES_MANKEY"},
+            {"min_level": 18, "max_level": 20, "species": "SPECIES_SPEAROW"},
+        ],
+    },
+    "MAP_ROUTE19": {
+        "encounter_rate": 20,
+        "mons": [
+            {"min_level": 18, "max_level": 20, "species": "SPECIES_PIDGEY"},
+            {"min_level": 18, "max_level": 20, "species": "SPECIES_SPEAROW"},
+            {"min_level": 17, "max_level": 19, "species": "SPECIES_RATTATA"},
+            {"min_level": 19, "max_level": 21, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 19, "max_level": 21, "species": "SPECIES_NIDORAN_M"},
+            {"min_level": 18, "max_level": 20, "species": "SPECIES_MANKEY"},
+            {"min_level": 18, "max_level": 20, "species": "SPECIES_PIDGEY"},
+            {"min_level": 18, "max_level": 20, "species": "SPECIES_SPEAROW"},
+            {"min_level": 17, "max_level": 19, "species": "SPECIES_RATTATA"},
+            {"min_level": 20, "max_level": 22, "species": "SPECIES_NIDORAN_F"},
+            {"min_level": 18, "max_level": 20, "species": "SPECIES_MANKEY"},
+            {"min_level": 19, "max_level": 21, "species": "SPECIES_SPEAROW"},
         ],
     },
     "MAP_ROUTE22": {
@@ -358,6 +528,18 @@ patch_text() {
         -e 's/Pewter City/Seabreeze City/g' \
         -e 's/CERULEAN CITY/AURORA CITY/g' \
         -e 's/Cerulean City/Aurora City/g' \
+        -e 's/VERMILION CITY/HARBOR CITY/g' \
+        -e 's/Vermilion City/Harbor City/g' \
+        -e 's/LAVENDER TOWN/TWILIGHT TOWN/g' \
+        -e 's/Lavender Town/Twilight Town/g' \
+        -e 's/CELADON CITY/STORMPEAK CITY/g' \
+        -e 's/Celadon City/Stormpeak City/g' \
+        -e 's/FUCHSIA CITY/ICEVEIL TOWN/g' \
+        -e 's/Fuchsia City/Iceveil Town/g' \
+        -e 's/SAFFRON CITY/CELESTIA HIGHLANDS/g' \
+        -e 's/Saffron City/Celestia Highlands/g' \
+        -e 's/CINNABAR ISLAND/MIRAGE TOWN/g' \
+        -e 's/Cinnabar Island/Mirage Town/g' \
         -e 's/VIRIDIAN FOREST/VERDANT FOREST/g' \
         -e 's/Viridian Forest/Verdant Forest/g' \
         -e 's/Professor Oak/Professor Lyra/g' \
@@ -374,11 +556,17 @@ patch_text "$PRET/data/maps/PalletTown_ProfessorOaksLab/text.inc"
 patch_text "$PRET/data/maps/ViridianCity/text.inc"
 patch_text "$PRET/data/maps/PewterCity/text.inc"
 patch_text "$PRET/data/maps/CeruleanCity/text.inc"
+patch_text "$PRET/data/maps/VermilionCity/text.inc"
+patch_text "$PRET/data/maps/LavenderTown/text.inc"
+patch_text "$PRET/data/maps/CeladonCity/text.inc"
+patch_text "$PRET/data/maps/FuchsiaCity/text.inc"
+patch_text "$PRET/data/maps/SaffronCity/text.inc"
+patch_text "$PRET/data/maps/CinnabarIsland/text.inc"
 patch_text "$PRET/data/maps/ViridianForest/text.inc"
 
 echo ""
-echo "Asterra overlay (v10.9) applied."
-echo "  Region names (expanded for official pixel map), early route encounters, Lyra text, starter headers."
+echo "Asterra overlay (v11.0) applied."
+echo "  Region names (expanded for official pixel map), expanded route encounters, Lyra text, starter headers."
 echo "  Official map geography is in data/maps/asterra_map_headers.json."
 echo "  Gen 2-9 battles, unique layouts, and Eclipse Mega/Dynamax/Z still need an expanded base."
 exit 0

@@ -1,14 +1,15 @@
 # Development Roadmap
 
-## v10.9 — expanded story stubs for gym interiors and residual full chambers, refined map notes to v5.8, overlay v10.9
+## v11.0 — expanded overlay with additional Gen-1 route encounters, refined story stubs for remaining landmarks, map notes to v5.9, overlay v11.0
 
 **Status: current**
 
-- Story stubs expanded for competitive Nova races inside all 8 gym interiors and deeper residual legendary full chambers locked to the official pixel map.
+- Overlay expanded with Gen-1 encounter tables for additional routes (5-7/12-13/15-19) themed to official pixel map zones.
+- Story stubs refined for competitive Nova races on remaining route landmarks.
 - Overlay remains data-first; GBA CI expected green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v10.9 production track
+## Post-v11.0 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
