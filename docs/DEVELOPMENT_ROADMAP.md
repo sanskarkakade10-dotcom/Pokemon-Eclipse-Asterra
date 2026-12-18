@@ -1,15 +1,14 @@
 # Development Roadmap
 
-## v11.0 — expanded overlay with additional Gen-1 route encounters, refined story stubs for remaining landmarks, map notes to v5.9, overlay v11.0
+## v11.1 — residual legendary and post-game expansions, refined map notes to v6.0, overlay v11.1
 
 **Status: current**
 
-- Overlay expanded with Gen-1 encounter tables for additional routes (5-7/12-13/15-19) themed to official pixel map zones.
-- Story stubs refined for competitive Nova races on remaining route landmarks.
+- Story stubs refined for deeper residual legendary site chambers and island interiors.
 - Overlay remains data-first; GBA CI expected green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v11.0 production track
+## Post-v11.1 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
