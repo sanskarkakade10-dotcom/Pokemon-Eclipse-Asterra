@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v10.4 — Tidefall/Mistral island interior expansions, Route 12 bridge refinements, Black Eclipse vortex details, and more specialized Aces
+## v10.5 — refined landmark interior expansions, map visual notes to v5.5, overlay v10.5
 
 **Status: current**
 
-- Story stubs expanded for Tidefall/Mistral island interiors, Route 12 bridges, Black Eclipse vortex details, and more specialized NPCs locked to official pixel map.
+- Story stubs expanded for Crystalwood/Duskwood/Azure/Desert Ruins/Glacier Pass/Snowcrest interiors and edges, more specialized NPCs locked to official pixel map.
 - Overlay remains data-first; GBA CI green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v10.4 production track
+## Post-v10.5 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species

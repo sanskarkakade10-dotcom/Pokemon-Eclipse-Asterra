@@ -1,4 +1,4 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v10.3)
+# Full Story Flow — Pokémon Eclipse: Asterra (v10.5)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
@@ -22,18 +22,24 @@ AsterHaven_EventScript_NovaChallenge::
 ## Route 1 → Eclipse Haven (Gym 1 / Aurelia)
 Detailed competitive Nova race on Route 1 bridge; wild encounters Gen 1 mix; Gym 1 battle with Water-type team.
 
-## Mid-game highlights (v10.3 expansion)
+## Mid-game highlights (v10.5 expansion)
 - **Route 19 full coastal path**: Southeast marsh and coast road linking Twilight, Azure Marshes, and Harbor City with precise lighthouse, dock, and boardwalk details.
 - **Emerald Grove pond network**: Southern green grove full pond, small bridges, dense tree coverage, and path curvatures matching the official pixel map.
+- **Tidefall/Mistral island interiors**: Precise dock angles, building clusters, small hills, and settlement layouts.
+- **Route 12 central river bridges**: Exact positions, wooden/stone plank styles, river conduit.
+- **Black Eclipse outer-to-inner vortex**: Gradient transitions, castle courtyard, and multi-tower details.
 - **Residual legendary site chambers**: Deeper expansions for Celestia temple inner tiers (stair counts), Frostpeak multi-peak summits (snow gradients), Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest levels, and Black Eclipse castle throne room + inner vortex.
-- **v10.3 additions**: Refined competitive Nova races on Route 19 (coastal path, marsh boardwalks, Harbor lighthouse approaches), Emerald Grove full pond network and bridges, deeper residual chamber interruptions, and additional specialized Gen 1-9 NPCs locked to official pixel map landmarks; Journey QoL deepening for following companions near coastal paths, pond networks, and residual sites.
+- **v10.5 additions**: Refined competitive Nova races on remaining landmark edges and interiors (Crystalwood northern lake perimeter, Duskwood full paths, Azure Marshes boardwalk network refinements, Desert Ruins multi-level full interiors, Glacier Pass ice bridges, Snowcrest Cave full chambers); more specialized Gen 1-9 NPCs; refined residual legendary interruptions with competitive Nova; Journey QoL deepening for following companions near all refined sites.
 
-## Additional competitive Nova races (v10.3)
+## Additional competitive Nova races (v10.5)
 [Previous sections from earlier versions retained as-is for continuity.]
 
-- **New v10.3**: Route 19 full coastal path — competitive Nova races with commentary at exact pixel landmarks: marsh boardwalks, coastal islets, Harbor lighthouse and docks, Twilight approach. No support offered.
-- **New v10.3**: Emerald Grove pond network — competitive Nova races with Grass/Gen 1-9 teams matching southern pond, small bridges, dense tree clusters, and path curvatures from the official map.
-- **New v10.3**: Deeper residual legendary site chambers with competitive Nova interruptions locked to official pixel map details (temple stair counts, snow pixel gradients, vortex particle layers, dock angles, lake centers).
+- **New v10.5**: Crystalwood Forest northern lake perimeter and boardwalk densities — competitive Nova races with Grass/Water/Gen 1-9 teams matching large central lake and dense tree clusters.
+- **New v10.5**: Duskwood full edge paths and lake center — competitive Nova races with Ghost/Dark teams locked to purple forest density and smaller eastern lake.
+- **New v10.5**: Azure Marshes full boardwalk network and small bridges — competitive Nova races with Water/Poison teams matching wetland ponds and boardwalk densities.
+- **New v10.5**: Desert Ruins multi-level full interiors and surrounding dune patterns — competitive Nova races with Ground/Rock teams at temple stairs and lowest floors.
+- **New v10.5**: Glacier Pass ice bridges and snow gradients, Snowcrest Cave full multi-chamber depths — competitive Nova races with Ice/Rock teams.
+- **New v10.5**: Deeper residual legendary site chambers with competitive Nova interruptions locked to official pixel map details (exact stair counts, snow pixel gradients, vortex particle layers, dock plank angles, lake centers/depths).
 
 ## Endgame — Elite Four & Champion Nova
 ```
@@ -79,7 +85,7 @@ BlackEclipse_EventScript_UmbraApproach::
 	end
 ```
 
-## Post-game (expanded v10.3)
+## Post-game (expanded v10.5)
 Residual legendary encounters locked to landmarks:
 - Celebi residual near Crystalwood Forest lake (time-based or post-Champion; Nova competitive commentary if encountered nearby on the perimeter paths, boardwalks, lake depths, or inner chambers).
 - Rayquaza residual above Frostpeak Mountains peaks (competitive Nova interruption on multi-peak approaches, summits, snow density variations, foothills, and peak interiors).
@@ -88,6 +94,6 @@ Residual legendary encounters locked to landmarks:
 
 Gym rematches, Elite Four rematches, and Eclipse Arena (Journey-inspired competitive facility with Intensity scaling and companion following enabled). Additional post-game NPC trainers on islands (Tidefall, Mistral full interiors and docks), forests, marshes, mountains, and vortex with Gen 1-9 teams. More named specialized Aces on all landmarks including gym interiors, residual full sites, and remaining routes.
 
-**v10.3 additions**: Expanded residual legendary dialogue stubs with map-specific competitive Nova interruptions on Route 19 coastal path and Emerald Grove pond network; additional specialized Gen 1-9 Aces on coastal routes, groves, and residual chambers; Journey QoL notes for companion following near all coastal paths, pond networks, residual sites, and Eclipse Arena progressive teams with Gen 1-9.
+**v10.5 additions**: Expanded residual legendary dialogue stubs with map-specific competitive Nova interruptions on refined landmark interiors and edges; additional specialized Gen 1-9 Aces on Crystalwood, Duskwood, Azure Marshes, Desert Ruins, Glacier Pass, Snowcrest Cave; Journey QoL notes for companion following near all refined sites and Eclipse Arena progressive teams with Gen 1-9.
 
 All character sprites original. Pokémon sprites exclusively from pokesprite (Gen 7 overview) + PokéAPI bulk. Map fully adapted from provided official pixel map image — no FireRed geometry.
