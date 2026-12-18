@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 10.7 — refined northern mountain approaches, residual summits, island docks, map visual notes to v5.7, overlay v10.7**
+**Version 10.8 — refined Journey QoL integration notes from attached journey-v1.0.3.gba, overlay v10.8, map fully adapted**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -17,7 +17,7 @@ Nova's name is fixed. She picks the starter that beats the player's and does not
 
 ## Official map
 
-[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) (v5.7) is the region from the pixel map: 55 maps, start at Aster Haven, central river and bridges, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed. Visual notes refined for exact building roof color counts, tree density pixel clusters, bridge plank styles and positions, vortex particle density layers, lake boardwalk densities, dock plank angles, snow pixel gradients, gym interiors matching exteriors, residual full site chambers with stair counts, outer vortex gradients, coastal path details, pond network densities, island settlement interiors, Route 12 bridge refinements, Crystalwood/Duskwood/Azure/Desert Ruins/Glacier Pass interiors, remaining coastal and desert route edges, northern mountain approaches and residual summits, island dock details.
+[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) (v5.8 notes) is the region from the pixel map: 55 maps, start at Aster Haven, central river and bridges, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed. Visual notes refined for exact building roof color counts, tree density pixel clusters, bridge plank styles and positions, vortex particle density layers, lake boardwalk densities, dock plank angles, snow pixel gradients, gym interiors matching exteriors, residual full site chambers with stair counts, outer vortex gradients, coastal path details, pond network densities, island settlement interiors, Route 12 bridge refinements, Crystalwood/Duskwood/Azure/Desert Ruins/Glacier Pass interiors, remaining coastal and desert route edges, northern mountain approaches and residual summits, island dock details.
 
 The compiled ROM still walks the FireRed layouts under those new names. Unique block geometry is the next engine step; the headers are the map the game is being built to.
 
@@ -25,7 +25,7 @@ The compiled ROM still walks the FireRed layouts under those new names. Unique b
 
 - Gym leaders Aurelia, Maren, Solene, Kael, Frost, Vesper, Liora, and Helios — each team mixes generations 1–9
 - More route NPCs on Crystalwood, Verdant Forest, Emerald Grove, Azure Marshes, Seabreeze, and Sunspire
-- Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), and Catalysts (Z-Moves), plus Journey-style wild scaling, a following companion, and town-map warps — designed from journey v1.0.3, not copied
+- Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), and Catalysts (Z-Moves), plus Journey-style wild scaling, a following companion, and town-map warps — designed from the attached journey-v1.0.3.gba mechanisms (Intensity scaling, companion following, open-world QoL), not copied
 - Pokémon sprites from [pokesprite](https://msikma.github.io/pokesprite/overview/dex-gen7.html) and [PokéAPI bulk sprites](https://pokeapi.github.io/sprites/bulk.html), fetched by `tools/download_pokemon_sprites.py`
 - Original character sheets in `graphics/characters/` (player, Nova, Lyra, gym leaders). They are not FireRed protagonists
 
@@ -40,4 +40,4 @@ make -C build/pokefirered -j2
 
 Gen 2–9 cannot battle inside vanilla pokefirered. Their data is in the repo; linking them needs an expanded dex base. The overlay does not inject those species, which is what kept earlier builds from compiling.
 
-v10.7 continues the data-first overlay with preserved symbol sync so the full GBA build succeeds.
+v10.8 continues the data-first overlay with preserved symbol sync so the full GBA build succeeds.

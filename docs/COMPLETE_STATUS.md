@@ -1,4 +1,4 @@
-# Complete Status — v10.7
+# Complete Status — v10.8
 
 ## Built ROM (vanilla pret/pokefirered + overlay)
 
@@ -10,7 +10,7 @@
 
 ## Region
 
-`data/maps/asterra_map_headers.json` v5.7 is the official pixel map: Aster Haven start, 55 connected maps, refined visual notes matching the provided image (central river bridges with plank styles and positions including Route 12, Celestia temple tiers and stair counts, Frostpeak snow gradients and multi-peak shapes, purple vortex layers and outer gradients, islands with dock angles and settlement interiors, desert dunes, forests with lake densities, gym interiors matching exteriors, residual full site chambers, coastal path and pond network details, Crystalwood/Duskwood/Azure/Desert Ruins/Glacier Pass interiors, remaining coastal and desert route edges, northern mountain approaches and residual summits, island dock details).
+`data/maps/asterra_map_headers.json` is the official pixel map: Aster Haven start, 55 connected maps, refined visual notes matching the provided image (central river bridges with plank styles and positions including Route 12, Celestia temple tiers and stair counts, Frostpeak snow gradients and multi-peak shapes, purple vortex layers and outer gradients, islands with dock angles and settlement interiors, desert dunes, forests with lake densities, gym interiors matching exteriors, residual full site chambers, coastal path and pond network details, Crystalwood/Duskwood/Azure/Desert Ruins/Glacier Pass interiors, remaining coastal and desert route edges, northern mountain approaches and residual summits, island dock details).
 
 The ROM still uses FireRed blocks under the new names until custom `layout.bin` files replace them.
 
@@ -20,7 +20,7 @@ The ROM still uses FireRed blocks under the new names until custom `layout.bin` 
 - Elite Four and Champion Nova use mixed generations and Eclipse mechanics
 - Nova never supports the player (lab battle, Route 1 race, later checks)
 - Pokémon art from pokesprite and PokéAPI; character sheets in `graphics/characters/` are original
-- Story stubs in `data/scripts/full_story_flow.md` (v10.7) cover full Eclipse Cycle locked to map landmarks, including refined northern mountain approaches, residual summits, island docks, and more specialized NPCs
+- Story stubs in `data/scripts/full_story_flow.md` cover full Eclipse Cycle locked to map landmarks
 
 ## Still required for a finished cartridge
 

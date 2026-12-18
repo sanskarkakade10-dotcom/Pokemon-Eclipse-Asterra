@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v10.7 — refined northern mountain approaches, residual summits, island docks, map visual notes to v5.7, overlay v10.7
+## v10.8 — refined Journey QoL integration notes from attached journey-v1.0.3.gba, overlay v10.8
 
 **Status: current**
 
-- Story stubs expanded for northern mountain approaches (Route 15, Glacier Pass, Iceveil, Stormpeak), residual site summits, island dock interiors, more specialized NPCs locked to official pixel map.
-- Overlay remains data-first; GBA CI green.
+- Journey QoL notes strengthened from the attached GBA (following companions, Intensity scaling, open-world warps) adapted for Asterra.
+- Overlay remains data-first; GBA CI expected green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v10.7 production track
+## Post-v10.8 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
