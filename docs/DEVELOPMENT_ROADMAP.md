@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v11.2 — residual legendary and route edge expansions, refined map notes to v6.1, overlay v11.2
+## v11.3 — residual legendary chamber and island interior expansions, refined map notes to v6.2, overlay v11.3
 
 **Status: current**
 
-- Story stubs refined for deeper residual legendary site chambers, route edges (8/9/10/14), and coastal islets.
+- Story stubs refined for deeper residual legendary site chambers and Tidefall/Mistral island interiors.
 - Overlay remains data-first; GBA CI expected green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v11.2 production track
+## Post-v11.3 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
