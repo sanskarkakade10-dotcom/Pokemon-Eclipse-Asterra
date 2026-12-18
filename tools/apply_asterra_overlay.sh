@@ -4,7 +4,7 @@
 # Run from the Asterra repo root after cloning pret into build/pokefirered:
 #   ./tools/apply_asterra_overlay.sh [--pret PATH]
 #
-# v10.3 -- version bump. Symbol sync from v8.9 preserved so region_map.c compiles after display-name renames.
+# v10.5 -- version bump. Symbol sync from v8.9 preserved so region_map.c compiles after display-name renames.
 # Renames region-map *display names* in region_map_sections.json.
 # MAPSEC ids stay put. jsonproc derives sMapsecName_* from the names.
 # Syncs the dungeon symbols region_map.c hard-references (using the actual
@@ -57,7 +57,7 @@ MECH_SRC="$ROOT/src/mechanics/eclipse_systems.h"
 [[ -f "$MAPSEC" ]] || die 1 "missing $MAPSEC"
 [[ -f "$WILD" ]] || die 1 "missing $WILD"
 
-echo "Applying Asterra overlay (v10.3) to $PRET..."
+echo "Applying Asterra overlay (v10.5) to $PRET..."
 
 python3 - "$MAPSEC" <<'PY'
 import json
@@ -377,7 +377,7 @@ patch_text "$PRET/data/maps/CeruleanCity/text.inc"
 patch_text "$PRET/data/maps/ViridianForest/text.inc"
 
 echo ""
-echo "Asterra overlay (v10.3) applied."
+echo "Asterra overlay (v10.5) applied."
 echo "  Region names (expanded for official pixel map), early route encounters, Lyra text, starter headers."
 echo "  Official map geography is in data/maps/asterra_map_headers.json."
 echo "  Gen 2-9 battles, unique layouts, and Eclipse Mega/Dynamax/Z still need an expanded base."
