@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 10.5 — refined landmark interior expansions, map visual notes to v5.5, overlay v10.5**
+**Version 10.6 — refined coastal/desert route expansions, map visual notes to v5.6, overlay v10.6**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -17,7 +17,7 @@ Nova's name is fixed. She picks the starter that beats the player's and does not
 
 ## Official map
 
-[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) (v5.5) is the region from the pixel map: 55 maps, start at Aster Haven, central river and bridges, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed. Visual notes refined for exact building roof color counts, tree density pixel clusters, bridge plank styles and positions, vortex particle density layers, lake boardwalk densities, dock plank angles, snow pixel gradients, gym interiors matching exteriors, residual full site chambers with stair counts, outer vortex gradients, coastal path details, pond network densities, island settlement interiors, Route 12 bridge refinements, Crystalwood/Duskwood/Azure/Desert Ruins/Glacier Pass interiors.
+[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) (v5.6) is the region from the pixel map: 55 maps, start at Aster Haven, central river and bridges, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed. Visual notes refined for exact building roof color counts, tree density pixel clusters, bridge plank styles and positions, vortex particle density layers, lake boardwalk densities, dock plank angles, snow pixel gradients, gym interiors matching exteriors, residual full site chambers with stair counts, outer vortex gradients, coastal path details, pond network densities, island settlement interiors, Route 12 bridge refinements, Crystalwood/Duskwood/Azure/Desert Ruins/Glacier Pass interiors, remaining coastal and desert route edges.
 
 The compiled ROM still walks the FireRed layouts under those new names. Unique block geometry is the next engine step; the headers are the map the game is being built to.
 
@@ -40,4 +40,4 @@ make -C build/pokefirered -j2
 
 Gen 2–9 cannot battle inside vanilla pokefirered. Their data is in the repo; linking them needs an expanded dex base. The overlay does not inject those species, which is what kept earlier builds from compiling.
 
-v10.5 continues the data-first overlay with preserved symbol sync so the full GBA build succeeds.
+v10.6 continues the data-first overlay with preserved symbol sync so the full GBA build succeeds.

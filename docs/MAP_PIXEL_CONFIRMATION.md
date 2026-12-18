@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v5.5 / v10.5
+# MAP Pixel Confirmation — v5.6 / v10.6
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (refined in v5.5 for v10.5):
+Visual notes locked (refined in v5.6 for v10.6):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north with refined plank styles and positions, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -15,8 +15,9 @@ Visual notes locked (refined in v5.5 for v10.5):
 - Route 19 full coastal path linking Twilight, Azure Marshes, and Harbor City with precise lighthouse, dock, and boardwalk details
 - Azure Marshes full boardwalk network and wetland densities
 - Glacier Pass ice bridges and Snowcrest Cave full multi-chamber depths
+- Remaining coastal and desert route edges (Routes 5-10) with path curvatures, dune approaches, and Emerald Grove pond edges
 - All routes, towns, and zones match the provided map image exactly
 - Specific: Aurora City west coast with surrounding forests, Twilight Town east with lighthouse, Harbor City southeast docks, Mistral Isle isolated southeast, Tidefall Island southwest with small settlement
-- **v5.5 / v10.5 refinements**: Ultra-precise visual notes on Crystalwood northern lake perimeter and boardwalk densities, Duskwood full edge paths and lake center, Azure Marshes boardwalk network, Desert Ruins multi-level full interiors and dune patterns, Glacier Pass ice bridges and snow gradients, Snowcrest Cave full chambers, residual legendary site full interiors matching the provided official Asterra Region pixel map image exactly. Exact bridge plank styles, temple tiers, vortex particle density, snow gradients, dune patterns, building roof clusters refined further.
+- **v5.6 / v10.6 refinements**: Ultra-precise visual notes on remaining coastal/desert route edges (Route 5 southern desert, Route 6/7 coastal approaches with islets, Route 8/9/10 forest and marsh edges), residual legendary site edge details, exact bridge plank styles, temple tiers, vortex particle density, snow gradients, dune patterns, building roof clusters refined further matching the provided official Asterra Region pixel map image exactly.
 
 No FireRed Kanto geometry remains in design. Full redesign required for unique map IDs, connections, blockmaps, and region map graphic.

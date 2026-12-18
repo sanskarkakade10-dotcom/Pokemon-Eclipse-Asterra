@@ -1,4 +1,4 @@
-# Complete Status — v10.5
+# Complete Status — v10.6
 
 ## Built ROM (vanilla pret/pokefirered + overlay)
 
@@ -10,7 +10,7 @@
 
 ## Region
 
-`data/maps/asterra_map_headers.json` v5.5 is the official pixel map: Aster Haven start, 55 connected maps, refined visual notes matching the provided image (central river bridges with plank styles and positions including Route 12, Celestia temple tiers and stair counts, Frostpeak snow gradients, purple vortex layers and outer gradients, islands with dock angles and settlement interiors, desert dunes, forests with lake densities, gym interiors matching exteriors, residual full site chambers, coastal path and pond network details, Crystalwood/Duskwood/Azure/Desert Ruins/Glacier Pass interiors).
+`data/maps/asterra_map_headers.json` v5.6 is the official pixel map: Aster Haven start, 55 connected maps, refined visual notes matching the provided image (central river bridges with plank styles and positions including Route 12, Celestia temple tiers and stair counts, Frostpeak snow gradients, purple vortex layers and outer gradients, islands with dock angles and settlement interiors, desert dunes, forests with lake densities, gym interiors matching exteriors, residual full site chambers, coastal path and pond network details, Crystalwood/Duskwood/Azure/Desert Ruins/Glacier Pass interiors, remaining coastal and desert route edges).
 
 The ROM still uses FireRed blocks under the new names until custom `layout.bin` files replace them.
 
@@ -20,7 +20,7 @@ The ROM still uses FireRed blocks under the new names until custom `layout.bin` 
 - Elite Four and Champion Nova use mixed generations and Eclipse mechanics
 - Nova never supports the player (lab battle, Route 1 race, later checks)
 - Pokémon art from pokesprite and PokéAPI; character sheets in `graphics/characters/` are original
-- Story stubs in `data/scripts/full_story_flow.md` (v10.5) cover full Eclipse Cycle locked to map landmarks, including refined landmark interiors and more specialized NPCs
+- Story stubs in `data/scripts/full_story_flow.md` (v10.6) cover full Eclipse Cycle locked to map landmarks, including refined coastal/desert routes and more specialized NPCs
 
 ## Still required for a finished cartridge
 
