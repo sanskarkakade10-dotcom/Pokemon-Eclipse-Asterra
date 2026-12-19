@@ -1,4 +1,4 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v12.3)
+# Full Story Flow — Pokémon Eclipse: Asterra (v12.4)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
@@ -161,17 +161,53 @@ Harbor_Text_KaelChallenge:
 ```
 Competitive Nova race on Harbor City multi-building docks, industrial layouts, and lighthouse approaches (Route 3 / Route 19 edges). Gym 4 with Steel-type team (Kael). Wilds and trainers locked to dock plank styles and building clusters on the official pixel map.
 
-## Gyms 5–8 (map-locked)
-- **Iceveil Town / Frost (Ice)** — snow-adjacent homes, Frostpeak foothills
+## Iceveil Town → Gym 5 / Frost (Ice)
+```
+Iceveil_EventScript_NovaRaceSnowHomes::
+	lockall
+	msgbox Iceveil_Text_NovaCompetitiveSnow, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_NOVA_6, Iceveil_Text_NovaPre, Iceveil_Text_NovaPost
+	msgbox Iceveil_Text_NovaLeavesNoHelp, MSGBOX_DEFAULT
+	setflag FLAG_NOVA_6_DEFEATED
+	releaseall
+	end
+
+Iceveil_Gym_EventScript_Frost::
+	lock
+	faceplayer
+	msgbox Iceveil_Text_FrostChallenge, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_LEADER_FROST, Iceveil_Text_FrostPre, Iceveil_Text_FrostPost
+	msgbox Iceveil_Text_BadgeReceived, MSGBOX_DEFAULT
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_DEFEATED_FROST
+	release
+	end
+
+Iceveil_Text_NovaCompetitiveSnow:
+	.string "NOVA: The snow and foothills\n"
+	.string "won't slow me. I train harder.\p"
+	.string "Beat me here or stay cold behind.\n"
+	.string "No help—only competition.$"
+
+Iceveil_Text_FrostChallenge:
+	.string "FROST: Ice endures the Eclipse Cycle.\n"
+	.string "My team mixes Generations 1-9.\p"
+	.string "Show me your resolve among the\n"
+	.string "snow-adjacent homes and peaks.$"
+```
+Competitive Nova race near Iceveil Town snow-adjacent homes and Frostpeak foothills approaches (Route 15 / Glacier Pass edges). Gym 5 with Ice-type team (Frost). Wilds and trainers locked to snow density, peak shapes, and home clusters on the official pixel map.
+
+## Gyms 6–8 (map-locked)
 - **Stormpeak City / Vesper (Electric)** — mountain city clusters
 - **Twilight Town / Liora (Dark)** — dusk-palette buildings, lighthouse
 - **Aurora City / Helios (Fire)** — forest-adjacent warm roofs
 
 Each gym has interior competitive Nova race stubs locked to building exteriors on the official pixel map.
 
-## Mid-game highlights (v12.3)
-- **Gym 4 expansion**: Full pret-style stubs for Harbor docks / industrial race and Kael gym entry, locked to multi-building docks and lighthouse on the official pixel map.
-- **Gym 3 expansion**: Full pret-style stubs for Route 12 bridge/highland race and Solene gym entry, locked to Celestia multi-tier temple stairs.
+## Mid-game highlights (v12.4)
+- **Gym 5 expansion**: Full pret-style stubs for Iceveil snow homes / Frostpeak foothills race and Frost gym entry, locked to snow-adjacent homes and peak approaches on the official pixel map.
+- **Gym 4 expansion**: Full pret-style stubs for Harbor docks / industrial race and Kael gym entry.
+- **Gym 3 expansion**: Full pret-style stubs for Route 12 bridge/highland race and Solene gym entry.
 - **Gym 2 expansion**: Full pret-style stubs for Seabreeze lighthouse race and Maren gym entry.
 - **All 8 gym interiors**: Competitive Nova races inside gym buildings locked to exterior styles on the official pixel map.
 - **Residual legendary site full chambers**: Celestia temple inner tiers (stair counts), Frostpeak multi-peak summits (snow gradients), Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest levels, Black Eclipse castle throne room + inner vortex.
@@ -179,7 +215,7 @@ Each gym has interior competitive Nova race stubs locked to building exteriors o
 - **Route edges**: Coastal, desert, forest, mountain, and marsh paths with bridge styles and boardwalk densities matching the pixel map.
 
 ## Additional competitive Nova races
-Retained from v11.x / v12.0 / v12.1 / v12.2: residual chambers, island docks, Emerald Grove ponds, Route 19 coastal path, Routes 5–10 / 14 edges, all gym interiors.
+Retained from v11.x / v12.0–v12.3: residual chambers, island docks, Emerald Grove ponds, Route 19 coastal path, Routes 5–10 / 14 edges, all gym interiors.
 
 ## Endgame — Elite Four & Champion Nova
 ```
