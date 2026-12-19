@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # apply_asterra_overlay.sh -- inject Asterra identity into a pret/pokefirered tree.
 #
-# v11.6 -- data-first overlay with preserved symbol sync (from v8.9+)
+# v11.7 -- data-first overlay with preserved symbol sync (from v8.9+)
 # so region_map.c compiles after display-name renames. Idempotent. Gen-1 only.
+# Fixed here-document so python receives arguments correctly.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -27,9 +28,9 @@ REGION_MAP_C="$PRET/src/region_map.c"
 [[ -f "$MAPSEC" ]] || die "missing $MAPSEC"
 [[ -f "$WILD" ]] || die "missing $WILD"
 
-echo "Applying Asterra overlay (v11.6) to $PRET..."
+echo "Applying Asterra overlay (v11.7) to $PRET..."
 
-python3 - << 'PY'
+python3 - "$PRET" "$MAPSEC" "$WILD" "$REGION_MAP_C" << 'PY'
 import json, sys
 from pathlib import Path
 
@@ -129,7 +130,7 @@ with open(wild_path, "w") as f:
     json.dump(wild, f, indent=2)
 
 print("region_map.c symbol sync preserved (DIGLETT_S_CAVE / SAFARI_ZONE)")
-PY "$PRET" "$MAPSEC" "$WILD" "$REGION_MAP_C"
+PY
 
 # Install starter headers if present
 if [[ -d "$ROOT/src/starter_system" ]]; then
@@ -144,4 +145,4 @@ if [[ -f "$ROOT/src/mechanics/eclipse_systems.h" ]]; then
     echo "Installed Eclipse systems header"
 fi
 
-echo "Asterra overlay (v11.6) applied."
+echo "Asterra overlay (v11.7) applied."
