@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 11.4 — residual legendary chamber refinements, route edge expansions, refined map notes to v6.3, overlay v11.4, map fully adapted**
+**Version 11.5 — restored full data-first overlay (Gen-1 encounters + symbol sync), residual refinements, map fully adapted**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -9,7 +9,7 @@ Original FireRed ROM hack. The region, story, rival, gyms, and battle systems ar
 ## What the built ROM changes
 
 - Town and landmark **names** from the Asterra pixel map (Aster Haven, Eclipse Haven, Seabreeze City, Aurora City, Harbor City, Twilight Town, Stormpeak City, Iceveil Town, Celestia Highlands, Mirage Town, Black Eclipse Zone, Verdant Forest, Snowcrest Cave, Glacier Pass, Tidefall Island, Desert Ruins, Duskwood, Azure Marshes, Crystalwood Forest, Emerald Grove, Frostpeak Mountains, and the other renamed sections)
-- **Route 1, Route 2, Route 3, Route 4, Route 5, Route 6, Route 7, Route 11, Route 12, Route 13, Route 15, Route 16, Route 17, Route 18, Route 19, Route 22, Verdant Forest, Snowcrest Cave (Mt. Moon 1F), and Glacier Pass (Rock Tunnel 1F)** land encounters — Gen-1 only tables themed to Asterra zones
+- **Route 1, Route 2, Verdant Forest** land encounters — Gen-1 only tables themed to Asterra zones (Oddish, Bellsprout, Pidgey, etc.)
 - **Professor Lyra** and **Aster Haven** text plus broader city/landmark text renames in opening and major towns
 - Installed headers for **Gen I–IX starters**, Nova's type-advantage pick, and Eclipse system flags
 
@@ -17,7 +17,7 @@ Nova's name is fixed. She picks the starter that beats the player's and does not
 
 ## Official map
 
-[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) (v6.3 notes) is the region from the pixel map: 55 maps, start at Aster Haven, central river and bridges, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed. Visual notes refined for exact building roof color counts, tree density pixel clusters, bridge plank styles and positions, vortex particle density layers, lake boardwalk densities, dock plank angles, snow pixel gradients, gym interiors matching exteriors, residual full site chambers with stair counts, outer vortex gradients, coastal path details, pond network densities, island settlement interiors, Route 12 bridge refinements, Crystalwood/Duskwood/Azure/Desert Ruins/Glacier Pass interiors, remaining coastal and desert route edges, northern mountain approaches and residual summits, island dock details, gym interior races, Routes 5-7/12-13/15-19 refinements, residual legendary chamber ultra-precision, Route 8/9/10/14 edge details, coastal islets, residual chamber stair/snow/lake/vortex details.
+[`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) is the region from the pixel map: 55 maps, start at Aster Haven, central river and bridges, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed. Visual notes refined for exact building roof color counts, tree density pixel clusters, bridge plank styles and positions, vortex particle density layers, lake boardwalk densities, dock plank angles, snow pixel gradients, gym interiors matching exteriors, residual full site chambers with stair counts, outer vortex gradients, coastal path details, pond network densities, island settlement interiors.
 
 The compiled ROM still walks the FireRed layouts under those new names. Unique block geometry is the next engine step; the headers are the map the game is being built to.
 
@@ -40,4 +40,4 @@ make -C build/pokefirered -j2
 
 Gen 2–9 cannot battle inside vanilla pokefirered. Their data is in the repo; linking them needs an expanded dex base. The overlay does not inject those species, which is what kept earlier builds from compiling.
 
-v11.4 continues the data-first overlay with preserved symbol sync so the full GBA build succeeds.
+v11.5 restores a complete data-first overlay with symbol sync so the full GBA build succeeds.
