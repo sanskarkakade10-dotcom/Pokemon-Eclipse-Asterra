@@ -1,4 +1,4 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v12.2)
+# Full Story Flow — Pokémon Eclipse: Asterra (v12.3)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
@@ -125,8 +125,43 @@ Celestia_Text_SoleneChallenge:
 ```
 Competitive Nova race on Route 12 central river bridges and highland approach stairs leading to the multi-tier Celestia temple. Gym 3 with Psychic-type team (Solene). Wilds and trainers locked to highland tree density and temple exterior on the official pixel map.
 
-## Gyms 4–8 (map-locked)
-- **Harbor City / Kael (Steel)** — docks and industrial layouts
+## Harbor City → Gym 4 / Kael (Steel)
+```
+Harbor_EventScript_NovaRaceDocks::
+	lockall
+	msgbox Harbor_Text_NovaCompetitiveDocks, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_NOVA_5, Harbor_Text_NovaPre, Harbor_Text_NovaPost
+	msgbox Harbor_Text_NovaLeavesNoHelp, MSGBOX_DEFAULT
+	setflag FLAG_NOVA_5_DEFEATED
+	releaseall
+	end
+
+Harbor_Gym_EventScript_Kael::
+	lock
+	faceplayer
+	msgbox Harbor_Text_KaelChallenge, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_LEADER_KAEL, Harbor_Text_KaelPre, Harbor_Text_KaelPost
+	msgbox Harbor_Text_BadgeReceived, MSGBOX_DEFAULT
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_DEFEATED_KAEL
+	release
+	end
+
+Harbor_Text_NovaCompetitiveDocks:
+	.string "NOVA: The docks and industrial paths\n"
+	.string "don't care about your progress.\p"
+	.string "I train harder. Beat me or stay\n"
+	.string "behind. No help from me.$"
+
+Harbor_Text_KaelChallenge:
+	.string "KAEL: Steel endures the Eclipse.\n"
+	.string "My team mixes Generations 1-9.\p"
+	.string "Show me your resolve on these\n"
+	.string "docks and industrial grounds.$"
+```
+Competitive Nova race on Harbor City multi-building docks, industrial layouts, and lighthouse approaches (Route 3 / Route 19 edges). Gym 4 with Steel-type team (Kael). Wilds and trainers locked to dock plank styles and building clusters on the official pixel map.
+
+## Gyms 5–8 (map-locked)
 - **Iceveil Town / Frost (Ice)** — snow-adjacent homes, Frostpeak foothills
 - **Stormpeak City / Vesper (Electric)** — mountain city clusters
 - **Twilight Town / Liora (Dark)** — dusk-palette buildings, lighthouse
@@ -134,7 +169,8 @@ Competitive Nova race on Route 12 central river bridges and highland approach st
 
 Each gym has interior competitive Nova race stubs locked to building exteriors on the official pixel map.
 
-## Mid-game highlights (v12.2)
+## Mid-game highlights (v12.3)
+- **Gym 4 expansion**: Full pret-style stubs for Harbor docks / industrial race and Kael gym entry, locked to multi-building docks and lighthouse on the official pixel map.
 - **Gym 3 expansion**: Full pret-style stubs for Route 12 bridge/highland race and Solene gym entry, locked to Celestia multi-tier temple stairs.
 - **Gym 2 expansion**: Full pret-style stubs for Seabreeze lighthouse race and Maren gym entry.
 - **All 8 gym interiors**: Competitive Nova races inside gym buildings locked to exterior styles on the official pixel map.
@@ -143,7 +179,7 @@ Each gym has interior competitive Nova race stubs locked to building exteriors o
 - **Route edges**: Coastal, desert, forest, mountain, and marsh paths with bridge styles and boardwalk densities matching the pixel map.
 
 ## Additional competitive Nova races
-Retained from v11.x / v12.0 / v12.1: residual chambers, island docks, Emerald Grove ponds, Route 19 coastal path, Routes 5–10 / 14 edges, all gym interiors.
+Retained from v11.x / v12.0 / v12.1 / v12.2: residual chambers, island docks, Emerald Grove ponds, Route 19 coastal path, Routes 5–10 / 14 edges, all gym interiors.
 
 ## Endgame — Elite Four & Champion Nova
 ```
