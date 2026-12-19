@@ -1,4 +1,4 @@
-# Complete Status — v12.0
+# Complete Status — v12.1
 
 ## Built ROM (vanilla pret/pokefirered + overlay) — CI green
 
@@ -6,14 +6,14 @@
 - Route 1, Route 2, Verdant Forest land encounters (Gen-1 only)
 - Gen I–IX starter tables and Nova type-advantage picker as headers
 - Eclipse Resonance / Amplification / Catalyst and Journey-style QoL flags installed (not yet in battle engine)
-- **Build GBA succeeds** (runs 349–350+) by leaving dungeon/landmark sections hard-coded in `region_map.c` with original names
+- **Build GBA succeeds** by leaving dungeon/landmark sections hard-coded in `region_map.c` with original names
 
 ## Design (complete in repo data)
 
 - `data/maps/asterra_map_headers.json` — official pixel map (55 maps, start Aster Haven)
 - Full landmark names, connections, visual notes locked to the provided map image
 - Eight gym leaders, Elite Four, Champion Nova, Umbra — mixed Gen 1–9 teams
-- `data/scripts/full_story_flow.md` v12.0 — pret-style stubs through endgame + post-game residuals
+- `data/scripts/full_story_flow.md` v12.1 — pret-style stubs through endgame + post-game residuals (early + Gym 2 expanded)
 - Character sprite specs; Pokémon sprite pipeline (pokesprite + PokéAPI bulk)
 
 ## Still required for a finished cartridge
