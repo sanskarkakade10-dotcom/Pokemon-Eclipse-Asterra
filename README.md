@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 11.5 — restored full data-first overlay (Gen-1 encounters + symbol sync), residual refinements, map fully adapted**
+**Version 11.6 — residual site and coastal refinements, map fully adapted, data-first overlay with symbol sync**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -40,4 +40,4 @@ make -C build/pokefirered -j2
 
 Gen 2–9 cannot battle inside vanilla pokefirered. Their data is in the repo; linking them needs an expanded dex base. The overlay does not inject those species, which is what kept earlier builds from compiling.
 
-v11.5 restores a complete data-first overlay with symbol sync so the full GBA build succeeds.
+v11.6 continues residual and coastal refinements with a complete data-first overlay with symbol sync so the full GBA build succeeds.

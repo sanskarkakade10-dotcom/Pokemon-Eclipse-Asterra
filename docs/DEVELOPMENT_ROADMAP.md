@@ -1,13 +1,14 @@
 # Development Roadmap
 
-## v11.5 — restored full data-first overlay (Gen-1 encounters + symbol sync), residual refinements
+## v11.6 — residual site and coastal refinements, map notes to v6.4
 
 **Status: current**
 
-- Complete overlay script restored so Build GBA can succeed (display-name renames + Gen-1 wild tables + symbol sync).
+- Expanded story stubs for residual legendary chambers, island interiors, Emerald Grove ponds, and Route 19 coastal path.
+- Complete overlay script remains data-first with symbol sync so Build GBA can succeed (display-name renames + Gen-1 wild tables).
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v11.5 production track
+## Post-v11.6 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
