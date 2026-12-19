@@ -1,5 +1,11 @@
 # Changelog
 
+## v12.1 — mid-game story expansion (Seabreeze / Maren); green-build overlay retained
+
+- Expanded `data/scripts/full_story_flow.md` with pret-style stubs for Seabreeze City lighthouse competitive Nova race and Gym 2 (Maren / Flying) entry.
+- Overlay strategy unchanged from v11.9 (limited city/route renames + Gen-1 early wilds) so Build GBA stays green.
+- Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk, original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL. Map design fully adapted from official Asterra pixel map.
+
 ## v12.0 — early-game story expansion; green-build overlay retained
 
 - Expanded `data/scripts/full_story_flow.md` with tighter pret-style stubs for Aster Haven (Lyra intro text, Nova challenge), Route 1 bridge race, and Aurelia (Gym 1) entry.
