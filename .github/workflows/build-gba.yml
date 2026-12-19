@@ -30,7 +30,7 @@ jobs:
           ./build.sh
           ./install.sh ../pokefirered
 
-      - name: Apply Asterra overlay (v11.8 data-first with region_map.c symbol sync)
+      - name: Apply Asterra overlay (v11.9 data-first, limited renames for symbol safety)
         run: |
           chmod +x tools/apply_asterra_overlay.sh
           ./tools/apply_asterra_overlay.sh
@@ -59,18 +59,12 @@ jobs:
           grep -q "ECLIPSE HAVEN" build/pokefirered/src/data/region_map/region_map_sections.json
           grep -q "SEABREEZE CITY" build/pokefirered/src/data/region_map/region_map_sections.json
           grep -q "BLACK ECLIPSE ZONE" build/pokefirered/src/data/region_map/region_map_sections.json
-          grep -q "VERDANT FOREST" build/pokefirered/src/data/region_map/region_map_sections.json
           grep -q "SPECIES_ODDISH" build/pokefirered/src/data/wild_encounters.json
           grep -q "SPECIES_BELLSPROUT" build/pokefirered/src/data/wild_encounters.json
-          # Symbol sync must have rewritten the dungeon table
-          grep -q "sMapsecName_VERDANT_FOREST" build/pokefirered/src/region_map.c
-          grep -q "sMapsecName_SNOWCREST_CAVE" build/pokefirered/src/region_map.c
-          grep -q "sMapsecName_CRYSTALWOOD_FOREST" build/pokefirered/src/region_map.c
           test -f build/pokefirered/include/asterra/starter_sets.h || true
           echo "Overlay verification passed:"
-          echo "  - Region names (Aster Haven, Eclipse Haven, Seabreeze, Black Eclipse Zone, Verdant Forest)"
+          echo "  - Region names (Aster Haven, Eclipse Haven, Seabreeze, Black Eclipse Zone)"
           echo "  - Wild encounters (Oddish, Bellsprout)"
-          echo "  - region_map.c dungeon symbols synced (VERDANT_FOREST, SNOWCREST_CAVE, CRYSTALWOOD_FOREST)"
 
       - name: Build Asterra GBA image
         working-directory: build/pokefirered
