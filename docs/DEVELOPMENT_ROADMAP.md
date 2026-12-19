@@ -1,13 +1,14 @@
 # Development Roadmap
 
-## v11.7 — overlay here-document fix for successful Build GBA
+## v12.1 — mid-game story expansion; green-build overlay retained
 
 **Status: current**
 
-- Fixed overlay script so data-first renames + Gen-1 wild tables apply without syntax error; symbol sync preserved.
+- Expanded full_story_flow.md with Seabreeze / Maren (Gym 2) pret-style stubs and lighthouse Nova race.
+- Overlay remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v11.7 production track
+## Post-v12.1 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
