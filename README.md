@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 11.7 — overlay here-document fix for successful Build GBA, residual refinements, map fully adapted, data-first overlay with symbol sync**
+**Version 11.8 — region_map.c dungeon symbol sync fixed so Build GBA compiles after display-name renames; map fully adapted from official pixel map; data-first overlay**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -12,6 +12,7 @@ Original FireRed ROM hack. The region, story, rival, gyms, and battle systems ar
 - **Route 1, Route 2, Verdant Forest** land encounters — Gen-1 only tables themed to Asterra zones (Oddish, Bellsprout, Pidgey, etc.)
 - **Professor Lyra** and **Aster Haven** text plus broader city/landmark text renames in opening and major towns
 - Installed headers for **Gen I–IX starters**, Nova's type-advantage pick, and Eclipse system flags
+- `region_map.c` dungeon name symbols rewritten to match the renamed sections so the GBA links cleanly
 
 Nova's name is fixed. She picks the starter that beats the player's and does not help, heal, or travel with them.
 
@@ -40,4 +41,4 @@ make -C build/pokefirered -j2
 
 Gen 2–9 cannot battle inside vanilla pokefirered. Their data is in the repo; linking them needs an expanded dex base. The overlay does not inject those species, which is what kept earlier builds from compiling.
 
-v11.7 fixes the overlay here-document syntax so the data-first overlay with symbol sync applies correctly and the full GBA build can succeed.
+v11.8 fixes the region_map.c dungeon symbol references (VIRIDIAN_FOREST → VERDANT_FOREST, MT__MOON → SNOWCREST_CAVE, DIGLETT_S_CAVE → CRYSTALWOOD_FOREST, SAFARI_ZONE → EMERALD_GROVE, ROCK_TUNNEL → GLACIER_PASS, SEAFOAM_ISLANDS → TIDEFALL_ISLAND, POK__MON_MANSION → DESERT_RUINS) so the full GBA build can succeed after the display-name renames.

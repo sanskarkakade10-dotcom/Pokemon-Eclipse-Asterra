@@ -1,4 +1,4 @@
-# Complete Status — v11.7
+# Complete Status — v11.8
 
 ## Built ROM (vanilla pret/pokefirered + overlay)
 
@@ -7,10 +7,11 @@
 - Professor Lyra / Aster Haven opening text plus expanded city and landmark text renames
 - Gen I–IX starter tables and Nova's type-advantage picker installed as headers
 - Eclipse Resonance / Amplification / Catalyst and Journey-style QoL flags installed, not yet called by the battle engine
+- region_map.c dungeon `sMapsecName_*` symbols synced to the renamed sections so the link step succeeds
 
 ## Region
 
-`data/maps/asterra_map_headers.json` is the official pixel map: Aster Haven start, 55 connected maps, refined visual notes matching the provided image (central river bridges with plank styles and positions, Celestia temple tiers and stair counts, Frostpeak snow gradients and multi-peak shapes, purple vortex layers and outer gradients, islands with dock angles and settlement interiors, desert dunes, forests with lake densities, gym interiors matching exteriors, residual full site chambers, Emerald Grove pond network, Route 19 coastal path).
+`data/maps/asterra_map_headers.json` is the official pixel map: Aster Haven start, 55 connected maps, refined visual notes matching the provided image (central river bridges with plank styles and positions, Celestia multi-tier temple, Frostpeak snow gradients and multi-peak shapes, purple vortex layers and outer gradients, islands with dock angles and settlement interiors, desert dunes, forests with lake densities, gym interiors matching exteriors, residual full site chambers, Emerald Grove pond network, Route 19 coastal path).
 
 The ROM still uses FireRed blocks under the new names until custom `layout.bin` files replace them.
 

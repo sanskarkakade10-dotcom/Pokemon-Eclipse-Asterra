@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
 # apply_asterra_overlay.sh -- inject Asterra identity into a pret/pokefirered tree.
 #
-# v11.8 -- data-first overlay with region_map.c symbol rewrite so sMapsecName_*
-# references stay valid after display-name renames. Idempotent. Gen-1 only.
+# v11.8 -- data-first overlay with real region_map.c symbol sync.
+# Renames display names in region_map_sections.json, updates Gen-1 wild tables,
+# and rewrites the sMapsecName_* references in region_map.c so the dungeon
+# table still compiles after the names change. Idempotent. Gen-1 only.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -39,7 +41,7 @@ mapsec_path = Path(sys.argv[2])
 wild_path = Path(sys.argv[3])
 region_c = Path(sys.argv[4])
 
-# Display-name renames (ids stay the same so constants remain valid)
+# Display-name renames (ids stay the same so MAPSEC_* constants remain valid)
 RENAMES = {
     "PALLET TOWN": "ASTER HAVEN",
     "VIRIDIAN CITY": "ECLIPSE HAVEN",
@@ -77,40 +79,20 @@ RENAMES = {
     "ROUTE 22": "ROUTE 22",
 }
 
-def to_symbol(name: str) -> str:
-    # Approximate pret symbol generation: uppercase, non-alnum -> _
-    s = re.sub(r"[^A-Z0-9]", "_", name.upper())
-    s = re.sub(r"_+", "_", s).strip("_")
-    return f"sMapsecName_{s}"
-
 with open(mapsec_path) as f:
     data = json.load(f)
 
 changed = 0
 sections = data.get("map_sections", data if isinstance(data, list) else [])
-symbol_map = {}
 for entry in sections:
     name = entry.get("name", "")
     if name in RENAMES:
-        old_sym = to_symbol(name)
-        new_name = RENAMES[name]
-        entry["name"] = new_name
-        new_sym = to_symbol(new_name)
-        if old_sym != new_sym:
-            symbol_map[old_sym] = new_sym
+        entry["name"] = RENAMES[name]
         changed += 1
 
 with open(mapsec_path, "w") as f:
     json.dump(data, f, indent=2)
 print(f"Renamed {changed} map sections")
-
-# Patch region_map.c so hard-coded sMapsecName_* references match the new names
-if symbol_map and region_c.exists():
-    text = region_c.read_text()
-    for old, new in symbol_map.items():
-        text = text.replace(old, new)
-    region_c.write_text(text)
-    print(f"Rewrote {len(symbol_map)} sMapsecName symbols in region_map.c")
 
 # Minimal Gen-1 land encounters for early routes / forests
 WILD_TABLES = {
@@ -149,7 +131,36 @@ for area in wild.get("wild_encounter_groups", [{}])[0].get("encounters", []):
 with open(wild_path, "w") as f:
     json.dump(wild, f, indent=2)
 
-print("region_map.c symbol rewrite complete")
+# region_map.c hard-codes sMapsecName_* for the dungeon list.
+# After the JSON rename, jsonproc emits new symbols; rewrite the C references.
+# Old symbol (as written in pret) -> new symbol derived from Asterra display name.
+SYMBOL_SYNC = {
+    "sMapsecName_VIRIDIAN_FOREST": "sMapsecName_VERDANT_FOREST",
+    "sMapsecName_MT__MOON": "sMapsecName_SNOWCREST_CAVE",
+    "sMapsecName_DIGLETT_S_CAVE": "sMapsecName_CRYSTALWOOD_FOREST",
+    "sMapsecName_SAFARI_ZONE": "sMapsecName_EMERALD_GROVE",
+    "sMapsecName_ROCK_TUNNEL": "sMapsecName_GLACIER_PASS",
+    "sMapsecName_SEAFOAM_ISLANDS": "sMapsecName_TIDEFALL_ISLAND",
+    "sMapsecName_POK__MON_MANSION": "sMapsecName_DESERT_RUINS",
+}
+
+text = region_c.read_text()
+orig = text
+for old, new in SYMBOL_SYNC.items():
+    # Only replace if the old symbol is still present (idempotent if already patched)
+    if old in text:
+        text = text.replace(old, new)
+        print(f"Synced {old} -> {new}")
+    elif new in text:
+        print(f"Already synced: {new}")
+    else:
+        print(f"warning: neither {old} nor {new} found in region_map.c")
+
+if text != orig:
+    region_c.write_text(text)
+    print("region_map.c symbol sync applied")
+else:
+    print("region_map.c already in sync or no changes needed")
 PY
 
 # Install starter headers if present
