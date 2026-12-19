@@ -1,4 +1,4 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v12.1)
+# Full Story Flow — Pokémon Eclipse: Asterra (v12.2)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
@@ -89,8 +89,43 @@ Seabreeze_Gym_EventScript_Maren::
 ```
 Competitive Nova race near the Seabreeze lighthouse and coastal building approaches. Gym 2 with Flying-type team (Maren). Wilds and trainers locked to coastal pixel-map details.
 
-## Gyms 3–8 (map-locked)
-- **Celestia Highlands / Solene (Psychic)** — temple multi-level stairs
+## Route 12 → Celestia Highlands (Gym 3 / Solene)
+```
+Route12_EventScript_NovaRaceBridges::
+	lockall
+	msgbox Route12_Text_NovaCompetitiveBridges, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_NOVA_4, Route12_Text_NovaPre, Route12_Text_NovaPost
+	msgbox Route12_Text_NovaLeavesNoHelp, MSGBOX_DEFAULT
+	setflag FLAG_NOVA_4_DEFEATED
+	releaseall
+	end
+
+CelestiaHighlands_Gym_EventScript_Solene::
+	lock
+	faceplayer
+	msgbox Celestia_Text_SoleneChallenge, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_LEADER_SOLENE, Celestia_Text_SolenePre, Celestia_Text_SolenePost
+	msgbox Celestia_Text_BadgeReceived, MSGBOX_DEFAULT
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_DEFEATED_SOLENE
+	release
+	end
+
+Route12_Text_NovaCompetitiveBridges:
+	.string "NOVA: The bridges and stairs ahead\n"
+	.string "won't wait. I train harder than you.\p"
+	.string "Beat me or fall behind. No guidance\n"
+	.string "from me—only competition.$"
+
+Celestia_Text_SoleneChallenge:
+	.string "SOLENE: The temple stairs resonate\n"
+	.string "with the Eclipse Cycle. Show me your\p"
+	.string "focus. My Psychic team draws from\n"
+	.string "Generations 1 through 9.$"
+```
+Competitive Nova race on Route 12 central river bridges and highland approach stairs leading to the multi-tier Celestia temple. Gym 3 with Psychic-type team (Solene). Wilds and trainers locked to highland tree density and temple exterior on the official pixel map.
+
+## Gyms 4–8 (map-locked)
 - **Harbor City / Kael (Steel)** — docks and industrial layouts
 - **Iceveil Town / Frost (Ice)** — snow-adjacent homes, Frostpeak foothills
 - **Stormpeak City / Vesper (Electric)** — mountain city clusters
@@ -99,7 +134,8 @@ Competitive Nova race near the Seabreeze lighthouse and coastal building approac
 
 Each gym has interior competitive Nova race stubs locked to building exteriors on the official pixel map.
 
-## Mid-game highlights (v12.1)
+## Mid-game highlights (v12.2)
+- **Gym 3 expansion**: Full pret-style stubs for Route 12 bridge/highland race and Solene gym entry, locked to Celestia multi-tier temple stairs.
 - **Gym 2 expansion**: Full pret-style stubs for Seabreeze lighthouse race and Maren gym entry.
 - **All 8 gym interiors**: Competitive Nova races inside gym buildings locked to exterior styles on the official pixel map.
 - **Residual legendary site full chambers**: Celestia temple inner tiers (stair counts), Frostpeak multi-peak summits (snow gradients), Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest levels, Black Eclipse castle throne room + inner vortex.
@@ -107,7 +143,7 @@ Each gym has interior competitive Nova race stubs locked to building exteriors o
 - **Route edges**: Coastal, desert, forest, mountain, and marsh paths with bridge styles and boardwalk densities matching the pixel map.
 
 ## Additional competitive Nova races
-Retained from v11.x / v12.0: residual chambers, island docks, Emerald Grove ponds, Route 19 coastal path, Routes 5–10 / 14 edges, all gym interiors.
+Retained from v11.x / v12.0 / v12.1: residual chambers, island docks, Emerald Grove ponds, Route 19 coastal path, Routes 5–10 / 14 edges, all gym interiors.
 
 ## Endgame — Elite Four & Champion Nova
 ```

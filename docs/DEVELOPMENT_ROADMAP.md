@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v12.1 — mid-game story expansion; green-build overlay retained
+## v12.2 — Gym 3 expansion; highland Nova races; green-build overlay retained
 
 **Status: current**
 
-- Expanded full_story_flow.md with Seabreeze / Maren (Gym 2) pret-style stubs and lighthouse Nova race.
+- Expanded full_story_flow.md with Route 12 / Celestia Highlands pret-style stubs and temple-stairs Nova race for Gym 3 (Solene / Psychic).
 - Overlay remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v12.1 production track
+## Post-v12.2 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species

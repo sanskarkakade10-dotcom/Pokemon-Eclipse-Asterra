@@ -1,5 +1,11 @@
 # Changelog
 
+## v12.2 — Gym 3 expansion (Celestia / Solene); highland Nova races; green-build overlay retained
+
+- Expanded `data/scripts/full_story_flow.md` with pret-style stubs for Route 12 central river bridges / highland approach competitive Nova race and Gym 3 (Celestia Highlands / Solene / Psychic) entry, locked to temple multi-tier stairs on the official pixel map.
+- Overlay strategy unchanged from v11.9 (limited city/route renames + Gen-1 early wilds) so Build GBA stays green.
+- Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk, original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL. Map design fully adapted from official Asterra pixel map.
+
 ## v12.1 — mid-game story expansion (Seabreeze / Maren); green-build overlay retained
 
 - Expanded `data/scripts/full_story_flow.md` with pret-style stubs for Seabreeze City lighthouse competitive Nova race and Gym 2 (Maren / Flying) entry.
