@@ -1,4 +1,4 @@
-# Complete Status — v11.6
+# Complete Status — v11.7
 
 ## Built ROM (vanilla pret/pokefirered + overlay)
 
