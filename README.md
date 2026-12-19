@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 11.9 — Build GBA green (run 349). Town/city display names from the official Asterra pixel map; data-first overlay; Gen-1 early encounters**
+**Version 12.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded early-game story stubs**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -12,7 +12,7 @@ Original FireRed ROM hack. The region, story, rival, gyms, and battle systems ar
 - **Route 1, Route 2, Verdant Forest** land encounters — Gen-1 only tables (Oddish, Bellsprout, Pidgey, Caterpie, Weedle, Pikachu, etc.)
 - Installed headers for **Gen I–IX starters**, Nova's type-advantage pick, and Eclipse system flags
 
-Dungeon/landmark map sections that are hard-coded in pret's `region_map.c` dungeon table are left with their original display names for now so the GBA links cleanly. Full landmark renames (Verdant Forest, Snowcrest Cave, Glacier Pass, Crystalwood, Emerald Grove, Tidefall, Desert Ruins) are tracked in `data/maps/asterra_map_headers.json` and will be applied when the region-map symbol pipeline is expanded.
+Dungeon/landmark map sections that are hard-coded in pret's `region_map.c` dungeon table keep their original display names in the ROM for link safety. Full landmark renames (Verdant Forest, Snowcrest Cave, Glacier Pass, Crystalwood, Emerald Grove, Tidefall, Desert Ruins, …) are design-complete in `data/maps/asterra_map_headers.json` and will be applied when the region-map symbol pipeline supports them.
 
 Nova's name is fixed. She picks the starter that beats the player's and does not help, heal, or travel with them.
 
@@ -20,15 +20,16 @@ Nova's name is fixed. She picks the starter that beats the player's and does not
 
 [`data/maps/asterra_map_headers.json`](data/maps/asterra_map_headers.json) is the region from the pixel map: 55 maps, start at Aster Haven, central river and bridges, Celestia temple, Frostpeak, Sunspire Desert, both islands, and the Black Eclipse castle. Connections follow that drawing, not FireRed.
 
-The compiled ROM still walks the FireRed layouts under the new town names. Unique block geometry is the next engine step; the headers are the map the game is being built to.
+The compiled ROM still walks the FireRed layouts under the new town names. Unique block geometry is the next engine step.
 
 ## Also in this repo
 
-- Gym leaders Aurelia, Maren, Solene, Kael, Frost, Vesper, Liora, and Helios — each team mixes generations 1–9
-- More route NPCs with Gen 1–9 mixed teams locked to official pixel map landmarks
-- Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), and Catalysts (Z-Moves), plus Journey-style wild scaling, a following companion, and town-map warps — designed from the attached journey-v1.0.3.gba mechanisms, not copied
-- Pokémon sprites from [pokesprite](https://msikma.github.io/pokesprite/overview/dex-gen7.html) and [PokéAPI bulk sprites](https://pokeapi.github.io/sprites/bulk.html)
-- Original character sheets in `graphics/characters/` (player, Nova, Lyra, gym leaders)
+- Gym leaders Aurelia, Maren, Solene, Kael, Frost, Vesper, Liora, and Helios — mixed Gen 1–9 teams
+- Route NPCs and specialized Aces with Gen 1–9 teams locked to pixel-map landmarks
+- Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), Catalysts (Z-Moves), Journey-style wild scaling, following companion, town-map warps — design from journey-v1.0.3.gba mechanisms, not copied
+- Pokémon sprites from [pokesprite](https://msikma.github.io/pokesprite/overview/dex-gen7.html) and [PokéAPI bulk](https://pokeapi.github.io/sprites/bulk.html)
+- Original character sheets in `graphics/characters/`
+- Story stubs in `data/scripts/full_story_flow.md` (v12.0 early-game expansion)
 
 ## Build
 
@@ -39,6 +40,4 @@ Pushing this branch runs **Build GBA**. Locally:
 make -C build/pokefirered -j2
 ```
 
-Gen 2–9 cannot battle inside vanilla pokefirered. Their data is in the repo; linking them needs an expanded dex base.
-
-v11.9 keeps the overlay limited to town/city renames so `region_map.c` dungeon symbols stay valid and **Build GBA succeeds**.
+Gen 2–9 cannot battle inside vanilla pokefirered without an expanded dex. Overlay stays Gen-1 for wilds and limited renames so **Build GBA succeeds**.

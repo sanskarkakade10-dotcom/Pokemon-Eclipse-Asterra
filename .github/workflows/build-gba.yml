@@ -30,7 +30,7 @@ jobs:
           ./build.sh
           ./install.sh ../pokefirered
 
-      - name: Apply Asterra overlay (v11.9 data-first, limited renames for symbol safety)
+      - name: Apply Asterra overlay (v12.0 — limited renames for green CI, Gen-1 wilds)
         run: |
           chmod +x tools/apply_asterra_overlay.sh
           ./tools/apply_asterra_overlay.sh

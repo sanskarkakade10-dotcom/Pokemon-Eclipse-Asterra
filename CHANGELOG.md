@@ -1,9 +1,16 @@
 # Changelog
 
+## v12.0 — early-game story expansion; green-build overlay retained
+
+- Expanded `data/scripts/full_story_flow.md` with tighter pret-style stubs for Aster Haven (Lyra intro text, Nova challenge), Route 1 bridge race, and Aurelia (Gym 1) entry.
+- Documented ROM vs design split: built GBA applies town/city renames + Gen-1 early wilds; full landmark display names remain in map headers until region_map.c dungeon symbols can be safely generated or patched.
+- Overlay strategy unchanged from v11.9 (limited renames) so Build GBA stays green.
+- Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk, original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL. Map design fully adapted from official Asterra pixel map.
+
 ## v11.9 — limited display-name renames for green Build GBA
 
-- `tools/apply_asterra_overlay.sh` now renames only city/route sections whose symbols are not hard-coded in `region_map.c`'s dungeon table. Landmark/dungeon display names (Viridian Forest, Mt. Moon, etc.) are left unchanged so the GBA build compiles. Gen-1 wild tables and starter/Eclipse headers still applied.
-- This keeps CI green while the full official pixel-map adaptation continues in headers and design docs. Full landmark renames require either a generated header or a more precise symbol match in a later pass.
-- Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL from journey-v1.0.3.gba. Map remains fully adapted from the official Asterra Region pixel map image in design data.
+- `tools/apply_asterra_overlay.sh` renames only city/route sections whose symbols are not hard-coded in `region_map.c`'s dungeon table. Landmark/dungeon display names left unchanged so the GBA build compiles. Gen-1 wild tables and starter/Eclipse headers still applied.
+- Build GBA succeeded (runs 349–350).
+- Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk, original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL. Map design fully adapted from official Asterra pixel map.
 
 [Previous entries retained.]
