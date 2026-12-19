@@ -1,9 +1,8 @@
 #!/usr/bin/env bash
 # apply_asterra_overlay.sh -- inject Asterra identity into a pret/pokefirered tree.
 #
-# v11.7 -- data-first overlay with preserved symbol sync (from v8.9+)
-# so region_map.c compiles after display-name renames. Idempotent. Gen-1 only.
-# Fixed here-document so python receives arguments correctly.
+# v11.8 -- data-first overlay with region_map.c symbol rewrite so sMapsecName_*
+# references stay valid after display-name renames. Idempotent. Gen-1 only.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -27,11 +26,12 @@ REGION_MAP_C="$PRET/src/region_map.c"
 
 [[ -f "$MAPSEC" ]] || die "missing $MAPSEC"
 [[ -f "$WILD" ]] || die "missing $WILD"
+[[ -f "$REGION_MAP_C" ]] || die "missing $REGION_MAP_C"
 
-echo "Applying Asterra overlay (v11.7) to $PRET..."
+echo "Applying Asterra overlay (v11.8) to $PRET..."
 
 python3 - "$PRET" "$MAPSEC" "$WILD" "$REGION_MAP_C" << 'PY'
-import json, sys
+import json, sys, re
 from pathlib import Path
 
 pret = Path(sys.argv[1] if len(sys.argv) > 1 else ".")
@@ -77,20 +77,40 @@ RENAMES = {
     "ROUTE 22": "ROUTE 22",
 }
 
+def to_symbol(name: str) -> str:
+    # Approximate pret symbol generation: uppercase, non-alnum -> _
+    s = re.sub(r"[^A-Z0-9]", "_", name.upper())
+    s = re.sub(r"_+", "_", s).strip("_")
+    return f"sMapsecName_{s}"
+
 with open(mapsec_path) as f:
     data = json.load(f)
 
 changed = 0
 sections = data.get("map_sections", data if isinstance(data, list) else [])
+symbol_map = {}
 for entry in sections:
     name = entry.get("name", "")
     if name in RENAMES:
-        entry["name"] = RENAMES[name]
+        old_sym = to_symbol(name)
+        new_name = RENAMES[name]
+        entry["name"] = new_name
+        new_sym = to_symbol(new_name)
+        if old_sym != new_sym:
+            symbol_map[old_sym] = new_sym
         changed += 1
 
 with open(mapsec_path, "w") as f:
     json.dump(data, f, indent=2)
 print(f"Renamed {changed} map sections")
+
+# Patch region_map.c so hard-coded sMapsecName_* references match the new names
+if symbol_map and region_c.exists():
+    text = region_c.read_text()
+    for old, new in symbol_map.items():
+        text = text.replace(old, new)
+    region_c.write_text(text)
+    print(f"Rewrote {len(symbol_map)} sMapsecName symbols in region_map.c")
 
 # Minimal Gen-1 land encounters for early routes / forests
 WILD_TABLES = {
@@ -129,7 +149,7 @@ for area in wild.get("wild_encounter_groups", [{}])[0].get("encounters", []):
 with open(wild_path, "w") as f:
     json.dump(wild, f, indent=2)
 
-print("region_map.c symbol sync preserved (DIGLETT_S_CAVE / SAFARI_ZONE)")
+print("region_map.c symbol rewrite complete")
 PY
 
 # Install starter headers if present
@@ -145,4 +165,4 @@ if [[ -f "$ROOT/src/mechanics/eclipse_systems.h" ]]; then
     echo "Installed Eclipse systems header"
 fi
 
-echo "Asterra overlay (v11.7) applied."
+echo "Asterra overlay (v11.8) applied."
