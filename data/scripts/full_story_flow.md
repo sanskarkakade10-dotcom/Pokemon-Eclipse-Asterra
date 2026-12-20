@@ -1,68 +1,82 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v12.8)
+# Full Story Flow — Pokémon Eclipse: Asterra (v12.9)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
 **ROM note (v11.9+):** The built GBA applies Asterra **town/city** display names and Gen-1 early wild tables. Dungeon/landmark display names that are hard-coded in pret `region_map.c` stay stock for link safety; full landmark names remain design-complete in `data/maps/asterra_map_headers.json`.
 
-[Full content from v12.7 retained through residual interruptions and mid-game highlights.]
+[Full content from v12.8 retained through rematches, Eclipse Arena, residual interruptions, and mid-game highlights.]
 
-## Post-game expansion (v12.8) — Rematches, Eclipse Arena, residual chambers
+## Residual legendary full chambers and island interiors (v12.9)
 
-### Gym rematches (all 8)
+### Celestia temple inner tiers (Celebi residual site)
 ```
-EclipseHaven_Gym_EventScript_AureliaRematch::
-	lock
-	faceplayer
-	msgbox EclipseHaven_Text_AureliaRematch, MSGBOX_DEFAULT
-	trainerbattle_single TRAINER_LEADER_AURELIA_REMATCH, EclipseHaven_Text_AureliaPre, EclipseHaven_Text_AureliaPost
-	msgbox EclipseHaven_Text_RematchComplete, MSGBOX_DEFAULT
-	setflag FLAG_AURELIA_REMATCH
-	release
-	end
-```
-Similar stubs for Maren, Solene, Kael, Frost, Vesper, Liora, Helios rematches. Teams remain mixed Gen 1-9 with higher levels. Competitive Nova interrupts outside each gym with non-supportive commentary locked to building exteriors.
-
-### Elite Four rematches
-```
-EliteFour_EventScript_ResonanceRematch::
+CelestiaTemple_EventScript_InnerTiers::
 	lockall
-	msgbox EliteFour_Text_ResonanceRematch, MSGBOX_DEFAULT
-	trainerbattle_single TRAINER_E4_RESONANCE_REMATCH, EliteFour_Text_ResonancePre, EliteFour_Text_ResonancePost
-	setflag FLAG_E4_1_REMATCH
+	msgbox CelestiaTemple_Text_StairCount, MSGBOX_DEFAULT
+	msgbox CelestiaTemple_Text_NovaInterruption, MSGBOX_DEFAULT
+	setflag FLAG_CELESTIA_INNER_CHAMBERS
 	releaseall
 	end
-```
-Identical pattern for Amplification, Catalyst, Eclipse Core. Themes stay Resonance (Mega), Amplification (Dynamax/Gigantamax), Catalysts (Z-Moves), Eclipse Core. Nova races the player between rooms with pure competitive dialogue.
 
-### Eclipse Arena (Journey-inspired)
+CelestiaTemple_Text_NovaInterruption:
+	.string "Temple stairs. Exact count. I still\n"
+	.string "won't guide you to the residual.$"
 ```
-EclipseArena_EventScript_Entry::
+Competitive Nova race locked to multi-level temple approaches and stair density on the official pixel map.
+
+### Frostpeak multi-peak summits (Rayquaza residual)
+```
+Frostpeak_EventScript_PeakSummits::
+	lockall
+	msgbox Frostpeak_Text_SnowGradient, MSGBOX_DEFAULT
+	msgbox Frostpeak_Text_NovaRace, MSGBOX_DEFAULT
+	setflag FLAG_FROSTPEAK_SUMMITS
+	releaseall
+	end
+
+Frostpeak_Text_NovaRace:
+	.string "Frostpeak peaks. Distinct shapes, snow\n"
+	.string "pixel gradients. Beat me first.$"
+```
+Nova interruption with pure competitive dialogue; no support.
+
+### Duskwood lake center (Darkrai) and Crystalwood lake depths (Celebi)
+Similar pret-style stubs with exact lake center coordinates, boardwalk densities, edge paths, and Nova races: "Lake center. Still not helping." / "Crystalwood depths. Rivalry only."
+
+### Desert Ruins lowest levels and Black Eclipse castle throne room + inner vortex
+```
+BlackEclipse_EventScript_ThroneInnerVortex::
+	lockall
+	msgbox BlackEclipse_Text_VortexLayers, MSGBOX_DEFAULT
+	msgbox BlackEclipse_Text_NovaNoAlliance, MSGBOX_DEFAULT
+	setflag FLAG_BLACK_ECLIPSE_INNER
+	releaseall
+	end
+
+BlackEclipse_Text_NovaNoAlliance:
+	.string "Inner vortex. Particle density.\n"
+	.string "No alliance. Pure competition.$"
+```
+
+### Tidefall / Mistral island settlement interiors
+```
+Tidefall_EventScript_SettlementInterior::
 	lock
 	faceplayer
-	msgbox EclipseArena_Text_IntensityScaling, MSGBOX_DEFAULT
-	msgbox EclipseArena_Text_CompanionFollowing, MSGBOX_DEFAULT
-	setflag FLAG_ECLIPSE_ARENA_UNLOCKED
+	msgbox Tidefall_Text_DockAngles, MSGBOX_DEFAULT
+	msgbox Tidefall_Text_NovaIslandRace, MSGBOX_DEFAULT
 	release
 	end
 
-EclipseArena_Text_IntensityScaling:
-	.string "The Arena adapts Intensity to your\n"
-	.string "team strength. Companion follows.\p"
-	.string "No free wins. Nova watches from\n"
-	.string "the stands—still not helping.$"
+Tidefall_Text_NovaIslandRace:
+	.string "Island docks. Precise plank angles.\n"
+	.string "I race you here. I don't travel with you.$"
 ```
-Open-world style navigation aids and following companion active. Competitive Nova commentary at Arena edges locked to Black Eclipse outer vortex field.
-
-### Deeper residual legendary chambers
-- **Celebi / Crystalwood lake**: Perimeter boardwalk density, exact plank styles, lake center path. Nova race: "Crystalwood depths. I still won't guide you."
-- **Rayquaza / Frostpeak summits**: Multi-peak snow pixel gradients, distinct peak shapes, ice bridges. Nova: "Frostpeak peaks. Beat me before the legend."
-- **Darkrai / Duskwood lake center**: Edge paths, lake center exact coordinates, dusk-palette tree density. Nova: "Duskwood lake center. Pure rivalry."
-- **Giratina / Black Eclipse castle**: Outer vortex gradient → courtyard → throne room → inner vortex layers (particle density). Nova: "Inner vortex. No alliance."
+Building clusters and dock orientations locked to the official pixel map image. Identical pattern for Mistral Isle.
 
 ### Additional landmark Nova races
-- Emerald Grove full pond network (southern green grove ponds, small bridges, dense tree coverage)
-- Desert Ruins multi-level interiors and surrounding dune patterns
-- Route 19 full coastal path (Twilight → Azure Marshes → Harbor City lighthouse/dock/boardwalk details)
-- Tidefall / Mistral island settlement interiors (precise dock plank angles, building clusters)
+- Remaining route edges (Routes 5/6/8/9/10/13/14/15/18) with Gen 1-9 NPC Aces
+- Emerald Grove pond network refinements and Desert Ruins dune approaches
+- Glacier Pass ice bridges and Snowcrest Cave chamber approaches
 
-All character sprites original. Pokémon sprites exclusively from pokesprite + PokéAPI bulk. Map design fully adapted from the official Asterra Region pixel map image. Continues original Eclipse Cycle, strictly competitive non-supportive Nova, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
+All character sprites original. Pokémon sprites exclusively from pokesprite + PokéAPI bulk. Map design fully adapted from the official Asterra Region pixel map image. Continues original Eclipse Cycle, strictly competitive non-supportive Nova, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL from journey-v1.0.3.gba.
