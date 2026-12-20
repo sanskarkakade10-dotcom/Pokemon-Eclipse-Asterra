@@ -1,5 +1,11 @@
 # Changelog
 
+## v12.5 — Gym 6 expansion (Stormpeak / Vesper Electric); mountain cluster Nova races; green-build overlay retained
+
+- Expanded `data/scripts/full_story_flow.md` with pret-style stubs for Stormpeak City mountain building clusters competitive Nova race and Gym 6 (Vesper / Electric) entry, locked to city clusters and high approaches on the official pixel map.
+- Overlay strategy unchanged from v11.9 (limited city/route renames + Gen-1 early wilds) so Build GBA stays green.
+- Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk, original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL. Map design fully adapted from official Asterra pixel map.
+
 ## v12.4 — Gym 5 expansion (Iceveil / Frost Ice); snow foothills Nova races; green-build overlay retained
 
 - Expanded `data/scripts/full_story_flow.md` with pret-style stubs for Iceveil Town snow-adjacent homes / Frostpeak foothills competitive Nova race and Gym 5 (Frost / Ice) entry, locked to snow density, peak shapes, and home clusters on the official pixel map.

@@ -1,4 +1,4 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v12.4)
+# Full Story Flow — Pokémon Eclipse: Asterra (v12.5)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
@@ -197,15 +197,51 @@ Iceveil_Text_FrostChallenge:
 ```
 Competitive Nova race near Iceveil Town snow-adjacent homes and Frostpeak foothills approaches (Route 15 / Glacier Pass edges). Gym 5 with Ice-type team (Frost). Wilds and trainers locked to snow density, peak shapes, and home clusters on the official pixel map.
 
-## Gyms 6–8 (map-locked)
-- **Stormpeak City / Vesper (Electric)** — mountain city clusters
+## Stormpeak City → Gym 6 / Vesper (Electric)
+```
+Stormpeak_EventScript_NovaRaceMountainClusters::
+	lockall
+	msgbox Stormpeak_Text_NovaCompetitiveClusters, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_NOVA_7, Stormpeak_Text_NovaPre, Stormpeak_Text_NovaPost
+	msgbox Stormpeak_Text_NovaLeavesNoHelp, MSGBOX_DEFAULT
+	setflag FLAG_NOVA_7_DEFEATED
+	releaseall
+	end
+
+Stormpeak_Gym_EventScript_Vesper::
+	lock
+	faceplayer
+	msgbox Stormpeak_Text_VesperChallenge, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_LEADER_VESPER, Stormpeak_Text_VesperPre, Stormpeak_Text_VesperPost
+	msgbox Stormpeak_Text_BadgeReceived, MSGBOX_DEFAULT
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_DEFEATED_VESPER
+	release
+	end
+
+Stormpeak_Text_NovaCompetitiveClusters:
+	.string "NOVA: The mountain city clusters\n"
+	.string "and high paths won't hold me back.\p"
+	.string "I train harder. Beat me or fall\n"
+	.string "behind. No support from me.$"
+
+Stormpeak_Text_VesperChallenge:
+	.string "VESPER: Electricity surges with the\n"
+	.string "Eclipse Cycle. My team mixes Gen 1-9.\p"
+	.string "Prove your power among these\n"
+	.string "mountain building clusters.$"
+```
+Competitive Nova race among Stormpeak City mountain building clusters and high approaches (near Route 13 / Route 15 edges). Gym 6 with Electric-type team (Vesper). Wilds and trainers locked to city cluster layouts and mountain pixel-map details.
+
+## Gyms 7–8 (map-locked)
 - **Twilight Town / Liora (Dark)** — dusk-palette buildings, lighthouse
 - **Aurora City / Helios (Fire)** — forest-adjacent warm roofs
 
 Each gym has interior competitive Nova race stubs locked to building exteriors on the official pixel map.
 
-## Mid-game highlights (v12.4)
-- **Gym 5 expansion**: Full pret-style stubs for Iceveil snow homes / Frostpeak foothills race and Frost gym entry, locked to snow-adjacent homes and peak approaches on the official pixel map.
+## Mid-game highlights (v12.5)
+- **Gym 6 expansion**: Full pret-style stubs for Stormpeak mountain clusters race and Vesper gym entry, locked to city building clusters on the official pixel map.
+- **Gym 5 expansion**: Full pret-style stubs for Iceveil snow homes / Frostpeak foothills race and Frost gym entry.
 - **Gym 4 expansion**: Full pret-style stubs for Harbor docks / industrial race and Kael gym entry.
 - **Gym 3 expansion**: Full pret-style stubs for Route 12 bridge/highland race and Solene gym entry.
 - **Gym 2 expansion**: Full pret-style stubs for Seabreeze lighthouse race and Maren gym entry.
@@ -215,7 +251,7 @@ Each gym has interior competitive Nova race stubs locked to building exteriors o
 - **Route edges**: Coastal, desert, forest, mountain, and marsh paths with bridge styles and boardwalk densities matching the pixel map.
 
 ## Additional competitive Nova races
-Retained from v11.x / v12.0–v12.3: residual chambers, island docks, Emerald Grove ponds, Route 19 coastal path, Routes 5–10 / 14 edges, all gym interiors.
+Retained from v11.x / v12.0–v12.4: residual chambers, island docks, Emerald Grove ponds, Route 19 coastal path, Routes 5–10 / 14 edges, all gym interiors.
 
 ## Endgame — Elite Four & Champion Nova
 ```
