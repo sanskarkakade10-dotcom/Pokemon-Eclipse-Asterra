@@ -1,4 +1,4 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v12.6)
+# Full Story Flow — Pokémon Eclipse: Asterra (v12.7)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
@@ -307,72 +307,136 @@ Competitive Nova race on Aurora City forest-adjacent warm roof paths and Route 1
 
 Each gym has interior competitive Nova race stubs locked to building exteriors on the official pixel map.
 
-## Mid-game highlights (v12.6)
-- **Gyms 7–8 expansion**: Full pret-style stubs for Twilight dusk buildings / Liora and Aurora warm roofs / Helios.
-- **Gym 6 expansion**: Full pret-style stubs for Stormpeak mountain clusters race and Vesper gym entry, locked to city building clusters on the official pixel map.
-- **Gym 5 expansion**: Full pret-style stubs for Iceveil snow homes / Frostpeak foothills race and Frost gym entry.
-- **Gym 4 expansion**: Full pret-style stubs for Harbor docks / industrial race and Kael gym entry.
-- **Gym 3 expansion**: Full pret-style stubs for Route 12 bridge/highland race and Solene gym entry.
-- **Gym 2 expansion**: Full pret-style stubs for Seabreeze lighthouse race and Maren gym entry.
-- **All 8 gym interiors**: Competitive Nova races inside gym buildings locked to exterior styles on the official pixel map.
-- **Residual legendary site full chambers**: Celestia temple inner tiers (stair counts), Frostpeak multi-peak summits (snow gradients), Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest levels, Black Eclipse castle throne room + inner vortex.
-- **Island settlement interiors**: Tidefall and Mistral docks with plank angles, building clusters.
-- **Route edges**: Coastal, desert, forest, mountain, and marsh paths with bridge styles and boardwalk densities matching the pixel map.
-
-## Additional competitive Nova races
-Retained from v11.x / v12.0–v12.4: residual chambers, island docks, Emerald Grove ponds, Route 19 coastal path, Routes 5–10 / 14 edges, all gym interiors.
-
 ## Endgame — Elite Four & Champion Nova
 ```
 EliteFour_EventScript_Resonance::
+	lockall
 	msgbox EliteFour_Text_ResonanceTheme, MSGBOX_DEFAULT
 	trainerbattle_single TRAINER_E4_RESONANCE, EliteFour_Text_ResonancePre, EliteFour_Text_ResonancePost
+	msgbox EliteFour_Text_ResonanceLeaves, MSGBOX_DEFAULT
 	setflag FLAG_E4_1_DEFEATED
+	releaseall
 	end
 
 EliteFour_EventScript_Amplification::
+	lockall
 	msgbox EliteFour_Text_AmplificationTheme, MSGBOX_DEFAULT
 	trainerbattle_single TRAINER_E4_AMPLIFICATION, EliteFour_Text_AmplificationPre, EliteFour_Text_AmplificationPost
+	msgbox EliteFour_Text_AmplificationLeaves, MSGBOX_DEFAULT
 	setflag FLAG_E4_2_DEFEATED
+	releaseall
 	end
 
 EliteFour_EventScript_Catalyst::
+	lockall
 	msgbox EliteFour_Text_CatalystTheme, MSGBOX_DEFAULT
 	trainerbattle_single TRAINER_E4_CATALYST, EliteFour_Text_CatalystPre, EliteFour_Text_CatalystPost
+	msgbox EliteFour_Text_CatalystLeaves, MSGBOX_DEFAULT
 	setflag FLAG_E4_3_DEFEATED
+	releaseall
 	end
 
 EliteFour_EventScript_EclipseCore::
+	lockall
 	msgbox EliteFour_Text_EclipseCoreTheme, MSGBOX_DEFAULT
 	trainerbattle_single TRAINER_E4_ECLIPSE_CORE, EliteFour_Text_EclipseCorePre, EliteFour_Text_EclipseCorePost
+	msgbox EliteFour_Text_EclipseCoreLeaves, MSGBOX_DEFAULT
 	setflag FLAG_E4_4_DEFEATED
+	releaseall
 	end
 
 Champion_EventScript_NovaFinal::
+	lockall
 	msgbox Champion_Text_NovaCompetitiveFinal, MSGBOX_DEFAULT
 	trainerbattle_single TRAINER_NOVA_CHAMPION, Champion_Text_NovaPre, Champion_Text_NovaPost
 	msgbox Champion_Text_NovaLeavesNoSupport, MSGBOX_DEFAULT
 	setflag FLAG_NOVA_CHAMPION_DEFEATED
+	releaseall
 	end
+
+EliteFour_Text_ResonanceTheme:
+	.string "The Resonance of the Eclipse Cycle\n"
+	.string "tests Mega bonds. No mercy here.$"
+
+EliteFour_Text_AmplificationTheme:
+	.string "Amplification surges Dynamax power.\n"
+	.string "Prove your scale against mine.$"
+
+EliteFour_Text_CatalystTheme:
+	.string "Catalysts unlock Z-Moves.\n"
+	.string "Only the focused endure.$"
+
+EliteFour_Text_EclipseCoreTheme:
+	.string "The Eclipse Core binds all systems.\n"
+	.string "Face the full cycle or fall.$"
+
+Champion_Text_NovaCompetitiveFinal:
+	.string "NOVA: You reached the end.\n"
+	.string "I still won't support you.\p"
+	.string "Beat the Champion or the Cycle\n"
+	.string "ends without you. Pure rivalry.$"
 ```
+Competitive Nova as Champion. Elite Four themes locked to Eclipse Resonance (Mega), Amplification (Dynamax/Gigantamax), Catalysts (Z-Moves), and Eclipse Core. Teams mix Gen 1-9. Events locked to Black Eclipse Zone castle approach and League structure on the official pixel map.
 
 ## Black Eclipse Zone & Umbra
 ```
 BlackEclipse_EventScript_UmbraApproach::
+	lockall
 	msgbox BlackEclipse_Text_UmbraCompetitive, MSGBOX_DEFAULT
 	trainerbattle_single TRAINER_UMBRA, BlackEclipse_Text_UmbraPre, BlackEclipse_Text_UmbraPost
 	msgbox BlackEclipse_Text_EclipseCycleEnds, MSGBOX_DEFAULT
 	setflag FLAG_UMBRA_DEFEATED
+	releaseall
 	end
-```
 
-## Post-game
-Residual legendary encounters locked to landmarks:
-- Celebi — Crystalwood Forest lake (Nova competitive commentary on perimeter)
-- Rayquaza — Frostpeak peaks (Nova interruption on multi-peak approaches)
-- Darkrai — Duskwood lake (Nova on edge paths)
-- Giratina — Black Eclipse purple vortex / castle (outer field through throne room)
+BlackEclipse_Text_UmbraCompetitive:
+	.string "UMBRA: The purple vortex and castle\n"
+	.string "are mine. Nova races ahead still.\p"
+	.string "No alliance. Face the Cycle's end\n"
+	.string "alone or not at all.$"
+```
+Competitive approach through outer vortex field to inner castle courtyard and throne room. Nova interrupts residual sites with competitive commentary. Umbra confrontation locked to purple gradient and castle details on the official pixel map.
+
+## Post-game residual legendary interruptions
+```
+Residual_EventScript_CelebiNovaInterrupt::
+	lockall
+	msgbox Residual_Text_NovaCelebi, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_NOVA_POST_CELEBI, Residual_Text_NovaPre, Residual_Text_NovaPost
+	setflag FLAG_NOVA_CELEBI_INTERRUPT
+	releaseall
+	end
+
+Residual_EventScript_RayquazaNovaInterrupt::
+	lockall
+	msgbox Residual_Text_NovaRayquaza, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_NOVA_POST_RAYQUAZA, Residual_Text_NovaPre, Residual_Text_NovaPost
+	setflag FLAG_NOVA_RAYQUAZA_INTERRUPT
+	releaseall
+	end
+
+Residual_Text_NovaCelebi:
+	.string "NOVA: Crystalwood lake perimeter.\n"
+	.string "I race you here too. No help.$"
+
+Residual_Text_NovaRayquaza:
+	.string "NOVA: Frostpeak multi-peak snow.\n"
+	.string "Beat me before the legend. Rivalry only.$"
+```
+Residual legendary encounters with competitive Nova interruptions:
+- Celebi — Crystalwood Forest lake (perimeter paths, boardwalk density)
+- Rayquaza — Frostpeak peaks (multi-peak approaches, snow gradients)
+- Darkrai — Duskwood lake (edge paths, lake center)
+- Giratina — Black Eclipse purple vortex / castle (outer field through throne room + inner vortex layers)
 
 Gym rematches, Elite Four rematches, Eclipse Arena (Journey-inspired Intensity scaling and companion following). Specialized Gen 1–9 Ace NPCs on residual sites, islands, routes.
+
+## Mid-game highlights (v12.7)
+- **Endgame expansion**: Detailed pret-style stubs for all four Elite Four (Resonance/Amplification/Catalyst/Eclipse Core) and Champion Nova final.
+- **Black Eclipse / Umbra**: Competitive approach and confrontation stubs locked to vortex gradient and castle.
+- **Residual interruptions**: Expanded Nova competitive races at all four residual legendary sites.
+- **Gyms 1–8**: Retained full pret-style stubs and Nova races from v12.0–v12.6.
+- **Island settlement interiors**: Tidefall and Mistral docks with plank angles, building clusters.
+- **Route edges**: Coastal, desert, forest, mountain, and marsh paths with bridge styles and boardwalk densities matching the pixel map.
 
 All character sprites original. Pokémon sprites exclusively from pokesprite + PokéAPI bulk. Map design fully adapted from the official Asterra Region pixel map image.
