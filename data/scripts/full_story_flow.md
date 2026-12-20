@@ -1,4 +1,4 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v12.5)
+# Full Story Flow — Pokémon Eclipse: Asterra (v12.6)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
@@ -233,13 +233,82 @@ Stormpeak_Text_VesperChallenge:
 ```
 Competitive Nova race among Stormpeak City mountain building clusters and high approaches (near Route 13 / Route 15 edges). Gym 6 with Electric-type team (Vesper). Wilds and trainers locked to city cluster layouts and mountain pixel-map details.
 
-## Gyms 7–8 (map-locked)
-- **Twilight Town / Liora (Dark)** — dusk-palette buildings, lighthouse
-- **Aurora City / Helios (Fire)** — forest-adjacent warm roofs
+## Twilight Town → Gym 7 / Liora (Dark)
+```
+Twilight_EventScript_NovaRaceDuskBuildings::
+	lockall
+	msgbox Twilight_Text_NovaCompetitiveDusk, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_NOVA_8, Twilight_Text_NovaPre, Twilight_Text_NovaPost
+	msgbox Twilight_Text_NovaLeavesNoHelp, MSGBOX_DEFAULT
+	setflag FLAG_NOVA_8_DEFEATED
+	releaseall
+	end
+
+Twilight_Gym_EventScript_Liora::
+	lock
+	faceplayer
+	msgbox Twilight_Text_LioraChallenge, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_LEADER_LIORA, Twilight_Text_LioraPre, Twilight_Text_LioraPost
+	msgbox Twilight_Text_BadgeReceived, MSGBOX_DEFAULT
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_DEFEATED_LIORA
+	release
+	end
+
+Twilight_Text_NovaCompetitiveDusk:
+	.string "NOVA: The dusk palette and lighthouse\n"
+	.string "won't dim my training. I push harder.\p"
+	.string "Beat me here or stay in the shadows.\n"
+	.string "No help from me—only rivalry.$"
+
+Twilight_Text_LioraChallenge:
+	.string "LIORA: Darkness deepens with the\n"
+	.string "Eclipse Cycle. My team mixes Gen 1-9.\p"
+	.string "Prove your light among these\n"
+	.string "dusk-palette buildings and paths.$"
+```
+Competitive Nova race among Twilight Town dusk-palette building orientations, lighthouse approaches, and Route 18/19 edges. Gym 7 with Dark-type team (Liora). Wilds and trainers locked to building roof colors, tree densities, and lighthouse placement on the official pixel map.
+
+## Aurora City → Gym 8 / Helios (Fire)
+```
+Aurora_EventScript_NovaRaceWarmRoofs::
+	lockall
+	msgbox Aurora_Text_NovaCompetitiveWarm, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_NOVA_9, Aurora_Text_NovaPre, Aurora_Text_NovaPost
+	msgbox Aurora_Text_NovaLeavesNoHelp, MSGBOX_DEFAULT
+	setflag FLAG_NOVA_9_DEFEATED
+	releaseall
+	end
+
+Aurora_Gym_EventScript_Helios::
+	lock
+	faceplayer
+	msgbox Aurora_Text_HeliosChallenge, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_LEADER_HELIOS, Aurora_Text_HeliosPre, Aurora_Text_HeliosPost
+	msgbox Aurora_Text_BadgeReceived, MSGBOX_DEFAULT
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_DEFEATED_HELIOS
+	release
+	end
+
+Aurora_Text_NovaCompetitiveWarm:
+	.string "NOVA: The forest-adjacent warm roofs\n"
+	.string "and paths won't slow me. I train more.\p"
+	.string "Beat me or remain behind. No support,\n"
+	.string "only pure competition.$"
+
+Aurora_Text_HeliosChallenge:
+	.string "HELIOS: Fire burns brighter with the\n"
+	.string "Eclipse Cycle. My team mixes Gen 1-9.\p"
+	.string "Show your resolve among these\n"
+	.string "warm roof clusters and forest edges.$"
+```
+Competitive Nova race on Aurora City forest-adjacent warm roof paths and Route 14 approaches. Gym 8 with Fire-type team (Helios). Wilds and trainers locked to building styles, roof color clusters, and forest density on the official pixel map.
 
 Each gym has interior competitive Nova race stubs locked to building exteriors on the official pixel map.
 
-## Mid-game highlights (v12.5)
+## Mid-game highlights (v12.6)
+- **Gyms 7–8 expansion**: Full pret-style stubs for Twilight dusk buildings / Liora and Aurora warm roofs / Helios.
 - **Gym 6 expansion**: Full pret-style stubs for Stormpeak mountain clusters race and Vesper gym entry, locked to city building clusters on the official pixel map.
 - **Gym 5 expansion**: Full pret-style stubs for Iceveil snow homes / Frostpeak foothills race and Frost gym entry.
 - **Gym 4 expansion**: Full pret-style stubs for Harbor docks / industrial race and Kael gym entry.
