@@ -1,12 +1,12 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v13.0)
+# Full Story Flow — Pokémon Eclipse: Asterra (v13.1)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
 **ROM note (v11.9+):** The built GBA applies Asterra **town/city** display names and Gen-1 early wild tables. Dungeon/landmark display names that are hard-coded in pret `region_map.c` stay stock for link safety; full landmark names remain design-complete in `data/maps/asterra_map_headers.json`.
 
-[Full content from v12.9 retained through residual chambers, island interiors, rematches, Eclipse Arena, and mid-game highlights.]
+[Full content from v13.0 retained through residual chambers, island interiors, rematches, Eclipse Arena, and mid-game highlights.]
 
-## Residual legendary full chambers, island interiors, and specialized NPCs (v13.0)
+## Residual legendary full chambers, island interiors, specialized NPCs, and remaining landmarks (v13.1)
 
 ### Celestia temple inner tiers — refined (Celebi residual site)
 ```
@@ -86,11 +86,13 @@ Building clusters, dock orientations, and lighthouse placements locked to the of
 
 All teams use Gen 1-9 species. Competitive Nova races interrupt residual legendary encounters at exact landmarks.
 
-### Additional landmark Nova races
+### Additional landmark Nova races (v13.1 refinements)
 - Remaining route edges (Routes 5/6/8/9/10/13/14/15/18) with Gen 1-9 NPC Aces
 - Emerald Grove full pond network refinements and Desert Ruins multi-level dune approaches
 - Glacier Pass ice bridges and Snowcrest Cave full multi-chamber depths
 - Route 19 full coastal path (Twilight → Azure Marshes → Harbor) with lighthouse/dock/boardwalk details
 - Gym interior rematches with Journey-inspired Intensity scaling
+- Route 12 central river bridges with exact plank styles and river conduit positions
+- Celestia Highlands temple multi-level approaches with stair counts matching pixel art
 
 All character sprites original. Pokémon sprites exclusively from pokesprite + PokéAPI bulk. Map design fully adapted from the official Asterra Region pixel map image. Continues original Eclipse Cycle, strictly competitive non-supportive Nova, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL from journey-v1.0.3.gba.
