@@ -1286,6 +1286,251 @@
           "generation": 1
         }
       ]
+    },
+    {
+      "id": "CELESTIA_FAIRY_ACE",
+      "location": "Celestia Highlands temple stairs",
+      "class": "Ace Trainer",
+      "name": "Lumina",
+      "sprite_id": "npc_ace_lumina",
+      "team": [
+        {
+          "species": "Gardevoir",
+          "level": 42,
+          "moves": [
+            "Moonblast",
+            "Psychic",
+            "Calm Mind",
+            "Shadow Ball"
+          ]
+        },
+        {
+          "species": "Sylveon",
+          "level": 43,
+          "moves": [
+            "Hyper Voice",
+            "Draining Kiss",
+            "Calm Mind",
+            "Quick Attack"
+          ]
+        },
+        {
+          "species": "Primarina",
+          "level": 41,
+          "moves": [
+            "Moonblast",
+            "Hydro Pump",
+            "Ice Beam",
+            "Encore"
+          ]
+        },
+        {
+          "species": "Togekiss",
+          "level": 42,
+          "moves": [
+            "Air Slash",
+            "Moonblast",
+            "Aura Sphere",
+            "Roost"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DUSKWOOD_GHOST_ACE",
+      "location": "Duskwood lake edge",
+      "class": "Ace Trainer",
+      "name": "Shade",
+      "sprite_id": "npc_ace_shade",
+      "team": [
+        {
+          "species": "Gengar",
+          "level": 45,
+          "moves": [
+            "Shadow Ball",
+            "Sludge Bomb",
+            "Thunderbolt",
+            "Destiny Bond"
+          ]
+        },
+        {
+          "species": "Mimikyu",
+          "level": 44,
+          "moves": [
+            "Play Rough",
+            "Shadow Sneak",
+            "Swords Dance",
+            "Shadow Claw"
+          ]
+        },
+        {
+          "species": "Polteageist",
+          "level": 43,
+          "moves": [
+            "Shadow Ball",
+            "Giga Drain",
+            "Shell Smash",
+            "Stored Power"
+          ]
+        },
+        {
+          "species": "Banette",
+          "level": 42,
+          "moves": [
+            "Shadow Claw",
+            "Will-O-Wisp",
+            "Thunderbolt",
+            "Knock Off"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "VORTEX_DRAGON_ACE",
+      "location": "Black Eclipse outer vortex edge",
+      "class": "Ace Trainer",
+      "name": "Draco",
+      "sprite_id": "npc_ace_draco",
+      "team": [
+        {
+          "species": "Dragonite",
+          "level": 48,
+          "moves": [
+            "Outrage",
+            "Earthquake",
+            "Extreme Speed",
+            "Dragon Dance"
+          ]
+        },
+        {
+          "species": "Garchomp",
+          "level": 49,
+          "moves": [
+            "Earthquake",
+            "Outrage",
+            "Stone Edge",
+            "Swords Dance"
+          ]
+        },
+        {
+          "species": "Dragapult",
+          "level": 47,
+          "moves": [
+            "Dragon Darts",
+            "Shadow Ball",
+            "U-turn",
+            "Flamethrower"
+          ]
+        },
+        {
+          "species": "Salamence",
+          "level": 48,
+          "moves": [
+            "Outrage",
+            "Earthquake",
+            "Fire Blast",
+            "Dragon Dance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "VERDANT_BUG_ACE",
+      "location": "Verdant Forest lake boardwalks",
+      "class": "Ace Trainer",
+      "name": "Beetle",
+      "sprite_id": "npc_ace_beetle",
+      "team": [
+        {
+          "species": "Scizor",
+          "level": 38,
+          "moves": [
+            "Bullet Punch",
+            "U-turn",
+            "Swords Dance",
+            "Roost"
+          ]
+        },
+        {
+          "species": "Volcarona",
+          "level": 39,
+          "moves": [
+            "Quiver Dance",
+            "Fiery Dance",
+            "Bug Buzz",
+            "Giga Drain"
+          ]
+        },
+        {
+          "species": "Lokix",
+          "level": 37,
+          "moves": [
+            "First Impression",
+            "U-turn",
+            "Knock Off",
+            "Sucker Punch"
+          ]
+        },
+        {
+          "species": "Heracross",
+          "level": 38,
+          "moves": [
+            "Close Combat",
+            "Megahorn",
+            "Earthquake",
+            "Swords Dance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DESERT_ROCK_ACE",
+      "location": "Desert Ruins multi-level approaches",
+      "class": "Ace Trainer",
+      "name": "Granite",
+      "sprite_id": "npc_ace_granite",
+      "team": [
+        {
+          "species": "Tyranitar",
+          "level": 46,
+          "moves": [
+            "Stone Edge",
+            "Earthquake",
+            "Crunch",
+            "Dragon Dance"
+          ]
+        },
+        {
+          "species": "Lycanroc",
+          "level": 45,
+          "moves": [
+            "Stone Edge",
+            "Accelerock",
+            "Swords Dance",
+            "Crunch"
+          ]
+        },
+        {
+          "species": "Garganacl",
+          "level": 44,
+          "moves": [
+            "Salt Cure",
+            "Earthquake",
+            "Stone Edge",
+            "Recover"
+          ]
+        },
+        {
+          "species": "Rhyperior",
+          "level": 45,
+          "moves": [
+            "Earthquake",
+            "Stone Edge",
+            "Rock Polish",
+            "Megahorn"
+          ]
+        }
+      ]
     }
   ]
 }

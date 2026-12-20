@@ -1,6 +1,6 @@
 # Development Roadmap
 
-## v13.2 — Deeper residual chambers, island interiors, specialized Gen 1-9 NPCs, remaining landmark Nova races; green-build overlay retained
+## v13.3 — Deeper residual chambers, island interiors, specialized Gen 1-9 NPCs, remaining landmark Nova races; green-build overlay retained
 
 **Status: current**
 
@@ -8,7 +8,7 @@
 - Overlay remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v13.2 production track
+## Post-v13.3 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species

@@ -97,3 +97,53 @@ All teams use Gen 1-9 species. Competitive Nova races interrupt residual legenda
 - Additional expansions for Tidefall/Mistral dock angles and Black Eclipse vortex gradient transitions
 
 All character sprites original. Pokémon sprites exclusively from pokesprite + PokéAPI bulk. Map design fully adapted from the official Asterra Region pixel map image. Continues original Eclipse Cycle, strictly competitive non-supportive Nova, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL from journey-v1.0.3.gba.
+
+## Additional route edges, gym interior races, and specialized Gen 1-9 NPCs (v13.3)
+
+### Route 5 southern coastal desert edge — competitive Nova race
+```
+Route5_EventScript_DesertEdgeNovaV13::
+	lockall
+	msgbox Route5_Text_CoastalDesertEdge, MSGBOX_DEFAULT
+	msgbox Route5_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_ROUTE5_NOVA_RACE
+	releaseall
+	end
+
+Route5_Text_NovaCompetitiveOnly:
+	.string "Southern desert edge. Dunes meet the coast.\n"
+	.string "I race you. Nothing more. Beat me or lose.$"
+```
+Locked to Sunspire Desert western approaches and small coastal islets visible on the official pixel map.
+
+### Emerald Grove pond network refinements
+Pret-style stubs for southern ponds, small wooden bridges, dense tree coverage. Nova: "Grove ponds. Still not your ally."
+
+### Gym interiors — competitive Nova races (all 8)
+Expanded stubs inside each Gym building (exteriors match pixel map building styles/roof colors):
+- Aurelia (Eclipse Haven, Grass/Poison mix Gen 1-9)
+- Maren (Seabreeze, Flying)
+- Solene (Celestia, Psychic)
+- Kael (Harbor, Steel)
+- Frost (Iceveil, Ice)
+- Vesper (Stormpeak, Electric)
+- Liora (Twilight, Dark)
+- Helios (Aurora, Fire)
+
+Each includes Nova interruption: "Inside the Gym. Rivalry continues. No tips."
+
+### Specialized Gen 1-9 NPC Aces (new)
+- Fairy Ace near Celestia Highlands temple stairs (Gardevoir, Sylveon, Primarina, etc.)
+- Ghost Ace near Duskwood lake (Gengar, Mimikyu, Polteageist)
+- Dragon Ace near Black Eclipse vortex edge (Dragonite, Garchomp, Dragapult)
+- Bug Ace in Verdant Forest (Scizor, Volcarona, Lokix)
+- Rock Ace near Desert Ruins (Tyranitar, Lycanroc, Garganacl)
+
+All teams mix Gen 1-9; levels scaled to area; strictly independent of the player.
+
+### Residual legendary interruptions — refined
+Additional competitive Nova commentary at exact landmarks: "Celestia stairs. Exact count. I won't count them for you." "Frostpeak snow gradients. Race first."
+
+Journey-inspired QoL notes deepened: Intensity scaling near all residual sites and gyms; companion following on island docks and forest boardwalks.
+
+Continues original Eclipse Cycle story. Map fully adapted from provided official Asterra Region pixel map image. Pokémon sprites via pokesprite + PokéAPI bulk. Original character sprites required.
