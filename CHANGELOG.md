@@ -1,14 +1,14 @@
-## v12.7 — Elite Four, Champion Nova, Umbra, and residual legendary interruptions; green-build overlay retained
+## v12.8 — Post-game rematches, Eclipse Arena, residual chambers, landmark Nova races; green-build overlay retained
 
-- Expanded `data/scripts/full_story_flow.md` with detailed pret-style stubs for all four Elite Four (Resonance / Amplification / Catalyst / Eclipse Core), Champion Nova final battle, Black Eclipse Zone approach and Umbra confrontation, and competitive Nova interruptions at residual legendary sites (Celebi, Rayquaza, Darkrai, Giratina).
+- Expanded `data/scripts/full_story_flow.md` with detailed pret-style stubs for all eight Gym rematches, Elite Four rematches, Eclipse Arena (Journey-inspired Intensity scaling + companion following), deeper residual legendary site chambers (exact stair counts, snow pixel gradients, vortex layers, dock plank angles), and additional competitive Nova races on Emerald Grove pond network, Desert Ruins multi-level interiors, Route 19 full coastal path, and island settlement interiors.
 - Overlay strategy unchanged from v11.9 (limited city/route renames + Gen-1 early wilds) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk, original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL. Map design fully adapted from official Asterra pixel map.
 
 # Changelog
 
-## v12.6 — Gyms 7–8 expansion (Twilight / Liora Dark, Aurora / Helios Fire); dusk and warm-roof Nova races; green-build overlay retained
+## v12.7 — Elite Four, Champion Nova, Umbra, and residual legendary interruptions; green-build overlay retained
 
-- Expanded `data/scripts/full_story_flow.md` with pret-style stubs for Twilight Town dusk-palette buildings / lighthouse competitive Nova race and Gym 7 (Liora / Dark) entry, plus Aurora City forest-adjacent warm roofs / Route 14 competitive Nova race and Gym 8 (Helios / Fire) entry, locked to official pixel map building styles, roof colors, and densities.
+- Expanded `data/scripts/full_story_flow.md` with detailed pret-style stubs for all four Elite Four (Resonance / Amplification / Catalyst / Eclipse Core), Champion Nova final battle, Black Eclipse Zone approach and Umbra confrontation, and competitive Nova interruptions at residual legendary sites (Celebi, Rayquaza, Darkrai, Giratina).
 - Overlay strategy unchanged from v11.9 (limited city/route renames + Gen-1 early wilds) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk, original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL. Map design fully adapted from official Asterra pixel map.
 
