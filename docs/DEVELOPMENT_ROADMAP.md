@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v13.4 — Route 1 bridge refinements, residual chamber details, additional specialized Gen 1-9 NPCs, Journey QoL deepening; green-build overlay retained
+## v13.5 — Route 12/17 refinements, island dock details, residual chamber expansions, additional specialized Gen 1-9 NPCs, Journey QoL deepening; green-build overlay retained
 
 **Status: current**
 
-- Expanded full_story_flow.md with refined pret-style stubs for Route 1 central river bridges (exact positions, plank styles), ultra-precise residual legendary chamber details, additional specialized Gen 1-9 NPC Aces, and deepened Journey-inspired QoL notes.
-- Overlay remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Expanded full_story_flow.md with refined pret-style stubs for Route 12 highland approach, Route 17 temple multi-level, island dock interiors, further residual chamber refinements, additional specialized Gen 1-9 NPC Aces, and deepened Journey-inspired QoL notes.
+- Overlay version comment bumped to v13.5; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v13.4 production track
+## Post-v13.5 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
