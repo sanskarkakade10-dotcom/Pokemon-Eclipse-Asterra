@@ -1,49 +1,57 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v13.4)
+# Full Story Flow — Pokémon Eclipse: Asterra (v13.5)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
 **ROM note (v11.9+):** The built GBA applies Asterra **town/city** display names and Gen-1 early wild tables. Dungeon/landmark display names that are hard-coded in pret `region_map.c` stay stock for link safety; full landmark names remain design-complete in `data/maps/asterra_map_headers.json`.
 
-[Full content from v13.3 retained through residual chambers, island interiors, rematches, Eclipse Arena, mid-game highlights, Route 5 edges, gym interiors, and specialized Aces.]
+[Full content from v13.4 retained through Route 1 bridges, residual chambers, island interiors, rematches, Eclipse Arena, mid-game highlights, Route 5 edges, gym interiors, and specialized Aces.]
 
-## Route 1 central river bridges and residual refinements (v13.4)
+## Route 12 / Route 17 refinements and residual expansions (v13.5)
 
-### Route 1 — central river bridges competitive Nova race
+### Route 12 — central river bridges and highland approach competitive Nova race
 ```
-Route1_EventScript_CentralBridgesV13_4::
+Route12_EventScript_HighlandApproachV13_5::
 	lockall
-	msgbox Route1_Text_BridgePlankStyles, MSGBOX_DEFAULT
-	msgbox Route1_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_ROUTE1_BRIDGE_RACE
+	msgbox Route12_Text_BridgeToTempleStairs, MSGBOX_DEFAULT
+	msgbox Route12_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_ROUTE12_HIGHLAND_RACE
 	releaseall
 	end
 
-Route1_Text_NovaCompetitiveOnly:
-	.string "Central river bridges. Wooden and stone\n"
-	.string "planks. Exact positions. I race you here.\n"
-	.string "No guidance. Pure competition.$"
+Route12_Text_NovaCompetitiveOnly:
+	.string "River bridges into highland stairs.\n"
+	.string "Wooden planks to temple tiers. I race you.\n"
+	.string "No shared items. Pure competition.$"
 ```
-Locked to multiple bridges across the central river conduit visible on the official pixel map.
+Locked to multiple bridges across the central river and multi-tier temple stairs visible on the official pixel map.
 
-### Residual legendary chambers — ultra-precise refinements
-- Celestia temple: exact stair counts per tier, surrounding highland tree density clusters.
-- Frostpeak: snow pixel gradient variations across distinct peak shapes.
-- Duskwood / Crystalwood: lake center / depth coordinates matching pixel art boardwalks.
+### Route 17 — Celestia temple multi-level approaches
+Competitive Nova race on temple stair approaches: exact tier counts, surrounding highland tree density. Nova: "Temple stairs. Count them yourself. Beat me."
+
+### Island dock and settlement interiors — Tidefall / Mistral expansions
+- Tidefall: precise dock plank angles, small settlement building clusters, coastal islet nearby.
+- Mistral: isolated island dock orientation, hill path, settlement roof styles matching pixel art.
+Competitive Nova interruptions at dock approaches: "Dock angles. I won't guide you. Race me."
+
+### Residual legendary chambers — further refinements
+- Celestia temple: inner tier stair counts and multi-level chamber layouts.
+- Frostpeak: multi-peak snow pixel gradients and distinct peak shapes at summits.
+- Duskwood / Crystalwood: lake center / depth coordinates with boardwalk densities.
 - Desert Ruins: lowest level multi-room layouts and surrounding dune patterns.
 - Black Eclipse: throne room + inner vortex particle density layers and outer-to-inner gradient.
 
-Competitive Nova interruptions: "Exact stair count. I won't count for you." "Snow gradients. Beat me first."
+Competitive Nova: "Exact coordinates. Figure it out. Then beat me."
 
 ### Additional specialized Gen 1-9 NPC Aces
-- Water Ace near Azure Marshes boardwalks (Swampert, Empoleon, Quaquaval)
-- Grass Ace in Verdant Forest lake area (Venusaur, Sceptile, Meowscarada)
-- Flying Ace near Seabreeze lighthouse (Pidgeot, Staraptor, Corviknight)
-- Ground Ace in Sunspire Desert dunes (Hippowdon, Excadrill, Great Tusk)
-- Steel Ace near Harbor docks (Metagross, Aegislash, Tinkaton)
+- Psychic Ace near Celestia temple stairs (Alakazam, Gardevoir, Indeedee)
+- Ice Ace near Frostpeak foothills (Abomasnow, Froslass, Baxcalibur)
+- Rock Ace in Glacier Pass (Tyranitar, Gigalith, Iron Thorns)
+- Dragon Ace near Black Eclipse vortex edge (Dragonite, Garchomp, Baxcalibur)
+- Bug Ace in Verdant Forest (Scizor, Volcarona, Lokix)
 
 All teams mix Gen 1-9; levels scaled; independent of the player.
 
 ### Journey-inspired QoL deepening
-Intensity scaling and companion following extended to Route 1 bridges, residual site edges, and island dock interiors. Eclipse Arena rematch notes for gyms and E4.
+Intensity scaling and companion following extended to Route 12 bridges, temple approaches, island docks, and residual site edges. Eclipse Arena rematch notes for gyms and E4.
 
 Continues original Eclipse Cycle story. Map fully adapted from provided official Asterra Region pixel map image. Pokémon sprites via pokesprite + PokéAPI bulk. Original character sprites required. Overlay remains limited-renames data-first for green Build GBA.
