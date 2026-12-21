@@ -1,52 +1,46 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v13.7)
+# Full Story Flow — Pokémon Eclipse: Asterra (v14.0)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
 **ROM note (v11.9+):** The built GBA applies Asterra **town/city** display names and Gen-1 early wild tables. Dungeon/landmark display names that are hard-coded in pret `region_map.c` stay stock for link safety; full landmark names remain design-complete in `data/maps/asterra_map_headers.json`.
 
-[Full content from v13.6 retained through Harbor docks, Azure Marshes, Sunspire Desert, Black Eclipse vortex, specialized Aces, gym interiors, rematches, Eclipse Arena.]
+[Full content from v13.7 retained through Emerald Grove ponds, Route 4/5/6/7 edges, residual chambers, specialized Aces, gym interiors, rematches, Eclipse Arena.]
 
-## Emerald Grove ponds, Route 4/5/6/7 edges, residual chambers (v13.7)
+## Tidefall / Mistral island interiors, Black Eclipse castle full approach, additional Aces (v14.0)
 
-### Emerald Grove — full southern pond network
+### Tidefall Island / Mistral Isle — settlement interiors and dock angles
 ```
-EmeraldGrove_EventScript_PondNetworkV13_7::
+TidefallIsland_EventScript_SettlementInteriorsV14::
 	lockall
-	msgbox EmeraldGrove_Text_PondsAndBridges, MSGBOX_DEFAULT
-	msgbox EmeraldGrove_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_EMERALD_GROVE_RACE
+	msgbox TidefallIsland_Text_DocksAndBuildings, MSGBOX_DEFAULT
+	msgbox TidefallIsland_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_TIDEFALL_RACE
 	releaseall
 	end
 
-EmeraldGrove_Text_NovaCompetitiveOnly:
-	.string "Emerald Grove. Southern ponds, small bridges.\n"
-	.string "Dense trees. Count the ponds yourself.\n"
-	.string "Race me through them. No help.$"
+TidefallIsland_Text_NovaCompetitiveOnly:
+	.string "Tidefall. Precise dock angles. Building clusters.\n"
+	.string "Mistral Isle too. Count the roofs yourself.\n"
+	.string "Race me through the settlements. No help.$"
 ```
-Locked to Emerald Grove southern green grove ponds, small bridges, and dense tree coverage on the official pixel map.
+Locked to Tidefall Island and Mistral Isle settlement interiors, precise dock plank angles, building clusters, and orientations on the official pixel map.
 
-### Route 4 / Route 5 / Route 6 / Route 7 — coastal and desert edge refinements
-Competitive Nova races along Route 4 western desert approaches near Mirage Town and Desert Ruins, Route 5 southern coastal desert edge, Route 6 Emerald Grove approaches, and Route 7 southern coastal path with small islets. Nova: "Desert edge. Coastal islets. Figure the path. Then beat me."
+### Black Eclipse Zone — outer-to-inner vortex to castle courtyard and throne
+Competitive Nova races from the outer purple vortex field, through gradient particle layers, to the castle courtyard and inner throne room approach. Nova: "Vortex. Castle. No shortcuts. Beat me first."
 
-### Residual legendary chamber expansions
-- Celestia temple inner tiers with exact stair counts
-- Frostpeak multi-peak summits with snow pixel gradients
-- Duskwood lake center
-- Crystalwood lake depths
-- Desert Ruins lowest levels with dune patterns
-- Black Eclipse castle throne room + inner vortex particle layers
-Competitive Nova interruptions at each residual site: no guidance, pure race to the chamber.
+### Residual legendary chamber refinements
+Further ultra-precise notes for Celestia temple stair counts, Frostpeak snow gradients and peak shapes, Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest levels with dune patterns, Black Eclipse inner vortex particle density.
 
 ### Additional specialized Gen 1-9 NPC Aces
-- Bug Ace near Emerald Grove ponds (Scizor, Volcarona, Lokix)
-- Fairy Ace near Celestia temple approaches (Togekiss, Flutter Mane, Iron Valiant)
-- Poison Ace in Duskwood edge (Gengar, Toxapex, Glimmora)
-- Normal Ace on Route 1 bridges (Snorlax, Ursaluna, Terapagos)
-- Dragon Ace near Stormpeak clusters (Dragonite, Garchomp, Baxcalibur)
+- Water Ace on Tidefall docks (Blastoise, Greninja, Quaquaval)
+- Ice Ace near Mistral approaches (Articuno, Froslass, Baxcalibur)
+- Rock Ace in Desert Ruins interiors (Tyranitar, Gigalith, Iron Thorns)
+- Flying Ace near Black Eclipse outer field (Pidgeot, Staraptor, Corviknight)
+- Ghost Ace in Duskwood lake edge paths (Gengar, Mimikyu, Flutter Mane)
 
-All teams mix Gen 1-9; levels scaled; independent of the player.
+All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at residual sites and islands: no guidance.
 
 ### Journey-inspired QoL deepening
-Intensity scaling and companion following extended to Emerald Grove ponds, Route 4/5/6/7 edges, residual legendary chambers, and remaining island interiors. Eclipse Arena rematch notes for all gyms and E4.
+Intensity scaling and companion following extended to Tidefall/Mistral island interiors, Black Eclipse full vortex-to-castle path, and remaining residual chambers. Eclipse Arena rematch notes for all gyms, E4, and Champion Nova.
 
 Continues original Eclipse Cycle story. Map fully adapted from provided official Asterra Region pixel map image. Pokémon sprites via pokesprite + PokéAPI bulk. Original character sprites required. Overlay remains limited-renames data-first for green Build GBA.
