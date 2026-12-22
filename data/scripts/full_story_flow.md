@@ -1,81 +1,98 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v14.9)
+# Full Story Flow — Pokémon Eclipse: Asterra (v15.0)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
 **ROM note (v11.9+):** The built GBA applies Asterra **town/city** display names and Gen-1 early wild tables. Dungeon/landmark display names that are hard-coded in pret `region_map.c` stay stock for link safety; full landmark names remain design-complete in `data/maps/asterra_map_headers.json`.
 
-[Full content from v14.8 retained through Verdant Forest lake, Route 8/9/10 edges, gym interiors, more Aces.]
+[Full content from v14.9 retained through Glacier Pass, Snowcrest Cave, Desert Ruins, more Aces.]
 
-## Glacier Pass ice bridges, Snowcrest Cave full chambers, Desert Ruins multi-level, additional Aces (v14.9)
+## Tidefall/Mistral full settlement interiors, Route 1 bridges, Celestia multi-level, residual refinements, additional Aces (v15.0)
 
-### Glacier Pass — full ice bridge network competitive Nova race
+### Tidefall Island — full settlement interior competitive Nova race
 ```
-GlacierPass_EventScript_IceBridgeRaceV149::
+TidefallIsland_EventScript_SettlementRaceV150::
 	lockall
-	msgbox GlacierPass_Text_IceBridges, MSGBOX_DEFAULT
-	msgbox GlacierPass_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_GLACIER_ICE_BRIDGE_RACE
+	msgbox TidefallIsland_Text_Settlement, MSGBOX_DEFAULT
+	msgbox TidefallIsland_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_TIDEFALL_SETTLEMENT_RACE
 	releaseall
 	end
 
-GlacierPass_Text_NovaCompetitiveOnly:
-	.string "Glacier Pass ice bridges.\n"
-	.string "Snow gradients between Iceveil and Stormpeak.\n"
-	.string "Race me the full pass. No help. Beat me.$"
+TidefallIsland_Text_NovaCompetitiveOnly:
+	.string "Tidefall Island full settlement.\n"
+	.string "Precise dock plank angles and building clusters.\n"
+	.string "Race me the island. No help. Beat me.$"
 ```
-Locked to Glacier Pass ice bridges, snow gradients, and the corridor linking Iceveil Town to Stormpeak City on the official pixel map.
+Locked to Tidefall Island southwest dock, settlement interiors, and small coastal building counts on the official pixel map.
 
-### Snowcrest Cave — full multi-chamber competitive Nova race
+### Mistral Isle — full isolated settlement competitive Nova race
 ```
-SnowcrestCave_EventScript_ChamberRaceV149::
+MistralIsle_EventScript_SettlementRaceV150::
 	lockall
-	msgbox SnowcrestCave_Text_Chambers, MSGBOX_DEFAULT
-	msgbox SnowcrestCave_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_SNOWCREST_CHAMBER_RACE
+	msgbox MistralIsle_Text_Settlement, MSGBOX_DEFAULT
+	msgbox MistralIsle_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_MISTRAL_SETTLEMENT_RACE
 	releaseall
 	end
 
-SnowcrestCave_Text_NovaCompetitiveOnly:
-	.string "Snowcrest Cave full chambers.\n"
-	.string "Ice formations and depths under Frostpeak.\n"
-	.string "Race me the depths. No support. Prove it.$"
+MistralIsle_Text_NovaCompetitiveOnly:
+	.string "Mistral Isle isolated settlement.\n"
+	.string "Southeast dock angles and building clusters.\n"
+	.string "Race me the isle. No support. Prove it.$"
 ```
-Locked to Snowcrest Cave multi-chamber ice formations and the Frostpeak foothills entrance on the official pixel map.
+Locked to Mistral Isle isolated southeast dock and settlement interiors on the official pixel map.
 
-### Desert Ruins — multi-level temple competitive Nova race
+### Route 1 — central river bridges competitive Nova race
 ```
-DesertRuins_EventScript_TempleRaceV149::
+Route1_EventScript_BridgeRaceV150::
 	lockall
-	msgbox DesertRuins_Text_Temple, MSGBOX_DEFAULT
-	msgbox DesertRuins_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_DESERT_RUINS_TEMPLE_RACE
+	msgbox Route1_Text_Bridges, MSGBOX_DEFAULT
+	msgbox Route1_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_ROUTE1_BRIDGE_RACE
 	releaseall
 	end
 
-DesertRuins_Text_NovaCompetitiveOnly:
-	.string "Desert Ruins multi-level temple.\n"
-	.string "Dune approaches and lowest floors.\n"
-	.string "Race me the ruins. No help. Beat me.$"
+Route1_Text_NovaCompetitiveOnly:
+	.string "Route 1 central river bridges.\n"
+	.string "Multiple wooden and stone crossings south of Eclipse Haven.\n"
+	.string "Race me the bridges. No help. Beat me.$"
 ```
-Locked to Desert Ruins multi-level temple interiors, surrounding dunes, and Mirage Town edge approaches on the official pixel map.
+Locked to Route 1 multiple distinct river bridges with wooden and stone plank styles south of Eclipse Haven on the official pixel map.
 
-### Additional specialized Gen 1-9 NPC Aces (v14.9)
-- Ice Ace near Glacier Pass ice bridges (Weavile, Baxcalibur, Cetitan)
-- Rock Ace near Snowcrest Cave entrance and Frostpeak foothills (Tyranitar, Lycanroc, Garganacl)
-- Dragon Ace near Desert Ruins lowest levels (Garchomp, Dragapult, Baxcalibur)
-- Poison Ace near Azure Marshes boardwalk network (Toxapex, Salazzle, Clodsire)
-- Fairy Ace near Celestia Highlands temple stairs (Gardevoir, Hatterene, Flutter Mane)
+### Celestia Highlands — multi-level temple approaches competitive Nova race
+```
+CelestiaHighlands_EventScript_TempleApproachRaceV150::
+	lockall
+	msgbox CelestiaHighlands_Text_Temple, MSGBOX_DEFAULT
+	msgbox CelestiaHighlands_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_CELESTIA_TEMPLE_APPROACH_RACE
+	releaseall
+	end
 
-All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at residual chambers, Glacier Pass, Snowcrest Cave, Desert Ruins, and gym interiors: no guidance or support.
+CelestiaHighlands_Text_NovaCompetitiveOnly:
+	.string "Celestia multi-level temple approaches.\n"
+	.string "Exact stair counts and dense highland trees.\n"
+	.string "Race me the stairs. No support. Prove it.$"
+```
+Locked to Celestia Highlands multi-tier temple stairs, surrounding dense trees, and Gym 3 exterior matching on the official pixel map.
 
-### Residual legendary site refinements (v14.9)
-- Celebi: Crystalwood lake depths and northern perimeter boardwalk densities.
-- Rayquaza: Frostpeak multi-peak snow pixel gradients, distinct peak shapes, and Glacier Pass approaches.
-- Darkrai: Duskwood lake center path densities and full edge paths.
-- Giratina: Black Eclipse inner vortex particle layers and castle throne room details.
+### Additional specialized Gen 1-9 NPC Aces (v15.0)
+- Water Ace near Tidefall Island docks and settlement (Gyarados, Swampert, Dondozo)
+- Flying Ace near Mistral Isle isolated docks (Staraptor, Corviknight, Kilowattrel)
+- Psychic Ace near Celestia temple multi-level stairs (Alakazam, Gardevoir, Indeedee)
+- Grass Ace near Verdant Forest lake boardwalks (Venusaur, Rillaboom, Meowscarada)
+- Electric Ace near Stormpeak City building clusters (Electivire, Magnezone, Miraidon)
+
+All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at residual chambers, islands, Route 1 bridges, Celestia approaches, and gym interiors: no guidance or support.
+
+### Residual legendary site refinements (v15.0)
+- Celebi: Crystalwood lake depths with refined boardwalk densities and northern perimeter paths.
+- Rayquaza: Frostpeak multi-peak snow pixel gradients and distinct peak shapes with Glacier Pass ice bridge approaches.
+- Darkrai: Duskwood lake center path densities and full edge paths to Twilight.
+- Giratina: Black Eclipse inner vortex particle layers and castle throne room + courtyard details.
 Competitive Nova interruptions at exact refined landmarks: no guidance.
 
-### Journey-inspired QoL deepening (v14.9)
-Intensity scaling and companion following extended to Glacier Pass ice bridges, Snowcrest Cave full chambers, Desert Ruins multi-level interiors, and remaining route edges. Eclipse Arena rematch notes for all gyms, E4, and Champion Nova, with following companions enabled near all sites including ice bridges, cave depths, and temple floors.
+### Journey-inspired QoL deepening (v15.0)
+Intensity scaling and companion following extended to Tidefall/Mistral full settlement interiors, Route 1 central river bridges, Celestia multi-level temple approaches, and remaining residual chambers. Eclipse Arena rematch notes for all gyms, E4, and Champion Nova, with following companions enabled near all sites including island docks, river bridges, and temple stairs.
 
 Continues original Eclipse Cycle story. Map fully adapted from provided official Asterra Region pixel map image. Pokémon sprites via pokesprite + PokéAPI bulk. Original character sprites required. Overlay remains limited-renames data-first for green Build GBA.
