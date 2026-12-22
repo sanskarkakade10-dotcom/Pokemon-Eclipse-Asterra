@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 15.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Tidefall/Mistral full settlement interiors, Route 1 central river bridges, Celestia multi-level temple approaches, residual refinements, more specialized Gen 1-9 Aces, and Journey QoL deepening**
+**Version 15.1 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Emerald Grove full pond network, Route 19 full coastal path, Azure Marshes boardwalks, residual site edges, more specialized Gen 1-9 Aces, and Journey QoL deepening**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -29,7 +29,7 @@ The compiled ROM still walks the FireRed layouts under the new town names. Uniqu
 - Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), Catalysts (Z-Moves), Journey-style wild scaling, following companion, town-map warps — design from journey-v1.0.3.gba mechanisms, not copied
 - Pokémon sprites from [pokesprite](https://msikma.github.io/pokesprite/overview/dex-gen7.html) and [PokéAPI bulk](https://pokeapi.github.io/sprites/bulk.html)
 - Original character sheets in `graphics/characters/`
-- Story stubs in `data/scripts/full_story_flow.md` (v15.0 Tidefall/Mistral full settlements, Route 1 bridges, Celestia multi-level, more Aces)
+- Story stubs in `data/scripts/full_story_flow.md` (v15.1 Emerald Grove ponds, Route 19 coastal, more Aces)
 
 ## Build
 
