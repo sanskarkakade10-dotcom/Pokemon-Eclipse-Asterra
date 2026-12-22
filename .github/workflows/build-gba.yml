@@ -30,7 +30,7 @@ jobs:
           ./build.sh
           ./install.sh ../pokefirered
 
-      - name: Apply Asterra overlay (v13.3 — limited renames for green CI, Gen-1 wilds)
+      - name: Apply Asterra overlay (v14.9 — limited renames for green CI, Gen-1 wilds)
         run: |
           chmod +x tools/apply_asterra_overlay.sh
           ./tools/apply_asterra_overlay.sh

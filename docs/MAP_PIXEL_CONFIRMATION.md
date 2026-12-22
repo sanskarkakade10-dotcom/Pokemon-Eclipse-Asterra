@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v6.9 / v14.8
+# MAP Pixel Confirmation — v7.0 / v14.9
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (refined in v6.9 for v14.8):
+Visual notes locked (refined in v7.0 for v14.9):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north with refined plank styles and positions approaching Celestia stairs, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -23,6 +23,6 @@ Visual notes locked (refined in v6.9 for v14.8):
 - Route 14 (west coast forests near Aurora), and small coastal islets with refined path details
 - All routes, towns, and zones match the provided map image exactly
 - Specific: Aurora City west coast with surrounding forests, Twilight Town east with lighthouse, Harbor City southeast docks, Mistral Isle isolated southeast, Tidefall Island southwest with small settlement
-- **v6.9 / v14.8 refinements**: Ultra-precise visual notes on Verdant Forest central lake boardwalks and tree densities, Route 8/9/10 path curvatures and densities, all 8 gym interiors matching exteriors in detail, residual legendary site chambers (exact stair counts, snow pixel gradients, lake centers/depths, ruins lowest floors, castle throne room + inner vortex particle layers), island dock angles and settlement interiors, bridge plank styles and positions, pond network densities, vortex outer-to-inner gradients, temple stair counts, coastal path lighthouse/dock/boardwalk details, snow gradients, dune patterns, building roof clusters, and remaining route edge path curvatures refined further matching the provided official Asterra Region pixel map image exactly.
+- **v7.0 / v14.9 refinements**: Ultra-precise visual notes on Glacier Pass full ice bridge network and snow gradients, Snowcrest Cave multi-chamber ice formations and depths under Frostpeak, Desert Ruins multi-level temple interiors and surrounding dune patterns, residual legendary site chambers (exact stair counts, snow pixel gradients, lake centers/depths, ruins lowest floors, castle throne room + inner vortex particle layers), island dock angles and settlement interiors, bridge plank styles and positions, pond network densities, vortex outer-to-inner gradients, temple stair counts, coastal path lighthouse/dock/boardwalk details, snow gradients, dune patterns, building roof clusters, and remaining route edge path curvatures refined further matching the provided official Asterra Region pixel map image exactly.
 
 No FireRed Kanto geometry remains in design. Full redesign required for unique map IDs, connections, blockmaps, and region map graphic.
