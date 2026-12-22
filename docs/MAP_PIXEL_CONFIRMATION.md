@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v7.4 / v15.3
+# MAP Pixel Confirmation — v7.5 / v15.4
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (refined in v7.4 for v15.3):
+Visual notes locked (refined in v7.5 for v15.4):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north with refined plank styles and positions approaching Celestia stairs, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -11,7 +11,7 @@ Visual notes locked (refined in v7.4 for v15.3):
 - Black Eclipse Zone: extensive purple vortex field surrounding multi-towered castle on the northeast peninsula (gradient layers from inner ring to outer field, distinct castle tower heights, outer-to-inner transitions, throne room details, particle density layers)
 - Forest lakes (Crystalwood large central lake with northern perimeter and boardwalk densities, Duskwood smaller eastern lake with full edge paths, Emerald Grove southern pond network with small bridges and dense tree coverage, Verdant Forest central lake with boardwalks through thick trees) with boardwalk densities and tree coverage matching pixel art
 - Island docks and lighthouses (Seabreeze west coast lighthouse, Harbor southeast docks + lighthouse, Tidefall Island southwest dock and full settlement interiors with precise plank angles and building clusters, Mistral Isle isolated southeast dock and full settlement interiors with building clusters) with exact settlement building counts and dock orientations
-- Desert Ruins with temple structure in Sunspire Desert, Mirage Town at desert edge (dune patterns and multi-level temple full interiors, lowest floors)
+- Desert Ruins with temple structure in Sunspire Desert, Mirage Town at desert edge (dune patterns and multi-level temple full interiors, lowest floors, Route 4 western approaches)
 - Route 19 full coastal path linking Twilight, Azure Marshes, and Harbor City with precise lighthouse, dock, and boardwalk details
 - Azure Marshes full boardwalk network and wetland densities
 - Glacier Pass ice bridges and Snowcrest Cave full multi-chamber depths
@@ -23,6 +23,6 @@ Visual notes locked (refined in v7.4 for v15.3):
 - Route 14 (west coast forests near Aurora), and small coastal islets with refined path details
 - All routes, towns, and zones match the provided map image exactly
 - Specific: Aurora City west coast with surrounding forests, Twilight Town east with lighthouse, Harbor City southeast docks, Mistral Isle isolated southeast, Tidefall Island southwest with small settlement
-- **v7.4 / v15.3 refinements**: Ultra-precise visual notes on Seabreeze City west coast lighthouse and Route 11 coastal approaches, Aurora City surrounding forests and Route 14 west coast paths, Azure Marshes full boardwalk network and wetland densities, Route 2 river fork east of Eclipse Haven, small coastal islets near Route 7 and Route 3 with dock approaches, all 8 gym interiors locked to exteriors, residual legendary edge refinements (lake edges, foothills, vortex field edges), bridge plank styles and positions, pond network densities, vortex outer-to-inner gradients, temple stair counts, coastal path lighthouse/dock/boardwalk details, snow gradients, dune patterns, building roof clusters, and remaining route edge path curvatures refined further matching the provided official Asterra Region pixel map image exactly.
+- **v7.5 / v15.4 refinements**: Ultra-precise visual notes on Route 4 western desert approaches near Mirage Town and Desert Ruins (dune patterns, multi-level approaches), Emerald Grove full southern pond network with small bridges and dense tree coverage (Route 6 approaches), residual legendary full chambers (Crystalwood lake depths, Frostpeak multi-peak summits with snow pixel gradients, Duskwood lake center, Black Eclipse castle throne room + inner vortex layers), bridge plank styles and positions, pond network densities, vortex outer-to-inner gradients, temple stair counts, coastal path lighthouse/dock/boardwalk details, snow gradients, dune patterns, building roof clusters, and remaining route edge path curvatures refined further matching the provided official Asterra Region pixel map image exactly.
 
 No FireRed Kanto geometry remains in design. Full redesign required for unique map IDs, connections, blockmaps, and region map graphic.
