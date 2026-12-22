@@ -1,98 +1,104 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v14.7)
+# Full Story Flow — Pokémon Eclipse: Asterra (v14.8)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
 **ROM note (v11.9+):** The built GBA applies Asterra **town/city** display names and Gen-1 early wild tables. Dungeon/landmark display names that are hard-coded in pret `region_map.c` stay stock for link safety; full landmark names remain design-complete in `data/maps/asterra_map_headers.json`.
 
-[Full content from v14.6 retained through Crystalwood lake, Azure boardwalks, Glacier ice bridges, more Aces.]
+[Full content from v14.7 retained through Black Eclipse vortex/castle, Emerald ponds, Route 19 coastal, island interiors, more Aces.]
 
-## Black Eclipse Zone full vortex gradient and castle courtyard, Emerald Grove pond network, Route 19 full coastal path, Tidefall/Mistral further interiors (v14.7)
+## Verdant Forest central lake, Route 8/9/10 edges, deeper gym interiors, more specialized Aces (v14.8)
 
-### Black Eclipse Zone — outer-to-inner vortex gradient and castle courtyard competitive Nova race
+### Verdant Forest — central lake boardwalks competitive Nova race
 ```
-BlackEclipse_EventScript_VortexCastleRaceV147::
+VerdantForest_EventScript_LakeRaceV148::
 	lockall
-	msgbox BlackEclipse_Text_Vortex, MSGBOX_DEFAULT
-	msgbox BlackEclipse_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_BLACK_ECLIPSE_VORTEX_RACE
+	msgbox VerdantForest_Text_Lake, MSGBOX_DEFAULT
+	msgbox VerdantForest_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_VERDANT_LAKE_RACE
 	releaseall
 	end
 
-BlackEclipse_Text_NovaCompetitiveOnly:
-	.string "Black Eclipse outer-to-inner vortex.\n"
-	.string "Particle density layers and multi-tower castle courtyard.\n"
-	.string "Race me through it. No help. Beat me.$"
+VerdantForest_Text_NovaCompetitiveOnly:
+	.string "Verdant Forest central lake.\n"
+	.string "Boardwalks through thick trees and path densities.\n"
+	.string "Race me around the lake. No help. Beat me.$"
 ```
-Locked to Black Eclipse Zone extensive purple vortex field, gradient layers from outer field to inner ring, multi-towered castle, and courtyard on the official pixel map.
+Locked to Verdant Forest dense west-central forest with small central lake, boardwalks, and tree clusters on the official pixel map.
 
-### Emerald Grove — full southern pond network competitive Nova race
+### Route 8 / Route 9 / Route 10 — forest and marsh edge competitive Nova races
 ```
-EmeraldGrove_EventScript_PondNetworkRaceV147::
+Route8_EventScript_EdgeRaceV148::
 	lockall
-	msgbox EmeraldGrove_Text_Ponds, MSGBOX_DEFAULT
-	msgbox EmeraldGrove_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_EMERALD_POND_RACE
+	msgbox Route8_Text_Edge, MSGBOX_DEFAULT
+	msgbox Route8_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_ROUTE8_EDGE_RACE
 	releaseall
 	end
 
-EmeraldGrove_Text_NovaCompetitiveOnly:
-	.string "Emerald Grove southern pond network.\n"
-	.string "Small bridges, dense tree coverage, path curvatures.\n"
-	.string "Race me around them. No support. Prove it.$"
+Route8_Text_NovaCompetitiveOnly:
+	.string "Route 8 Crystalwood southern / highlands approach.\n"
+	.string "Path curvatures and tree densities.\n"
+	.string "Race me the edge. No support. Prove it.$"
 ```
-Locked to Emerald Grove southern green ponds, small bridges, dense tree clusters, and path curvatures on the official pixel map.
-
-### Route 19 — full coastal path from Twilight to Harbor competitive Nova race
 ```
-Route19_EventScript_CoastalRaceV147::
+Route9_EventScript_MarshEdgeRaceV148::
 	lockall
-	msgbox Route19_Text_Coastal, MSGBOX_DEFAULT
-	msgbox Route19_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_ROUTE19_COASTAL_RACE
+	msgbox Route9_Text_Marsh, MSGBOX_DEFAULT
+	msgbox Route9_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_ROUTE9_MARSH_RACE
 	releaseall
 	end
 
-Route19_Text_NovaCompetitiveOnly:
-	.string "Route 19 full coastal path.\n"
-	.string "Lighthouses, docks, boardwalks linking Twilight, Azure, Harbor.\n"
-	.string "Race me the length. No help. Beat me.$"
+Route9_Text_NovaCompetitiveOnly:
+	.string "Route 9 Azure Marshes edge.\n"
+	.string "Boardwalk transitions and wetland densities.\n"
+	.string "Race me the edge. No help. Beat me.$"
 ```
-Locked to Route 19 full coastal path with lighthouse, dock, and boardwalk details linking Twilight Town, Azure Marshes, and Harbor City on the official pixel map.
-
-### Tidefall Island / Mistral Isle — expanded settlement interiors with precise dock angles
 ```
-Tidefall_EventScript_SettlementRaceV147::
+Route10_EventScript_NorthernRaceV148::
 	lockall
-	msgbox Tidefall_Text_Docks, MSGBOX_DEFAULT
-	msgbox Tidefall_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_TIDEFALL_SETTLEMENT_RACE
+	msgbox Route10_Text_Northern, MSGBOX_DEFAULT
+	msgbox Route10_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_ROUTE10_NORTHERN_RACE
 	releaseall
 	end
 
-Tidefall_Text_NovaCompetitiveOnly:
-	.string "Tidefall and Mistral island settlements.\n"
-	.string "Precise dock plank angles and building clusters.\n"
-	.string "Race me through the interiors. No support. Prove it.$"
+Route10_Text_NovaCompetitiveOnly:
+	.string "Route 10 Crystalwood northern perimeter.\n"
+	.string "Lake edge paths and tree clusters.\n"
+	.string "Race me the perimeter. No support. Prove it.$"
 ```
-Locked to Tidefall Island and Mistral Isle settlement interiors, precise dock angles, and building clusters on the official pixel map.
+Locked to Route 8 (Crystalwood southern / highlands approach), Route 9 (Azure Marshes edge), and Route 10 (Crystalwood northern) path curvatures, densities, and transitions on the official pixel map.
+
+### Deeper gym interior competitive Nova races (all 8)
+Competitive Nova races refined inside all 8 gym interiors locked to building exteriors:
+- Aurelia (Water / Eclipse Haven blue civic)
+- Maren (Flying / Seabreeze lighthouse)
+- Solene (Psychic / Celestia temple)
+- Kael (Steel / Harbor docks)
+- Frost (Ice / Iceveil snow homes)
+- Vesper (Electric / Stormpeak roofs)
+- Liora (Dark / Twilight purple + lighthouse)
+- Helios (Fire / Aurora warm roofs)
+No support or healing. Strictly competitive.
 
 ### Additional specialized Gen 1-9 NPC Aces
-- Dragon Ace near Black Eclipse castle courtyard (Dragonite, Garchomp, Miraidon)
-- Fire Ace near Aurora City warm roofs (Charizard, Blaziken, Skeledirge)
-- Poison Ace near Azure Marshes edges (Gengar, Toxapex, Clodsire)
-- Fairy Ace near Celestia Highlands temple stairs (Gardevoir, Tinkaton, Flutter Mane)
-- Ghost Ace near Duskwood lake center (Gengar, Dragapult, Ceruledge)
+- Bug Ace near Verdant Forest lake boardwalks (Scizor, Volcarona, Lokix)
+- Flying Ace near Seabreeze lighthouse approaches (Staraptor, Corviknight, Kilowattrel)
+- Ground Ace near Sunspire Desert dune edges (Garchomp, Great Tusk, Clodsire)
+- Steel Ace near Harbor industrial docks (Metagross, Tinkaton, Archaludon)
+- Normal Ace near Aster Haven river bridges (Snorlax, Ursaluna, Furret)
 
-All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at residual chambers, Black Eclipse vortex/castle, Emerald ponds, Route 19 coastal, island interiors: no guidance or support.
+All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at residual chambers, Verdant lake, Route 8/9/10 edges, gym interiors: no guidance or support.
 
 ### Residual legendary site refinements
-- Celebi: further inner chamber stair counts and temple tier details.
-- Rayquaza: refined snow pixel gradients on multi-peak summits.
-- Darkrai: lake center path densities and boardwalk-adjacent edges.
-- Giratina: outer-to-inner vortex particle density transitions and castle throne room.
+- Celebi: Crystalwood lake depths and northern perimeter boardwalk densities.
+- Rayquaza: Frostpeak multi-peak snow pixel gradients and distinct peak shapes.
+- Darkrai: Duskwood lake center path densities and full edge paths.
+- Giratina: Black Eclipse inner vortex particle layers and castle throne room details.
 Competitive Nova interruptions at exact refined landmarks: no guidance.
 
 ### Journey-inspired QoL deepening
-Intensity scaling and companion following extended to Black Eclipse vortex gradient and castle courtyard, Emerald Grove full pond network, Route 19 full coastal path, and Tidefall/Mistral island settlement interiors. Eclipse Arena rematch notes for all gyms, E4, and Champion Nova, with following companions enabled near all sites including vortex, ponds, coastal paths, and islands.
+Intensity scaling and companion following extended to Verdant Forest central lake boardwalks, Route 8/9/10 forest/marsh edges, and all 8 gym interiors. Eclipse Arena rematch notes for all gyms, E4, and Champion Nova, with following companions enabled near all sites including lakes, edges, and interiors.
 
 Continues original Eclipse Cycle story. Map fully adapted from provided official Asterra Region pixel map image. Pokémon sprites via pokesprite + PokéAPI bulk. Original character sprites required. Overlay remains limited-renames data-first for green Build GBA.
