@@ -1,4 +1,4 @@
-# Complete Status — v15.9
+# Complete Status — v16.0
 
 ## Built ROM (vanilla pret/pokefirered + overlay) — CI green
 
@@ -13,7 +13,7 @@
 - `data/maps/asterra_map_headers.json` — official pixel map (55 maps, start Aster Haven)
 - Full landmark names, connections, visual notes locked to the provided map image
 - Eight gym leaders, Elite Four, Champion Nova, Umbra — mixed Gen 1–9 teams
-- `data/scripts/full_story_flow.md` v15.9 — pret-style stubs through endgame + post-game (Route 5/6/7/16/17/18/19 coastal/desert/highland/island refinements, residual chambers, more Aces, rematches, Eclipse Arena)
+- `data/scripts/full_story_flow.md` v16.0 — pret-style stubs through endgame + post-game (Tidefall/Mistral island interiors, Route 4/8/9/10/12/14 refinements, residual chambers, more Aces, rematches, Eclipse Arena)
 - Character sprite specs; Pokémon sprite pipeline (pokesprite + PokéAPI bulk)
 
 ## Still required for a finished cartridge
