@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 15.5 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Route 5 desert edge, Mirage Town clusters, Desert Ruins multi-level interiors, island dock refinements, residual chambers, more specialized Gen 1-9 Aces, and Journey QoL deepening**
+**Version 15.6 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Route 6/7 Emerald Grove and southern coastal refinements, residual chamber details, more specialized Gen 1-9 Aces, and Journey QoL deepening**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -29,7 +29,7 @@ The compiled ROM still walks the FireRed layouts under the new town names. Uniqu
 - Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), Catalysts (Z-Moves), Journey-style wild scaling, following companion, town-map warps — design from journey-v1.0.3.gba mechanisms, not copied
 - Pokémon sprites from [pokesprite](https://msikma.github.io/pokesprite/overview/dex-gen7.html) and [PokéAPI bulk](https://pokeapi.github.io/sprites/bulk.html)
 - Original character sheets in `graphics/characters/`
-- Story stubs in `data/scripts/full_story_flow.md` (v15.5 Route 5 desert edge, Mirage Town, Desert Ruins interiors, island docks, residual chambers, more Aces)
+- Story stubs in `data/scripts/full_story_flow.md` (v15.6 Route 6/7 Emerald Grove and southern coastal, residual chambers, more Aces)
 
 ## Build
 
