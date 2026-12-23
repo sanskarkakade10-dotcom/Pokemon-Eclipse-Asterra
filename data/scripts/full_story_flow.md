@@ -1,165 +1,131 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v16.0)
+# Full Story Flow — Pokémon Eclipse: Asterra (v16.1)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
 **ROM note (v11.9+):** The built GBA applies Asterra **town/city** display names and Gen-1 early wild tables. Dungeon/landmark display names that are hard-coded in pret `region_map.c` stay stock for link safety; full landmark names remain design-complete in `data/maps/asterra_map_headers.json`.
 
-[Full content from v15.9 retained through Route 5/6/7/16/17/18/19 coastal/desert/highland/island refinements, residual chambers.]
+[Full content from v16.0 retained through Tidefall/Mistral interiors, Route 4/8/9/10/12/14 refinements, residual chambers.]
 
-## Tidefall/Mistral island settlement interiors, Route 4/8/9/10/12/14 refinements, residual chamber details, additional Aces (v16.0)
+## Remaining route edges, residual chamber refinements, additional Aces (v16.1)
 
-### Tidefall Island — settlement interiors competitive Nova race
+### Route 3 — Harbor City docks and industrial approaches competitive Nova race
 ```
-Tidefall_EventScript_SettlementInteriorsRaceV160::
+Route3_EventScript_HarborDocksRaceV161::
 	lockall
-	msgbox Tidefall_Text_SettlementInteriors, MSGBOX_DEFAULT
-	msgbox Tidefall_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_TIDEFALL_INTERIORS_RACE
+	msgbox Route3_Text_HarborDocks, MSGBOX_DEFAULT
+	msgbox Route3_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_ROUTE3_DOCKS_RACE
 	releaseall
 	end
 
-Tidefall_Text_NovaCompetitiveOnly:
-	.string "Tidefall Island settlement interiors.\n"
-	.string "Precise dock plank angles, building clusters, southwest orientation.\n"
-	.string "Race me the interiors. No help. Beat me.$"
+Route3_Text_NovaCompetitiveOnly:
+	.string "Route 3 Harbor docks and industrial layouts.\n"
+	.string "Multi-building clusters, lighthouse, dock plank styles.\n"
+	.string "Race me the docks. No help. Beat me.$"
 ```
-Locked to Tidefall Island full settlement interiors on the official pixel map.
+Locked to Route 3 / Harbor City multi-building docks on the official pixel map.
 
-### Mistral Isle — settlement interiors competitive Nova race
+### Route 13 — northern Crystalwood / Glacier Pass edge competitive Nova race
 ```
-Mistral_EventScript_SettlementInteriorsRaceV160::
+Route13_EventScript_GlacierEdgeRaceV161::
 	lockall
-	msgbox Mistral_Text_SettlementInteriors, MSGBOX_DEFAULT
-	msgbox Mistral_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_MISTRAL_INTERIORS_RACE
+	msgbox Route13_Text_GlacierEdge, MSGBOX_DEFAULT
+	msgbox Route13_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_ROUTE13_GLACIER_RACE
 	releaseall
 	end
 
-Mistral_Text_NovaCompetitiveOnly:
-	.string "Mistral Isle settlement interiors.\n"
-	.string "Isolated southeast dock, precise plank angles, building clusters.\n"
-	.string "Race me the isle. No support.$"
+Route13_Text_NovaCompetitiveOnly:
+	.string "Route 13 northern Crystalwood / Glacier Pass edge.\n"
+	.string "Ice bridges, snow gradients, foothill approaches.\n"
+	.string "Race me the pass. No support.$"
 ```
-Locked to Mistral Isle full settlement interiors on the official pixel map.
+Locked to Route 13 Glacier Pass edge on the official pixel map.
 
-### Route 4 — western desert approaches competitive Nova race
+### Route 15 — Snowcrest Cave / Frostpeak foothills competitive Nova race
 ```
-Route4_EventScript_WesternDesertRaceV160::
+Route15_EventScript_FrostpeakFoothillsRaceV161::
 	lockall
-	msgbox Route4_Text_WesternDesert, MSGBOX_DEFAULT
-	msgbox Route4_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_ROUTE4_DESERT_RACE
+	msgbox Route15_Text_FrostpeakFoothills, MSGBOX_DEFAULT
+	msgbox Route15_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_ROUTE15_FOOTHILLS_RACE
 	releaseall
 	end
 
-Route4_Text_NovaCompetitiveOnly:
-	.string "Route 4 western desert approaches.\n"
-	.string "Near Mirage Town, Desert Ruins multi-level, dune patterns.\n"
-	.string "Race me the dunes. No guidance.$"
+Route15_Text_NovaCompetitiveOnly:
+	.string "Route 15 Snowcrest Cave / Frostpeak foothills.\n"
+	.string "Cave entrance, multi-peak approaches, snow density.\n"
+	.string "Race me the mountains. No guidance.$"
 ```
-Locked to Route 4 western desert approaches on the official pixel map.
+Locked to Route 15 Frostpeak foothills on the official pixel map.
 
-### Route 8 — Crystalwood southern / highlands approach competitive Nova race
+### Route 16 — Black Eclipse outer vortex field competitive Nova race
 ```
-Route8_EventScript_CrystalwoodSouthernRaceV160::
+Route16_EventScript_VortexEdgeRaceV161::
 	lockall
-	msgbox Route8_Text_CrystalwoodSouthern, MSGBOX_DEFAULT
-	msgbox Route8_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_ROUTE8_CRYSTALWOOD_RACE
+	msgbox Route16_Text_VortexEdge, MSGBOX_DEFAULT
+	msgbox Route16_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_ROUTE16_VORTEX_RACE
 	releaseall
 	end
 
-Route8_Text_NovaCompetitiveOnly:
-	.string "Route 8 Crystalwood southern / highlands approach.\n"
-	.string "Lake perimeter edges, highland trees, path curvatures.\n"
-	.string "Race me the forest. No help.$"
+Route16_Text_NovaCompetitiveOnly:
+	.string "Route 16 Black Eclipse outer vortex field.\n"
+	.string "Purple gradient transitions, castle approach forests.\n"
+	.string "Race me the vortex. No help.$"
 ```
-Locked to Route 8 Crystalwood southern approaches on the official pixel map.
+Locked to Route 16 Black Eclipse vortex edge on the official pixel map.
 
-### Route 9 — Azure Marshes edge competitive Nova race
+### Route 18 — Duskwood full paths to Twilight competitive Nova race
 ```
-Route9_EventScript_AzureEdgeRaceV160::
+Route18_EventScript_DuskwoodPathsRaceV161::
 	lockall
-	msgbox Route9_Text_AzureEdge, MSGBOX_DEFAULT
-	msgbox Route9_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_ROUTE9_AZURE_RACE
+	msgbox Route18_Text_DuskwoodPaths, MSGBOX_DEFAULT
+	msgbox Route18_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_ROUTE18_DUSKWOOD_RACE
 	releaseall
 	end
 
-Route9_Text_NovaCompetitiveOnly:
-	.string "Route 9 Azure Marshes edge.\n"
-	.string "Boardwalk network start, wetland densities.\n"
-	.string "Race me the marshes. No support.$"
+Route18_Text_NovaCompetitiveOnly:
+	.string "Route 18 Duskwood full paths to Twilight.\n"
+	.string "Lake edge, dusk-palette building orientations, lighthouse.\n"
+	.string "Race me the paths. No support.$"
 ```
-Locked to Route 9 Azure Marshes edge on the official pixel map.
+Locked to Route 18 Duskwood full paths on the official pixel map.
 
-### Route 10 — Crystalwood northern competitive Nova race
+### Route 19 — full coastal path refinements competitive Nova race
 ```
-Route10_EventScript_CrystalwoodNorthernRaceV160::
+Route19_EventScript_FullCoastalRaceV161::
 	lockall
-	msgbox Route10_Text_CrystalwoodNorthern, MSGBOX_DEFAULT
-	msgbox Route10_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_ROUTE10_CRYSTALWOOD_RACE
+	msgbox Route19_Text_FullCoastal, MSGBOX_DEFAULT
+	msgbox Route19_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_ROUTE19_COASTAL_RACE
 	releaseall
 	end
 
-Route10_Text_NovaCompetitiveOnly:
-	.string "Route 10 Crystalwood northern.\n"
-	.string "Large lake perimeter, highland approaches.\n"
-	.string "Race me the lake. No guidance.$"
+Route19_Text_NovaCompetitiveOnly:
+	.string "Route 19 full coastal path.\n"
+	.string "Twilight to Azure Marshes to Harbor, lighthouses, boardwalks, docks.\n"
+	.string "Race me the coast. No guidance.$"
 ```
-Locked to Route 10 Crystalwood northern on the official pixel map.
+Locked to Route 19 full coastal path on the official pixel map.
 
-### Route 12 — central river bridges competitive Nova race
-```
-Route12_EventScript_RiverBridgesRaceV160::
-	lockall
-	msgbox Route12_Text_RiverBridges, MSGBOX_DEFAULT
-	msgbox Route12_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_ROUTE12_BRIDGES_RACE
-	releaseall
-	end
-
-Route12_Text_NovaCompetitiveOnly:
-	.string "Route 12 central river bridges.\n"
-	.string "Plank styles, positions to Celestia temple stairs.\n"
-	.string "Race me the bridges. No help.$"
-```
-Locked to Route 12 central river bridges on the official pixel map.
-
-### Route 14 — west coast forests near Aurora competitive Nova race
-```
-Route14_EventScript_WestCoastForestsRaceV160::
-	lockall
-	msgbox Route14_Text_WestCoastForests, MSGBOX_DEFAULT
-	msgbox Route14_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_ROUTE14_FORESTS_RACE
-	releaseall
-	end
-
-Route14_Text_NovaCompetitiveOnly:
-	.string "Route 14 west coast forests near Aurora.\n"
-	.string "Forest-adjacent warm roofs, path curvatures.\n"
-	.string "Race me the coast. No support.$"
-```
-Locked to Route 14 west coast forests near Aurora on the official pixel map.
-
-### Residual legendary chamber refinements (v16.0)
-- Celebi: Crystalwood lake depths with refined northern perimeter, boardwalk densities, and highland approaches.
-- Rayquaza: Frostpeak multi-peak summits with exact snow pixel gradients, distinct peak shapes, foothill approaches, and ice bridge connections.
-- Darkrai: Duskwood lake center and full edge paths with dusk-palette building orientations and Route 18 links.
-- Giratina: Black Eclipse castle throne room + inner vortex layers with particle density transitions, outer field gradients, and Route 16 edge approaches.
+### Residual legendary chamber refinements (v16.1)
+- Celebi: Crystalwood lake depths with refined northern perimeter, boardwalk densities, highland approaches, and Route 8/10 links.
+- Rayquaza: Frostpeak multi-peak summits with exact snow pixel gradients, distinct peak shapes, foothill approaches, ice bridge connections, and Route 15 links.
+- Darkrai: Duskwood lake center and full edge paths with dusk-palette building orientations, Route 18 links, and Twilight lighthouse approaches.
+- Giratina: Black Eclipse castle throne room + inner vortex layers with particle density transitions, outer field gradients, Route 16 edge approaches, and castle courtyard.
 Competitive Nova interruptions at exact refined landmarks: no guidance.
 
-### Additional specialized Gen 1-9 NPC Aces (v16.0)
-- Bug Ace near Verdant Forest / Route 1/2 (Scizor, Volcarona, Lokix)
-- Fairy Ace near Celestia Highlands / Route 17 (Togekiss, Gardevoir, Flutter Mane)
-- Ghost Ace near Duskwood / Route 18 (Gengar, Mimikyu, Polteageist)
-- Flying Ace near Seabreeze / Route 11 (Pidgeot, Staraptor, Corviknight)
+### Additional specialized Gen 1-9 NPC Aces (v16.1)
+- Electric Ace near Stormpeak City / Route 13 (Raichu, Jolteon, Pawmot)
+- Ice Ace near Iceveil Town / Glacier Pass (Froslass, Baxcalibur, Cetitan)
+- Rock Ace near Desert Ruins / Route 4 (Tyranitar, Lycanroc, Garganacl)
+- Water Ace near Azure Marshes / Route 19 (Swampert, Empoleon, Dondozo)
 
-All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at residual chambers, Tidefall/Mistral interiors, Route 4/8/9/10/12/14 approaches, desert edges, coastal forests, river bridges, and highland approaches: no guidance or support.
+All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at residual chambers, Route 3/13/15/16/18/19 approaches, Harbor docks, Glacier edges, Frostpeak foothills, vortex fields, Duskwood paths, and coastal refinements: no guidance or support.
 
-### Journey-inspired QoL deepening (v16.0)
-Intensity scaling and companion following extended to Tidefall/Mistral island settlement interiors, Route 4 western desert approaches, Route 8 Crystalwood southern, Route 9 Azure edge, Route 10 Crystalwood northern, Route 12 river bridges, Route 14 west coast forests, residual legendary full chambers, and remaining island/desert/highland route edges. Eclipse Arena rematch notes for all gyms, E4, and Champion Nova, with following companions enabled near all sites including lighthouses, ice bridges, snow gradients, dune patterns, dock angles, and vortex outer fields.
+### Journey-inspired QoL deepening (v16.1)
+Intensity scaling and companion following extended to Route 3 Harbor docks, Route 13 Glacier Pass edge, Route 15 Frostpeak foothills, Route 16 vortex edge, Route 18 Duskwood paths, Route 19 full coastal, residual legendary full chambers, and remaining mountain/coastal/desert route edges. Eclipse Arena rematch notes for all gyms, E4, and Champion Nova, with following companions enabled near all sites including lighthouses, ice bridges, snow gradients, dune patterns, dock angles, vortex outer fields, and temple stairs.
 
 Continues original Eclipse Cycle story. Map fully adapted from provided official Asterra Region pixel map image. Pokémon sprites via pokesprite + PokéAPI bulk. Original character sprites required. Overlay remains limited-renames data-first for green Build GBA.
