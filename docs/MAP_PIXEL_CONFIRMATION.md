@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v7.7 / v16.9
+# MAP Pixel Confirmation — v7.7 / v17.1
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (refined in v16.9):
+Visual notes locked (refined in v17.1):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north with refined plank styles and positions approaching Celestia stairs, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -26,6 +26,6 @@ Visual notes locked (refined in v16.9):
 - Tidefall Island and Mistral Isle full settlement interiors with precise dock plank angles and building cluster counts
 - All routes, towns, and zones match the provided map image exactly
 - Specific: Aurora City west coast with surrounding forests, Twilight Town east with lighthouse, Harbor City southeast docks, Mistral Isle isolated southeast, Tidefall Island southwest with small settlement
-- **v16.9 refinements**: Ultra-precise visual notes on Black Eclipse Zone outer-to-inner vortex gradient and castle courtyard (particle density layers, multi-tower heights, throne room approach), Route 16 full approach through forests to vortex edge (tree density clusters, path curvatures, purple field transition), residual legendary chambers, and remaining edges refined further matching the provided official Asterra Region pixel map image exactly.
+- **v17.1 refinements**: Ultra-precise visual notes on residual legendary full chambers (Celestia temple inner tiers with exact stair counts, Frostpeak multi-peak summits with snow pixel gradients and distinct shapes, Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest levels, Black Eclipse castle throne room + inner vortex particle layers), expanded Tidefall/Mistral island settlement interiors with precise dock plank angles and building clusters, and remaining edges refined further matching the provided official Asterra Region pixel map image exactly.
 
 No FireRed Kanto geometry remains in design. Full redesign required for unique map IDs, connections, blockmaps, and region map graphic.
