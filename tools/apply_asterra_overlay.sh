@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # apply_asterra_overlay.sh -- inject Asterra identity into a pret/pokefirered tree.
 #
-# v17.0 -- data-first overlay. Renames only sections that are not hard-coded
+# v17.1 -- data-first overlay. Renames only sections that are not hard-coded
 # as sMapsecName_* in region_map.c's dungeon table, so the build compiles.
 # Gen-1 wild tables for early routes. Idempotent. Strategy retained from v11.9 for green CI.
 set -euo pipefail
@@ -27,7 +27,7 @@ WILD="$PRET/src/data/wild_encounters.json"
 [[ -f "$MAPSEC" ]] || die "missing $MAPSEC"
 [[ -f "$WILD" ]] || die "missing $WILD"
 
-echo "Applying Asterra overlay (v17.0) to $PRET..."
+echo "Applying Asterra overlay (v17.1) to $PRET..."
 
 python3 - "$PRET" "$MAPSEC" "$WILD" << 'PY'
 import json, sys
@@ -123,7 +123,7 @@ for area in wild.get("wild_encounter_groups", [{}])[0].get("encounters", []):
 with open(wild_path, "w") as f:
     json.dump(wild, f, indent=2)
 
-print("Asterra overlay data applied (v17.0)")
+print("Asterra overlay data applied (v17.1)")
 PY
 
 # Install starter headers if present
@@ -139,4 +139,4 @@ if [[ -f "$ROOT/src/mechanics/eclipse_systems.h" ]]; then
     echo "Installed Eclipse systems header"
 fi
 
-echo "Asterra overlay (v17.0) applied."
+echo "Asterra overlay (v17.1) applied."
