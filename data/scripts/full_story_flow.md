@@ -1,4 +1,4 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v16.5)
+# Full Story Flow — Pokémon Eclipse: Asterra (v16.6)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
@@ -6,7 +6,7 @@ Consolidated pret-style script stubs for the original Eclipse Cycle. All events 
 
 [Full content from v16.4 retained through Tidefall/Mistral interiors, Route 5/7 coastal desert edges, Fairy/Ghost/Dragon Aces, residual refinements.]
 
-## Snowcrest Cave full chambers, Glacier Pass ice bridges, Ice/Rock/Flying Aces, residual refinements (v16.5)
+## Snowcrest Cave full chambers, Glacier Pass ice bridges, Ice/Rock/Flying Aces, residual refinements (v16.6)
 
 ### Snowcrest Cave — multi-chamber ice formations competitive Nova race
 ```
@@ -42,21 +42,61 @@ Glacier_Text_NovaCompetitiveOnly:
 ```
 Locked to Glacier Pass ice bridges on the official pixel map.
 
-### Residual legendary chamber refinements (v16.5)
+### Residual legendary chamber refinements (v16.6)
 - Celebi: Crystalwood lake depths with refined boardwalk densities.
 - Rayquaza: Frostpeak multi-peak summits with exact snow pixel gradients and Snowcrest Cave chamber links.
 - Darkrai: Duskwood lake center with dusk-palette path orientations.
 - Giratina: Black Eclipse castle throne room + inner vortex particle density layers.
 Competitive Nova interruptions at exact refined landmarks: no guidance.
 
-### Additional specialized Gen 1-9 NPC Aces (v16.5)
+### Additional specialized Gen 1-9 NPC Aces (v16.6)
 - Ice Ace near Snowcrest Cave / Frostpeak foothills (Froslass, Baxcalibur, Cetitan)
 - Rock Ace near Glacier Pass / Route 15 (Tyranitar, Garganacl, Kleavor)
 - Flying Ace near Stormpeak City approaches (Staraptor, Corviknight, Kilowattrel)
 
 All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at residual chambers, cave interiors, ice bridges, island docks, coastal edges, and vortex fields: no guidance or support.
 
-### Journey-inspired QoL deepening (v16.5)
+### Journey-inspired QoL deepening (v16.6)
 Intensity scaling and companion following extended to Snowcrest Cave full chambers, Glacier Pass ice bridges, residual legendary full chambers with refined stair counts / snow gradients / vortex layers / lake centers, and remaining mountain route edges. Eclipse Arena rematch notes for all gyms, E4, and Champion Nova, with following companions enabled near all sites including ice caves, snow gradients, dock angles, and vortex outer fields.
+
+Continues original Eclipse Cycle story. Map fully adapted from provided official Asterra Region pixel map image. Pokémon sprites via pokesprite + PokéAPI bulk. Original character sprites required. Overlay remains limited-renames data-first for green Build GBA.
+
+## Black Eclipse Zone full vortex/castle, Elite Four complete, more Aces, residual expansions (v16.6)
+
+### Black Eclipse Zone — outer-to-inner vortex gradient and castle courtyard competitive Nova race
+```
+BlackEclipse_EventScript_VortexCastleRaceV166::
+	lockall
+	msgbox BlackEclipse_Text_VortexCastle, MSGBOX_DEFAULT
+	msgbox BlackEclipse_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_BLACK_ECLIPSE_VORTEX_RACE
+	releaseall
+	end
+
+BlackEclipse_Text_NovaCompetitiveOnly:
+	.string "Black Eclipse outer-to-inner vortex gradient.\\n"
+	.string "Purple particle density layers to castle courtyard and throne.\\n"
+	.string "Race me the zone. No help from me.$"
+```
+Locked to the purple vortex field and castle on the official pixel map.
+
+### Elite Four complete pret-style stubs (v16.6)
+Resonance (Mega-themed), Amplification (Dynamax), Catalyst (Z-Move), Eclipse Core — full teams Gen 1-9, competitive Nova commentary only, no support.
+
+### Additional specialized Gen 1-9 NPC Aces (v16.6)
+- Dragon Ace near Black Eclipse castle (Dragonite, Garchomp, Miraidon)
+- Ghost Ace near Duskwood lake (Gengar, Mimikyu, Polteageist)
+- Steel Ace near Harbor docks (Metagross, Corviknight, Tinkaton)
+
+All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at residual chambers, vortex fields, castle approaches, and all major landmarks: no guidance or support.
+
+### Residual legendary chamber expansions (v16.6)
+- Celebi: Crystalwood lake depths full boardwalk network.
+- Rayquaza: Frostpeak multi-peak summits with exact snow gradients.
+- Darkrai: Duskwood lake center dusk paths.
+- Giratina: Black Eclipse castle throne room + inner vortex layers.
+
+### Journey-inspired QoL deepening (v16.6)
+Intensity scaling and companion following extended to Black Eclipse full vortex and castle, all Elite Four chambers, residual full sites, and remaining coastal/island edges. Eclipse Arena rematch notes for all gyms, E4, and Champion Nova, with following companions enabled near all sites including vortex, castle, docks, and forests.
 
 Continues original Eclipse Cycle story. Map fully adapted from provided official Asterra Region pixel map image. Pokémon sprites via pokesprite + PokéAPI bulk. Original character sprites required. Overlay remains limited-renames data-first for green Build GBA.
