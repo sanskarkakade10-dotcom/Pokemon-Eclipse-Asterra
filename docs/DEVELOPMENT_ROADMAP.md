@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v16.9 — Black Eclipse Zone full vortex gradient and castle courtyard approach, Route 16 full path, more Aces, residual refinements; green-build overlay retained
+## v17.0 — Elite Four interiors, gym rematch events, remaining route edges, island full interiors, residual refinements; green-build overlay retained
 
 **Status: current**
 
-- Expanded full_story_flow.md with refined pret-style stubs for Black Eclipse Zone outer-to-inner vortex gradient and castle courtyard, Route 16 full approach through forests to vortex edge, residual legendary chamber refinements (with courtyard transitions), more specialized Gen 1-9 NPC Aces (Ghost, Dragon, Electric), and deepened Journey-inspired QoL notes.
-- Overlay version comment bumped to v16.9; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Expanded full_story_flow.md with refined pret-style stubs for all four Elite Four interiors (Resonance/Amplification/Catalyst/Eclipse Core chambers locked to League building), gym rematch events for all 8 leaders, remaining route edge competitive Nova races (Routes 6/7/8/9/10/13/14/15/18/19 refinements), Tidefall/Mistral full settlement interiors with precise dock angles and building clusters, residual legendary chamber refinements (exact stair counts, snow gradients, vortex layers, lake centers), more specialized Gen 1-9 NPC Aces (Bug, Fairy, Ghost, Dragon), and deepened Journey-inspired QoL notes.
+- Overlay version comment bumped to v17.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v16.9 production track
+## Post-v17.0 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
