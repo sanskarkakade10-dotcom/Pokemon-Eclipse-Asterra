@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v7.7 / v17.1
+# MAP Pixel Confirmation — v7.7 / v17.2
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (refined in v17.1):
+Visual notes locked (refined in v17.2):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north with refined plank styles and positions approaching Celestia stairs, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -26,6 +26,6 @@ Visual notes locked (refined in v17.1):
 - Tidefall Island and Mistral Isle full settlement interiors with precise dock plank angles and building cluster counts
 - All routes, towns, and zones match the provided map image exactly
 - Specific: Aurora City west coast with surrounding forests, Twilight Town east with lighthouse, Harbor City southeast docks, Mistral Isle isolated southeast, Tidefall Island southwest with small settlement
-- **v17.1 refinements**: Ultra-precise visual notes on residual legendary full chambers (Celestia temple inner tiers with exact stair counts, Frostpeak multi-peak summits with snow pixel gradients and distinct shapes, Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest levels, Black Eclipse castle throne room + inner vortex particle layers), expanded Tidefall/Mistral island settlement interiors with precise dock plank angles and building clusters, and remaining edges refined further matching the provided official Asterra Region pixel map image exactly.
+- **v17.2 refinements**: Ultra-precise visual notes on remaining coastal islets (near Route 3/7 and Emerald Grove edges with precise dock plank angles and sparse building clusters), expanded specialized Aces placements, and remaining edges refined further matching the provided official Asterra Region pixel map image exactly.
 
 No FireRed Kanto geometry remains in design. Full redesign required for unique map IDs, connections, blockmaps, and region map graphic.
