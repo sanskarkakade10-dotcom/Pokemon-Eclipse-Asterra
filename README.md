@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 17.9 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Sunspire Desert dunes, Desert Ruins multi-level, more Ground/Rock Aces, and Journey QoL deepening**
+**Version 18.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Frostpeak multi-peak, Snowcrest Cave full chambers, Glacier Pass ice bridges, more Ice/Rock/Flying Aces, residual Rayquaza, and Journey QoL deepening**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -29,7 +29,7 @@ The compiled ROM still walks the FireRed layouts under the new town names. Uniqu
 - Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), Catalysts (Z-Moves), Journey-style wild scaling, following companion, town-map warps — design from journey-v1.0.3.gba mechanisms, not copied
 - Pokémon sprites from [pokesprite](https://msikma.github.io/pokesprite/overview/dex-gen7.html) and [PokéAPI bulk](https://pokeapi.github.io/sprites/bulk.html)
 - Original character sheets in `graphics/characters/`
-- Story stubs in `data/scripts/full_story_flow.md` (v17.9 Sunspire Desert dunes + Desert Ruins multi-level + Ground/Rock Aces)
+- Story stubs in `data/scripts/full_story_flow.md` (v18.0 Frostpeak multi-peak + Snowcrest Cave full chambers + Glacier Pass ice bridges + Ice/Rock/Flying Aces + residual Rayquaza)
 
 ## Build
 

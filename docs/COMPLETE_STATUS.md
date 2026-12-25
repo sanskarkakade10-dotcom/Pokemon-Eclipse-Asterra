@@ -1,4 +1,4 @@
-# Complete Status — v17.9
+# Complete Status — v18.0
 
 ## Built ROM (vanilla pret/pokefirered + overlay) — CI green
 
@@ -13,7 +13,7 @@
 - `data/maps/asterra_map_headers.json` — official pixel map (55 maps, start Aster Haven)
 - Full landmark names, connections, visual notes locked to the provided map image
 - Eight gym leaders, Elite Four, Champion Nova, Umbra — mixed Gen 1–9 teams
-- `data/scripts/full_story_flow.md` v17.9 — pret-style stubs through endgame + post-game (Sunspire Desert dunes, Desert Ruins multi-level, Ground/Rock Aces, Azure Marshes boardwalks, Emerald Grove ponds, Water/Grass Aces, Celestia Highlands temple multi-level approaches, residual Celebi chambers, Psychic/Fairy Aces, Black Eclipse outer-to-inner vortex gradient, castle courtyard/throne room residual Giratina, Dark/Ghost/Dragon Aces, Tidefall/Mistral island interiors, coastal islets, residual chambers, Frostpeak multi-peak, Snowcrest Cave, Glacier Pass, rematches, Eclipse Arena)
+- `data/scripts/full_story_flow.md` v18.0 — pret-style stubs through endgame + post-game (Frostpeak multi-peak snow gradients, Snowcrest Cave full chambers, Glacier Pass ice bridges, Ice/Rock/Flying Aces, residual Rayquaza, Sunspire Desert dunes, Desert Ruins multi-level, Ground/Rock Aces, Azure Marshes boardwalks, Emerald Grove ponds, Water/Grass Aces, Celestia Highlands temple multi-level approaches, residual Celebi chambers, Psychic/Fairy Aces, Black Eclipse outer-to-inner vortex gradient, castle courtyard/throne room residual Giratina, Dark/Ghost/Dragon Aces, Tidefall/Mistral island interiors, coastal islets, residual chambers, rematches, Eclipse Arena)
 - Character sprite specs; Pokémon sprite pipeline (pokesprite + PokéAPI bulk)
 
 ## Still required for a finished cartridge
