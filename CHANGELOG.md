@@ -1,3 +1,9 @@
+## v17.6 — Black Eclipse outer-to-inner vortex gradient, castle courtyard/throne room, more Dark/Ghost/Dragon Aces, Journey QoL deepening; green-build overlay retained
+
+- Expanded `data/scripts/full_story_flow.md` with refined pret-style stubs for Black Eclipse Zone outer-to-inner purple vortex gradient and particle layers, castle courtyard and multi-tower approach, residual Giratina at throne room, Route 16 forest approach, more specialized Gen 1-9 NPC Aces (Dark, Ghost, Dragon), and deepened Journey-inspired QoL notes.
+- Overlay version comment bumped to v17.6; strategy unchanged from v11.9 (limited city/route renames + Gen-1 early wilds) so Build GBA stays green.
+- Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk, original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL. Map design fully adapted from official Asterra pixel map.
+
 ## v17.5 — Tidefall/Mistral island settlement interiors, coastal islets, more specialized Aces, Journey QoL deepening; green-build overlay retained
 
 - Expanded `data/scripts/full_story_flow.md` with refined pret-style stubs for Tidefall Island and Mistral Isle settlement interiors (precise dock angles, building clusters), coastal islets near Route 7 and Route 3, more specialized Gen 1-9 NPC Aces (Water, Flying, Normal), and deepened Journey-inspired QoL notes.
