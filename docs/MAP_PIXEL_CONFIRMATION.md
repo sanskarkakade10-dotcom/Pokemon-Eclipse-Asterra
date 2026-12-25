@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v7.7 / v20.0
+# MAP Pixel Confirmation — v7.7 / v21.0
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (refined in v20.0):
+Visual notes locked (refined in v21.0):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north with refined plank styles and positions approaching Celestia stairs, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -20,12 +20,12 @@ Visual notes locked (refined in v20.0):
 - All 8 gym interiors matching exteriors (Aurelia blue civic, Maren lighthouse, Solene temple, Kael docks, Frost snow homes, Vesper roofs, Liora purple + lighthouse, Helios warm roofs)
 - Routes 5 (southern coastal desert edge near Mirage with dune patterns), 6 (Emerald Grove approaches), 7 (southern coastal islets), 8 (Crystalwood southern / highlands approach), 9 (Azure Marshes edge), 10 (Crystalwood northern), 11 (Seabreeze coast / lighthouse), 12 (central river bridges to temple stairs), 13 (Crystalwood/Glacier edge), 15 (Frostpeak foothills), 16 (Black Eclipse approach forests and vortex edge with tree density clusters and path curvatures), 17 (Celestia temple stairs eastward), 18 (Duskwood paths), 19 (full coastal path) with refined details matching the pixel map
 - Residual legendary full chambers with ultra-precise details (stair counts, snow gradients, vortex layers, lake depths, ruins lowest floors, castle throne room + multi-tower heights and courtyard transitions)
-- Route 14 (west coast forests near Aurora), and small coastal islets with refined path details
-- Aurora City west-coast forest-adjacent warm roofs and Route 14 approaches
+- Route 14 (west coast forests near Aurora with full approaches, path curvatures, tree densities, forest-adjacent warm roof building clusters), and small coastal islets with refined path details
+- Aurora City west-coast forest-adjacent warm roofs and Route 14 full approaches
 - Emerald Grove full southern pond network with small bridges and dense tree coverage
 - Tidefall Island and Mistral Isle full settlement interiors with precise dock plank angles and building cluster counts
 - All routes, towns, and zones match the provided map image exactly
 - Specific: Aurora City west coast with surrounding forests, Twilight Town east with lighthouse, Harbor City southeast docks, Mistral Isle isolated southeast, Tidefall Island southwest with small settlement
-- **v20.0 refinements**: Ultra-precise visual notes on Black Eclipse Zone full outer-to-inner vortex gradient (particle density layers), castle multi-tower heights and courtyard/throne room details, Route 16 full approaches with tree density clusters and path curvatures, expanded specialized Dark/Ghost/Dragon Aces placements, residual Giratina interruptions at castle interiors and vortex edges, matching the provided official Asterra Region pixel map image exactly.
+- **v21.0 refinements**: Ultra-precise visual notes on Aurora City forest-adjacent warm roof building clusters, Route 14 full west-coast forest approaches with path curvatures and tree densities, expanded specialized Fire/Flying/Normal Aces placements, residual Darkrai interruptions at Duskwood lake edges and residual sites, matching the provided official Asterra Region pixel map image exactly.
 
 No FireRed Kanto geometry remains in design. Full redesign required for unique map IDs, connections, blockmaps, and region map graphic.
