@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v17.7 — Celestia Highlands temple multi-level approaches, residual Celebi chambers, more Psychic/Fairy Aces, Journey QoL deepening; green-build overlay retained
+## v17.8 — Azure Marshes boardwalks, Emerald Grove ponds, more Water/Grass Aces, Journey QoL deepening; green-build overlay retained
 
 **Status: current**
 
-- Expanded full_story_flow.md with refined pret-style stubs for Celestia Highlands temple multi-level approaches and stair counts, residual Celebi inner chambers, Route 17 highland paths, more specialized Gen 1-9 NPC Aces (Psychic, Fairy), and deepened Journey-inspired QoL notes.
-- Overlay version comment bumped to v17.7; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Expanded full_story_flow.md with refined pret-style stubs for Azure Marshes full boardwalk network and water channels, Emerald Grove southern ponds with small bridges and path curvatures, more specialized Gen 1-9 NPC Aces (Water, Grass), and deepened Journey-inspired QoL notes.
+- Overlay version comment bumped to v17.8; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v17.7 production track
+## Post-v17.8 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
