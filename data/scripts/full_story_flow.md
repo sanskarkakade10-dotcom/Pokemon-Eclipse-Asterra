@@ -1,55 +1,55 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v17.8)
+# Full Story Flow — Pokémon Eclipse: Asterra (v17.9)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
 **ROM note (v11.9+):** The built GBA applies Asterra **town/city** display names and Gen-1 early wild tables. Dungeon/landmark display names that are hard-coded in pret `region_map.c` stay stock for link safety; full landmark names remain design-complete in `data/maps/asterra_map_headers.json`.
 
-[Full content from v17.7 retained through Celestia Highlands temple multi-level approaches, residual Celebi chambers, Psychic/Fairy Aces, Black Eclipse vortex, islands, mountains, deserts, etc.]
+[Full content from v17.8 retained through Azure Marshes boardwalks, Emerald Grove ponds, Water/Grass Aces, Celestia Highlands temple multi-level approaches, residual Celebi chambers, Psychic/Fairy Aces, Black Eclipse vortex, islands, mountains, deserts, etc.]
 
-## Azure Marshes boardwalks, Emerald Grove ponds, more specialized Aces (v17.8)
+## Sunspire Desert dunes, Desert Ruins multi-level, more specialized Aces (v17.9)
 
-### Azure Marshes — competitive Nova race stubs
+### Sunspire Desert — competitive Nova race stubs
 ```
-AzureMarshes_EventScript_BoardwalkRaceV178::
+SunspireDesert_EventScript_DuneRaceV179::
 	lockall
-	msgbox AzureMarshes_Text_BoardwalkNetwork, MSGBOX_DEFAULT
-	msgbox AzureMarshes_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_AZURE_MARSHES_RACE
+	msgbox SunspireDesert_Text_DunePatterns, MSGBOX_DEFAULT
+	msgbox SunspireDesert_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_SUNSPIRE_DESERT_RACE
 	releaseall
 	end
 
-AzureMarshes_Text_NovaCompetitiveOnly:
-	.string "Azure Marshes full boardwalk network and water channels.\n"
-	.string "Small bridges, dense marsh vegetation. Route 19 coastal edge.\n"
-	.string "Race the boardwalks. No help.$"
+SunspireDesert_Text_NovaCompetitiveOnly:
+	.string "Sunspire Desert full dune patterns and oasis approaches.\n"
+	.string "Multi-level Desert Ruins nearby. Route 4 western edge.\n"
+	.string "Race the dunes. No help.$"
 ```
-Locked to exact pixel-map Azure Marshes boardwalks, water channels, small bridges, surrounding tree/marsh density, and Route 19 approaches.
+Locked to exact pixel-map Sunspire Desert dune gradients, oasis pockets, surrounding sand density, and Route 4/5 approaches.
 
-### Emerald Grove — competitive Nova race stubs
+### Desert Ruins — competitive Nova race stubs
 ```
-EmeraldGrove_EventScript_PondRaceV178::
+DesertRuins_EventScript_MultiLevelRaceV179::
 	lockall
-	msgbox EmeraldGrove_Text_PondNetwork, MSGBOX_DEFAULT
-	msgbox EmeraldGrove_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_EMERALD_GROVE_RACE
+	msgbox DesertRuins_Text_MultiLevelInteriors, MSGBOX_DEFAULT
+	msgbox DesertRuins_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_DESERT_RUINS_RACE
 	releaseall
 	end
 
-EmeraldGrove_Text_NovaCompetitiveOnly:
-	.string "Emerald Grove southern ponds with small bridges and path curvatures.\n"
-	.string "Dense green coverage. Route 6/7 approaches.\n"
-	.string "Race the ponds. No help.$"
+DesertRuins_Text_NovaCompetitiveOnly:
+	.string "Desert Ruins multi-level temple interiors and surrounding dunes.\n"
+	.string "Lowest floors hold residual Catalyst fragments. No guidance.\n"
+	.string "Race the ruins. No help.$"
 ```
-Locked to exact pixel-map Emerald Grove pond network, small bridges, dense tree coverage, southern coastal paths, and Route 6/7 edges.
+Locked to exact pixel-map Desert Ruins multi-level structure, dune surroundings, and residual lowest-level chambers.
 
-### Additional specialized Gen 1-9 NPC Aces (v17.8)
-- Water Ace near Azure Marshes boardwalks and Route 19 (Swampert, Empoleon, Quagsire, Wishiwashi)
-- Grass Ace near Emerald Grove ponds and Route 6/7 (Venusaur, Sceptile, Decidueye, Meowscarada)
-- Additional Water/Grass mix near coastal edges and marsh/grove transitions
+### Additional specialized Gen 1-9 NPC Aces (v17.9)
+- Ground Ace near Sunspire Desert dunes and Route 4 (Garchomp, Excadrill, Hippowdon, Sandaconda)
+- Rock Ace near Desert Ruins multi-level and oasis edges (Tyranitar, Gigalith, Lycanroc, Stonjourner)
+- Additional Ground/Rock/Fire mix near desert-coast transitions and Mirage Town edges
 
-All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at residual chambers, temple tiers, vortex gradients, castle interiors, island interiors, coastal islets, northern mountain edges, cave interiors, marshes, groves, and remaining route edges: no guidance or support.
+All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at residual chambers, temple tiers, vortex gradients, castle interiors, island interiors, coastal islets, northern mountain edges, cave interiors, marshes, groves, desert dunes, ruins interiors, and remaining route edges: no guidance or support.
 
-### Journey-inspired QoL deepening (v17.8)
-Intensity scaling and companion following extended to Azure Marshes full boardwalk network (bridge counts, water channel densities), Emerald Grove pond network (small bridge styles, tree density pixel clusters), residual legendary full chambers, Frostpeak multi-peak summits, Snowcrest Cave full chambers, Glacier Pass ice bridges, Desert Ruins multi-level, Sunspire dunes, Tidefall/Mistral island interiors, coastal islets, Celestia temple tiers, Black Eclipse vortex particle fields, and all route edges. Eclipse Arena rematch notes for marshes, groves, and residual sites, with following companions enabled near all refined landmarks including boardwalks, ponds, temple tiers, peak summits, lake centers, island docks, coastal islets, desert dunes, ice bridges, and vortex particle fields.
+### Journey-inspired QoL deepening (v17.9)
+Intensity scaling and companion following extended to Sunspire Desert full dune patterns (sand gradients, oasis densities), Desert Ruins multi-level interiors (stair counts, chamber depths), residual legendary full chambers, Frostpeak multi-peak summits, Snowcrest Cave full chambers, Glacier Pass ice bridges, Azure Marshes boardwalks, Emerald Grove ponds, Tidefall/Mistral island interiors, coastal islets, Celestia temple tiers, Black Eclipse vortex particle fields, and all route edges. Eclipse Arena rematch notes for desert, ruins, and residual sites, with following companions enabled near all refined landmarks including dunes, ruins floors, boardwalks, ponds, temple tiers, peak summits, lake centers, island docks, coastal islets, ice bridges, and vortex particle fields.
 
 Continues original Eclipse Cycle story. Map fully adapted from provided official Asterra Region pixel map image. Pokémon sprites via pokesprite + PokéAPI bulk. Original character sprites required. Overlay remains limited-renames data-first for green Build GBA.
