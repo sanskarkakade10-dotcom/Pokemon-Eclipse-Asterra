@@ -1,4 +1,4 @@
-# Complete Status — v20.0
+# Complete Status — v21.0
 
 ## Built ROM (vanilla pret/pokefirered + overlay) — CI green
 
@@ -13,7 +13,7 @@
 - `data/maps/asterra_map_headers.json` — official pixel map (55 maps, start Aster Haven)
 - Full landmark names, connections, visual notes locked to the provided map image
 - Eight gym leaders, Elite Four, Champion Nova, Umbra — mixed Gen 1–9 teams
-- `data/scripts/full_story_flow.md` v20.0 — pret-style stubs through endgame + post-game (Black Eclipse Zone full outer-to-inner vortex gradient with particle density layers, castle multi-tower heights and courtyard/throne room details, Route 16 full approaches with tree density clusters and path curvatures, more specialized Gen 1-9 NPC Aces (Dark, Ghost, Dragon), residual Giratina interruptions at castle interiors and vortex edges, Tidefall/Mistral full settlement interiors, precise dock angles, Water/Flying Aces, coastal islets, residual site edges, Frostpeak multi-peak snow gradients, Snowcrest Cave full chambers, Glacier Pass ice bridges, Ice/Rock/Flying Aces, residual Rayquaza, Sunspire Desert dunes, Desert Ruins multi-level, Ground/Rock Aces, Azure Marshes boardwalks, Emerald Grove ponds, Water/Grass Aces, Celestia Highlands temple multi-level approaches, residual Celebi chambers, Psychic/Fairy Aces, residual chambers, rematches, Eclipse Arena)
+- `data/scripts/full_story_flow.md` v21.0 — pret-style stubs through endgame + post-game (Aurora City forest-adjacent warm roof building clusters and Route 14 full west-coast forest approaches with path curvatures and tree densities, more specialized Gen 1-9 NPC Aces (Fire, Flying, Normal), residual Darkrai interruptions at Duskwood lake edges and residual sites, Black Eclipse Zone full outer-to-inner vortex gradient with particle density layers, castle multi-tower heights and courtyard/throne room details, Route 16 full approaches with tree density clusters and path curvatures, more specialized Gen 1-9 NPC Aces (Dark, Ghost, Dragon), residual Giratina interruptions, Tidefall/Mistral full settlement interiors, precise dock angles, Water/Flying Aces, coastal islets, residual site edges, Frostpeak multi-peak snow gradients, Snowcrest Cave full chambers, Glacier Pass ice bridges, Ice/Rock/Flying Aces, residual Rayquaza, Sunspire Desert dunes, Desert Ruins multi-level, Ground/Rock Aces, Azure Marshes boardwalks, Emerald Grove ponds, Water/Grass Aces, Celestia Highlands temple multi-level approaches, residual Celebi chambers, Psychic/Fairy Aces, residual chambers, rematches, Eclipse Arena)
 - Character sprite specs; Pokémon sprite pipeline (pokesprite + PokéAPI bulk)
 
 ## Still required for a finished cartridge
