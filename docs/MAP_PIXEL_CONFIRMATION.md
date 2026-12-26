@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v7.8 / v24.0
+# MAP Pixel Confirmation — v7.8 / v25.0
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (refined in v24.0):
+Visual notes locked (refined in v25.0):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north with refined plank styles and positions approaching Celestia stairs, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -26,6 +26,7 @@ Visual notes locked (refined in v24.0):
 - Tidefall Island and Mistral Isle full settlement interiors with precise dock plank angles and building cluster counts
 - All routes, towns, and zones match the provided map image exactly
 - Specific: Aurora City west coast with surrounding forests, Twilight Town east with lighthouse, Harbor City southeast docks, Mistral Isle isolated southeast, Tidefall Island southwest with small settlement
+- **v25.0 refinements**: Ultra-precise visual notes on Duskwood full edge paths and lake approaches with precise tree density clusters and path curvatures, Twilight Town dusk-palette building orientations and lighthouse approaches with exact building cluster details, Route 18 full Duskwood-to-Twilight paths and Route 19 coastal extensions with lighthouse and boardwalk details, expanded specialized Dark/Ghost/Poison Aces placements, residual Darkrai interruptions at Duskwood lake center and residual sites, matching the provided official Asterra Region pixel map image exactly.
 - **v24.0 refinements**: Ultra-precise visual notes on Seabreeze City lighthouse and coastal building approaches with precise dock and building cluster details, Route 11 full coastal path with lighthouse approaches and path curvatures, Verdant Forest central lake boardwalks through thick tree densities, Crystalwood Forest large lake northern perimeter with boardwalk densities, expanded specialized Water/Grass/Bug Aces placements, residual Celebi interruptions at Celestia temple inner chambers, matching the provided official Asterra Region pixel map image exactly.
 - **v23.0 refinements**: Ultra-precise visual notes on Iceveil Town snow-adjacent building clusters and homes with precise snow gradients, Glacier Pass full ice bridge approaches and snow density variations, Route 13 Crystalwood/Glacier edge and Route 15 Frostpeak foothills with path curvatures, expanded specialized Ice/Rock/Flying Aces placements, residual Rayquaza interruptions at peak summits, matching the provided official Asterra Region pixel map image exactly.
 
