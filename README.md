@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 23.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Iceveil Town snow-adjacent homes, Glacier Pass full approaches, Route 13/15 northern edges, more Ice/Rock/Flying Aces, residual Rayquaza refinements, and Journey QoL deepening**
+**Version 24.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Seabreeze City lighthouse / Route 11 coastal approaches, Verdant Forest lake boardwalks, Crystalwood Forest lake perimeter, more Water/Grass/Bug Aces, residual Celebi refinements, and Journey QoL deepening**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -29,7 +29,7 @@ The compiled ROM still walks the FireRed layouts under the new town names. Uniqu
 - Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), Catalysts (Z-Moves), Journey-style wild scaling, following companion, town-map warps — design from journey-v1.0.3.gba mechanisms, not copied
 - Pokémon sprites from [pokesprite](https://msikma.github.io/pokesprite/overview/dex-gen7.html) and [PokéAPI bulk](https://pokeapi.github.io/sprites/bulk.html)
 - Original character sheets in `graphics/characters/`
-- Story stubs in `data/scripts/full_story_flow.md` (v23.0 Iceveil Town snow homes + Glacier Pass + Route 13/15 + Ice/Rock/Flying Aces + residual Rayquaza)
+- Story stubs in `data/scripts/full_story_flow.md` (v24.0 Seabreeze lighthouse + Route 11 + Verdant Forest lake + Crystalwood perimeter + Water/Grass/Bug Aces + residual Celebi)
 
 ## Build
 
