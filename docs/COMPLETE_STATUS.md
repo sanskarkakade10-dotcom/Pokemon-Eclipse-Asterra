@@ -1,4 +1,4 @@
-# Complete Status — v30.0
+# Complete Status — v31.0
 
 ## Built ROM (vanilla pret/pokefirered + overlay) — CI green
 
@@ -13,7 +13,7 @@
 - `data/maps/asterra_map_headers.json` — official pixel map (55 maps, start Aster Haven)
 - Full landmark names, connections, visual notes locked to the provided map image
 - Eight gym leaders, Elite Four, Champion Nova, Umbra — mixed Gen 1–9 teams
-- `data/scripts/full_story_flow.md` v30.0 — pret-style stubs through endgame + post-game (Route 19 full coastal path refinements with lighthouse/dock/boardwalk, Emerald Grove full pond network with small bridges and dense trees, deeper residual legendary site chambers, more specialized Gen 1-9 NPC Aces, and all prior content)
+- `data/scripts/full_story_flow.md` v31.0 — pret-style stubs through endgame + post-game (Crystalwood full lake perimeter with boardwalks, Duskwood full paths, Azure full boardwalk network, Desert Ruins multi-level, Glacier Pass/Snowcrest full chambers, islands interiors with precise docks, more specialized Gen 1-9 NPC Aces, and all prior content)
 - Character sprite specs; Pokémon sprite pipeline (pokesprite + PokéAPI bulk)
 
 ## Still required for a finished cartridge
