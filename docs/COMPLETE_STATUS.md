@@ -1,4 +1,4 @@
-# Complete Status — v28.0
+# Complete Status — v29.0
 
 ## Built ROM (vanilla pret/pokefirered + overlay) — CI green
 
@@ -13,7 +13,7 @@
 - `data/maps/asterra_map_headers.json` — official pixel map (55 maps, start Aster Haven)
 - Full landmark names, connections, visual notes locked to the provided map image
 - Eight gym leaders, Elite Four, Champion Nova, Umbra — mixed Gen 1–9 teams
-- `data/scripts/full_story_flow.md` v28.0 — pret-style stubs through endgame + post-game (Black Eclipse Zone full vortex gradient refinements with particle density layers and multi-tower heights, deeper residual Giratina chambers, more specialized Gen 1-9 NPC Aces (Dark, Ghost, Dragon), Route 17 full Celestia Highlands temple multi-level approaches with exact stair counts and tree density clusters, deeper residual Celebi chambers, more specialized Gen 1-9 NPC Aces (Psychic, Fairy), and all prior content)
+- `data/scripts/full_story_flow.md` v29.0 — pret-style stubs through endgame + post-game (Tidefall/Mistral island settlement interiors with precise dock angles, northern Frostpeak multi-peak snow gradients and Snowcrest Cave full chambers, Sunspire Desert full dune patterns, more specialized Gen 1-9 NPC Aces, Black Eclipse Zone full vortex gradient refinements, Route 17 full Celestia Highlands temple multi-level approaches, and all prior content)
 - Character sprite specs; Pokémon sprite pipeline (pokesprite + PokéAPI bulk)
 
 ## Still required for a finished cartridge
