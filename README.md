@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 25.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Duskwood full paths, Twilight Town dusk-palette buildings/lighthouse, Route 18/19 approaches, more Dark/Ghost/Poison Aces, residual Darkrai refinements, and Journey QoL deepening**
+**Version 26.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Black Eclipse Zone full vortex gradient and castle multi-tower details, Route 16 approaches, more Dark/Ghost/Dragon Aces, residual Giratina refinements, and Journey QoL deepening**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -29,7 +29,7 @@ The compiled ROM still walks the FireRed layouts under the new town names. Uniqu
 - Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), Catalysts (Z-Moves), Journey-style wild scaling, following companion, town-map warps — design from journey-v1.0.3.gba mechanisms, not copied
 - Pokémon sprites from [pokesprite](https://msikma.github.io/pokesprite/overview/dex-gen7.html) and [PokéAPI bulk](https://pokeapi.github.io/sprites/bulk.html)
 - Original character sheets in `graphics/characters/`
-- Story stubs in `data/scripts/full_story_flow.md` (v25.0 Duskwood full paths + Twilight dusk buildings/lighthouse + Route 18/19 + Dark/Ghost/Poison Aces + residual Darkrai)
+- Story stubs in `data/scripts/full_story_flow.md` (v26.0 Black Eclipse full vortex + castle multi-tower + Route 16 + Dark/Ghost/Dragon Aces + residual Giratina)
 
 ## Build
 
