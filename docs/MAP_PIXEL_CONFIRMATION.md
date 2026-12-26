@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v7.7 / v21.0
+# MAP Pixel Confirmation — v7.8 / v23.0
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (refined in v21.0):
+Visual notes locked (refined in v23.0):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north with refined plank styles and positions approaching Celestia stairs, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -26,6 +26,6 @@ Visual notes locked (refined in v21.0):
 - Tidefall Island and Mistral Isle full settlement interiors with precise dock plank angles and building cluster counts
 - All routes, towns, and zones match the provided map image exactly
 - Specific: Aurora City west coast with surrounding forests, Twilight Town east with lighthouse, Harbor City southeast docks, Mistral Isle isolated southeast, Tidefall Island southwest with small settlement
-- **v21.0 refinements**: Ultra-precise visual notes on Aurora City forest-adjacent warm roof building clusters, Route 14 full west-coast forest approaches with path curvatures and tree densities, expanded specialized Fire/Flying/Normal Aces placements, residual Darkrai interruptions at Duskwood lake edges and residual sites, matching the provided official Asterra Region pixel map image exactly.
+- **v23.0 refinements**: Ultra-precise visual notes on Iceveil Town snow-adjacent building clusters and homes with precise snow gradients, Glacier Pass full ice bridge approaches and snow density variations, Route 13 Crystalwood/Glacier edge and Route 15 Frostpeak foothills with path curvatures, expanded specialized Ice/Rock/Flying Aces placements, residual Rayquaza interruptions at peak summits, matching the provided official Asterra Region pixel map image exactly.
 
 No FireRed Kanto geometry remains in design. Full redesign required for unique map IDs, connections, blockmaps, and region map graphic.
