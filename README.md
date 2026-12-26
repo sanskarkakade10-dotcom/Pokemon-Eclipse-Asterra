@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 31.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Crystalwood full lake perimeter, Duskwood full paths, Azure full boardwalk network, Desert Ruins multi-level, Glacier Pass/Snowcrest, islands interiors, more specialized Gen 1-9 NPCs, and Journey QoL deepening**
+**Version 32.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Frostpeak multi-peak full approaches and residual Rayquaza summits, Black Eclipse full vortex gradient + castle courtyard/throne refinements, more specialized Gen 1-9 NPCs, and Journey QoL deepening**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -29,7 +29,7 @@ The compiled ROM still walks the FireRed layouts under the new town names. Uniqu
 - Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), Catalysts (Z-Moves), Journey-style wild scaling, following companion, town-map warps — design from journey-v1.0.3.gba mechanisms, not copied
 - Pokémon sprites from [pokesprite](https://msikma.github.io/pokesprite/overview/dex-gen7.html) and [PokéAPI bulk](https://pokeapi.github.io/sprites/bulk.html)
 - Original character sheets in `graphics/characters/`
-- Story stubs in `data/scripts/full_story_flow.md` (v31.0 Crystalwood lake + Duskwood paths + Azure boardwalks + Desert Ruins multi-level + Glacier/Snowcrest + islands + more Gen 1-9 Aces)
+- Story stubs in `data/scripts/full_story_flow.md` (v32.0 Frostpeak multi-peak + Black Eclipse full vortex/castle + more Gen 1-9 Aces)
 
 ## Build
 
