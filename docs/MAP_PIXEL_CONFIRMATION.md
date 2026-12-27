@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v8.0 / v36.0
+# MAP Pixel Confirmation — v8.0 / v37.0
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (refined in v36.0):
+Visual notes locked (refined in v37.0):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north with refined plank styles and positions approaching Celestia stairs, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -26,6 +26,7 @@ Visual notes locked (refined in v36.0):
 - Tidefall Island and Mistral Isle full settlement interiors with precise dock plank angles and building cluster counts
 - All routes, towns, and zones match the provided map image exactly
 - Specific: Aurora City west coast with surrounding forests, Twilight Town east with lighthouse, Harbor City southeast docks, Mistral Isle isolated southeast, Tidefall Island southwest with small settlement
+- **v37.0 refinements**: Ultra-precise visual notes on Black Eclipse Zone full outer-to-inner vortex gradient transitions and castle courtyard approaches, Route 16 forest approaches with tree density clusters and path curvatures, expanded specialized Dark/Ghost, Dragon/Dark, Psychic/Ghost, Poison/Dark Aces placements, residual interruptions at vortex sites, castle courtyard, and forest approaches, matching the provided official Asterra Region pixel map image exactly.
 - **v36.0 refinements**: Ultra-precise visual notes on Frostpeak Mountains multi-peak snow density variations and distinct peak shapes, Snowcrest Cave full multi-chamber ice formations and depths, Glacier Pass ice bridges and snow gradients, Route 15 full approaches to foothills, expanded specialized Ice/Flying, Rock/Ice, Electric/Ice, Dragon/Ice Aces placements, residual interruptions at mountain peaks, cave depths, and ice bridges, matching the provided official Asterra Region pixel map image exactly.
 - **v35.0 refinements**: Ultra-precise visual notes on Verdant Forest central lake full boardwalks through thick trees, Seabreeze City west coast lighthouse and coastal building approaches, Harbor City multi-building docks and industrial layouts with Route 3/19 details, expanded specialized Grass/Bug, Water/Flying, Normal/Fighting, Electric/Steel Aces placements, residual interruptions at forest lake boardwalks, coastal lighthouses, and dock clusters, matching the provided official Asterra Region pixel map image exactly.
 - **v34.0 refinements**: Ultra-precise visual notes on Azure Marshes full boardwalk network and wetland densities, Emerald Grove full southern pond network with small bridges and dense tree coverage, Crystalwood Forest large central lake full perimeter and boardwalk densities, Duskwood smaller eastern lake full edge paths and forest densities, expanded specialized Water/Grass, Psychic/Fairy, Ghost/Dark, Bug/Flying Aces placements, residual interruptions at marsh boardwalks, grove ponds, and lake perimeters, matching the provided official Asterra Region pixel map image exactly.
