@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v7.8 / v32.0
+# MAP Pixel Confirmation — v7.9 / v33.0
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (refined in v32.0):
+Visual notes locked (refined in v33.0):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north with refined plank styles and positions approaching Celestia stairs, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -26,7 +26,7 @@ Visual notes locked (refined in v32.0):
 - Tidefall Island and Mistral Isle full settlement interiors with precise dock plank angles and building cluster counts
 - All routes, towns, and zones match the provided map image exactly
 - Specific: Aurora City west coast with surrounding forests, Twilight Town east with lighthouse, Harbor City southeast docks, Mistral Isle isolated southeast, Tidefall Island southwest with small settlement
+- **v33.0 refinements**: Ultra-precise visual notes on Tidefall Island and Mistral Isle full settlement interiors with precise dock plank angles and building cluster counts, Sunspire Desert full dune patterns and oasis approaches, Desert Ruins multi-level temple interiors and surrounding dunes, expanded specialized Water/Flying, Ground/Rock, Fire/Ground, Bug/Grass Aces placements, residual interruptions at island interiors, desert dunes, and ruins multi-level, matching the provided official Asterra Region pixel map image exactly.
 - **v32.0 refinements**: Ultra-precise visual notes on Frostpeak Mountains multi-peak full approaches with distinct peak shapes and snow density gradients, residual Rayquaza sites at peak summits, Black Eclipse Zone full outer-to-inner vortex gradient with particle density layers, multi-tower castle courtyard and throne room refinements, expanded specialized Fire/Steel, Psychic/Fairy, Electric/Flying, Dragon/Fairy Aces placements, residual interruptions at peak summits and vortex layers, matching the provided official Asterra Region pixel map image exactly.
-- **v31.0 refinements**: Ultra-precise visual notes on Crystalwood Forest full lake perimeter with boardwalk densities, Duskwood full edge paths and lake approaches, Azure Marshes full boardwalk network and wetland densities, Desert Ruins multi-level temple interiors and dune patterns, Glacier Pass ice bridges and Snowcrest Cave full chambers, Tidefall/Mistral island settlement interiors with precise dock angles, expanded specialized Water/Grass, Dark/Ghost, Ground/Rock, Ice/Flying, Water/Flying Aces placements, residual interruptions at lake depths, ruins lowest floors, and island interiors, matching the provided official Asterra Region pixel map image exactly.
 
 No FireRed Kanto geometry remains in design. Full redesign required for unique map IDs, connections, blockmaps, and region map graphic.
