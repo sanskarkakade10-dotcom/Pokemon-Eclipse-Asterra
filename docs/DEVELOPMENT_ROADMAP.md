@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v36.0 — Frostpeak Mountains multi-peak approaches, Snowcrest Cave full chambers, Glacier Pass ice bridges, more specialized Gen 1-9 NPCs, Journey QoL deepening; green-build overlay retained
+## v37.0 — Black Eclipse Zone full outer-to-inner vortex gradient and castle courtyard approaches, more specialized Gen 1-9 NPCs, residual Giratina interruptions, Journey QoL deepening; green-build overlay retained
 
 **Status: current**
 
-- Expanded full_story_flow.md with refined pret-style stubs for Frostpeak Mountains multi-peak snow density variations and distinct peak shapes, Snowcrest Cave full multi-chamber ice formations and depths, Glacier Pass ice bridges and snow gradients, Route 15 full approaches to foothills, more specialized Gen 1-9 NPC Aces (Ice/Flying, Rock/Ice, Electric/Ice, Dragon/Ice), and deepened Journey-inspired QoL notes.
-- Overlay version comment bumped to v36.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Expanded full_story_flow.md with refined pret-style stubs for Black Eclipse Zone full outer-to-inner vortex gradient transitions and castle courtyard approaches, Route 16 forest approaches with tree density clusters and path curvatures, more specialized Gen 1-9 NPC Aces (Dark/Ghost, Dragon/Dark, Psychic/Ghost, Poison/Dark), and deepened Journey-inspired QoL notes.
+- Overlay version comment bumped to v37.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v36.0 production track
+## Post-v37.0 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
