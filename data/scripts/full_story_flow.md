@@ -1,54 +1,54 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v33.0)
+# Full Story Flow — Pokémon Eclipse: Asterra (v34.0)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
 **ROM note (v11.9+):** The built GBA applies Asterra **town/city** display names and Gen-1 early wild tables. Dungeon/landmark display names that are hard-coded in pret `region_map.c` stay stock for link safety; full landmark names remain design-complete in `data/maps/asterra_map_headers.json`.
 
-[Full content from v32.0 retained through Frostpeak multi-peak, Black Eclipse full vortex/castle, more specialized Gen 1-9 NPCs, etc.]
+[Full content from v33.0 retained through Tidefall/Mistral island full settlement interiors, Sunspire Desert full dune patterns and Desert Ruins multi-level, more specialized Gen 1-9 NPCs, etc.]
 
-## Tidefall/Mistral island full settlement interiors, Sunspire Desert full dune patterns and Desert Ruins multi-level, more specialized Gen 1-9 NPCs, Journey QoL deepening (v33.0)
+## Azure Marshes full boardwalk network, Emerald Grove full pond network, Crystalwood/Duskwood lake perimeters, more specialized Gen 1-9 NPCs, Journey QoL deepening (v34.0)
 
-### Tidefall Island / Mistral Isle — competitive Nova race stubs
+### Azure Marshes / Emerald Grove — competitive Nova race stubs
 ```
-Tidefall_EventScript_FullSettlementInteriorsRaceV330::
+Marshes_EventScript_FullBoardwalkPondRaceV340::
 	lockall
-	msgbox Tidefall_Text_FullSettlementDockAngles, MSGBOX_DEFAULT
-	msgbox Tidefall_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_TIDEFALL_ISLAND_RACE
+	msgbox Marshes_Text_FullBoardwalkNetwork, MSGBOX_DEFAULT
+	msgbox Marshes_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_AZURE_MARSHES_RACE
 	releaseall
 	end
 
-Tidefall_Text_NovaCompetitiveOnly:
-	.string "Tidefall Island and Mistral Isle full settlement interiors with precise dock plank angles, building cluster counts, and coastal approaches.\n"
-	.string "Race the islands. No support.$"
+Marshes_Text_NovaCompetitiveOnly:
+	.string "Azure Marshes full boardwalk network and wetland densities, Emerald Grove full southern pond network with small bridges and dense tree coverage.\n"
+	.string "Race the marshes and ponds. No support.$"
 ```
-Locked to exact pixel-map Tidefall southwest settlement and Mistral southeast isolated dock.
+Locked to exact pixel-map Azure Marshes boardwalks and Emerald Grove ponds.
 
-### Sunspire Desert / Desert Ruins — competitive Nova race stubs
+### Crystalwood Forest / Duskwood — competitive Nova race stubs
 ```
-Desert_EventScript_FullDuneRuinsRaceV330::
+Forests_EventScript_LakePerimeterRaceV340::
 	lockall
-	msgbox Desert_Text_FullDunePatternsMultiLevel, MSGBOX_DEFAULT
-	msgbox Desert_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_SUNSPIRE_DESERT_RACE
+	msgbox Forests_Text_FullLakePerimeters, MSGBOX_DEFAULT
+	msgbox Forests_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_CRYSTALWOOD_RACE
 	releaseall
 	end
 
-Desert_Text_NovaCompetitiveOnly:
-	.string "Sunspire Desert full dune patterns and oasis approaches, Desert Ruins multi-level temple interiors and surrounding dunes.\n"
-	.string "Race the dunes. No guidance.$"
+Forests_Text_NovaCompetitiveOnly:
+	.string "Crystalwood Forest large central lake full perimeter and boardwalk densities, Duskwood smaller eastern lake full edge paths and forest densities.\n"
+	.string "Race the lakes. No guidance.$"
 ```
-Locked to exact pixel-map Sunspire Desert western approaches, Desert Ruins multi-level, Mirage Town edge.
+Locked to exact pixel-map Crystalwood large lake and Duskwood lake edge.
 
-### Additional specialized Gen 1-9 NPC Aces (v33.0)
-- Water/Flying Ace on Tidefall/Mistral island docks and coastal islets (Gyarados, Pelipper, Wingull, Lapras, Corviknight)
-- Ground/Rock Ace on Sunspire Desert dunes and Desert Ruins approaches (Garchomp, Steelix, Rhyperior, Excadrill, Tyranitar)
-- Fire/Ground Ace on Desert Ruins multi-level and oasis (Camerupt, Torkoal, Magcargo, Hippowdon, Groudon-inspired)
-- Bug/Grass Ace on island interiors and Emerald Grove edges (Scizor, Heracross, Leavanny, Roserade, Volcarona)
+### Additional specialized Gen 1-9 NPC Aces (v34.0)
+- Water/Grass Ace on Azure Marshes boardwalks and Emerald Grove ponds (Swampert, Ludicolo, Lotad, Azumarill, Ferrothorn)
+- Psychic/Fairy Ace on Crystalwood lake perimeter and Duskwood edge paths (Gardevoir, Hatterene, Indeedee, Alakazam, Togekiss)
+- Ghost/Dark Ace on Duskwood lake edge and forest densities (Gengar, Mimikyu, Tyranitar, Honchkrow, Spiritomb)
+- Bug/Flying Ace on Emerald Grove dense trees and Azure edges (Scizor, Yanmega, Vivillon, Ledian, Volcarona)
 
-All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at residual island interiors, desert dunes, ruins multi-level, and remaining coastal edges: no guidance or support.
+All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at residual marsh boardwalks, grove ponds, lake perimeters, and remaining forest edges: no guidance or support.
 
-### Journey-inspired QoL deepening (v33.0)
-Intensity scaling and companion following extended to Tidefall/Mistral island full settlement interiors with precise dock angles and building clusters, Sunspire Desert full dune patterns and Desert Ruins multi-level temple interiors, and all prior landmarks. Eclipse Arena rematch notes for island settlements, desert dunes, ruins multi-level, residual sites, and residual legendary interruptions, with following companions enabled near all refined landmarks including islands and desert edges.
+### Journey-inspired QoL deepening (v34.0)
+Intensity scaling and companion following extended to Azure Marshes full boardwalk network, Emerald Grove full pond network with bridges, Crystalwood Forest large lake full perimeter, Duskwood lake edge paths, and all prior landmarks. Eclipse Arena rematch notes for marshes, groves, forest lakes, residual sites, and residual legendary interruptions, with following companions enabled near all refined landmarks including wetland and forest edges.
 
 Continues original Eclipse Cycle story. Map fully adapted from provided official Asterra Region pixel map image. Pokémon sprites via pokesprite + PokéAPI bulk. Original character sprites required. Overlay remains limited-renames data-first for green Build GBA.
