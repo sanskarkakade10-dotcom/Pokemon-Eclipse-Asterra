@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v47.0 — Crystalwood Forest large central lake, Route 12 central river bridges to Celestia, Celestia Highlands multi-tier temple, competitive Nova races, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
+## v48.0 — Duskwood lake edge paths and purple forest densities, Route 18 approaches to Twilight Town, competitive Nova races, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
 
 **Status: current**
 
-- Expanded full_story_flow.md with refined pret-style stubs for Crystalwood Forest large central blue lake with boardwalk densities and heavy tree cover, Route 12 central river bridges with refined wooden and stone plank styles approaching Celestia stairs, Celestia Highlands multi-tier temple with exact stair counts and dense highland trees, residual legendary interruptions with competitive Nova, more specialized Gen 1-9 NPC Aces (Grass/Psychic, Water/Psychic, Psychic/Fairy, Dragon/Psychic), and deepened Journey-inspired QoL notes.
-- Overlay version comment bumped to v47.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Expanded full_story_flow.md with refined pret-style stubs for Duskwood purple forest densities with smaller eastern lake and full edge paths, Route 18 approaches to Twilight Town dusk-palette buildings and lighthouse, residual Darkrai interruptions at lake center, more specialized Gen 1-9 NPC Aces (Ghost/Dark, Dark/Fairy, Ghost/Psychic, Poison/Dark), and deepened Journey-inspired QoL notes.
+- Overlay version comment bumped to v48.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v47.0 production track
+## Post-v48.0 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
