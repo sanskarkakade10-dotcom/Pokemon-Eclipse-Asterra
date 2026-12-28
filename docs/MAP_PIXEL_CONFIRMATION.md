@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v8.0 / v48.0
+# MAP Pixel Confirmation — v8.0 / v49.0
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (refined in v48.0):
+Visual notes locked (refined in v49.0):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north with refined plank styles and positions approaching Celestia stairs, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -26,7 +26,7 @@ Visual notes locked (refined in v48.0):
 - Tidefall Island and Mistral Isle full settlement interiors with precise dock plank angles and building cluster counts
 - All routes, towns, and zones match the provided map image exactly
 - Specific: Aurora City west coast with surrounding forests, Twilight Town east with lighthouse, Harbor City southeast docks, Mistral Isle isolated southeast, Tidefall Island southwest with small settlement
+- **v49.0 refinements**: Ultra-precise visual notes on Route 16 Black Eclipse approach forests with tree density clusters and path curvatures leading to the outer purple vortex field, residual Giratina vortex edge and forest paths, expanded specialized Dark/Ghost, Dragon/Dark, Ghost/Dragon, Poison/Dark Aces placements, residual interruptions at vortex edge, forest paths, and outer field, matching the provided official Asterra Region pixel map image exactly.
 - **v48.0 refinements**: Ultra-precise visual notes on Duskwood purple forest densities with smaller eastern lake and full edge paths, Route 18 approaches to Twilight Town dusk-palette buildings and lighthouse, residual Darkrai lake center, expanded specialized Ghost/Dark, Dark/Fairy, Ghost/Psychic, Poison/Dark Aces placements, residual interruptions at lake center, purple paths, and dusk approaches, matching the provided official Asterra Region pixel map image exactly.
-- **v47.0 refinements**: Ultra-precise visual notes on Crystalwood Forest large central blue lake with boardwalk densities and heavy tree cover, Route 12 central river bridges with refined wooden and stone plank styles and positions approaching Celestia stairs, Celestia Highlands multi-tier temple with exact stair counts and dense highland trees surrounding the multi-level structure matching Gym 3 exterior, residual Celebi lake depths and temple inner chambers, expanded specialized Grass/Psychic, Water/Psychic, Psychic/Fairy, Dragon/Psychic Aces placements, residual interruptions at lake centers/depths, river bridges, and temple tiers, matching the provided official Asterra Region pixel map image exactly.
 
 No FireRed Kanto geometry remains in design. Full redesign required for unique map IDs, connections, blockmaps, and region map graphic.
