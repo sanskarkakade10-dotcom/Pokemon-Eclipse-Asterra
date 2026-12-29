@@ -1,3 +1,9 @@
+## v59.0 — Black Eclipse Zone outer-to-inner vortex gradient and multi-tower castle approaches, Route 16 forest approaches with tree density clusters, more specialized Dark/Ghost/Dragon Gen 1-9 NPCs, residual Giratina interruptions, Journey QoL deepening; green-build overlay retained
+
+- Expanded `data/scripts/full_story_flow.md` with refined pret-style stubs for Black Eclipse Zone outer-to-inner vortex gradient and multi-tower castle approaches, Route 16 forest approaches with tree density clusters and path curvatures, more specialized Gen 1-9 NPC Aces (Dark/Ghost, Ghost/Dragon, Dragon/Dark, Poison/Dark), and residual legendary interruptions (especially Giratina) at vortex layers, courtyard, and outer field.
+- Overlay version comment bumped to v59.0; strategy unchanged from v11.9 (limited city/route renames + Gen-1 early wilds) so Build GBA stays green.
+- Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk, original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL. Map design fully adapted from official Asterra pixel map.
+
 ## v58.0 — Duskwood purple forest densities and lake edge paths, Crystalwood large central lake perimeter and boardwalk densities, Twilight Town dusk-palette building orientations and lighthouse, Route 18 full paths, more specialized Ghost/Dark/Fairy Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
 
 - Expanded `data/scripts/full_story_flow.md` with refined pret-style stubs for Duskwood purple forest densities and lake edge paths, Crystalwood large central lake perimeter and boardwalk densities, Twilight Town dusk-palette building orientations and lighthouse approaches, Route 18 full paths from Duskwood to Twilight, more specialized Gen 1-9 NPC Aces (Ghost/Dark, Dark/Ghost, Fairy/Ghost, Dark/Fairy), and residual legendary interruptions (especially Darkrai) at lake edges, forest densities, and dusk buildings.
