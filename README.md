@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 57.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Frostpeak Mountains multi-peak snow density variations, Snowcrest Cave full multi-chamber ice formations, Glacier Pass ice bridges, Stormpeak City building clusters, more specialized Ice/Electric/Flying Gen 1-9 NPCs, residual interruptions, and Journey QoL deepening**
+**Version 58.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Duskwood purple forest densities, Crystalwood large lake perimeter, Twilight Town dusk approaches, more specialized Ghost/Dark/Fairy Gen 1-9 NPCs, residual interruptions, and Journey QoL deepening**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -29,7 +29,7 @@ The compiled ROM still walks the FireRed layouts under the new town names. Uniqu
 - Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), Catalysts (Z-Moves), Journey-style wild scaling, following companion, town-map warps — design from journey-v1.0.3.gba mechanisms, not copied
 - Pokémon sprites from [pokesprite](https://msikma.github.io/pokesprite/overview/dex-gen7.html) and [PokéAPI bulk](https://pokeapi.github.io/sprites/bulk.html)
 - Original character sheets in `graphics/characters/`
-- Story stubs in `data/scripts/full_story_flow.md` (v57.0 Frostpeak Mountains multi-peak snow density variations, Snowcrest Cave full multi-chamber ice formations, Glacier Pass ice bridges, Stormpeak City building clusters, competitive Nova races + more Gen 1-9 Aces + residual interruptions)
+- Story stubs in `data/scripts/full_story_flow.md` (v58.0 Duskwood purple forest densities and lake edge paths, Crystalwood large central lake perimeter and boardwalk densities, Twilight Town dusk-palette building orientations and lighthouse, Route 18 full paths, competitive Nova races + more Gen 1-9 Aces + residual interruptions)
 
 ## Build
 
