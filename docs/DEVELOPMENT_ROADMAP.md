@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v61.0 — Harbor City multi-building docks and industrial layouts with Route 3/19 coastal refinements, Seabreeze City lighthouse approaches, more specialized Water/Steel/Electric Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
+## v62.0 — Azure Marshes full boardwalk network with precise plank styles and densities, Emerald Grove full pond network with small bridges and path curvatures, Route 6/7 southern approaches, more specialized Grass/Water/Bug/Flying Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
 
 **Status: current**
 
-- Expanded full_story_flow.md with refined pret-style stubs for Harbor City multi-building docks and industrial layouts, Seabreeze City lighthouse approaches, Route 3/19 coastal paths with lighthouse and boardwalk details, more specialized Gen 1-9 NPC Aces (Water/Steel, Electric/Water, Steel/Water, Water/Electric), and residual legendary interruptions at docks, lighthouses, and coastal edges.
-- Overlay version comment bumped to v61.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Expanded full_story_flow.md with refined pret-style stubs for Azure Marshes full boardwalk network with precise plank styles and densities, Emerald Grove full pond network with small bridges and path curvatures, Route 6/7 southern coastal and grove approaches, more specialized Gen 1-9 NPC Aces (Grass/Water, Water/Bug, Bug/Grass, Flying/Grass), and residual legendary interruptions at boardwalks, ponds, and grove edges.
+- Overlay version comment bumped to v62.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v61.0 production track
+## Post-v62.0 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species

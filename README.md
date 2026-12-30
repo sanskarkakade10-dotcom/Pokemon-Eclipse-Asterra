@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 61.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Harbor City multi-building docks and industrial layouts with Route 3/19 coastal refinements, Seabreeze City lighthouse approaches, more specialized Water/Steel/Electric Gen 1-9 NPCs, residual interruptions, and Journey QoL deepening**
+**Version 62.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Azure Marshes full boardwalk network with precise plank styles and densities, Emerald Grove full pond network with small bridges and path curvatures, Route 6/7 southern approaches, more specialized Grass/Water/Bug/Flying Gen 1-9 NPCs, residual interruptions, and Journey QoL deepening**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -29,7 +29,7 @@ The compiled ROM still walks the FireRed layouts under the new town names. Uniqu
 - Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), Catalysts (Z-Moves), Journey-style wild scaling, following companion, town-map warps — design from journey-v1.0.3.gba mechanisms, not copied
 - Pokémon sprites from [pokesprite](https://msikma.github.io/pokesprite/overview/dex-gen7.html) and [PokéAPI bulk](https://pokeapi.github.io/sprites/bulk.html)
 - Original character sheets in `graphics/characters/`
-- Story stubs in `data/scripts/full_story_flow.md` (v61.0 Harbor City multi-building docks and industrial layouts with Route 3/19 coastal refinements, Seabreeze City lighthouse approaches, competitive Nova races + more Gen 1-9 Aces + residual interruptions)
+- Story stubs in `data/scripts/full_story_flow.md` (v62.0 Azure Marshes full boardwalk network with precise plank styles and densities, Emerald Grove full pond network with small bridges and path curvatures, competitive Nova races + more Gen 1-9 Aces + residual interruptions)
 
 ## Build
 
