@@ -1,78 +1,66 @@
-# Full Story Flow — Pokémon Eclipse: Asterra (v63.0)
+# Full Story Flow — Pokémon Eclipse: Asterra (v64.0)
 
 Consolidated pret-style script stubs for the original Eclipse Cycle. All events locked to official Asterra Region pixel map landmarks. Rival Nova is strictly competitive and non-supportive. Pokémon from Gen 1-9. Eclipse Mega / Dynamax / Z-Moves available as regional systems. Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world style navigation aids) adapted from journey-v1.0.3.gba.
 
 **ROM note (v11.9+):** The built GBA applies Asterra **town/city** display names and Gen-1 early wild tables. Dungeon/landmark display names that are hard-coded in pret `region_map.c` stay stock for link safety; full landmark names remain design-complete in `data/maps/asterra_map_headers.json`.
 
-[Full content from v62.0 retained through Azure Marshes full boardwalk network with precise plank styles and densities, Emerald Grove full pond network with small bridges and path curvatures, Route 6/7 southern approaches, more specialized Grass/Water/Bug/Flying Gen 1-9 NPCs, residual interruptions, Journey QoL deepening, etc.]
+[Full content from v63.0 retained through Crystalwood Forest full lake perimeter with path curvatures and tree densities, Route 8/10/13 northern and highland approaches, more specialized Grass/Psychic/Fairy Gen 1-9 NPCs, residual interruptions, Journey QoL deepening, etc.]
 
-## Crystalwood Forest full lake perimeter with path curvatures and tree densities, Route 8/10/13 northern and highland approaches, more specialized Grass/Psychic/Fairy Gen 1-9 NPCs, residual interruptions, Journey QoL deepening (v63.0)
+## Duskwood full paths and lake edges, Route 16/18 Black Eclipse and Twilight approaches, more specialized Dark/Ghost/Poison Gen 1-9 NPCs, residual interruptions (esp. Darkrai), Journey QoL deepening (v64.0)
 
-### Crystalwood Forest — competitive Nova race and lake perimeter stubs
+### Duskwood — competitive Nova race and lake edge stubs
 ```
-Crystalwood_EventScript_LakeRaceV630::
+Duskwood_EventScript_LakeEdgeRaceV640::
 	lockall
-	msgbox Crystalwood_Text_LakeApproach, MSGBOX_DEFAULT
-	msgbox Crystalwood_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_CRYSTALWOOD_RACE
+	msgbox Duskwood_Text_LakeApproach, MSGBOX_DEFAULT
+	msgbox Duskwood_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_DUSKWOOD_RACE
 	releaseall
 	end
 
-Crystalwood_Text_NovaCompetitiveOnly:
-	.string "Crystalwood Forest full lake perimeter with path curvatures and dense tree coverage, residual interruptions at lake edges and forest depths.\n"
-	.string "Race the forest. No support.$"
+Duskwood_Text_NovaCompetitiveOnly:
+	.string "Duskwood full paths and lake edges with purple forest densities, residual interruptions at lake center and forest depths.\n"
+	.string "Race the dusk. No support.$"
 ```
-Locked to exact pixel-map Crystalwood Forest with large central lake, northern perimeter, boardwalk densities, and highland connections.
+Locked to exact pixel-map Duskwood with eastern lake, full edge paths, purple tree densities, and connections to Twilight Town.
 
-### Route 8, Route 10, and Route 13 — competitive Nova race and approach stubs
+### Route 16 and Route 18 — competitive Nova race and approach stubs
 ```
-Route8_EventScript_HighlandApproachRaceV630::
+Route16_EventScript_VortexApproachRaceV640::
 	lockall
-	msgbox Route8_Text_HighlandPath, MSGBOX_DEFAULT
-	msgbox Route8_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_ROUTE8_RACE
+	msgbox Route16_Text_ForestApproach, MSGBOX_DEFAULT
+	msgbox Route16_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_ROUTE16_RACE
 	releaseall
 	end
 
-Route8_Text_NovaCompetitiveOnly:
-	.string "Route 8 Crystalwood southern / highlands approach with path curvatures, residual interruptions.\n"
+Route16_Text_NovaCompetitiveOnly:
+	.string "Route 16 Black Eclipse approach forests and vortex edge with tree density clusters and path curvatures, residual interruptions.\n"
 	.string "Race the approach. No support.$"
 
-Route10_EventScript_NorthernRaceV630::
+Route18_EventScript_TwilightApproachRaceV640::
 	lockall
-	msgbox Route10_Text_NorthernPath, MSGBOX_DEFAULT
-	msgbox Route10_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_ROUTE10_RACE
+	msgbox Route18_Text_DuskwoodPath, MSGBOX_DEFAULT
+	msgbox Route18_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
+	setflag FLAG_ROUTE18_RACE
 	releaseall
 	end
 
-Route10_Text_NovaCompetitiveOnly:
-	.string "Route 10 Crystalwood northern perimeter and lake edges, residual interruptions.\n"
-	.string "Race the northern path. No support.$"
-
-Route13_EventScript_GlacierEdgeRaceV630::
-	lockall
-	msgbox Route13_Text_GlacierApproach, MSGBOX_DEFAULT
-	msgbox Route13_Text_NovaCompetitiveOnly, MSGBOX_DEFAULT
-	setflag FLAG_ROUTE13_RACE
-	releaseall
-	end
-
-Route13_Text_NovaCompetitiveOnly:
-	.string "Route 13 northern Crystalwood / Glacier Pass edge with tree densities and highland transitions, residual interruptions.\n"
-	.string "Race the edge. No support.$"
+Route18_Text_NovaCompetitiveOnly:
+	.string "Route 18 full paths from Duskwood to Twilight dusk-palette buildings and lighthouse, residual interruptions.\n"
+	.string "Race the path. No support.$"
 ```
-Locked to exact pixel-map Route 8, Route 10, and Route 13 connections to Crystalwood, highlands, and Glacier Pass.
+Locked to exact pixel-map Route 16 forest approaches to Black Eclipse outer vortex, Route 18 paths to Twilight Town.
 
-### Additional specialized Gen 1-9 NPC Aces (v63.0)
-- Grass/Psychic Ace on Crystalwood lake perimeter (Exeggcute, Alakazam, Celebi, Hatterene, Indeedee)
-- Psychic/Fairy Ace near Route 8 highland approaches (Abra, Gardevoir, Espeon, Sylveon, Iron Valiant)
-- Fairy/Grass Ace on Route 10 northern paths (Clefairy, Togekiss, Florges, Comfey, Enamorus)
-- Grass/Fairy Ace on Route 13 Glacier edge (Oddish, Whimsicott, Lurantis, Tapu Bulu, Ogerpon)
+### Additional specialized Gen 1-9 NPC Aces (v64.0)
+- Dark/Ghost Ace on Duskwood lake edges (Gastly, Gengar, Umbreon, Spiritomb, Darkrai)
+- Ghost/Poison Ace near Route 16 vortex approaches (Haunter, Crobat, Mismagius, Dragapult, Giratina)
+- Poison/Dark Ace on Route 18 paths (Ekans, Arbok, Toxicroak, Skuntank, Overqwil)
+- Dark/Fairy Ace near Twilight Town lighthouse (Murkrow, Absol, Grimmsnarl, Flutter Mane, Pecharunt)
 
-All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at lake perimeters, highland approaches, northern paths, and Glacier edges: no guidance or support.
+All teams mix Gen 1-9; levels scaled; independent of the player. Competitive Nova interruptions at lake edges, forest densities, vortex approaches, and dusk buildings: no guidance or support.
 
-### Journey-inspired QoL deepening (v63.0)
-Intensity scaling and companion following extended to Crystalwood Forest full lake perimeter, Route 8/10/13 northern and highland approaches, and all prior residual sites. Eclipse Arena rematch notes for the forest and highland areas, with following companions enabled near all refined landmarks including precise path curvatures, tree densities, and lake edges.
+### Journey-inspired QoL deepening (v64.0)
+Intensity scaling and companion following extended to Duskwood full paths and lake edges, Route 16/18 approaches, Twilight Town, and all prior residual sites. Eclipse Arena rematch notes for the dusk forests and vortex edges, with following companions enabled near all refined landmarks including precise purple densities, path curvatures, and lake edges.
 
 Continues original Eclipse Cycle story. Map fully adapted from provided official Asterra Region pixel map image. Pokémon sprites via pokesprite + PokéAPI bulk. Original character sprites required. Overlay remains limited-renames data-first for green Build GBA.
