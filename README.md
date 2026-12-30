@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 66.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Frostpeak Mountains multi-peak snow gradients, Snowcrest Cave full chambers, Glacier Pass ice bridges, Iceveil/Stormpeak clusters, more specialized Ice/Rock/Flying Gen 1-9 NPCs, residual interruptions (esp. Rayquaza), and Journey QoL deepening**
+**Version 67.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Tidefall Island and Mistral Isle settlement interiors with precise dock angles and building clusters, more specialized Water/Flying/Grass/Bug Gen 1-9 NPCs, residual interruptions, and Journey QoL deepening**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -29,7 +29,7 @@ The compiled ROM still walks the FireRed layouts under the new town names. Uniqu
 - Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), Catalysts (Z-Moves), Journey-style wild scaling, following companion, town-map warps — design from journey-v1.0.3.gba mechanisms, not copied
 - Pokémon sprites from [pokesprite](https://msikma.github.io/pokesprite/overview/dex-gen7.html) and [PokéAPI bulk](https://pokeapi.github.io/sprites/bulk.html)
 - Original character sheets in `graphics/characters/`
-- Story stubs in `data/scripts/full_story_flow.md` (v66.0 Frostpeak Mountains multi-peak snow gradients, Snowcrest Cave full chambers, Glacier Pass ice bridges, Iceveil/Stormpeak clusters, competitive Nova races + more Gen 1-9 Aces + residual interruptions)
+- Story stubs in `data/scripts/full_story_flow.md` (v67.0 Tidefall Island and Mistral Isle settlement interiors with precise dock angles and building clusters, competitive Nova races + more Gen 1-9 Aces + residual interruptions)
 
 ## Build
 
