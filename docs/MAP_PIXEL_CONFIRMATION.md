@@ -1,8 +1,8 @@
-# MAP Pixel Confirmation — v8.1 / v68.0
+# MAP Pixel Confirmation — v8.1 / v69.0
 
 Official Asterra Region pixel map image is the definitive geography source of truth.
 
-Visual notes locked (refined in v68.0):
+Visual notes locked (refined in v69.0):
 - Title banner "POKÉMON ECLIPSE ASTERRA REGION" with Poké Ball icons
 - Compass rose (N/S/E/W)
 - Central river with multiple bridges (Route 1 south of Eclipse Haven — multiple distinct crossings with wooden and stone styles, Route 12 north with refined plank styles and positions approaching Celestia stairs, Route 3/6 southeast, additional small bridges near Emerald Grove and Azure Marshes)
@@ -17,9 +17,9 @@ Visual notes locked (refined in v68.0):
 - Glacier Pass ice bridges and Snowcrest Cave full multi-chamber depths — refined in v66.0 with ice formations, snow gradients, and multi-chamber details
 - Northern mountain approaches (Route 15 foothills, Iceveil/Stormpeak clusters) with residual summit details — refined in v66.0 with full approaches to Snowcrest Cave / Frostpeak foothills and Stormpeak building clusters
 - All 8 gym interiors matching exteriors (Aurelia blue civic, Maren lighthouse, Solene temple, Kael docks, Frost snow homes, Vesper roofs, Liora purple + lighthouse, Helios warm roofs)
-- Residual legendary full chambers with ultra-precise details (stair counts, snow gradients, vortex layers, lake depths, ruins lowest floors, castle throne room + multi-tower heights and courtyard transitions)
+- Residual legendary full chambers with ultra-precise details (stair counts, snow gradients, vortex layers, lake depths, ruins lowest floors, castle throne room + multi-tower heights and courtyard transitions, dock plank angles)
+- **v69.0 refinements**: Ultra-precise visual notes on residual legendary full chambers (Celestia temple inner tiers with exact stair counts, Frostpeak multi-peak summits with snow pixel gradients, Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest levels, Black Eclipse castle throne room + inner vortex particle layers, Tidefall/Mistral dock plank angles), expanded specialized Psychic/Fairy, Ice/Flying, Ghost/Dark, Water/Dragon, Ground/Rock, Dark/Dragon Aces placements, residual interruptions at all chambers and island docks, matching the provided official Asterra Region pixel map image exactly.
 - **v68.0 refinements**: Ultra-precise visual notes on Black Eclipse Zone full purple vortex gradient from outer field to inner ring, multi-tower castle approaches with exact tower counts, courtyard transitions, residual throne room details, expanded specialized Dark/Ghost, Ghost/Dragon, Dragon/Dark, Ghost/Psychic Aces placements, residual interruptions at vortex layers, castle approaches, courtyard, and throne room, matching the provided official Asterra Region pixel map image exactly.
-- **v67.0 refinements**: Ultra-precise visual notes on Tidefall Island southwest dock and full settlement interiors with precise plank angles and building clusters, Mistral Isle isolated southeast dock and full settlement interiors with building clusters, expanded specialized Water/Flying, Flying/Water, Grass/Bug, Bug/Water Aces placements, residual interruptions at island docks, settlement interiors, and coastal approaches, matching the provided official Asterra Region pixel map image exactly.
 
 [Previous refinements retained.]
 
