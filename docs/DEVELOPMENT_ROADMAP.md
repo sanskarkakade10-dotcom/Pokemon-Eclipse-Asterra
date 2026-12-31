@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v77.0 — Further coastal, island, and residual legendary landmark refinements with ultra-precise pixel details, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
+## v78.0 — Further northern mountain, desert, and central river landmark refinements with ultra-precise pixel details, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
 
 **Status: current**
 
-- Expanded full_story_flow.md with refined pret-style stubs for further coastal, island, and residual legendary landmark details (Seabreeze City west coast lighthouse and coastal building approaches on Route 11 with precise dock plank angles and building clusters refined further, Harbor City multi-building docks and industrial layouts with southeast lighthouse on Routes 3/19, Tidefall Island southwest dock and full settlement interiors with precise plank angles and building clusters, Mistral Isle isolated southeast dock and full settlement interiors with building clusters and coastal approaches, Route 19 full coastal path linking Twilight, Azure Marshes, and Harbor City with precise lighthouse, dock, and boardwalk details refined further, Azure Marshes full boardwalk network and wetland densities, residual legendary sites with exact stair counts, snow pixel gradients, vortex particle layers, lake centers/depths, ruins lowest floors, castle throne room + inner vortex), more specialized Gen 1-9 NPC Aces (Water/Flying, Electric/Steel, Ice/Water, Ground/Rock, Psychic/Fairy, Ghost/Dark), and residual legendary interruptions at all chambers, docks, coastal routes, islands, and prior sites.
-- Overlay version comment bumped to v77.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Expanded full_story_flow.md with refined pret-style stubs for further northern mountain, desert, and central river landmark details (Frostpeak Mountains multi-peak snow density variations and distinct peak shapes with residual Rayquaza summits, Snowcrest Cave full multi-chamber ice formations and depths, Glacier Pass ice bridges and snow gradients, Iceveil Town and Stormpeak City building clusters, Sunspire Desert full dune patterns and oasis approaches, Mirage Town desert-edge building clusters, Desert Ruins multi-level temple interiors and surrounding dunes with lowest floors, Route 12 central river bridges with refined wooden and stone plank styles and positions approaching Celestia stairs, central river conduit details south of Eclipse Haven), more specialized Gen 1-9 NPC Aces (Ice/Flying/Rock, Ground/Rock/Fire, Water/Grass, Psychic/Fairy, Ghost/Dark, Electric/Steel), and residual legendary interruptions at all chambers, mountain approaches, desert dunes, central river bridges, and prior sites.
+- Overlay version comment bumped to v78.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v77.0 production track
+## Post-v78.0 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
