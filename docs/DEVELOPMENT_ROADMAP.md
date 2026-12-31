@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v72.0 — Further residual legendary chamber refinements with ultra-precise pixel details, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
+## v73.0 — Further residual legendary and coastal landmark refinements with ultra-precise pixel details, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
 
 **Status: current**
 
-- Expanded full_story_flow.md with refined pret-style stubs for further residual legendary chamber details (Celestia temple inner tiers with exact stair counts and multi-level chamber layouts refined further still, Frostpeak multi-peak summits with snow pixel gradients and distinct peak shapes, Duskwood lake center with edge path densities, Crystalwood lake depths with full perimeter boardwalks, Desert Ruins lowest levels with multi-floor temple interiors, Black Eclipse castle throne room + inner vortex particle layers and courtyard transitions, Tidefall/Mistral dock plank angles with settlement building clusters), more specialized Gen 1-9 NPC Aces (Psychic/Fairy, Ice/Flying/Rock, Ghost/Dark, Water/Dragon, Ground/Rock/Fire, Dark/Dragon/Ghost), and residual legendary interruptions at all chambers, docks, and prior sites.
-- Overlay version comment bumped to v72.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Expanded full_story_flow.md with refined pret-style stubs for further residual legendary chamber and coastal/island details (Celestia temple inner tiers with exact stair counts and multi-level chamber layouts refined further still, Frostpeak multi-peak summits with snow pixel gradients and distinct peak shapes, Duskwood lake center with edge path densities, Crystalwood lake depths with full perimeter boardwalks, Desert Ruins lowest levels with multi-floor temple interiors, Black Eclipse castle throne room + inner vortex particle layers and courtyard transitions, Tidefall/Mistral dock plank angles with settlement building clusters and coastal approaches on Routes 3/7/11/19, Emerald Grove pond network refinements), more specialized Gen 1-9 NPC Aces (Water/Flying, Grass/Bug, Psychic/Fairy, Ice/Flying/Rock, Ghost/Dark, Water/Dragon, Ground/Rock/Fire, Dark/Dragon/Ghost), and residual legendary interruptions at all chambers, docks, coastal routes, and prior sites.
+- Overlay version comment bumped to v73.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v72.0 production track
+## Post-v73.0 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
