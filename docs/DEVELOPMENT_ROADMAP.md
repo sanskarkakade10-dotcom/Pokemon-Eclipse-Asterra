@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v85.0 — Frostpeak Mountains full multi-peak interiors with snow density variations, Snowcrest Cave full multi-chamber ice formations, Glacier Pass ice bridges refinements, Stormpeak City / Iceveil Town building clusters, Route 15 approaches, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
+## v86.0 — Black Eclipse Zone full outer-to-inner vortex gradient with particle density layers, castle multi-tower interiors and courtyard approaches, Route 16 forest approaches with tree density clusters, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
 
 **Status: current**
 
-- Expanded full_story_flow.md with refined pret-style stubs for Frostpeak Mountains full multi-peak interiors (snow density variations, distinct peak shapes), Snowcrest Cave full multi-chamber ice formations and depths, Glacier Pass ice bridges and snow gradients, Stormpeak City and Iceveil Town building clusters, Route 15 full approaches to Snowcrest Cave / Frostpeak foothills, more specialized Gen 1-9 NPC Aces (Ice/Flying, Rock/Ground, Electric/Steel, Normal/Ice, Dragon/Flying, Psychic/Fairy, Bug/Poison, Ghost/Dark), and residual legendary interruptions at all chambers, mountain peaks, cave depths, ice bridges, city clusters, Route 15 approaches, and prior sites.
-- Overlay version comment bumped to v85.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Expanded full_story_flow.md with refined pret-style stubs for Black Eclipse Zone full outer-to-inner vortex gradient (particle density layers, outer field to inner ring transitions), castle multi-tower interiors (exact tower counts, throne room details, courtyard approaches), Route 16 forest approaches (tree density clusters, path curvatures to vortex edge), more specialized Gen 1-9 NPC Aces (Ghost/Dark, Dragon/Flying, Psychic/Fairy, Bug/Poison, Electric/Steel, Ice/Flying), and residual legendary interruptions at all chambers, vortex gradients, castle courtyards, Route 16 approaches, and prior sites.
+- Overlay version comment bumped to v86.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v85.0 production track
+## Post-v86.0 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
