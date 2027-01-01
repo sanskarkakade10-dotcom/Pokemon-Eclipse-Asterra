@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v86.0 — Black Eclipse Zone full outer-to-inner vortex gradient with particle density layers, castle multi-tower interiors and courtyard approaches, Route 16 forest approaches with tree density clusters, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
+## v87.0 — Azure Marshes full boardwalk network with wetland densities, Emerald Grove full pond network with small bridges, Route 19 full coastal path refinements, Tidefall/Mistral island settlement interiors with precise dock angles, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
 
 **Status: current**
 
-- Expanded full_story_flow.md with refined pret-style stubs for Black Eclipse Zone full outer-to-inner vortex gradient (particle density layers, outer field to inner ring transitions), castle multi-tower interiors (exact tower counts, throne room details, courtyard approaches), Route 16 forest approaches (tree density clusters, path curvatures to vortex edge), more specialized Gen 1-9 NPC Aces (Ghost/Dark, Dragon/Flying, Psychic/Fairy, Bug/Poison, Electric/Steel, Ice/Flying), and residual legendary interruptions at all chambers, vortex gradients, castle courtyards, Route 16 approaches, and prior sites.
-- Overlay version comment bumped to v86.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Expanded full_story_flow.md with refined pret-style stubs for Azure Marshes full boardwalk network (wetland densities, path curvatures, small bridges), Emerald Grove full pond network (small bridges, dense tree coverage), Route 19 full coastal path (Twilight to Azure Marshes to Harbor City with lighthouse/dock/boardwalk details), Tidefall/Mistral island settlement interiors (precise dock plank angles, building clusters), more specialized Gen 1-9 NPC Aces (Water/Grass, Flying/Water, Normal/Fairy, Bug/Grass, Electric/Water, Rock/Ground), and residual legendary interruptions at all chambers, wetland boardwalks, grove ponds, coastal paths, island docks, and prior sites.
+- Overlay version comment bumped to v87.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v86.0 production track
+## Post-v87.0 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
