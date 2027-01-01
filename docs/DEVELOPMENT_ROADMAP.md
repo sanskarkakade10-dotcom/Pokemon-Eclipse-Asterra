@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v81.0 — Deeper gym interiors, full island settlement interiors, Route 19 coastal refinements, Emerald Grove pond network, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
+## v82.0 — Azure Marshes full boardwalk network, Duskwood full paths, Crystalwood full perimeter, Glacier Pass ice bridges, Snowcrest Cave full chambers, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
 
 **Status: current**
 
-- Expanded full_story_flow.md with refined pret-style stubs for deeper gym interiors (all 8 gyms locked to building exteriors with precise roof colors, dock/lighthouse approaches, temple stairs, snow homes, dusk-palette, warm roofs), full island settlement interiors (Tidefall Island and Mistral Isle with precise dock plank angles, building clusters, settlement layouts), Route 19 full coastal path refinements (Twilight to Azure Marshes to Harbor City with lighthouse, dock, and boardwalk details), Emerald Grove full pond network (southern green grove ponds, small bridges, dense tree coverage, path curvatures), more specialized Gen 1-9 NPC Aces (Water/Flying, Grass/Bug, Electric/Steel, Fairy/Psychic, Ghost/Dark, Rock/Ground, Ice/Flying), and residual legendary interruptions at all chambers, coastal approaches, forest lakes, island docks, and prior sites.
-- Overlay version comment bumped to v81.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Expanded full_story_flow.md with refined pret-style stubs for Azure Marshes full boardwalk network (wetland densities, path curvatures through marshes, connections to Route 19/Harbor), Duskwood full edge paths (purple forest densities around the eastern lake, Route 18 approaches), Crystalwood full perimeter path curvatures (large central lake, northern boardwalk densities, dense tree coverage, highland connections via Route 12/13), Glacier Pass full ice bridges and snow gradients (connecting Iceveil Town to Stormpeak City), Snowcrest Cave full multi-chamber ice formations and depths (entrance details in Frostpeak Mountains), more specialized Gen 1-9 NPC Aces (Water/Grass, Ghost/Dark, Ice/Rock, Bug/Flying, Psychic/Fairy, Electric/Steel, Ground/Fire), and residual legendary interruptions at all chambers, wetland boardwalks, forest perimeters, ice bridges, cave depths, and prior sites.
+- Overlay version comment bumped to v82.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v81.0 production track
+## Post-v82.0 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
