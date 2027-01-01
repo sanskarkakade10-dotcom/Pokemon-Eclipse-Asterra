@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v88.0 — Crystalwood Forest full lake perimeter and northern boardwalks with dense tree coverage, Duskwood full paths and lake edge with purple forest densities, Desert Ruins multi-level full interiors and surrounding dunes, Glacier Pass full ice bridges and snow gradients, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
+## v89.0 — Snowcrest Cave full multi-chamber ice formations and depths, Frostpeak Mountains multi-peak residual summits with snow pixel gradients and distinct peak shapes, Black Eclipse Zone inner vortex particle layers and multi-tower castle approaches/throne room, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
 
 **Status: current**
 
-- Expanded full_story_flow.md with refined pret-style stubs for Crystalwood Forest full lake perimeter and northern boardwalks (dense tree coverage, path curvatures), Duskwood full paths and lake edge (purple forest densities), Desert Ruins multi-level full interiors and surrounding dunes (dune patterns, multi-floor temple layouts), Glacier Pass full ice bridges and snow pixel gradients, more specialized Gen 1-9 NPC Aces (Fairy/Dragon, Ghost/Psychic, Ground/Rock, Ice/Flying, Water/Grass, Electric/Steel), and residual legendary interruptions at all chambers, forest perimeters, purple densities, desert dunes, ice bridges, and prior sites.
-- Overlay version comment bumped to v88.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Expanded full_story_flow.md with refined pret-style stubs for Snowcrest Cave full multi-chamber ice formations and depths (ice crystal clusters, path curvatures through chambers), Frostpeak Mountains multi-peak residual summits with snow pixel gradients and distinct peak shapes (foothill approaches, summit details), Black Eclipse Zone inner vortex particle layers and multi-tower castle approaches (throne room transitions, courtyard details, particle density), more specialized Gen 1-9 NPC Aces (Ice/Rock, Flying/Ice, Dark/Ghost, Dragon/Fairy, Electric/Ground, Steel/Rock), and residual legendary interruptions at all chambers, cave depths, mountain summits, vortex layers, castle approaches, and prior sites.
+- Overlay version comment bumped to v89.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v88.0 production track
+## Post-v89.0 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
