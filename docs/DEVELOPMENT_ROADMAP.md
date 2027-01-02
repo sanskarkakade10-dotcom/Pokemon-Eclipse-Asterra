@@ -1,13 +1,13 @@
 # Development Roadmap — Pokémon Eclipse: Asterra
 
-## v93.0 — Tidefall/Mistral island settlements, Sunspire Desert dunes/oasis, Desert Ruins multi-level, Emerald Grove ponds, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
+## v94.0 — Azure Marshes full boardwalk network, Route 19 coastal path refinements, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
 
-- Story stubs expanded for Tidefall Island and Mistral Isle settlement interiors with precise dock plank angles and building clusters, Sunspire Desert full dune patterns and oasis approaches, Desert Ruins multi-level temple interiors and lowest floors, Emerald Grove southern pond network with small bridges and dense tree coverage, with competitive Nova races and specialized Gen 1-9 Aces.
+- Story stubs expanded for Azure Marshes full boardwalk network and wetland densities, Route 19 full coastal path linking Twilight Town, Azure Marshes, and Harbor City with precise lighthouse, dock, and boardwalk details, with competitive Nova races and specialized Gen 1-9 Aces.
 - Journey QoL deepened at the new landmarks.
-- Overlay version comment bumped to v93.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Overlay version comment bumped to v94.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Map remains fully adapted from the provided official Asterra Region pixel map image.
 
-## Post-v93.0 production track
+## Post-v94.0 production track
 
 1. Custom layouts / tilesets / blockmaps matching Asterra geometry (not FireRed Kanto).
 2. Expanded species tables so Gen 2–9 parties and wilds link and battle.
