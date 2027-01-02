@@ -1,14 +1,14 @@
 # Development Roadmap
 
-## v89.0 — Snowcrest Cave full multi-chamber ice formations and depths, Frostpeak Mountains multi-peak residual summits with snow pixel gradients and distinct peak shapes, Black Eclipse Zone inner vortex particle layers and multi-tower castle approaches/throne room, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
+## v90.0 — Tidefall Island and Mistral Isle full settlement interiors with precise dock angles and building clusters, Route 5/7 coastal paths, Emerald Grove full pond network refinements, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
 
 **Status: current**
 
-- Expanded full_story_flow.md with refined pret-style stubs for Snowcrest Cave full multi-chamber ice formations and depths (ice crystal clusters, path curvatures through chambers), Frostpeak Mountains multi-peak residual summits with snow pixel gradients and distinct peak shapes (foothill approaches, summit details), Black Eclipse Zone inner vortex particle layers and multi-tower castle approaches (throne room transitions, courtyard details, particle density), more specialized Gen 1-9 NPC Aces (Ice/Rock, Flying/Ice, Dark/Ghost, Dragon/Fairy, Electric/Ground, Steel/Rock), and residual legendary interruptions at all chambers, cave depths, mountain summits, vortex layers, castle approaches, and prior sites.
-- Overlay version comment bumped to v89.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Expanded full_story_flow.md with refined pret-style stubs for Tidefall Island and Mistral Isle full settlement interiors (precise dock plank angles, building clusters, coastal paths), Route 5 southern coastal desert edge and Route 7 southern coastal path with islets (path curvatures, islet positions), Emerald Grove full pond network (southern green grove ponds, small bridges, dense tree coverage), more specialized Gen 1-9 NPC Aces (Water/Grass, Ground/Rock, Grass/Bug, Flying/Water, Psychic/Fairy, Electric/Steel), and residual legendary interruptions at all chambers, island settlements, coastal paths, grove ponds, and prior sites.
+- Overlay version comment bumped to v90.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Continues original Eclipse Cycle, strictly competitive non-supportive Nova, pokesprite + PokéAPI bulk for Pokémon sprites, original character sprites, Gen 1-9, Eclipse Mega/Dynamax/Z, Journey-inspired QoL.
 
-## Post-v89.0 production track
+## Post-v90.0 production track
 
 1. Blockmap → tileset → layout.bin; point pret maps at Asterra LAYOUT_*
 2. Adopt Gen 1–9 capable base; enable Mode B species
