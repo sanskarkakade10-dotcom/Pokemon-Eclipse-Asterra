@@ -1,4 +1,4 @@
-# Full Story Flow Script Stubs (v6.6)
+# Full Story Flow Script Stubs (v6.9)
 
 Original pret-style consolidated sketches covering the complete Eclipse Cycle narrative in Pokémon Eclipse: Asterra.
 Strictly competitive non-supportive Nova throughout. Geography locked to the official Asterra Region pixel map image.
@@ -195,24 +195,24 @@ League_EventScript_ChampionNova:
 
 ## Black Eclipse Zone / Umbra Resolution
 
-Tied to the purple energy vortex (significant extent surrounding the multi-towered castle) on the official pixel map.
+Tied to the purple energy vortex (significant extent surrounding the multi-towered castle, with layered particle density) on the official pixel map.
 Original Eclipse Cycle ideology confrontation inside the castle. Residual legendaries (Celebi, Rayquaza, Darkrai, Giratina) appear only in post-game near the purple field, Frostpeak peaks, temple stairs, and Duskwood.
 
-## Additional Route-Specific Competitive Nova Races (v6.6 expanded)
+## Additional Route-Specific Competitive Nova Races (v6.9 refined)
 
 - Route 11 / Seabreeze coastal: Nova claims first lighthouse residual energy then races west without waiting.
-- Route 12 / central river bridges: Nova crosses first and challenges near the highland approach.
-- Route 13 / Crystalwood Forest edge: Nova races through the lake clearing alone.
+- Route 12 / central river bridges: Nova crosses the highland-approach bridge first (wooden/stone plank styles noted on map) and challenges near the temple overlook.
+- Route 13 / Crystalwood Forest edge: Nova races through the lake clearing alone (central blue lake placement).
 - Route 14 / western Aurora approach: Nova races through the forest edge near colorful buildings first.
 - Route 15 / Frostpeak mountain path: Nova pushes into Snowcrest Cave approaches first.
-- Route 16 / purple mountain approach: Nova enters the energy field periphery alone.
-- Route 17 / central highlands: Nova claims residual near the temple overlook first.
-- Route 18 / Duskwood transition: Nova non-supportive challenge near the purple trees.
+- Route 16 / purple mountain approach: Nova enters the energy field periphery alone (vortex gradient transition).
+- Route 17 / central highlands: Nova claims residual near the temple multi-level stairs first.
+- Route 18 / Duskwood transition: Nova non-supportive challenge near the purple trees and lake edge.
 - Route 19 / Azure Marshes: Nova races through the marsh paths claiming residual shimmer.
-- Route 4 / Sunspire Desert: Nova claims Desert Ruins residual first then heads east.
+- Route 4 / Sunspire Desert: Nova claims Desert Ruins residual first then heads east (dune patterns).
 - Route 7 / southern coastal: Nova crosses the southern bridge first.
 
-## Expanded NPC Trainer Interactions (v6.6)
+## Expanded NPC Trainer Interactions (v6.9)
 
 Additional named trainers with Gen 1-9 mixed teams placed on routes and areas matching the official pixel map:
 - Crystalwood Forest Ace (Psychic/Fairy Gen 6-9) near the central lake.
@@ -224,14 +224,14 @@ Additional named trainers with Gen 1-9 mixed teams placed on routes and areas ma
 - Celestia Overlook Scholar (Psychic/Flying Gen 1-9) on Route 17.
 - All strictly competitive; no supportive dialogue. Eclipse Resonance expressions possible in post-game.
 
-## Island-Specific Competitive Events (v6.6)
+## Island-Specific Competitive Events (v6.9)
 
 ```
 Tidefall_EventScript_NovaRace:
     lockall
     msgbox Tidefall_Text_NovaIslandClaim, MSGBOX_DEFAULT
     // Nova: "I reached the dock first. The island's residual shimmer is mine."
-    // Competitive challenge; no support. Dock faces mainland as on map.
+    // Competitive challenge; no support. Dock faces mainland as on map (precise angle).
     releaseall
     end
 
@@ -243,24 +243,17 @@ Mistral_EventScript_NovaRace:
     end
 ```
 
-## Post-Game Residual Encounters (v6.6 expanded)
+## Post-Game Residual Encounters (v6.9 expanded)
 
 - Celebi residual near Celestia temple stairs: competitive Nova race possible; no support.
 - Rayquaza residual on Frostpeak peaks / Glacier Pass: Nova claims first approach.
 - Darkrai residual in Duskwood lake shadows.
-- Giratina residual within the purple vortex surrounding the Black Eclipse castle.
+- Giratina residual within the purple vortex surrounding the Black Eclipse castle (inner ring layers).
 - Additional residual shimmer on Tidefall Island and Mistral Isle docks for side post-game exploration.
 - All post-game rematches and Eclipse Arena use Journey-inspired scaling from the referenced gba.
 
-## Island and Side Approaches (v6.3+)
-
-- Tidefall Island and Mistral Isle docks face the mainland as shown on the map; competitive Nova race possible via Route 5/7 approaches.
-- Sunspire Desert and Mirage Town: residual energy near Desert Ruins; Nova claims first then races east.
-- Crystalwood Forest and Emerald Grove lakes: Nova non-supportive encounters locked to forest clearings and ponds.
-- Azure Marshes and Route 19: coastal marsh transitions with competitive Nova presence.
-
 ## Notes
 
-- All dialogue original; landmarks (central river with multiple bridges, temple stairs, lighthouses, purple field/castle, forests with lakes, desert ruins, islands, Frostpeak Mountains, Glacier Pass, Snowcrest Cave, Poké Ball title banner, compass rose) match the provided map image exactly.
+- All dialogue original; landmarks (central river with multiple bridges of specific styles, temple stairs and multi-level detail, lighthouses, purple field/castle with vortex layers, forests with lakes of specific sizes, desert ruins and dunes, islands with dock angles, Frostpeak Mountains, Glacier Pass, Snowcrest Cave, Poké Ball title banner, compass rose) match the provided map image exactly.
 - Journey-inspired QoL (Intensity scaling, Companion following, Eclipse Arena, open-world elements, customization) designed for post-League and adapted from the referenced journey-v1.0.3.gba.
 - Full playable geometry, Gen 2-9 battles, original character pixels, and Eclipse engine hooks remain production track (see COMPLETE_STATUS.md).
