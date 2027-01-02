@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 6.9 — Map headers v2.4 visual precision + story flow landmark refinements (overlay v6.7)**
+**Version 7.0 — Deeper residual legendary chambers + expanded island interiors + additional competitive Nova races (overlay v6.7)**
 
 Original FireRed ROM-hack. The **built GBA** applies Asterra identity through a real pret overlay — not data-only docs.
 
@@ -17,7 +17,7 @@ Design-ready but **not** applied by the stock CI build (needs an expanded pret b
 
 ## Design-complete (repo)
 
-Full map headers (v2.4 with tighter visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs · expanded early + mid + late + post-game + full story flow (v6.9 with refined landmark-tied Nova races) + island/endgame stubs
+Full map headers (v2.5 with tighter visual notes from official pixel map) & blockmaps · trainer/NPC/Nova JSON · character sprite specs & prompts · Eclipse mechanics design · Journey-inspired QoL design · pret injection stubs · layout bridge · species dual-mode docs · expanded early + mid + late + post-game + full story flow (v7.0 with deeper residual chambers, island interiors, and refined landmark-tied Nova races) + island/endgame stubs
 
 ## Production limits (cannot be JSON’d away)
 
