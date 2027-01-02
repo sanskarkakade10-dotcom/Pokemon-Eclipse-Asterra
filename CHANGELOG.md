@@ -1,5 +1,13 @@
 # Changelog
 
+## v7.0 — Deeper residual legendary chambers + expanded island interiors + additional competitive Nova races
+
+- Expanded `data/scripts/full_story_flow.md` to v7.0 with deeper residual legendary site chambers (Celestia temple inner tiers with exact stair counts, Frostpeak multi-peak summits with snow pixel gradients, Duskwood lake center, Crystalwood lake depths, Desert Ruins lowest levels, Black Eclipse castle throne room + inner vortex layers), expanded Tidefall/Mistral island settlement interiors with precise dock angles and building clusters, additional competitive Nova races on remaining routes (3/5/6/8/9/10), and more specialized Gen 1-9 NPCs.
+- Refined map headers notes to v2.5 (tighter vortex gradient, stair counts, snow gradients, dock angles).
+- Overlay remains data-first v6.7 (symbol sync preserved) for green Build GBA; no breaking changes.
+- Continues original Eclipse Cycle story, strictly competitive non-supportive Nova, Pokémon sprites from pokesprite + PokéAPI bulk only, fully original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, and Journey-inspired QoL adapted from the referenced journey-v1.0.3.gba.
+- Map remains fully adapted from the provided official Asterra Region pixel map image.
+
 ## v6.9 — Map headers v2.4 visual precision + story flow landmark refinements
 
 - Refined `data/maps/asterra_map_headers.json` to v2.4 with tighter visual notes from the provided official Asterra Region pixel map image (bridge positions/counts/styles, purple vortex extent and particle density, temple stair counts and multi-level detail, forest lake sizes and tree density clusters, island dock angles, lighthouse and building roof color clusters, title banner/compass).
