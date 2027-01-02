@@ -1,13 +1,13 @@
 # Development Roadmap — Pokémon Eclipse: Asterra
 
-## v91.0 — Route 12 central river bridges, Route 17 Celestia temple multi-level approaches, Harbor City multi-building docks & industrial layouts, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
+## v92.0 — Aurora City forest-adjacent warm roofs / Route 14, Iceveil Town snow-adjacent homes, Stormpeak City building clusters, Duskwood lake edge paths, more specialized Gen 1-9 NPCs, residual interruptions, Journey QoL deepening; green-build overlay retained
 
-- Story stubs expanded for Route 12 central river bridges (plank styles, conduit), Route 17 Celestia temple multi-level stairs, Harbor City multi-building docks/industrial layouts + lighthouse, with competitive Nova races and specialized Gen 1-9 Aces.
+- Story stubs expanded for Aurora City warm roof clusters and Route 14 forest-adjacent paths, Iceveil Town snow-adjacent home clusters, Stormpeak City mountain building clusters and central layout, Duskwood lake edge paths and dusk-palette approaches, with competitive Nova races and specialized Gen 1-9 Aces.
 - Journey QoL deepened at the new landmarks.
-- Overlay version comment bumped to v91.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
+- Overlay version comment bumped to v92.0; remains data-first with limited renames (v11.9 strategy) so Build GBA stays green.
 - Map remains fully adapted from the provided official Asterra Region pixel map image.
 
-## Post-v91.0 production track
+## Post-v92.0 production track
 
 1. Custom layouts / tilesets / blockmaps matching Asterra geometry (not FireRed Kanto).
 2. Expanded species tables so Gen 2–9 parties and wilds link and battle.

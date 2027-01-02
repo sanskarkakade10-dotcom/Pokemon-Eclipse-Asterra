@@ -1,6 +1,6 @@
 # Pokémon Eclipse — Asterra
 
-**Version 91.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Route 12 central river bridges, Route 17 Celestia temple multi-level approaches, Harbor City multi-building docks & industrial layouts, more specialized Gen 1-9 NPCs, residual interruptions, and Journey QoL deepening**
+**Version 92.0 — Build GBA green. Town/city display names from the official Asterra pixel map; Gen-1 early encounters; expanded story stubs through Aurora City warm roofs / Route 14, Iceveil Town snow-adjacent homes, Stormpeak City building clusters, Duskwood lake edge paths, more specialized Gen 1-9 NPCs, residual interruptions, and Journey QoL deepening**
 
 Original FireRed ROM hack. The region, story, rival, gyms, and battle systems are not a Kanto reskin.
 
@@ -29,7 +29,7 @@ The compiled ROM still walks the FireRed layouts under the new town names. Uniqu
 - Eclipse Resonance (Mega), Amplification (Dynamax / Gigantamax), Catalysts (Z-Moves), Journey-style wild scaling, following companion, town-map warps — design from journey-v1.0.3.gba mechanisms, not copied
 - Pokémon sprites from [pokesprite](https://msikma.github.io/pokesprite/overview/dex-gen7.html) and [PokéAPI bulk](https://pokeapi.github.io/sprites/bulk.html)
 - Original character sheets in `graphics/characters/`
-- Story stubs in `data/scripts/full_story_flow.md` (v91.0 Route 12 central river bridges, Route 17 Celestia temple multi-level approaches, Harbor City multi-building docks & industrial layouts, competitive Nova races + more Gen 1-9 Aces + residual interruptions)
+- Story stubs in `data/scripts/full_story_flow.md` (v92.0 Aurora City warm roofs / Route 14, Iceveil Town snow-adjacent homes, Stormpeak City building clusters, Duskwood lake edge paths, competitive Nova races + more Gen 1-9 Aces + residual interruptions)
 
 ## Build
 
