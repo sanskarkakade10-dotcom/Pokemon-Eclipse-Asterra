@@ -1,0 +1,15 @@
+{
+  "version": "5.0-final",
+  "status": "SUPERSEDED",
+  "message": "This draft is superseded by FINAL blockmaps.",
+  "use_instead": [
+    "data/maps/blockmaps/index.json",
+    "data/maps/blockmaps/manifest.json",
+    "data/maps/blockmaps/maps/*.json",
+    "tools/generate_map_blockmaps.py"
+  ],
+  "docs": "docs/BLOCKMAPS_FINAL.md",
+  "map_count": 39,
+  "geometry_policy": "asterra_unique",
+  "validation": {"ok": true}
+}

@@ -4,16 +4,18 @@
 #include "starter_sets.h"
 
 /*
- * Counter choices are represented by starter index rather than hard-coded
- * species so the rival system can remain compatible with future generations.
+ * Nova always picks the type that beats the player's choice:
+ *   grass(0) beaten by fire(1)
+ *   fire(1)  beaten by water(2)
+ *   water(2) beaten by grass(0)
  *
- * Index 0 beats the player's index 2.
- * Index 1 beats the player's index 0.
- * Index 2 beats the player's index 1.
+ * Index math: rivalIndex = (playerIndex + 1) % 3  for type advantage,
+ * or (playerIndex + 2) % 3 for classic FireRed "counters by cycle".
+ * Asterra uses type advantage so Nova feels competitively sharp.
  */
 static inline unsigned char AsterraGetRivalStarterIndex(unsigned char playerIndex)
 {
-    return (unsigned char)((playerIndex + 2) % 3);
+    return (unsigned char)((playerIndex + 1) % 3);
 }
 
 static inline AsterraSpecies AsterraGetRivalStarter(
@@ -23,7 +25,7 @@ static inline AsterraSpecies AsterraGetRivalStarter(
     if (generation >= ASTERRA_STARTER_GENERATION_COUNT || playerIndex >= 3)
         return 0;
 
-    return (&gAsterraStarterSets[generation].first)[AsterraGetRivalStarterIndex(playerIndex)];
+    return AsterraGetStarterSpecies(generation, AsterraGetRivalStarterIndex(playerIndex));
 }
 
 #endif /* ASTERRA_RIVAL_LOGIC_H */

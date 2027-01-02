@@ -1,0 +1,87 @@
+{
+  "version": "4.2-early-path",
+  "description": "First playable slice: Aster Haven → Route 1 → Eclipse Haven (+ indoors/gym)",
+  "geometry": "asterra_unique",
+  "map_count": 11,
+  "integration_steps": [
+    "1. Register early_path map symbols in pret map_groups / constants",
+    "2. Create layout JSON stubs with width/height from this file",
+    "3. Wire warps in each map.json",
+    "4. Point new game / heal locations to MAP_ASTER_HAVEN spawn",
+    "5. Keep mapsec renames in overlay for banners until custom mapsecs exist",
+    "6. Replace temporary tilesets with Asterra tilesets when art is ready"
+  ],
+  "maps": {
+    "MAP_ASTER_HAVEN": {
+      "name": "Aster Haven", "width": 32, "height": 24,
+      "tileset_primary": "gTileset_PalletTown", "tileset_secondary": "gTileset_Town",
+      "music": "MUS_PALLET", "mapsec": "MAPSEC_PALLET_TOWN",
+      "spawn": {"x": 8, "y": 16},
+      "warps": [
+        {"x": 8, "y": 17, "dest": "MAP_ASTER_HAVEN_PLAYER_HOME", "dx": 9, "dy": 12, "kind": "door"},
+        {"x": 16, "y": 17, "dest": "MAP_ASTER_HAVEN_NOVA_HOME", "dx": 9, "dy": 12, "kind": "door"},
+        {"x": 25, "y": 14, "dest": "MAP_ASTER_HAVEN_LYRA_LAB", "dx": 12, "dy": 13, "kind": "door"},
+        {"x": 10, "y": 9, "dest": "MAP_ASTER_HAVEN_POKECENTER", "dx": 9, "dy": 12, "kind": "door"},
+        {"x": 22, "y": 9, "dest": "MAP_ASTER_HAVEN_MART", "dx": 9, "dy": 12, "kind": "door"},
+        {"x": 30, "y": 12, "dest": "MAP_ROUTE1", "dx": 1, "dy": 12, "kind": "connection", "dir": "east"}
+      ],
+      "connections": [{"direction": "east", "map": "MAP_ROUTE1", "offset": 0}],
+      "events": [
+        {"id": "sign_welcome", "x": 12, "y": 12, "type": "sign", "text": "ASTER HAVEN - The quiet edge of the Eclipse Cycle."},
+        {"id": "npc_mom_hint", "x": 9, "y": 16, "type": "npc", "script": "AsterHaven_Mom"}
+      ],
+      "scripts_ref": "data/scripts/early_story_events.md"
+    },
+    "MAP_ROUTE1": {
+      "name": "Route 1", "width": 48, "height": 24,
+      "tileset_primary": "gTileset_General", "tileset_secondary": "gTileset_Route",
+      "music": "MUS_ROUTE1", "mapsec": "MAPSEC_ROUTE_1",
+      "spawn": {"x": 3, "y": 12},
+      "warps": [
+        {"x": 1, "y": 12, "dest": "MAP_ASTER_HAVEN", "dx": 30, "dy": 12, "kind": "connection", "dir": "west"},
+        {"x": 46, "y": 12, "dest": "MAP_ECLIPSE_HAVEN", "dx": 1, "dy": 16, "kind": "connection", "dir": "east"}
+      ],
+      "connections": [
+        {"direction": "west", "map": "MAP_ASTER_HAVEN", "offset": 0},
+        {"direction": "east", "map": "MAP_ECLIPSE_HAVEN", "offset": 0}
+      ],
+      "events": [
+        {"id": "trainer_youngster_1", "x": 12, "y": 10, "type": "trainer", "script": "Route1_Youngster"},
+        {"id": "umbra_hint", "x": 28, "y": 8, "type": "npc", "script": "Route1_TeamUmbraHint"},
+        {"id": "eclipse_clue", "x": 36, "y": 14, "type": "sign", "text": "A faint ring of light scars the stone..."}
+      ]
+    },
+    "MAP_ECLIPSE_HAVEN": {
+      "name": "Eclipse Haven", "width": 40, "height": 32,
+      "tileset_primary": "gTileset_ViridianCity", "tileset_secondary": "gTileset_Town",
+      "music": "MUS_VIRIDIAN", "mapsec": "MAPSEC_VIRIDIAN_CITY",
+      "spawn": {"x": 2, "y": 16},
+      "warps": [
+        {"x": 1, "y": 16, "dest": "MAP_ROUTE1", "dx": 46, "dy": 12, "kind": "connection", "dir": "west"},
+        {"x": 38, "y": 16, "dest": "MAP_ROUTE2", "dx": 1, "dy": 12, "kind": "connection", "dir": "east"},
+        {"x": 20, "y": 1, "dest": "MAP_ROUTE12", "dx": 24, "dy": 22, "kind": "connection", "dir": "north"},
+        {"x": 12, "y": 13, "dest": "MAP_ECLIPSE_HAVEN_POKECENTER", "dx": 9, "dy": 12, "kind": "door"},
+        {"x": 26, "y": 13, "dest": "MAP_ECLIPSE_HAVEN_MART", "dx": 9, "dy": 12, "kind": "door"},
+        {"x": 20, "y": 25, "dest": "MAP_ECLIPSE_HAVEN_GYM", "dx": 11, "dy": 16, "kind": "door"}
+      ],
+      "connections": [
+        {"direction": "west", "map": "MAP_ROUTE1", "offset": 0},
+        {"direction": "east", "map": "MAP_ROUTE2", "offset": 0},
+        {"direction": "north", "map": "MAP_ROUTE12", "offset": 0}
+      ],
+      "events": [
+        {"id": "gym_sign", "x": 20, "y": 23, "type": "sign", "text": "ECLIPSE HAVEN GYM - LEADER: AURELIA - THE TIDAL STRATEGIST"},
+        {"id": "npc_guide", "x": 8, "y": 16, "type": "npc", "script": "EclipseHaven_Guide"}
+      ],
+      "scripts_ref": "data/scripts/first_gym_eclipse_haven.md"
+    },
+    "MAP_ASTER_HAVEN_PLAYER_HOME": {"name": "Player's Home", "width": 20, "height": 14, "parent": "MAP_ASTER_HAVEN", "spawn": {"x": 10, "y": 11}, "warps": [{"x": 10, "y": 12, "dest": "MAP_ASTER_HAVEN", "dx": 8, "dy": 18, "kind": "door"}], "kind": "home"},
+    "MAP_ASTER_HAVEN_NOVA_HOME": {"name": "Nova's House", "width": 20, "height": 14, "parent": "MAP_ASTER_HAVEN", "spawn": {"x": 10, "y": 11}, "warps": [{"x": 10, "y": 12, "dest": "MAP_ASTER_HAVEN", "dx": 16, "dy": 18, "kind": "door"}], "kind": "home"},
+    "MAP_ASTER_HAVEN_LYRA_LAB": {"name": "Professor Lyra's Lab", "width": 24, "height": 16, "parent": "MAP_ASTER_HAVEN", "spawn": {"x": 12, "y": 13}, "warps": [{"x": 12, "y": 14, "dest": "MAP_ASTER_HAVEN", "dx": 25, "dy": 14, "kind": "door"}], "kind": "lab", "landmarks": [{"id": "starter_table", "x": 10, "y": 6, "w": 6, "h": 3}]},
+    "MAP_ASTER_HAVEN_POKECENTER": {"name": "Aster Haven Pokémon Center", "width": 20, "height": 14, "parent": "MAP_ASTER_HAVEN", "spawn": {"x": 10, "y": 11}, "warps": [{"x": 10, "y": 12, "dest": "MAP_ASTER_HAVEN", "dx": 10, "dy": 10, "kind": "door"}], "kind": "pokecenter"},
+    "MAP_ASTER_HAVEN_MART": {"name": "Aster Haven Poké Mart", "width": 20, "height": 14, "parent": "MAP_ASTER_HAVEN", "spawn": {"x": 10, "y": 11}, "warps": [{"x": 10, "y": 12, "dest": "MAP_ASTER_HAVEN", "dx": 22, "dy": 10, "kind": "door"}], "kind": "mart"},
+    "MAP_ECLIPSE_HAVEN_POKECENTER": {"name": "Eclipse Haven Pokémon Center", "width": 20, "height": 14, "parent": "MAP_ECLIPSE_HAVEN", "spawn": {"x": 10, "y": 11}, "warps": [{"x": 10, "y": 12, "dest": "MAP_ECLIPSE_HAVEN", "dx": 12, "dy": 14, "kind": "door"}], "kind": "pokecenter"},
+    "MAP_ECLIPSE_HAVEN_MART": {"name": "Eclipse Haven Poké Mart", "width": 20, "height": 14, "parent": "MAP_ECLIPSE_HAVEN", "spawn": {"x": 10, "y": 11}, "warps": [{"x": 10, "y": 12, "dest": "MAP_ECLIPSE_HAVEN", "dx": 26, "dy": 14, "kind": "door"}], "kind": "mart"},
+    "MAP_ECLIPSE_HAVEN_GYM": {"name": "Aurelia's Gym", "width": 24, "height": 18, "parent": "MAP_ECLIPSE_HAVEN", "spawn": {"x": 12, "y": 15}, "warps": [{"x": 12, "y": 16, "dest": "MAP_ECLIPSE_HAVEN", "dx": 20, "dy": 26, "kind": "door"}], "kind": "gym", "leader": "Aurelia", "badge": "Tide Badge"}
+  }
+}

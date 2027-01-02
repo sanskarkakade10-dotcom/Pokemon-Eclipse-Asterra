@@ -29,3 +29,8 @@ Thumbs.db
 # Python/cache
 __pycache__/
 *.pyc
+
+# CI-published builds are intentionally tracked (see build/rom/README.md).
+# Keep the general *.gba rule above so stray local ROMs stay untracked.
+!build/rom/
+!build/rom/pokefirered.gba

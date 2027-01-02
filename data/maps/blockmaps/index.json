@@ -1,0 +1,41 @@
+{
+  "version": "5.0-final",
+  "status": "FINAL",
+  "map_count": 39,
+  "geometry_policy": "asterra_unique",
+  "starting_map": "MAP_ASTER_HAVEN",
+  "validation": {"errors": [], "warnings": [], "ok": true},
+  "sizes": {
+    "town": [32, 24], "city": [40, 32], "route": [48, 24], "forest": [44, 36],
+    "marsh": [42, 32], "desert": [48, 32], "ruins": [32, 32], "cave": [36, 30],
+    "mountain": [40, 32], "island": [28, 24], "endgame": [48, 40]
+  },
+  "tile_legend": {
+    "#": "0 border", ".": "1 grass", "=": "2 path", "~": "3 water",
+    "T": "4 tree", ":": "5 sand", "R": "6 rock", "*": "7 snow",
+    "B": "8 building", "D": "9 door", "X": "10 eclipse"
+  },
+  "zone_files": [
+    "data/maps/blockmaps/zone_black_eclipse.json",
+    "data/maps/blockmaps/zone_central_spine.json",
+    "data/maps/blockmaps/zone_eastern_wetlands.json",
+    "data/maps/blockmaps/zone_islands.json",
+    "data/maps/blockmaps/zone_northern_mountains.json",
+    "data/maps/blockmaps/zone_northwest_coast.json",
+    "data/maps/blockmaps/zone_southern_desert.json",
+    "data/maps/blockmaps/zone_southern_lowlands.json",
+    "data/maps/blockmaps/zone_western_forests.json"
+  ],
+  "maps": {
+    "MAP_ASTER_HAVEN": {"name": "Aster Haven", "type": "town", "zone": "central_spine", "width": 32, "height": 24, "status": "final", "priority": 1},
+    "MAP_ROUTE1": {"name": "Route 1", "type": "route", "zone": "central_spine", "width": 48, "height": 24, "status": "final", "priority": 1},
+    "MAP_ECLIPSE_HAVEN": {"name": "Eclipse Haven", "type": "city", "zone": "central_spine", "width": 40, "height": 32, "status": "final", "priority": 2},
+    "MAP_ROUTE2": {"name": "Route 2", "type": "route", "zone": "central_spine", "width": 48, "height": 24, "status": "final"},
+    "MAP_ROUTE12": {"name": "Route 12", "type": "route", "zone": "central_spine", "width": 48, "height": 24, "status": "final"},
+    "MAP_CELESTIA_HIGHLANDS": {"name": "Celestia Highlands", "type": "city", "zone": "central_spine", "width": 40, "height": 32, "status": "final"},
+    "MAP_SEABREEZE_CITY": {"name": "Seabreeze City", "type": "city", "zone": "western_forests", "width": 40, "height": 32, "status": "final"},
+    "MAP_HARBOR_CITY": {"name": "Harbor City", "type": "city", "zone": "eastern_wetlands", "width": 40, "height": 32, "status": "final"},
+    "MAP_BLACK_ECLIPSE_ZONE": {"name": "Black Eclipse Zone", "type": "endgame", "zone": "black_eclipse", "width": 48, "height": 40, "status": "final", "priority": 10}
+  },
+  "note": "Full map list with connections and tile_counts in zone_*.json files. Regenerate: python3 tools/generate_map_blockmaps.py"
+}
