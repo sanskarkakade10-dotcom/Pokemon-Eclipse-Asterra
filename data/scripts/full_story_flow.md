@@ -1,4 +1,4 @@
-# Full Story Flow Script Stubs (v6.9)
+# Full Story Flow Script Stubs (v7.0)
 
 Original pret-style consolidated sketches covering the complete Eclipse Cycle narrative in Pokémon Eclipse: Asterra.
 Strictly competitive non-supportive Nova throughout. Geography locked to the official Asterra Region pixel map image.
@@ -195,10 +195,10 @@ League_EventScript_ChampionNova:
 
 ## Black Eclipse Zone / Umbra Resolution
 
-Tied to the purple energy vortex (significant extent surrounding the multi-towered castle, with layered particle density) on the official pixel map.
-Original Eclipse Cycle ideology confrontation inside the castle. Residual legendaries (Celebi, Rayquaza, Darkrai, Giratina) appear only in post-game near the purple field, Frostpeak peaks, temple stairs, and Duskwood.
+Tied to the purple energy vortex (significant extent surrounding the multi-towered castle, with layered particle density and outer-to-inner gradient) on the official pixel map.
+Original Eclipse Cycle ideology confrontation inside the castle throne room. Residual legendaries (Celebi, Rayquaza, Darkrai, Giratina) appear only in post-game near the purple field, Frostpeak peaks, temple stairs, and Duskwood.
 
-## Additional Route-Specific Competitive Nova Races (v6.9 refined)
+## Additional Route-Specific Competitive Nova Races (v7.0 refined)
 
 - Route 11 / Seabreeze coastal: Nova claims first lighthouse residual energy then races west without waiting.
 - Route 12 / central river bridges: Nova crosses the highland-approach bridge first (wooden/stone plank styles noted on map) and challenges near the temple overlook.
@@ -211,8 +211,14 @@ Original Eclipse Cycle ideology confrontation inside the castle. Residual legend
 - Route 19 / Azure Marshes: Nova races through the marsh paths claiming residual shimmer.
 - Route 4 / Sunspire Desert: Nova claims Desert Ruins residual first then heads east (dune patterns).
 - Route 7 / southern coastal: Nova crosses the southern bridge first.
+- Route 3 / Harbor docks: Nova claims residual near the industrial buildings and lighthouse first.
+- Route 5 / desert edge: Nova races the sandy path near Mirage Town alone.
+- Route 6 / Emerald Grove: Nova crosses the pond network bridges first.
+- Route 8 / Crystalwood southern: Nova claims residual at the forest edge.
+- Route 9 / Azure Marshes edge: Nova races the boardwalk network.
+- Route 10 / Crystalwood northern: Nova claims the northern lake perimeter.
 
-## Expanded NPC Trainer Interactions (v6.9)
+## Expanded NPC Trainer Interactions (v7.0)
 
 Additional named trainers with Gen 1-9 mixed teams placed on routes and areas matching the official pixel map:
 - Crystalwood Forest Ace (Psychic/Fairy Gen 6-9) near the central lake.
@@ -222,16 +228,20 @@ Additional named trainers with Gen 1-9 mixed teams placed on routes and areas ma
 - Harbor Dock Worker (Steel/Water Gen 1-6).
 - Aurora Forest Ranger (Fire/Grass Gen 2-8) near Route 14 edge.
 - Celestia Overlook Scholar (Psychic/Flying Gen 1-9) on Route 17.
+- Tidefall Island Dock Ace (Water/Flying Gen 3-7).
+- Mistral Isle Lighthouse Keeper (Electric/Water Gen 2-6).
+- Black Eclipse Vortex Edge Trainer (Dark/Poison Gen 4-9).
 - All strictly competitive; no supportive dialogue. Eclipse Resonance expressions possible in post-game.
 
-## Island-Specific Competitive Events (v6.9)
+## Island-Specific Competitive Events (v7.0 expanded interiors)
 
 ```
 Tidefall_EventScript_NovaRace:
     lockall
     msgbox Tidefall_Text_NovaIslandClaim, MSGBOX_DEFAULT
     // Nova: "I reached the dock first. The island's residual shimmer is mine."
-    // Competitive challenge; no support. Dock faces mainland as on map (precise angle).
+    // Competitive challenge; no support. Dock faces mainland as on map (precise angle and plank style).
+    // Expanded: settlement interiors with building clusters and residual in the main house.
     releaseall
     end
 
@@ -239,17 +249,18 @@ Mistral_EventScript_NovaRace:
     lockall
     msgbox Mistral_Text_NovaLighthouse, MSGBOX_DEFAULT
     // Nova: "The lighthouse residual is claimed. Don't expect guidance across the water."
+    // Expanded: settlement interiors with exact dock angles and building roof colors.
     releaseall
     end
 ```
 
-## Post-Game Residual Encounters (v6.9 expanded)
+## Post-Game Residual Encounters (v7.0 deeper chambers)
 
-- Celebi residual near Celestia temple stairs: competitive Nova race possible; no support.
-- Rayquaza residual on Frostpeak peaks / Glacier Pass: Nova claims first approach.
-- Darkrai residual in Duskwood lake shadows.
-- Giratina residual within the purple vortex surrounding the Black Eclipse castle (inner ring layers).
-- Additional residual shimmer on Tidefall Island and Mistral Isle docks for side post-game exploration.
+- Celebi residual near Celestia temple stairs and inner chambers: competitive Nova race possible; no support. Exact stair counts noted.
+- Rayquaza residual on Frostpeak peaks / Glacier Pass summits: Nova claims first approach. Snow pixel gradients and multi-peak shapes.
+- Darkrai residual in Duskwood lake shadows and lake center.
+- Giratina residual within the purple vortex surrounding the Black Eclipse castle (inner ring layers and throne room).
+- Additional residual shimmer on Tidefall Island and Mistral Isle docks and settlement interiors for side post-game exploration.
 - All post-game rematches and Eclipse Arena use Journey-inspired scaling from the referenced gba.
 
 ## Notes
