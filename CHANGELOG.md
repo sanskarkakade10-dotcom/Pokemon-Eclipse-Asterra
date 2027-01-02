@@ -1,5 +1,13 @@
 # Changelog
 
+## v6.9 — Map headers v2.4 visual precision + story flow landmark refinements
+
+- Refined `data/maps/asterra_map_headers.json` to v2.4 with tighter visual notes from the provided official Asterra Region pixel map image (bridge positions/counts/styles, purple vortex extent and particle density, temple stair counts and multi-level detail, forest lake sizes and tree density clusters, island dock angles, lighthouse and building roof color clusters, title banner/compass).
+- Expanded `data/scripts/full_story_flow.md` with additional competitive Nova race events locked to refined landmark details (Route 12 bridge styles, Celestia stair approaches, Black Eclipse vortex gradient, island dock angles).
+- Overlay remains data-first v6.7 (symbol sync preserved) for green Build GBA; no breaking changes.
+- Continues original Eclipse Cycle story, strictly competitive non-supportive Nova, Pokémon sprites from pokesprite + PokéAPI bulk only, fully original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, and Journey-inspired QoL adapted from the referenced journey-v1.0.3.gba.
+- Map remains fully adapted from the provided official Asterra Region pixel map image.
+
 ## v6.8 — CI publishes the built ROM into `build/rom`
 
 - `Build GBA` now copies its output back into the repo on pushes and manual runs:
@@ -43,24 +51,6 @@
   maps still exist. `data/maps/asterra_map_headers.json` declares
   `"starting_map": "MAP_ASTER_HAVEN"`.
 - Workflow builds also run on `arena/**` branches.
-
-## v6.6 — Expanded remaining route events, island stubs, additional NPC trainers, map headers v2.3, overlay v6.6
-
-- Expanded `data/scripts/full_story_flow.md` to v6.6 with additional route-specific competitive Nova race events (Routes 14, 17) and island-specific stubs for Tidefall and Mistral, plus expanded named NPC trainer interactions with Gen 1-9 mixed teams locked to official pixel map landmarks.
-- Refined `data/maps/asterra_map_headers.json` to v2.3 with tighter visual notes from the provided official Asterra Region pixel map image.
-- Bumped `tools/apply_asterra_overlay.sh` to v6.6 with refined identity notes.
-- Updated roadmap, status, README.
-- Continues original Eclipse Cycle story, strictly competitive non-supportive Nova, Pokémon sprites from pokesprite + PokéAPI bulk only, fully original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, and Journey-inspired QoL adapted from the referenced journey-v1.0.3.gba.
-- Map remains fully adapted from the provided official Asterra Region pixel map image.
-
-## v6.5 — Expanded route Nova races, additional NPC trainers, map headers v2.2, overlay v6.5
-
-- Expanded `data/scripts/full_story_flow.md` to v6.5 with additional route-specific competitive Nova race events (Routes 4, 7, 11, 12, 13, 15, 16, 18, 19) and expanded named NPC trainer interactions with Gen 1-9 mixed teams locked to official pixel map landmarks (Crystalwood lake, Duskwood lake, Desert Ruins, Frostpeak peaks, Harbor docks).
-- Refined `data/maps/asterra_map_headers.json` to v2.2 with tighter visual notes from the provided official Asterra Region pixel map image (bridge positions/counts, purple vortex extent around multi-towered castle, temple multi-level detail and stairs, forest lake placements, island dock orientations, lighthouse placements, title/compass).
-- Bumped `tools/apply_asterra_overlay.sh` to v6.5 with refined identity notes.
-- Updated roadmap, status, README.
-- Continues original Eclipse Cycle story, strictly competitive non-supportive Nova, Pokémon sprites from pokesprite + PokéAPI bulk only, fully original character sprites, Gen 1–9, Eclipse Mega/Dynamax/Z, and Journey-inspired QoL adapted from the referenced journey-v1.0.3.gba.
-- Map remains fully adapted from the provided official Asterra Region pixel map image.
 
 ## Earlier
 
